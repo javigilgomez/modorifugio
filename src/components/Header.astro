@@ -106,7 +106,7 @@ const is = (p: string) => path.startsWith(p);
   function syncThemeBtn() {
     const b = document.getElementById('theme-toggle');
     const dark = document.documentElement.dataset.theme === 'dark';
-    b?.setAttribute('aria-label', dark ? 'Activar modo claro' : 'Activar modo oscuro');
+    b?.setAttribute('aria-label', dark ? 'Attiva tema chiaro' : 'Attiva tema scuro');
     b?.setAttribute('aria-pressed', String(dark));
   }
   syncThemeBtn();

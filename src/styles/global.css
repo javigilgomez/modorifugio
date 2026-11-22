@@ -169,7 +169,7 @@ a.card:hover{box-shadow:var(--shadow-lg);transform:translateY(-3px);color:inheri
   body{background:#fff}
 }
 
-/* ---- Modo oscuro: «Refugio también de noche» (paleta Pino-dark de tokens.css) ---- */
+/* ---- Tema scuro: «Rifugio anche di notte» (palette Pino-dark di tokens.css) ---- */
 :root[data-theme="dark"] body{background:var(--color-bg);color:var(--color-text)}
 :root[data-theme="dark"] .scene{background:#061411;border-block:1px solid var(--color-border)}
 :root[data-theme="dark"] .section--dark{background:#081B17;border-block:1px solid var(--color-border)}

@@ -5,7 +5,7 @@ const { items } = Astro.props;
 ---
 <nav class="crumbs" aria-label="Percorso">
   <ol>
-    <li><a href="/">Inicio</a></li>
+    <li><a href="/">Inizio</a></li>
     {items.map((c, i) => <li>{i === items.length - 1 ? <span aria-current="page">{c.name}</span> : <a href={c.href}>{c.name}</a>}</li>)}
   </ol>
 </nav>

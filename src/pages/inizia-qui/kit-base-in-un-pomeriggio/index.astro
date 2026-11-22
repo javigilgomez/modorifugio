@@ -9,25 +9,25 @@ import AffiliateNote from '../../../components/AffiliateNote.astro';
 import Newsletter from '../../../components/Newsletter.astro';
 import Sources from '../../../components/Sources.astro';
 import { SITE } from '../../../data/site';
-const crumbs = [{ name: 'Empieza aquí', href: '/inizia-qui/' }, { name: 'Kit básico en una tarde', href: '/inizia-qui/kit-base-in-un-pomeriggio/' }];
+const crumbs = [{ name: 'Inizia qui', href: '/inizia-qui/' }, { name: 'Kit base in un pomeriggio', href: '/inizia-qui/kit-base-in-un-pomeriggio/' }];
 const bloques = [
-  { t: 'Mira lo que ya tienes', min: 30, icon: 'search', items: ['Revisa linternas y pilas: ¿funcionan? ¿de qué tamaño son?', 'Cuenta el agua embotellada y la comida que no necesita nevera', 'Revisa el botiquín y las caducidades de los medicamentos', 'Localiza la llave de paso del agua, el cuadro eléctrico y la llave del gas', 'Haz una lista de lo que falta (usa la de abajo)'] },
-  { t: 'Compra lo que falta', min: 90, icon: 'shopping-cart', items: ['Supermercado: agua (3 L por persona y día × 3 días), conservas abre-fácil, frutos secos, galletas y pilas del tamaño de tus linternas', 'Luz: una linterna LED por persona (mejor frontal). Evita las velas: son una causa frecuente de incendios en apagones', 'Farmacia: reposición del botiquín y medicación crónica para al menos una semana (consúltalo con tu médico)', 'Ferretería o bazar: linterna frontal, radio a pilas, mechero, cinta americana, bolsas de basura gruesas', 'Cajero: algo de efectivo en billetes pequeños'] },
-  { t: 'Haz tu plan familiar', min: 30, icon: 'users', items: ['Elige un punto de encuentro cerca de casa y otro fuera del barrio', 'Escribe en papel los teléfonos importantes (sin móvil no los recordarás)', 'Decide quién recoge a los niños y a quién avisar si hay mayores o dependientes', 'Elige un contacto fuera de tu ciudad al que todos avisaréis', 'Activa las alertas de emergencia del móvil (ES-Alert)'] },
-  { t: 'Prepara la mochila', min: 30, icon: 'backpack', items: ['Agua y comida para 1–2 días', 'Linterna, radio, powerbank cargado y cables', 'Copias de documentos en una bolsa estanca', 'Ropa de abrigo, chubasquero, mantas térmicas', 'Botiquín pequeño y medicación', 'Efectivo, llaves de repuesto y libreta con teléfonos'] },
-  { t: 'Imprime y guarda', min: 15, icon: 'printer', items: ['Imprime el playbook de apagón, el de DANA/inundación y el de caída mundial de internet', 'Guárdalos con el kit y la libreta de teléfonos', 'Pon una alarma en el móvil para revisar todo dentro de 6 meses'] },
+  { t: 'Guarda cosa hai già', min: 30, icon: 'search', items: ['Controlla torce e pile: funzionano? Di che formato sono?', 'Conta l’acqua in bottiglia e il cibo che non richiede frigo', 'Controlla il kit di pronto soccorso e le scadenze dei farmaci', 'Individua il rubinetto generale dell’acqua, il quadro elettrico e la valvola del gas', 'Fai una lista di ciò che manca (usa quella qui sotto)'] },
+  { t: 'Compra ciò che manca', min: 90, icon: 'shopping-cart', items: ['Supermercato: acqua (3 L a persona al giorno × 3 giorni), scatolame con apertura a strappo, frutta secca, crackers e pile del formato delle tue torce', 'Luce: una torcia LED a persona (meglio frontale). Evita le candele: sono una causa frequente di incendi durante i blackout', 'Farmacia: reintegro del kit di pronto soccorso e farmaci abituali per almeno una settimana (parlane con il tuo medico)', 'Ferramenta o bazar: torcia frontale, radio a pile, accendino, nastro americano, sacchi della spazzatura robusti', 'Bancomat: un po’ di contanti in banconote di piccolo taglio'] },
+  { t: 'Fai il tuo piano familiare', min: 30, icon: 'users', items: ['Scegli un punto di ritrovo vicino a casa e un altro fuori dal quartiere', 'Scrivi su carta i numeri importanti (senza cellulare non li ricorderai)', 'Decidi chi va a prendere i bambini e chi avvisare se ci sono anziani o persone non autosufficienti', 'Scegli un contatto fuori città che tutti avviserete', 'Controlla che sul cellulare siano attivi gli avvisi di emergenza (IT-alert) e informati sul piano di protezione civile del tuo Comune'] },
+  { t: 'Prepara lo zaino', min: 30, icon: 'backpack', items: ['Acqua e cibo per 1–2 giorni', 'Torcia, radio, power bank carico e cavi', 'Copie dei documenti in una busta impermeabile', 'Vestiti caldi, impermeabile, coperte isotermiche', 'Piccolo kit di pronto soccorso e farmaci', 'Contanti, chiavi di riserva e taccuino con i numeri'] },
+  { t: 'Stampa e conserva', min: 15, icon: 'printer', items: ['Stampa il playbook sul blackout, quello sul terremoto e quello sull’alluvione', 'Conservali con il kit e il taccuino dei numeri', 'Imposta una sveglia sul cellulare per ricontrollare tutto tra 6 mesi'] },
 ];
 const total = bloques.reduce((a, b) => a + b.min, 0);
-const schema = [{ '@context': 'https://schema.org', '@type': 'HowTo', name: 'Cómo preparar un kit básico de emergencia en una tarde', inLanguage: 'es', totalTime: `PT${Math.floor(total / 60)}H${total % 60}M`, step: bloques.map((b, i) => ({ '@type': 'HowToStep', position: i + 1, name: b.t, text: b.items.join('. '), url: `${SITE.url}/inizia-qui/kit-base-in-un-pomeriggio/#paso-${i + 1}` })) }];
+const schema = [{ '@context': 'https://schema.org', '@type': 'HowTo', name: 'Come preparare un kit di emergenza base in un pomeriggio', inLanguage: 'it', totalTime: `PT${Math.floor(total / 60)}H${total % 60}M`, step: bloques.map((b, i) => ({ '@type': 'HowToStep', position: i + 1, name: b.t, text: b.items.join('. '), url: `${SITE.url}/inizia-qui/kit-base-in-un-pomeriggio/#paso-${i + 1}` })) }];
 ---
-<Base title="Kit de emergencia básico en una tarde: plan paso a paso" description={`Prepara tu kit de emergencia básico en unas ${Math.round(total / 60)} horas: qué revisar, qué comprar, el plan familiar y la mochila. Con lista imprimible.`} crumbs={crumbs} schema={schema} type="article">
+<Base title="Kit di emergenza base in un pomeriggio: il piano passo passo" description={`Prepara il tuo kit di emergenza base in circa ${Math.round(total / 60)} ore: cosa controllare, cosa comprare, il piano familiare e lo zaino. Con lista stampabile.`} crumbs={crumbs} schema={schema} type="article">
   <section class="phero">
     <div class="phero__img"><Photo k="energia2" eager sizes="100vw" /></div>
     <div class="container phero__inner">
       <Breadcrumbs items={crumbs} />
-      <p class="eyebrow"><Icon name="clock" size={16} /> Unas {Math.round(total / 60)} horas · Nivel básico</p>
-      <h1>Tu kit básico en una tarde</h1>
-      <p class="lead">Un sábado por la tarde basta para que un apagón o una alerta te pillen preparado. Cinco bloques, en orden. Marca cada tarea: se guarda en tu navegador.</p>
+      <p class="eyebrow"><Icon name="clock" size={16} /> Circa {Math.round(total / 60)} ore · Livello base</p>
+      <h1>Il tuo kit base in un pomeriggio</h1>
+      <p class="lead">Basta un sabato pomeriggio perché un blackout o un’allerta ti trovino pronto. Cinque blocchi, in ordine. Spunta ogni attività: viene salvata nel tuo browser.</p>
     </div>
   </section>
   <div class="container container--narrow section--tight">
@@ -37,20 +37,20 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'HowTo', name: 'Có
         <Checklist id={`tarde-${i + 1}`} items={b.items} />
       </section>
     ))}
-    <h2>Si te falta lo básico de luz y radio</h2>
-    <p class="muted">Tres compras que más se notan en un apagón. Mira qué tener (y cuál) en <a href="/indispensabili/">Imprescindibles</a>.</p>
+    <h2>Se ti mancano luce e radio</h2>
+    <p class="muted">I tre acquisti che fanno più differenza in un blackout. Scopri cosa avere (e quale) negli <a href="/indispensabili/">Indispensabili</a>.</p>
     <div class="grid grid--3">
       <ProductBox id="petzl-actik-core" compact />
       <ProductBox id="midland-er300" compact />
       <ProductBox id="anker-zolo-20000" compact />
     </div>
     <div class="next">
-      <a class="btn btn--primary btn--lg" href="/inizia-qui/kit-72-ore/">Siguiente: el kit de 72 horas de la UE</a>
-      <a class="btn btn--ghost btn--lg" href="/pdf/kit-base-blackout.pdf" download><Icon name="file-down" size={18} /> Checklist en PDF</a>
+      <a class="btn btn--primary btn--lg" href="/inizia-qui/kit-72-ore/">Prossimo passo: il kit 72 ore dell’UE</a>
+      <a class="btn btn--ghost btn--lg" href="/pdf/kit-base-blackout.pdf" download><Icon name="file-down" size={18} /> Checklist in PDF</a>
     </div>
     <Sources items={[
-      { nombre: 'Protección Civil: autoprotección y consejos', url: 'https://www.proteccioncivil.es/coordinacion/gestion-de-riesgos' },
-      { nombre: 'Comisión Europea: Estrategia de Preparación de la Unión (2025)', url: 'https://spain.representation.ec.europa.eu/noticias-eventos/noticias-0/estrategia-de-preparacion-de-la-union-para-prevenir-amenazas-y-crisis-emergentes-y-reaccionar-frente-2025-03-26_es' },
+      { nombre: 'Io non rischio: buone pratiche di protezione civile', url: 'https://www.iononrischio.gov.it/it/' },
+      { nombre: 'Commissione Europea: Strategia per l’Unione della preparazione (2025)', url: 'https://ec.europa.eu/commission/presscorner/detail/it/ip_25_856' },
     ]} updated={new Date('2026-11-22')} />
     <AffiliateNote />
   </div>

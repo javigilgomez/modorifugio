@@ -1,10 +1,11 @@
 export const stepText = (s: string | { t: string; d?: string; critico?: boolean }) => (typeof s === 'string' ? { t: s } : s);
-export const fmtDate = (d: Date) => d.toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' });
+export const fmtDate = (d: Date) => d.toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' });
 export const strip = (s: string) => s.replace(/<[^>]+>/g, '');
-/** "para ___" en títulos de Prepárate por riesgo */
+/** "a ___" nei titoli di Preparati per rischio */
 export const PARA: Record<string, string> = {
-  apagon: 'un apagón', 'alluvione': 'una DANA o inundación', 'internet-down-globale': 'una caída mundial de internet',
-  ciberataque: 'un ciberataque', terremoto: 'un terremoto', 'incendio-boschivo': 'un incendio forestal', 'ondata-di-calore': 'una ola de calor',
-  'ondata-di-freddo': 'una ola de frío o nevada', 'interruzione-idrica': 'un corte de agua', evacuacion: 'una evacuación',
-  'emergenza-nucleare': 'una emergencia nuclear', pandemia: 'una pandemia', desabastecimiento: 'una crisis de abastecimiento', disturbios: 'disordini', 'tempesta-solare': 'una tormenta solar', 'ia-fuori-controllo': 'un abuso o un fallo de sistemas de inteligencia artificial',
+  blackout: 'un blackout', alluvione: 'un’alluvione o una frana', 'internet-down-globale': 'un down globale di internet',
+  'attacco-informatico': 'un attacco informatico', terremoto: 'un terremoto', 'incendio-boschivo': 'un incendio boschivo', 'ondata-di-calore': 'un’ondata di calore',
+  'ondata-di-freddo': 'un’ondata di gelo o una nevicata', 'interruzione-idrica': 'un’interruzione dell’acqua', evacuazione: 'un’evacuazione',
+  'emergenza-nucleare': 'un’emergenza nucleare', pandemia: 'una pandemia', 'scaffali-vuoti': 'una crisi di approvvigionamento', disordini: 'disordini e tensioni in strada', 'tempesta-solare': 'una tempesta solare', 'ia-fuori-controllo': 'abusi o guasti dei sistemi di intelligenza artificiale',
+  'attacco-chimico': 'un incidente o attacco chimico', 'eruzione-vulcanica': 'un’eruzione vulcanica',
 };

@@ -1,30 +1,30 @@
 ---
-title: "Saneamiento de emergencia avanzado: inodoro portátil, agua gris y residuos"
-description: "Soluciones de saneamiento para emergencias largas: inodoros portátiles, bolsas con gel absorbente, reutilización de agua gris, desinfección y gestión de residuos."
+title: "Servizi igienici di emergenza avanzati: WC portatile, acque grigie e rifiuti"
+description: "Soluzioni igienico-sanitarie per emergenze lunghe: WC portatili, sacchetti con gel assorbente, riuso delle acque grigie, disinfezione e gestione dei rifiuti."
 categoria: igiene-e-servizi
 nivel: avanzado
-resumen: "Para emergencias de más de 3 días: inodoro portátil o kit de bolsas con gelificante, plan de reutilización de agua gris, desinfección con lejía y almacenamiento seguro de residuos."
+resumen: "Per emergenze oltre i 3 giorni: WC portatile o kit di sacchetti con gelificante, piano di riuso delle acque grigie, disinfezione con candeggina e stoccaggio sicuro dei rifiuti."
 checklist:
-  - { item: "Inodoro portátil de camping o cubo con tapa de asiento" }
-  - { item: "Bolsas de WC con gel absorbente", cantidad: "≈ 5 por persona y día" }
-  - { item: "Lejía apta y pulverizador para desinfectar superficies" }
-  - { item: "Guantes resistentes" }
-  - { item: "Bidón para agua gris (de lavar) destinada al WC" }
-  - { item: "Ducha solar o portátil" }
+  - { item: "WC portatile da campeggio o secchio con sedile e coperchio" }
+  - { item: "Sacchetti WC con gel assorbente", cantidad: "≈ 5 a persona al giorno" }
+  - { item: "Candeggina e nebulizzatore per disinfettare le superfici" }
+  - { item: "Guanti da lavoro resistenti" }
+  - { item: "Tanica per le acque grigie (di lavaggio) da usare per il WC" }
+  - { item: "Doccia solare o portatile" }
 comparativas: []
 playbooks: [interruzione-idrica, terremoto, alluvione, pandemia]
 faq:
-  - q: "¿Puedo reutilizar el agua de fregar?"
-    a: "Sí, para la cisterna o para limpiar suelos. No la uses para beber, cocinar ni lavarte."
+  - q: "Posso riutilizzare l'acqua dei piatti?"
+    a: "Sì, per lo sciacquone o per lavare i pavimenti. Non usarla per bere, cucinare o lavarti."
 fuentes:
-  - { nombre: "OMS: agua, saneamiento e higiene", url: "https://www.who.int/es/news-room/fact-sheets/detail/sanitation" }
+  - { nombre: "OMS: servizi igienico-sanitari", url: "https://www.who.int/news-room/fact-sheets/detail/sanitation" }
 actualizado: 2026-11-22
 ---
 
-## El ciclo del agua en casa sin red
+## Il ciclo dell'acqua in casa senza rete
 
-1. **Agua potable:** beber y cocinar.
-2. **Agua de lavar** (verduras, manos): pasa a un cubo.
-3. **Ese cubo**: cisterna o limpieza.
+1. **Acqua potabile:** bere e cucinare.
+2. **Acqua di lavaggio** (verdure, mani): finisce in un secchio.
+3. **Quel secchio**: sciacquone o pulizie.
 
-Así cada litro se usa dos veces. Si la red de saneamiento está dañada (por ejemplo, tras un terremoto o una inundación), no tires de la cisterna hasta que las autoridades confirmen que funciona: usa el sistema de bolsas.
+Così ogni litro si usa due volte. Se la rete fognaria è danneggiata (per esempio dopo un terremoto o un'alluvione), non tirare lo sciacquone finché le autorità non confermano che funziona: usa il sistema dei sacchetti.

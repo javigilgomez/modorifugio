@@ -6,18 +6,18 @@ interface Props { rec: Rec }
 const { rec } = Astro.props;
 const href = recAmazonHref(rec);
 const affiliate = recIsAffiliate(rec);
-const dest = affiliate ? 'en Amazon' : 'en el sitio oficial';
+const dest = affiliate ? 'su Amazon' : 'sul sito ufficiale';
 ---
 <span class="rec">
   {AFFILIATE.enabled || !affiliate ? (
-    <a class="rec__amz" href={href} rel={recRel(rec)} target="_blank" aria-label={`Ver ${rec.nombre} ${dest}`}>
+    <a class="rec__amz" href={href} rel={recRel(rec)} target="_blank" aria-label={`Vedi ${rec.nombre} ${dest}`}>
       {rec.nombre} →
     </a>
   ) : (
-    <span class="rec__pill">Recomendado</span>
+    <span class="rec__pill">Consigliato</span>
   )}
-  {rec.page && <a class="rec__a" href={rec.page}>Ficha</a>}
-  <span class="rec__print">Recomendado</span>
+  {rec.page && <a class="rec__a" href={rec.page}>Scheda</a>}
+  <span class="rec__print">Consigliato</span>
 </span>
 <style>
   .rec{display:inline-flex;flex-wrap:wrap;align-items:center;gap:.3em .45em;margin:.25em 0 0;font-size:var(--size-xs)}

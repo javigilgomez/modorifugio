@@ -1,136 +1,135 @@
 ---
-title: "Llamarada solar: el día que el cielo ardió"
-nombre: Llamarada solar
-subtitle: "El día que el cielo ardió"
-description: "Qué hacer ante una gran tormenta solar (geomagnética): avisos de NOAA y ESA, riesgo para la red eléctrica, GPS y radio, y un plan de 72 horas con checklist en PDF."
+title: "Tempesta solare: il giorno in cui il cielo bruciò"
+nombre: Tempesta solare
+subtitle: "Il giorno in cui il cielo bruciò"
+description: "Cosa fare davanti a una grande tempesta solare (geomagnetica): avvisi di NOAA ed ESA, rischi per rete elettrica, GPS e radio, e un piano di 72 ore con checklist in PDF."
 icon: sun
 photo: solar
 grupo: naturaleza
 orden: 16
-resumen: "No es el fin del mundo: es un apagón posible, con GPS y radio degradados. Si hay aviso, carga baterías, llena agua, imprime tu plan y espera con la radio a pilas."
+resumen: "Non è la fine del mondo: è un possibile blackout, con GPS e radio disturbati. Se c'è un avviso, carica le batterie, fai scorta d'acqua, stampa il tuo piano e aspetta con la radio a pile."
 escena:
-  lugar: "Centro de control eléctrico"
+  lugar: "Centro di controllo della rete elettrica"
   hora: "02:14"
   texto: >-
-    Son las 02:14 y en el centro de control nadie habla. En la pantalla grande, la línea del magnetómetro sube como un electrocardiograma en pánico. «Corrientes inducidas en los transformadores», murmura alguien. Otro: «Sigue subiendo». Fuera, el vigilante señala el cielo: una cortina roja, imposible, sobre una ciudad donde nunca se ha visto una aurora. Suena una alarma. Luego otra. Suena el teléfono rojo. El jefe de turno mira el reloj: faltan cuatro horas para el amanecer. Y entonces, una a una, las luces del mapa de la red empiezan a apagarse.
+    Sono le 02:14 e nella sala di controllo nessuno parla. Sullo schermo grande la linea del magnetometro sale come un elettrocardiogramma nel panico. «Correnti indotte nei trasformatori», mormora qualcuno. Un altro: «Continua a salire». Fuori il guardiano indica il cielo: una tenda rossa, impossibile, sopra una città dove non si è mai vista un'aurora. Suona un allarme. Poi un altro. Squilla il telefono rosso. Il capoturno guarda l'orologio: mancano quattro ore all'alba. E allora, una dopo l'altra, le luci sulla mappa della rete cominciano a spegnersi.
   gancho: >-
-    Ficción, pero no tanto: en Quebec, en 1989, la red cayó en menos de un minuto.
+    Finzione, ma non troppo: in Québec, nel 1989, la rete cadde in meno di un minuto.
 senales:
-  - "El <strong>NOAA Space Weather Prediction Center</strong> o el servicio de meteorología espacial europeo (ESA) emite un <strong>aviso («watch») de tormenta geomagnética G3, G4 o G5</strong>."
-  - "Medios y servicios oficiales hablan de una <strong>eyección de masa coronal</strong> dirigida a la Tierra: suele tardar entre uno y tres días en llegar."
-  - "Se ven <strong>auroras a latitudes inusuales</strong>, el GPS se desvía o la radio de onda corta se llena de ruido."
-  - "El operador de la red eléctrica o Protección Civil avisa de posibles cortes preventivos o de inestabilidad en la red."
+  - "Il <strong>NOAA Space Weather Prediction Center</strong> o il servizio europeo di meteorologia spaziale (ESA) emette un <strong>avviso («watch») di tempesta geomagnetica G3, G4 o G5</strong>."
+  - "Media e servizi ufficiali parlano di un'<strong>espulsione di massa coronale</strong> diretta verso la Terra: di solito impiega da uno a tre giorni ad arrivare."
+  - "Si vedono <strong>aurore a latitudini insolite</strong> (in Italia sono state visibili nel maggio e nell'ottobre 2024), il GPS sbaglia o la radio a onde corte si riempie di rumore."
+  - "Terna, il gestore della rete elettrica, o la Protezione Civile avvisano di possibili distacchi preventivi o instabilità della rete."
 primero:
-  - "<strong>Confirma la fuente</strong>: mira el aviso en NOAA SWPC o en tu servicio de meteorología espacial. Ignora audios y cadenas."
-  - "<strong>Carga todo</strong>: móviles, powerbanks, estación de energía, linternas y radio."
-  - "<strong>Llena agua</strong> (bidones, ollas, bañera) por si la red se cae y las bombas se paran."
-  - "<strong>Sácate efectivo</strong> y apunta teléfonos y rutas en papel: el GPS puede fallar."
-  - "<strong>Pon la radio a pilas</strong> y espera: la parte peligrosa suele durar horas, no semanas."
+  - "<strong>Verifica la fonte</strong>: guarda l'avviso su NOAA SWPC o ESA. Ignora audio e catene di messaggi."
+  - "<strong>Carica tutto</strong>: telefoni, power bank, power station, torce e radio."
+  - "<strong>Fai scorta d'acqua</strong> (taniche, pentole, vasca) nel caso la rete cada e le pompe si fermino."
+  - "<strong>Preleva contanti</strong> e annota numeri e percorsi su carta: il GPS può sbagliare."
+  - "<strong>Accendi la radio a pile</strong> e aspetta: la parte pericolosa di solito dura ore, non settimane."
 fases:
-  - titulo: Cuando salta el aviso
-    cuando: "24–72 h antes"
+  - titulo: Quando scatta l'avviso
+    cuando: "24–72 h prima"
     pasos:
-      - { t: "Confirma el aviso en la fuente oficial (NOAA SWPC, ESA o el servicio nacional de meteorología espacial). El tiempo de llegada de una eyección de masa coronal se estima en horas o pocos días.", critico: true }
-      - "Carga móviles, powerbanks, estación de energía, linternas y la radio. Que la batería no te pille al 20 %."
-      - "Llena bidones, ollas y la bañera: si la red cae, las bombas de agua se paran."
-      - "Saca efectivo en billetes pequeños y reposta el coche hasta la mitad como mínimo."
-      - "Descarga mapas sin conexión y apunta en papel direcciones y teléfonos clave. Si el GPS falla, tendrás un plan B."
-      - "Haz copias de lo importante y guárdalas en una memoria USB o en papel."
-      - "Si dependes de un equipo médico eléctrico, avisa a tu médico y a tu compañía y revisa tu batería de respaldo."
-  - titulo: Durante la tormenta
-    cuando: "Horas"
+      - { t: "Verifica l'avviso alla fonte ufficiale (NOAA SWPC, ESA, INGV). Il tempo di arrivo di un'espulsione di massa coronale si stima in ore o pochi giorni.", critico: true }
+      - "Carica telefoni, power bank, power station, torce e radio. Non farti trovare con la batteria al 20 %."
+      - "Riempi taniche, pentole e vasca: se cade la rete, le pompe dell'acqua si fermano."
+      - "Preleva contanti in banconote di piccolo taglio e fai almeno mezzo pieno all'auto."
+      - "Scarica mappe offline e annota su carta indirizzi e numeri chiave. Se il GPS sbaglia, avrai un piano B."
+      - "Fai copie di ciò che conta e conservale su una chiavetta USB o su carta."
+      - "Se dipendi da un apparecchio medico elettrico, avvisa il medico e il fornitore e controlla la batteria di riserva."
+  - titulo: Durante la tempesta
+    cuando: "Ore"
     pasos:
-      - { t: "Mantén la radio a pilas encendida. Las autoridades informan por radio cuando fallan internet o la telefonía.", critico: true }
-      - "Si hay una gran tormenta, el riesgo principal es un corte eléctrico regional. Los aparatos pequeños no se «fríen» por una tormenta geomagnética, pero la red puede tener subidas y bajadas de tensión: desenchufa lo sensible."
-      - "Usa el móvil lo justo: mensajes cortos y modo ahorro. Las comunicaciones por satélite y el GPS pueden ir mal durante horas."
-      - "No salgas a conducir si no es necesario: los semáforos pueden fallar y los surtidores sin luz no sirven."
-      - "Disfruta de la aurora, si la hay. Es segura de mirar y puede que no la vuelvas a ver."
-  - titulo: Si la red cae
-    cuando: "Horas a días"
+      - { t: "Tieni accesa la radio a pile. Le autorità informano via radio quando cadono internet o la telefonia.", critico: true }
+      - "In una grande tempesta il rischio principale è un blackout regionale. I piccoli apparecchi non si «friggono» per una tempesta geomagnetica, ma la rete può avere sbalzi di tensione: stacca ciò che è delicato."
+      - "Usa il telefono il minimo: messaggi brevi e risparmio energetico. Comunicazioni satellitari e GPS possono funzionare male per ore."
+      - "Non metterti alla guida se non serve: i semafori possono guastarsi e i distributori senza corrente non funzionano."
+      - "Goditi l'aurora, se c'è. È sicuro guardarla e forse non la rivedrai."
+  - titulo: Se cade la rete
+    cuando: "Da ore a giorni"
     pasos:
-      - { t: "Sigue el playbook de apagón: linterna, no velas; nevera cerrada; cocina solo en exterior.", critico: true }
-      - "Raciona el agua (3 litros por persona y día) y come primero lo perecedero."
-      - "Para comunicarte, usa walkie PMR446 y la radio a pilas. Las comunicaciones HF de larga distancia pueden estar degradadas durante uno o dos días en una tormenta extrema."
-      - "Usa mapa y brújula si el GPS da errores: en una tormenta G5 puede quedar degradado durante días."
-      - "Comprueba cómo están tus vecinos mayores o que viven solos."
+      - { t: "Segui il playbook sul blackout: torcia, non candele; frigo chiuso; cucina solo all'aperto.", critico: true }
+      - "Razionalizza l'acqua (3 litri a persona al giorno) e mangia prima i deperibili."
+      - "Per comunicare usa walkie-talkie PMR446 e la radio a pile. Le comunicazioni HF a lunga distanza possono essere disturbate per uno o due giorni in una tempesta estrema."
+      - "Usa mappa e bussola se il GPS dà errori: in una tempesta G5 può restare disturbato per giorni."
+      - "Controlla come stanno i vicini anziani o che vivono da soli."
 noHagas:
-  - "Creer que «todo se fríe»: una tormenta solar no destruye los móviles ni los ordenadores desconectados. El riesgo es la red y los sistemas largos."
-  - "Compartir audios catastrofistas con fechas «exactas»: ninguna agencia predice una tormenta con semanas de antelación."
-  - "Conducir a ciegas confiando en un GPS que puede desviarse."
-  - "Comprar «protección anti-EMP» milagrosa. Una tormenta solar no es un pulso nuclear."
-  - "Sobrecargar el 112 para preguntar por el cielo: es para emergencias reales."
+  - "Credere che «si frigge tutto»: una tempesta solare non distrugge telefoni né computer scollegati. Il rischio è la rete e i sistemi molto estesi."
+  - "Condividere audio catastrofisti con date «esatte»: nessuna agenzia prevede una tempesta con settimane d'anticipo."
+  - "Guidare alla cieca fidandoti di un GPS che può sbagliare."
+  - "Comprare miracolose «protezioni anti-EMP». Una tempesta solare non è un impulso nucleare."
+  - "Intasare il 112 per chiedere del cielo: è per le vere emergenze."
 despues:
-  - "Revisa que la red y el agua vuelven poco a poco; enchufa los aparatos de uno en uno."
-  - "Recarga baterías y repón agua y comida usadas."
-  - "Comprueba la nevera: si hubo corte largo, tira lo que haya estado tibio más de 2 horas."
-  - "Anota qué fallaba (GPS, radio, batería) y mejora tu kit antes de la siguiente tormenta."
-  - "Busca información oficial: la NOAA y la ESA publican informes de cada tormenta."
+  - "Verifica che rete e acqua tornino gradualmente; ricollega gli apparecchi uno alla volta."
+  - "Ricarica le batterie e ricompra acqua e cibo consumati."
+  - "Controlla il frigo: se c'è stato un blackout lungo, butta ciò che è rimasto tiepido per più di 2 ore."
+  - "Annota cosa non funzionava (GPS, radio, batteria) e migliora il kit prima della prossima tempesta."
+  - "Cerca le informazioni ufficiali: NOAA ed ESA pubblicano rapporti su ogni tempesta."
 prepara:
   basico:
-    - "Linterna o frontal por persona, con pilas de repuesto"
-    - "Radio a pilas o de manivela"
-    - "Powerbank cargado (20.000 mAh)"
-    - "Agua: 3 litros por persona y día, para 3 días"
-    - "Comida que no necesita nevera ni cocinarse para 3 días"
-    - "Mapa en papel de tu zona y brújula"
-    - "Efectivo en billetes pequeños"
+    - "Torcia o frontale per persona, con pile di ricambio"
+    - "Radio a pile o a manovella"
+    - "Power bank carico (20.000 mAh)"
+    - "Acqua: 3 litri a persona al giorno, per 3 giorni"
+    - "Cibo che non richiede frigo né cottura per 3 giorni"
+    - "Mappa cartacea della tua zona e bussola"
+    - "Contanti in banconote di piccolo taglio"
   avanzado:
-    - "Estación de energía portátil (250–1.000 Wh) con panel solar"
-    - "Walkie-talkies PMR446 para la familia"
-    - "Radio de onda corta para escuchar emisoras internacionales"
-    - "Bolsa Faraday para una radio y un powerbank de repuesto"
-    - "Regleta con protección contra sobretensiones para aparatos delicados"
-    - "Hornillo de camping para usar en exterior y cartuchos de repuesto"
-    - "Bidones plegables vacíos"
+    - "Power station portatile (250–1.000 Wh) con pannello solare"
+    - "Walkie-talkie PMR446 per la famiglia"
+    - "Radio a onde corte per ascoltare emittenti internazionali"
+    - "Borsa Faraday per una radio e un power bank di riserva"
+    - "Multipresa con protezione da sovratensioni per gli apparecchi delicati"
+    - "Fornellino da campeggio da usare all'aperto e cartucce di ricambio"
+    - "Taniche pieghevoli vuote"
 categorias: [energia-e-luce, comunicazioni, acqua, cibo, documenti-e-denaro, famiglia]
 comparativas: [power-station-portatili, radio-di-emergenza, power-bank, torce-frontali]
-latam: "En México, Colombia, Chile, Perú o Argentina el riesgo para la red eléctrica es mayor a latitudes geomagnéticas altas (Cono Sur) y menor cerca del ecuador, pero los avisos de la NOAA y la ESA son globales. Los pasos son los mismos; cambia el número de emergencias (911 en México y Argentina, 123 en Colombia, 131/132/133 en Chile, 105/116/106 en Perú). <a href='/numeri-di-emergenza/'>Ver todos los teléfonos</a>."
 faq:
-  - q: "¿Una tormenta solar puede apagar internet en todo el mundo?"
-    a: "Es poco probable que apague internet «en todo el mundo», pero una tormenta extrema puede causar apagones regionales en redes eléctricas, degradar el GPS y las comunicaciones por radio y afectar a satélites. Los cables submarinos y los repetidores largos son una preocupación de los expertos."
-  - q: "¿Qué fue el evento Carrington?"
-    a: "Fue la mayor tormenta geomagnética documentada: el 1 de septiembre de 1859 el astrónomo Richard Carrington vio un destello intenso en el Sol y unas 17 horas después las auroras llegaron hasta Panamá y los telégrafos fallaron en todo el mundo. La NASA estima que una tormenta así ocurre más o menos cada 500 años, y una de la mitad de intensidad cada 50."
-  - q: "¿Qué pasó en Quebec en 1989?"
-    a: "El 13 de marzo de 1989, a las 2:44 de la madrugada, una tormenta geomagnética hizo caer la red de Hydro-Québec en menos de un minuto. La provincia quedó a oscuras más de nueve horas. Desde entonces la compañía refuerza su red y vigila el clima espacial."
-  - q: "¿Y la tormenta de mayo de 2024?"
-    a: "El 10 de mayo de 2024 llegó la primera tormenta G5 («extrema») en más de dos décadas. Hubo auroras a latitudes muy bajas, algunas líneas de alta tensión saltaron, hubo problemas de GPS en tractores y los vuelos transatlánticos se desviaron, pero no hubo daños catastróficos. Sirvió para comprobar que los avisos funcionan."
-  - q: "¿El apagón ibérico de 2025 fue por una tormenta solar?"
-    a: "No. El informe final del panel de expertos de ENTSO-E (marzo de 2026) apunta a una sobretensión y a una cascada de desconexiones, no a la meteorología espacial."
+  - q: "Una tempesta solare può spegnere internet in tutto il mondo?"
+    a: "È improbabile che spenga internet «in tutto il mondo», ma una tempesta estrema può causare blackout regionali, disturbare GPS e comunicazioni radio e danneggiare satelliti. I cavi sottomarini con ripetitori lunghi sono una preoccupazione degli esperti."
+  - q: "Cos'è stato l'evento di Carrington?"
+    a: "La più grande tempesta geomagnetica documentata: il 1° settembre 1859 l'astronomo Richard Carrington vide un lampo intenso sul Sole e circa 17 ore dopo le aurore arrivarono fino a Panama, con i telegrafi in tilt in tutto il mondo. Furono osservate anche a Roma. La NASA stima che una tempesta simile capiti più o meno ogni 500 anni, e una d'intensità dimezzata ogni 50."
+  - q: "Cosa successe in Québec nel 1989?"
+    a: "Il 13 marzo 1989, alle 2:44 del mattino, una tempesta geomagnetica fece crollare la rete di Hydro-Québec in meno di un minuto. La provincia restò al buio per oltre nove ore. Da allora l'azienda rafforza la rete e monitora la meteorologia spaziale."
+  - q: "E la tempesta del maggio 2024?"
+    a: "Il 10 maggio 2024 arrivò la prima tempesta G5 («estrema») da oltre vent'anni. Aurore visibili a latitudini bassissime, anche in Italia, alcune linee ad alta tensione scattate, problemi di GPS sui trattori e voli transatlantici deviati, ma nessun danno catastrofico. È servita a verificare che gli avvisi funzionano."
+  - q: "Il blackout iberico del 2025 fu causato da una tempesta solare?"
+    a: "No. La relazione finale del gruppo di esperti di ENTSO-E (marzo 2026) indica una sovratensione e una cascata di disconnessioni, non la meteorologia spaziale."
 fuentes:
-  - { nombre: "NOAA SWPC: escalas de meteorología espacial (G, S, R)", url: "https://www.swpc.noaa.gov/noaa-scales-explanation" }
-  - { nombre: "ESA: ¿Qué es la meteorología espacial?", url: "https://swe.ssa.esa.int/what-is-space-weather" }
-  - { nombre: "NOAA/NESDIS: ¿Qué fue el evento Carrington?", url: "https://www.nesdis.noaa.gov/about/k-12-education/space-weather/what-was-the-carrington-event" }
-  - { nombre: "Hydro-Québec: el apagón de marzo de 1989", url: "https://www.hydroquebec.com/learning/notions-de-base/tempete-mars-1989.html" }
-  - { nombre: "NASA: la mayor tormenta geomagnética en 20 años (mayo de 2024)", url: "https://science.nasa.gov/science-research/heliophysics/what-nasa-is-learning-from-the-biggest-geomagnetic-storm-in-20-years/" }
-  - { nombre: "Instituto Geográfico Nacional: ¿qué son las tormentas geomagnéticas?", url: "https://www.ign.es/web/gmt-que-son-tormentas-geomagneticas" }
-  - { nombre: "ENTSO-E: informe final del apagón ibérico de 2025", url: "https://www.entsoe.eu/news/2026/03/20/entso-e-publishes-expert-panel-final-report-on-28-april-2025-blackout-in-spain-and-portugal/" }
+  - { nombre: "NOAA SWPC: scale della meteorologia spaziale (G, S, R)", url: "https://www.swpc.noaa.gov/noaa-scales-explanation" }
+  - { nombre: "ESA: cos'è la meteorologia spaziale", url: "https://swe.ssa.esa.int/what-is-space-weather" }
+  - { nombre: "NOAA/NESDIS: cos'è stato l'evento di Carrington", url: "https://www.nesdis.noaa.gov/about/k-12-education/space-weather/what-was-the-carrington-event" }
+  - { nombre: "Hydro-Québec: il blackout del marzo 1989", url: "https://www.hydroquebec.com/learning/notions-de-base/tempete-mars-1989.html" }
+  - { nombre: "NASA: la più grande tempesta geomagnetica in 20 anni (maggio 2024)", url: "https://science.nasa.gov/science-research/heliophysics/what-nasa-is-learning-from-the-biggest-geomagnetic-storm-in-20-years/" }
+  - { nombre: "INGV: Istituto Nazionale di Geofisica e Vulcanologia", url: "https://www.ingv.it/" }
+  - { nombre: "ENTSO-E: relazione finale sul blackout iberico del 2025", url: "https://www.entsoe.eu/news/2026/03/20/entso-e-publishes-expert-panel-final-report-on-28-april-2025-blackout-in-spain-and-portugal/" }
 actualizado: 2026-11-22
 ---
 
-## «Llamarada» es el aviso; la tormenta, la consecuencia
+## Il brillamento è l'avviso; la tempesta, la conseguenza
 
-Una **llamarada solar** (flare) es un destello de radiación: llega a la Tierra en unos ocho minutos y puede degradar las comunicaciones de onda corta en la cara iluminada. Lo que más preocupa a las eléctricas no es el destello sino la **eyección de masa coronal** (CME): una nube de plasma que tarda de uno a tres días en llegar y que, si choca bien con el campo magnético terrestre, provoca una **tormenta geomagnética**. Esa tormenta induce corrientes en conductores largos (líneas de alta tensión, oleoductos) y puede dañar transformadores, degradar el GPS y silenciar la radio HF.
+Un **brillamento solare** (flare) è un lampo di radiazione: arriva sulla Terra in circa otto minuti e può disturbare le comunicazioni a onde corte sul lato illuminato. Ciò che preoccupa di più i gestori elettrici non è il lampo ma l'**espulsione di massa coronale** (CME): una nube di plasma che impiega da uno a tre giorni ad arrivare e che, se si scontra nel modo «giusto» con il campo magnetico terrestre, provoca una **tempesta geomagnetica**. Questa induce correnti nei conduttori lunghi (linee ad alta tensione, gasdotti) e può danneggiare trasformatori, disturbare il GPS e zittire la radio HF.
 
-## Cómo se mide: las escalas de la NOAA
+## Come si misura: le scale della NOAA
 
-La NOAA clasifica la tormenta geomagnética de **G1 (menor) a G5 (extrema)**. En un G5, según el propio SWPC, pueden producirse problemas generalizados de control de tensión, algunos sistemas de red pueden colapsar, los transformadores pueden dañarse, el GPS puede degradarse durante días y la radio HF puede ser imposible durante uno o dos días en muchas zonas. Un G5 ocurre, de media, unos cuatro días por ciclo solar de 11 años.
+La NOAA classifica le tempeste geomagnetiche da **G1 (minore) a G5 (estrema)**. In una G5, secondo lo stesso SWPC, possono verificarsi problemi diffusi di controllo della tensione, alcuni sistemi di rete possono collassare, i trasformatori possono danneggiarsi, il GPS può restare disturbato per giorni e la radio HF può essere impossibile per uno o due giorni in molte zone. Una G5 capita in media circa quattro giorni per ciclo solare di 11 anni.
 
-## Tres tormentas que conviene conocer
+## Tre tempeste da conoscere
 
-- **1859, evento Carrington.** El 1 de septiembre, Richard Carrington vio un destello intenso en unas manchas solares. Unas 17 horas después, las auroras llegaron hasta Panamá y los telégrafos de medio mundo dieron descargas. Hoy, una tormenta así podría dañar satélites, afectar a comunicaciones y provocar apagones continentales, según la NASA.
-- **1989, Quebec.** El 13 de marzo, a las 2:44 de la madrugada, la red de Hydro-Québec cayó en menos de un minuto. Toda la provincia pasó más de nueve horas a oscuras. La compañía revisó sus protecciones.
-- **2024, tormenta Gannon.** El 10 de mayo llegó el primer G5 en más de veinte años: auroras a latitudes bajísimas, algunas líneas disparadas, tractores con GPS desviados y vuelos transatlánticos redirigidos, sin catástrofe. Fue un buen ensayo.
+- **1859, evento di Carrington.** Il 1° settembre Richard Carrington vide un lampo intenso su alcune macchie solari. Circa 17 ore dopo le aurore arrivarono fino a Panama e i telegrafi di mezzo mondo diedero scariche. Oggi una tempesta così potrebbe danneggiare satelliti, colpire le comunicazioni e provocare blackout continentali, secondo la NASA.
+- **1989, Québec.** Il 13 marzo, alle 2:44 del mattino, la rete di Hydro-Québec cadde in meno di un minuto. Tutta la provincia rimase al buio per oltre nove ore. L'azienda rivide le sue protezioni.
+- **2024, tempesta Gannon.** Il 10 maggio arrivò la prima G5 da più di vent'anni: aurore a latitudini bassissime, visibili anche dalla pianura padana e dal Centro Italia, alcune linee scattate, trattori con il GPS fuori rotta e voli transatlantici dirottati, senza catastrofi. È stata una buona prova generale.
 
-## ¿Y en España?
+## E in Italia?
 
-España está a latitudes geomagnéticas intermedias: menos expuesta que Canadá o Escandinavia, pero no inmune a una tormenta extrema. El **apagón ibérico de abril de 2025 no fue de origen solar**: el informe final de ENTSO-E apunta a una sobretensión y a una cascada de desconexiones. Si ves un audio que lo atribuye a una llamarada, es un bulo.
+L'Italia è a latitudini geomagnetiche intermedie: meno esposta di Canada o Scandinavia, ma non immune a una tempesta estrema, soprattutto per una rete elettrica interconnessa con il resto d'Europa. Il **blackout iberico dell'aprile 2025 non ha avuto origine solare**: la relazione finale di ENTSO-E indica una sovratensione e una cascata di disconnessioni. Se vedi un audio che lo attribuisce a un brillamento, è una bufala.
 
-## Qué sí y qué no
+## Cosa sì e cosa no
 
-Una tormenta geomagnética **no fríe móviles ni ordenadores** en una casa normal. Lo que sí puede pasar es un **apagón regional**, errores de GPS y radio degradada. Por eso el plan es el mismo que para un apagón largo, con tres añadidos: mapa en papel por si falla el GPS, radio a pilas para informarte, y walkies PMR446 para comunicarte con tu entorno sin red.
+Una tempesta geomagnetica **non frigge telefoni né computer** in una casa normale. Quello che può succedere è un **blackout regionale**, errori del GPS e radio disturbata. Per questo il piano è lo stesso di un blackout lungo, con tre aggiunte: mappa cartacea nel caso il GPS sbagli, radio a pile per informarti e walkie-talkie PMR446 per comunicare con chi ti sta vicino senza rete.
 
-> **Consejo Modo Refugio:** apúntate al aviso del servicio de meteorología espacial de tu país (NOAA SWPC, ESA, IGN). Un «watch» de G4 o G5 te da uno o dos días: los suficientes para cargar baterías y llenar bidones.
+> **Consiglio Modo Rifugio:** iscriviti agli avvisi di meteorologia spaziale (NOAA SWPC, ESA). Un «watch» di G4 o G5 ti dà uno o due giorni: abbastanza per caricare le batterie e riempire le taniche.
 
-## Dónde mirar, de verdad
+## Dove guardare, davvero
 
-El **NOAA Space Weather Prediction Center** publica el estado en tiempo real y los avisos. La **ESA** coordina servicios europeos de meteorología espacial. El **IGN** ofrece información en español sobre tormentas geomagnéticas. Fuera de eso, desconfía: ninguna agencia predice una tormenta con semanas de antelación.
+Il **NOAA Space Weather Prediction Center** pubblica lo stato in tempo reale e gli avvisi. L'**ESA** coordina i servizi europei di meteorologia spaziale. L'**INGV** studia l'ionosfera e il campo magnetico terrestre dall'Italia. Al di fuori di questi, diffida: nessuna agenzia prevede una tempesta con settimane d'anticipo.

@@ -1,27 +1,27 @@
 ---
-title: "Niños, mayores y personas dependientes en emergencias: lo básico"
-description: "Cómo adaptar tu kit y tu plan de emergencia si en casa hay bebés, niños, personas mayores o alguien que depende de un equipo eléctrico."
+title: "Bambini, anziani e persone non autosufficienti nelle emergenze: le basi"
+description: "Come adattare il kit e il piano di emergenza se in casa ci sono neonati, bambini, anziani o qualcuno che dipende da un apparecchio elettrico."
 categoria: famiglia
 nivel: basico
-resumen: "Adapta el kit a cada persona: leche de fórmula y pañales para bebés, medicación y ayudas técnicas para mayores, y un plan específico para quien depende de un enchufe."
+resumen: "Adatta il kit a ogni persona: latte artificiale e pannolini per i neonati, farmaci e ausili per gli anziani e un piano specifico per chi dipende da una presa di corrente."
 checklist:
-  - { item: "Bebés: leche de fórmula, agua apta, biberones, pañales y toallitas", cantidad: "1 semana" }
-  - { item: "Niños: juegos sin pilas, libros y su peluche", nota: "Reduce mucho el estrés." }
-  - { item: "Tarjeta en la mochila de cada niño con nombre, teléfonos y alergias" }
-  - { item: "Mayores: medicación, gafas, audífonos y pilas, bastón o andador" }
-  - { item: "Lista de vecinos mayores o que viven solos para llamarles" }
-  - { item: "Plan para quien depende de un aparato eléctrico (oxígeno, CPAP, silla eléctrica)" }
-  - { item: "Informe médico actualizado de cada persona dependiente" }
+  - { item: "Neonati: latte artificiale, acqua adatta, biberon, pannolini e salviette", cantidad: "1 settimana" }
+  - { item: "Bambini: giochi senza pile, libri e il loro peluche", nota: "Riduce molto lo stress." }
+  - { item: "Cartellino nello zaino di ogni bambino con nome, numeri di telefono e allergie" }
+  - { item: "Anziani: farmaci, occhiali, apparecchi acustici e pile, bastone o deambulatore" }
+  - { item: "Elenco dei vicini anziani o che vivono soli da chiamare" }
+  - { item: "Piano per chi dipende da un apparecchio elettrico (ossigeno, CPAP, carrozzina elettrica)" }
+  - { item: "Referto medico aggiornato di ogni persona non autosufficiente" }
 comparativas: [power-station-portatili]
 playbooks: [blackout, ondata-di-calore, ondata-di-freddo, evacuazione]
 faq:
-  - q: "¿Cómo explico una emergencia a los niños?"
-    a: "Con calma, verdad y adaptada a su edad. Dales tareas (encargado de las linternas, de la radio) y mantened rutinas. Los niños imitan el nivel de estrés de los adultos."
+  - q: "Come spiego un'emergenza ai bambini?"
+    a: "Con calma, sincerità e parole adatte alla loro età. Dai loro dei compiti (responsabile delle torce, della radio) e mantenete le routine. I bambini imitano il livello di stress degli adulti."
 fuentes:
-  - { nombre: "Comisión Europea: preparación inclusiva (nov. 2026)", url: "https://ec.europa.eu/commission/presscorner/api/files/document/print/es/ip_26_2324/IP_26_2324_ES.pdf" }
+  - { nombre: "Commissione europea: preparazione inclusiva (nov. 2026)", url: "https://ec.europa.eu/commission/presscorner/api/files/document/print/it/ip_26_2324/IP_26_2324_IT.pdf" }
 actualizado: 2026-11-22
 ---
 
-## Quien depende de un enchufe
+## Chi dipende da una presa
 
-Si en casa alguien usa oxígeno, respirador, CPAP, aspirador de secreciones o una silla eléctrica, el apagón deja de ser una molestia. Ten un plan escrito: qué batería o respaldo hay y cuánto dura, a quién llamar, y en qué momento avisar al 112. Mira el [nivel avanzado de salud](/preparati/salute-e-primo-soccorso/avanzato/).
+Se in casa qualcuno usa ossigeno, ventilatore polmonare, CPAP, aspiratore per secrezioni o una carrozzina elettrica, il blackout smette di essere un fastidio. Tieni un piano scritto: quale batteria o alimentazione di riserva c'è e quanto dura, chi chiamare e quando avvisare il 112. Segnala la situazione al tuo fornitore di energia (è previsto un elenco dei clienti con apparecchiature elettromedicali salvavita) e guarda il [livello avanzato di salute](/preparati/salute-e-primo-soccorso/avanzato/).

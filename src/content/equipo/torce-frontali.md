@@ -1,32 +1,31 @@
 ---
-title: "Linterna frontal"
-description: "Qué linterna frontal tener en tu kit de emergencia: Petzl ACTIK CORE, Black Diamond Spot 400 y Ledlenser MH5. Lúmenes, autonomía, pilas y resistencia al agua."
+title: "Torcia frontale"
+description: "Quale torcia frontale tenere nel kit di emergenza: Petzl ACTIK CORE, Black Diamond Spot 400 e Ledlenser MH5. Lumen, autonomia, pile e resistenza all'acqua."
 photo: energia2
 nivel: basico
 categoria: energia-e-luce
-intro: "La frontal es la linterna más útil en una emergencia: deja las manos libres para cocinar, bajar escaleras, cuidar de alguien o hacer la mochila. Una por persona es la regla."
+intro: "La frontale è la torcia più utile in un'emergenza: lascia le mani libere per cucinare, scendere le scale, assistere qualcuno o preparare lo zaino. La regola è una per persona."
 productos: [petzl-actik-core, bd-spot-400, ledlenser-mh5]
 criterios:
-  - { nombre: "Alimentación híbrida", detalle: "Las que aceptan batería recargable y pilas comunes nunca te dejan tirado." }
-  - { nombre: "Autonomía en modo bajo", detalle: "Más importante que los lúmenes máximos: en casa usarás casi siempre el modo bajo." }
-  - { nombre: "Luz roja", detalle: "No deslumbra y conserva la visión nocturna. Muy útil con niños durmiendo." }
-  - { nombre: "Estanqueidad", detalle: "IPX4 resiste lluvia; IPX8 soporta inmersión. Para inundaciones, cuanto más, mejor." }
+  - { nombre: "Alimentazione ibrida", detalle: "Quelle che accettano batteria ricaricabile e pile comuni non ti lasciano mai a piedi." }
+  - { nombre: "Autonomia in modalità bassa", detalle: "Conta più dei lumen massimi: in casa userai quasi sempre la modalità bassa." }
+  - { nombre: "Luce rossa", detalle: "Non abbaglia e preserva la visione notturna. Utilissima con i bambini che dormono." }
+  - { nombre: "Impermeabilità", detalle: "IPX4 resiste alla pioggia; IPX8 all'immersione. Per le alluvioni, più è alta meglio è." }
 faq:
-  - q: "¿Cuántos lúmenes necesito?"
-    a: "Para moverte por casa, 100–200 lúmenes sobran. Los modos de 400–600 lúmenes sirven para buscar algo lejos o en exterior, pero gastan mucha batería."
+  - q: "Quanti lumen mi servono?"
+    a: "Per muoverti in casa 100–200 lumen bastano e avanzano. Le modalità da 400–600 lumen servono per cercare qualcosa lontano o all'aperto, ma consumano molta batteria."
 fuentes:
-  - { nombre: "Petzl: ACTIK CORE", url: "https://www.petzl.com/es/es/sport/productos/linternas-frontales-multisport/actik-core/ACTIK-CORE_SPO_a2mTx000000o12YIAQ.html" }
+  - { nombre: "Petzl: ACTIK CORE", url: "https://www.petzl.com/IT/it/Sport/Lampade-frontali/ACTIK-CORE" }
   - { nombre: "Ledlenser: MH5", url: "https://ledlenser.co.uk/products/mh5" }
-  - { nombre: "Peak Gear Guide: frontales recargables", url: "https://peakgearguide.com/es/mejor-equipo/linternas-frontales" }
 actualizado: 2026-11-22
 ---
 
-## Nuestra recomendación rápida
+## La nostra scelta rapida
 
-- **Buena para casi todo:** Petzl ACTIK CORE, recargable y compatible con pilas AAA.
-- **Buena relación calidad-precio y para guardar:** Black Diamond Spot 400 con pilas de litio.
-- **Una para todo:** Ledlenser MH5, frontal y linterna de mano.
+- **Buona per quasi tutto:** Petzl ACTIK CORE, ricaricabile e compatibile con pile AAA.
+- **Ottimo rapporto qualità-prezzo e da tenere in un cassetto:** Black Diamond Spot 400 con pile al litio.
+- **Una per tutto:** Ledlenser MH5, frontale e torcia a mano.
 
-## Un consejo de guardado
+## Un consiglio per conservarla
 
-Si la frontal va a pasar meses en un cajón, guarda las pilas **fuera** del aparato o usa pilas de litio, que no se sulfatan con facilidad. Pon una etiqueta con la fecha de la última revisión.
+Se la frontale resterà mesi in un cassetto, tieni le pile **fuori** dall'apparecchio o usa pile al litio, che difficilmente perdono liquido. Metti un'etichetta con la data dell'ultimo controllo.

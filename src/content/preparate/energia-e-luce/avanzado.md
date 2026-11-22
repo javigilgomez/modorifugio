@@ -1,68 +1,68 @@
 ---
-title: "Energía de emergencia avanzada: estaciones portátiles, paneles solares y SAI"
-description: "Cómo elegir y dimensionar una estación de energía portátil y paneles solares para un apagón: cálculo de Wh, qué aparatos puedes mantener y cuánto tiempo, y alternativas como el SAI o el generador."
+title: "Energia di emergenza avanzata: power station, pannelli solari e UPS"
+description: "Come scegliere e dimensionare una power station portatile e i pannelli solari per un blackout: calcolo dei Wh, quali apparecchi puoi tenere accesi e per quanto, e alternative come UPS o generatore."
 categoria: energia-e-luce
 nivel: avanzado
-resumen: "Calcula tu consumo en vatios-hora, elige una estación de energía LiFePO4 a la medida (de 250 Wh para comunicaciones a 1 kWh para nevera o equipos médicos) y añade un panel solar para recargarla."
+resumen: "Calcola i tuoi consumi in wattora, scegli una power station LiFePO4 su misura (da 250 Wh per le comunicazioni a 1 kWh per frigo o apparecchi medici) e aggiungi un pannello solare per ricaricarla."
 checklist:
-  - { item: "Lista de aparatos críticos con su potencia (W) y horas de uso" }
-  - { item: "Estación de energía portátil LiFePO4", cantidad: "250–1.000 Wh", nota: "Según tu cálculo de consumo." }
-  - { item: "Panel solar plegable compatible", cantidad: "100–200 W" }
-  - { item: "SAI (UPS) para router y ONT de fibra", nota: "Mantiene internet mientras haya red en la calle." }
-  - { item: "Cables y adaptadores: XT60/MC4, USB-C PD, mechero de coche" }
-  - { item: "Luces LED recargables por estancia" }
-  - { item: "Plan de carga: recargar la estación al 80–100 % cada 3 meses" }
+  - { item: "Elenco degli apparecchi critici con potenza (W) e ore d'uso" }
+  - { item: "Power station portatile LiFePO4", cantidad: "250–1.000 Wh", nota: "In base al tuo calcolo dei consumi." }
+  - { item: "Pannello solare pieghevole compatibile", cantidad: "100–200 W" }
+  - { item: "UPS per router e ONT della fibra", nota: "Tiene in piedi internet finché la rete esterna funziona." }
+  - { item: "Cavi e adattatori: XT60/MC4, USB-C PD, presa accendisigari" }
+  - { item: "Lampade LED ricaricabili per ogni stanza" }
+  - { item: "Piano di ricarica: riportare la power station all'80–100 % ogni 3 mesi" }
 productos: [ecoflow-river-2, bluetti-eb3a, jackery-explorer-300-plus, ecoflow-river-2-pro, anker-solix-c1000]
 comparativas: [power-station-portatili, power-bank]
 playbooks: [blackout, ondata-di-calore, ondata-di-freddo, internet-down-globale]
 faq:
-  - q: "¿Puede una estación portátil mantener la nevera?"
-    a: "Sí, si tiene capacidad y potencia suficientes. Mira la etiqueta energética de tu nevera (kWh/año): divídelo entre 365 para saber su consumo diario aproximado. Muchas neveras modernas consumen del orden de 0,5–1,5 kWh al día. Necesitarás una estación de al menos 1 kWh para un día completo, o conectarla a ratos."
-  - q: "¿Estación de energía o generador de gasolina?"
-    a: "La estación se usa dentro de casa, no hace ruido ni humos y se recarga con sol. El generador da más energía, pero solo puede usarse en el exterior, lejos de ventanas, por el riesgo de monóxido de carbono, y nunca debe conectarse a la instalación de la vivienda sin un conmutador instalado por un electricista."
-  - q: "¿Por qué LiFePO4?"
-    a: "Las baterías de litio-ferrofosfato soportan muchos más ciclos de carga y son más estables térmicamente que otras químicas de litio. Por eso se han convertido en el estándar de las estaciones de energía."
+  - q: "Una power station può tenere acceso il frigo?"
+    a: "Sì, se ha capacità e potenza sufficienti. Guarda l'etichetta energetica del frigo (kWh/anno) e dividi per 365 per conoscere il consumo giornaliero approssimativo. Molti frigoriferi moderni consumano circa 0,5–1,5 kWh al giorno. Serve una power station da almeno 1 kWh per un giorno intero, oppure collegarlo a intervalli."
+  - q: "Power station o generatore a benzina?"
+    a: "La power station si usa in casa, non fa rumore né fumi e si ricarica col sole. Il generatore dà più energia, ma si può usare solo all'aperto, lontano dalle finestre, per il rischio di monossido di carbonio, e non va mai collegato all'impianto di casa senza un commutatore installato da un elettricista."
+  - q: "Perché LiFePO4?"
+    a: "Le batterie al litio-ferro-fosfato reggono molti più cicli di ricarica e sono termicamente più stabili di altre chimiche al litio. Per questo sono diventate lo standard delle power station."
 fuentes:
-  - { nombre: "EcoFlow: especificaciones serie RIVER 2", url: "https://www.ecoflow.com/es/river-2-portable-power-station" }
-  - { nombre: "WattLong: especificaciones de 30 estaciones de energía", url: "https://wattlong.com/models/" }
+  - { nombre: "EcoFlow: specifiche serie RIVER 2", url: "https://www.ecoflow.com/it/river-2-portable-power-station" }
+  - { nombre: "WattLong: specifiche di 30 power station", url: "https://wattlong.com/models/" }
 actualizado: 2026-11-22
 ---
 
-## Paso 1: calcula tu consumo
+## Passo 1: calcola i consumi
 
-La fórmula es sencilla: **vatios del aparato × horas de uso = vatios-hora (Wh)**. Súmalos y añade un 15–20 % de margen por pérdidas del inversor.
+La formula è semplice: **watt dell'apparecchio × ore d'uso = wattora (Wh)**. Somma tutto e aggiungi un 15–20 % di margine per le perdite dell'inverter.
 
-| Aparato | Potencia típica | Uso en 24 h | Energía |
+| Apparecchio | Potenza tipica | Uso in 24 h | Energia |
 |---|---|---|---|
-| Router + ONT de fibra | 10–20 W | 24 h | 240–480 Wh |
-| Móvil (carga completa) | — | 2 cargas | ≈ 40 Wh |
-| Portátil | 40–60 W | 4 h | 160–240 Wh |
-| Luces LED | 5 W cada una | 3 × 5 h | 75 Wh |
-| Ventilador | 30–50 W | 6 h | 180–300 Wh |
-| CPAP (sin humidificador) | variable | 8 h | consulta el manual |
+| Router + ONT fibra | 10–20 W | 24 h | 240–480 Wh |
+| Telefono (ricarica completa) | — | 2 ricariche | ≈ 40 Wh |
+| Portatile | 40–60 W | 4 h | 160–240 Wh |
+| Luci LED | 5 W ciascuna | 3 × 5 h | 75 Wh |
+| Ventilatore | 30–50 W | 6 h | 180–300 Wh |
+| CPAP (senza umidificatore) | variabile | 8 h | vedi il manuale |
 
-*Potencias orientativas: mira la etiqueta de tu aparato o usa un medidor de consumo de enchufe.*
+*Potenze indicative: guarda l'etichetta dell'apparecchio o usa un misuratore di consumo da presa.*
 
-Prueba nuestra [calculadora de batería](/strumenti/calcolatore-batteria/) para hacerlo en un minuto.
+Prova il nostro [calcolatore batteria](/strumenti/calcolatore-batteria/) per farlo in un minuto.
 
-## Paso 2: elige la gama
+## Passo 2: scegli la fascia
 
-- **250–300 Wh** (RIVER 2, EB3A, Explorer 300 Plus): comunicaciones, luz y móviles durante un día. Pesan 3,5–4,6 kg.
-- **700–800 Wh** (RIVER 2 Pro): suma portátil, ventilador o nevera a ratos.
-- **1 kWh o más** (SOLIX C1000 Gen 2): nevera, equipos médicos o teletrabajo durante un apagón largo.
+- **250–300 Wh** (RIVER 2, EB3A, Explorer 300 Plus): comunicazioni, luce e telefoni per un giorno. Pesano 3,5–4,6 kg.
+- **700–800 Wh** (RIVER 2 Pro): aggiungi portatile, ventilatore o frigo a intervalli.
+- **1 kWh o più** (SOLIX C1000 Gen 2): frigo, apparecchi medici o lavoro da remoto durante un blackout lungo.
 
-Fíjate en dos cifras: la **capacidad** (Wh, cuánto tiempo) y la **potencia de salida** (W, qué aparatos puede mover). Un hervidor de 2.000 W no funcionará con una estación de 300 W aunque tenga batería.
+Guarda due numeri: la **capacità** (Wh, per quanto tempo) e la **potenza in uscita** (W, quali apparecchi può alimentare). Un bollitore da 2.000 W non funzionerà con una power station da 300 W anche se la batteria è carica.
 
-## Paso 3: añade sol
+## Passo 3: aggiungi il sole
 
-Un panel plegable de 100–200 W permite recargar durante el día. Su producción real es menor que la nominal: depende de la orientación, la estación del año y las nubes. Como orientación, un panel de 100 W bien orientado en un día soleado puede aportar unos cientos de Wh. Coloca el panel en exterior, perpendicular al sol, y muévelo cada pocas horas.
+Un pannello pieghevole da 100–200 W permette di ricaricare durante il giorno. La produzione reale è inferiore a quella nominale: dipende da orientamento, stagione e nuvole. Come riferimento, un pannello da 100 W ben orientato in una giornata di sole può dare qualche centinaio di Wh. Mettilo all'aperto, perpendicolare al sole, e spostalo ogni poche ore.
 
-## Paso 4: el SAI para internet
+## Passo 4: l'UPS per internet
 
-Un SAI (sistema de alimentación ininterrumpida) pequeño para el router y la ONT mantiene tu conexión durante un corte local de luz, siempre que la red del operador siga funcionando. Es la mejora más barata para quien teletrabaja.
+Un piccolo UPS (gruppo di continuità) per router e ONT mantiene la connessione durante un'interruzione di corrente locale, purché la rete dell'operatore continui a funzionare. È il miglioramento più economico per chi lavora da casa.
 
-## Seguridad
+## Sicurezza
 
-- Nunca conectes una estación o un generador a un enchufe de la casa para «alimentar la instalación».
-- Generadores de combustión, solo en el exterior.
-- Guarda las estaciones a temperatura moderada y con carga parcial si no las usas en meses.
+- Non collegare mai una power station o un generatore a una presa di casa per «alimentare l'impianto».
+- Generatori a combustione solo all'aperto.
+- Conserva le power station a temperatura moderata e con carica parziale se non le usi per mesi.

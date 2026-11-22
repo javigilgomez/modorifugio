@@ -17,7 +17,7 @@ const url = `${SITE.url}/playbook/${pb.id}/`;
   <PrintHeader kicker="The Playbook" title={d.nombre} subtitle={d.subtitle ?? d.resumen} url={url} />
   {d.escena && <div class="scene"><span class="scene__s">{d.escena.hora} · {d.escena.lugar}</span> {d.escena.texto} <strong>{d.escena.gancho}</strong></div>}
   <section class="first">
-    <h2>Lo primero</h2>
+    <h2>Prima di tutto</h2>
     <ol>{d.primero.map((x) => <li set:html={x} />)}</ol>
   </section>
   {d.fases.map((f, i) => (
@@ -28,32 +28,32 @@ const url = `${SITE.url}/playbook/${pb.id}/`;
   ))}
   <div class="two">
     <section class="dont">
-      <h2>NO hagas</h2>
+      <h2>NON fare</h2>
       <ul>{d.noHagas.map((x) => <li set:html={x} />)}</ul>
     </section>
     <section class="tel">
-      <h2>Teléfonos</h2>
-      <ul>{TELEFONOS.filter((t) => t.pais !== 'Unión Europea').map((t) => <li><span>{t.pais}</span><strong>{t.principal}</strong></li>)}</ul>
-      <p class="mine">Mis contactos: ______________________<br />Punto de encuentro: ________________</p>
+      <h2>Numeri utili</h2>
+      <ul>{TELEFONOS.filter((t) => t.pais !== 'Unione Europea').map((t) => <li><span>{t.pais}</span><strong>{t.principal}</strong></li>)}</ul>
+      <p class="mine">I miei contatti: ____________________<br />Punto di ritrovo: __________________</p>
     </section>
   </div>
   <section class="kit">
-    <h2>Qué tener a mano</h2>
+    <h2>Cosa tenere a portata di mano</h2>
     <div class="kit__g">
       <div>
-        <h3>Básico</h3>
-        <ul>{d.prepara.basico.map((x) => <li><span class="box" /><span><span set:html={x} />{findRecs(x).length > 0 && <em class="rec"> Recomendado</em>}</span></li>)}</ul>
+        <h3>Base</h3>
+        <ul>{d.prepara.basico.map((x) => <li><span class="box" /><span><span set:html={x} />{findRecs(x).length > 0 && <em class="rec"> Consigliato</em>}</span></li>)}</ul>
       </div>
       <div>
-        <h3>Avanzado</h3>
-        <ul>{d.prepara.avanzado.map((x) => <li><span class="box" /><span><span set:html={x} />{findRecs(x).length > 0 && <em class="rec"> Recomendado</em>}</span></li>)}</ul>
+        <h3>Avanzato</h3>
+        <ul>{d.prepara.avanzado.map((x) => <li><span class="box" /><span><span set:html={x} />{findRecs(x).length > 0 && <em class="rec"> Consigliato</em>}</span></li>)}</ul>
       </div>
     </div>
   </section>
-  {d.despues && (<section class="phase after"><h2>Después</h2><ul>{d.despues.map((x) => <li><span class="box" /> <span set:html={x} /></li>)}</ul></section>)}
+  {d.despues && (<section class="phase after"><h2>Dopo</h2><ul>{d.despues.map((x) => <li><span class="box" /> <span set:html={x} /></li>)}</ul></section>)}
   <footer class="pf">
-    <span>modorefugio.com/playbook/{pb.id}/ · Revisado el {fmtDate(d.actualizado)}</span>
-    <span>Información divulgativa. Sigue siempre las indicaciones de Protección Civil y del 112.</span>
+    <span>modorifugio.it/playbook/{pb.id}/ · Revisionato il {fmtDate(d.actualizado)}</span>
+    <span>Informazioni divulgative. Segui sempre le indicazioni della Protezione Civile e del 112.</span>
   </footer>
 </Print>
 <style>

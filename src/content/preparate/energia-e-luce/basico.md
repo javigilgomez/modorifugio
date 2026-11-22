@@ -1,43 +1,44 @@
 ---
-title: "Luz y energía para un apagón: lo básico (linternas, pilas y powerbank)"
-description: "Qué necesitas para tener luz y batería en un apagón: linternas, frontales, pilas, powerbank y radio. Lista básica, cantidades y errores habituales."
+title: "Luce ed energia per un blackout: le basi (torce, pile e power bank)"
+description: "Cosa serve per avere luce e batteria durante un blackout: torce, frontali, pile, power bank e radio. Lista base, quantità ed errori comuni."
 categoria: energia-e-luce
 nivel: basico
-resumen: "Una linterna o frontal por persona, pilas de repuesto, un powerbank de 20.000 mAh cargado y una radio que no dependa del enchufe. Con eso, un apagón de 1–2 días es solo una molestia."
+resumen: "Una torcia o frontale per persona, pile di ricambio, un power bank da 20.000 mAh carico e una radio che non dipenda dalla presa. Con questo un blackout di 1–2 giorni è solo un fastidio."
 checklist:
-  - { item: "Linterna frontal por persona", nota: "Deja las manos libres para cocinar, bajar escaleras o cuidar de alguien." }
-  - { item: "Linterna de mano potente para la casa" }
-  - { item: "Luces LED a pilas o recargables para el salón y el baño", nota: "Sustituyen a las velas, que son la causa de muchos incendios." }
-  - { item: "Pilas de repuesto del tamaño de tus aparatos (AA/AAA)", nota: "Las de litio aguantan mejor guardadas y con frío." }
-  - { item: "Powerbank de 20.000 mAh cargado", nota: "Unas 3–4 cargas de un móvil típico." }
-  - { item: "Radio a pilas o de manivela" }
-  - { item: "Cables de carga y cargador USB de coche" }
-  - { item: "Recordatorio para recargar el powerbank cada 3 meses" }
+  - { item: "Torcia frontale per persona", nota: "Lascia le mani libere per cucinare, scendere le scale o assistere qualcuno." }
+  - { item: "Torcia a mano potente per la casa" }
+  - { item: "Lampade LED a pile o ricaricabili per soggiorno e bagno", nota: "Sostituiscono le candele, che causano molti incendi." }
+  - { item: "Pile di ricambio del formato dei tuoi apparecchi (AA/AAA)", nota: "Quelle al litio si conservano meglio e reggono il freddo." }
+  - { item: "Power bank da 20.000 mAh carico", nota: "Circa 3–4 ricariche di un telefono tipico." }
+  - { item: "Radio a pile o a manovella" }
+  - { item: "Cavi di ricarica e caricatore USB da auto" }
+  - { item: "Promemoria per ricaricare il power bank ogni 3 mesi" }
 productos: [petzl-actik-core, bd-spot-400, anker-zolo-20000, midland-er300]
 comparativas: [torce-frontali, power-bank, radio-di-emergenza]
 playbooks: [blackout, internet-down-globale, ondata-di-freddo, terremoto]
 faq:
-  - q: "¿Cuántas cargas de móvil da un powerbank de 20.000 mAh?"
-    a: "Depende del móvil y de las pérdidas de conversión, pero como orientación, unas 3 o 4 cargas completas de un smartphone actual."
-  - q: "¿Son mejores las pilas alcalinas o las de litio para emergencias?"
-    a: "Las de litio aguantan más años guardadas, funcionan mejor con frío y pesan menos, pero son más caras. Las alcalinas sirven si las revisas y renuevas. Nunca guardes pilas dentro de los aparatos durante años: pueden sulfatarse."
+  - q: "Quante ricariche del telefono dà un power bank da 20.000 mAh?"
+    a: "Dipende dal telefono e dalle perdite di conversione, ma come riferimento circa 3 o 4 ricariche complete di uno smartphone attuale."
+  - q: "Per le emergenze meglio pile alcaline o al litio?"
+    a: "Quelle al litio durano più anni in magazzino, funzionano meglio al freddo e pesano meno, ma costano di più. Le alcaline vanno bene se le controlli e le rinnovi. Non lasciare mai le pile dentro gli apparecchi per anni: possono perdere liquido."
 fuentes:
-  - { nombre: "112 Andalucía: recomendaciones ante un apagón", url: "https://www.juntadeandalucia.es/presidencia/portavoz/emergencias112/204138/junta/activa/situacion2/plan/emergencias/proteccion/civil/apagon" }
+  - { nombre: "Io non rischio: buone pratiche", url: "https://www.iononrischio.gov.it/it/" }
+  - { nombre: "Commissione europea: Strategia dell'Unione sulla preparazione (72 ore)", url: "https://ec.europa.eu/commission/presscorner/detail/it/ip_25_856" }
 actualizado: 2026-11-22
 ---
 
-## Linternas, no velas
+## Torce, non candele
 
-Protección Civil y los servicios de emergencia insisten: durante un apagón, **mejor linternas que velas**. Una frontal LED cuesta poco, dura decenas de horas en modo bajo y no prende fuego a las cortinas.
+Protezione Civile e Vigili del Fuoco lo ripetono: durante un blackout **meglio le torce delle candele**. Una frontale LED costa poco, dura decine di ore in modalità bassa e non dà fuoco alle tende.
 
-## Dónde dejarlo
+## Dove tenerle
 
-- Una linterna en la **mesilla** de cada dormitorio.
-- Una en la **cocina** y otra en la **entrada**.
-- Todo lo demás, en una caja de «apagón» siempre en el mismo sitio, que todos en casa conozcan.
+- Una torcia sul **comodino** di ogni camera.
+- Una in **cucina** e una all'**ingresso**.
+- Tutto il resto in una scatola «blackout» sempre nello stesso posto, che tutti in casa conoscono.
 
-## El error más común
+## L'errore più comune
 
-Tener el powerbank... descargado. Las baterías de litio pierden carga con el tiempo. Pon una alarma cada tres meses para recargarlo, o mejor aún, úsalo habitualmente y recárgalo siempre después.
+Avere il power bank... scarico. Le batterie al litio perdono carica col tempo. Metti un promemoria ogni tre mesi per ricaricarlo, o meglio ancora usalo abitualmente e ricaricalo sempre dopo.
 
-> **¿Quieres más autonomía?** El [nivel avanzado](/preparati/energia-e-luce/avanzato/) explica estaciones de energía, paneles solares, SAI para el router y cómo calcular cuántas horas te dura cada aparato.
+> **Vuoi più autonomia?** Il [livello avanzato](/preparati/energia-e-luce/avanzato/) spiega power station, pannelli solari, UPS per il router e come calcolare quante ore ti dura ogni apparecchio.

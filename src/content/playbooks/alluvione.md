@@ -1,110 +1,121 @@
 ---
-title: "DANA e inundación: el agua entra en casa"
-nombre: DANA e inundación
-subtitle: "El agua entra en casa"
-description: "Aviso rojo, ES-Alert o agua en la calle: qué hacer en los primeros minutos de una DANA o inundación, cómo protegerte en casa y en el coche, y qué no hacer nunca."
+title: "Alluvione e frane: l'acqua entra in casa"
+nombre: Alluvione e frane
+subtitle: "L'acqua entra in casa"
+description: "Allerta rossa, IT-alert o acqua in strada: cosa fare nei primi minuti di un'alluvione o di una frana, come proteggerti in casa e in auto, e cosa non fare mai."
 icon: waves
 photo: dana
 grupo: naturaleza
 orden: 2
-resumen: "Sube, no bajes. Nunca entres en garajes, sótanos ni pasos inundados, ni a pie ni en coche. Corta la luz si entra agua y sigue solo los avisos oficiales."
+resumen: "Sali, non scendere. Non entrare mai in garage, cantine o sottopassi allagati, né a piedi né in auto. Stacca la corrente se entra acqua e segui solo le comunicazioni ufficiali."
 escena:
-  lugar: "Planta baja, junto a un barranco"
+  lugar: "Piano terra, vicino a un torrente"
   hora: "21:10"
   texto: >-
-    Tres horas lloviendo como nunca. A las 21:10 el móvil chilla con un sonido que no conocías: ALERTA. Por la rendija de la puerta entra un hilo de agua marrón. Tu coche está en el garaje. Las llaves, en tu mano. Fuera, el agua cubre ya los tapacubos y arrastra un contenedor como si fuera de cartón. Huele a barro y a gasoil. Desde un balcón, alguien grita: «¡No bajéis!».
+    Piove da tre ore come mai prima. Alle 21:10 il telefono strilla con un suono che non conoscevi: IT-alert. Sotto la porta entra un filo d'acqua marrone. La tua auto è in garage. Le chiavi, in mano. Fuori l'acqua copre già i cerchioni e trascina un cassonetto come fosse di cartone. Odore di fango e gasolio. Da un balcone qualcuno urla: «Non scendete!».
   gancho: >-
-    Solo piensas en salvar el coche. Es exactamente lo que no debes hacer.
+    Pensi solo a salvare la macchina. È esattamente quello che non devi fare.
 senales:
-  - "AEMET emite <strong>aviso naranja o rojo</strong> por lluvias en tu zona."
-  - "Recibes un <strong>ES-Alert</strong> en el móvil (pitido fuerte aunque esté en silencio)."
-  - "El agua corre por la calle, sube en ramblas, barrancos o cauces que suelen estar secos, o entra en portales y garajes."
+  - "La Protezione Civile regionale dirama un'<strong>allerta arancione o rossa</strong> per rischio idraulico o idrogeologico nella tua zona."
+  - "Ricevi un messaggio <strong>IT-alert</strong> sul telefono (suono forte anche in modalità silenziosa)."
+  - "L'acqua scorre in strada, sale in torrenti, fossi o canali di solito asciutti, entra in androni e garage, oppure senti scricchiolii, vedi crepe nuove o fango e sassi che scendono dal versante."
 primero:
-  - "<strong>Sube</strong> a un piso alto o a una zona elevada. Nunca bajes a sótanos ni garajes."
-  - "<strong>No cojas el coche</strong>. Si ya conduces, no cruces ningún tramo con agua."
-  - "<strong>Corta la electricidad</strong> si el agua empieza a entrar en casa."
-  - "Informa por <strong>radio y canales oficiales</strong> (112, AEMET, Protección Civil)."
-  - "Llama al <strong>112</strong> si tú o alguien está atrapado o en peligro."
+  - "<strong>Sali</strong> a un piano alto o in una zona elevata. Non scendere mai in cantine o garage."
+  - "<strong>Non prendere l'auto</strong>. Se stai già guidando, non attraversare nessun tratto allagato."
+  - "<strong>Stacca la corrente</strong> se l'acqua comincia a entrare in casa."
+  - "Informati tramite <strong>radio e canali ufficiali</strong> (Comune, Protezione Civile, IT-alert)."
+  - "Chiama il <strong>112</strong> se tu o qualcuno siete bloccati o in pericolo."
 fases:
-  - titulo: Ante el aviso
-    cuando: "Horas antes"
+  - titulo: All'allerta
+    cuando: "Ore prima"
     pasos:
-      - { t: "Cancela desplazamientos no imprescindibles. Si tienes que ir a recoger a alguien, valora si es más seguro que se quede donde está.", critico: true }
-      - "Sube a pisos altos documentos, medicinas, aparatos y lo que no quieras perder."
-      - "Saca el coche del garaje SOLO si hay tiempo de sobra y el aviso aún no está activo; nunca vuelvas a por él cuando ya llueve fuerte."
-      - "Ten a mano la mochila de emergencia, linterna, radio, powerbank cargado y agua."
-      - "Limpia el desagüe de terrazas y balcones y retira objetos que el agua pueda arrastrar."
-  - titulo: Cuando el agua llega
-    cuando: "En el momento"
+      - { t: "Rinuncia agli spostamenti non indispensabili. Se devi andare a prendere qualcuno, valuta se è più sicuro che resti dov'è (le scuole hanno i loro piani).", critico: true }
+      - "Porta ai piani alti documenti, farmaci, apparecchi e ciò che non vuoi perdere."
+      - "Sposta l'auto dal garage SOLO se hai tempo in abbondanza e la situazione non è ancora critica; non tornare mai a prenderla quando piove forte."
+      - "Tieni a portata di mano lo zaino di emergenza, torcia, radio, power bank carico e acqua."
+      - "Libera gli scarichi di terrazzi e balconi e togli gli oggetti che l'acqua può trascinare."
+      - "Se abiti sotto un versante instabile o in un'area segnalata a rischio frana, preparati a lasciare casa al primo segnale."
+  - titulo: Quando arriva l'acqua
+    cuando: "Sul momento"
     pasos:
-      - { t: "Abandona plantas bajas, sótanos y garajes. Sube a la planta más alta posible o a la azotea si el agua sigue subiendo.", critico: true }
-      - { t: "No cruces calles, puentes bajos ni vados con agua: bastan unos 15 cm de agua en movimiento para tirar a una persona y unos 30 cm para arrastrar un coche.", critico: true }
-      - "Si el agua entra en casa, corta la electricidad desde el cuadro y, si puedes, el gas y el agua."
-      - { t: "Si el agua rodea tu coche, sal de él cuanto antes y busca terreno alto. Si el agua ya cubre las puertas, sal por la ventanilla.", critico: true }
-      - "Aléjate de ríos, barrancos, ramblas, puentes, postes eléctricos y muros que puedan caer."
-      - "Si te quedas aislado, señaliza tu posición (sábana o luz en la ventana) y llama o envía un SMS al 112 con tu dirección exacta."
-  - titulo: Las horas siguientes
-    cuando: "Tras el pico"
+      - { t: "Lascia piani terra, seminterrati e garage. Sali al piano più alto possibile o sul tetto se l'acqua continua a salire.", critico: true }
+      - { t: "Non attraversare strade, ponti bassi, guadi o sottopassi allagati: bastano circa 15 cm d'acqua in movimento per far cadere una persona e circa 30 cm per trascinare un'auto.", critico: true }
+      - "Se l'acqua entra in casa, stacca la corrente dal quadro e, se puoi, chiudi gas e acqua."
+      - { t: "Se l'acqua circonda la tua auto, scendi il prima possibile e cerca un punto alto. Se l'acqua copre già le portiere, esci dal finestrino.", critico: true }
+      - "Allontanati da fiumi, torrenti, argini, ponti, pali della luce e muri che possono crollare."
+      - { t: "Frana: se senti boati, vedi alberi o pali inclinarsi o fango in arrivo, allontanati di lato rispetto alla direzione del movimento, verso un punto alto e stabile. Non attraversare mai una colata.", critico: true }
+      - "Se resti isolato, segnala la tua posizione (lenzuolo o luce alla finestra) e chiama il 112 con l'indirizzo esatto."
+  - titulo: Le ore successive
+    cuando: "Dopo il picco"
     pasos:
-      - "Sigue confinado en altura hasta que las autoridades digan que es seguro: puede haber nuevas crecidas."
-      - "No bebas agua del grifo hasta que tu ayuntamiento confirme que es potable. Usa agua embotellada."
-      - "No entres en edificios dañados ni enciendas la luz si la instalación se ha mojado."
-      - "Haz fotos y vídeos de los daños antes de limpiar: los necesitarás para el seguro y el Consorcio de Compensación de Seguros."
-      - "Limpia con guantes y botas: el barro puede contener aguas residuales, gasoil y objetos cortantes."
+      - "Resta ai piani alti finché le autorità non dicono che è sicuro: possono arrivare nuove piene o altri smottamenti."
+      - "Non bere acqua del rubinetto finché il Comune o il gestore non confermano che è potabile. Usa acqua in bottiglia."
+      - "Non entrare in edifici danneggiati e non accendere la luce se l'impianto si è bagnato."
+      - "Fai foto e video dei danni prima di pulire: serviranno per l'assicurazione e per la segnalazione danni al Comune."
+      - "Pulisci con guanti e stivali: il fango può contenere acque reflue, gasolio e oggetti taglienti."
 noHagas:
-  - "Bajar al garaje a sacar el coche cuando ya llueve fuerte o hay aviso activo."
-  - "Cruzar a pie o en coche cualquier tramo inundado, aunque parezca poco profundo."
-  - "Refugiarte en sótanos, plantas bajas o pasos subterráneos."
-  - "Acercarte a mirar ríos, barrancos o el mar durante el temporal."
-  - "Tocar cables o aparatos eléctricos mojados."
-  - "Volver a casa antes de que lo autoricen."
+  - "Scendere in garage a spostare l'auto quando piove già forte o c'è un'allerta attiva."
+  - "Attraversare a piedi o in auto un tratto allagato, anche se sembra poco profondo."
+  - "Rifugiarsi in cantine, seminterrati, piani terra o sottopassi."
+  - "Avvicinarsi a fiumi, torrenti, versanti franosi o al mare per guardare durante la piena."
+  - "Toccare cavi o apparecchi elettrici bagnati."
+  - "Rientrare a casa prima che lo autorizzino."
 despues:
-  - "Antes de volver a conectar la luz, que revise la instalación un profesional si se ha mojado."
-  - "Desecha los alimentos que hayan estado en contacto con el agua de la inundación."
-  - "Ventila y seca bien para evitar moho."
-  - "Contacta con tu seguro y consulta las ayudas del Consorcio de Compensación de Seguros."
+  - "Prima di ridare corrente, fai controllare l'impianto da un elettricista se si è bagnato."
+  - "Butta gli alimenti che sono stati a contatto con l'acqua dell'alluvione."
+  - "Arieggia e asciuga bene per evitare la muffa."
+  - "Contatta l'assicurazione e informati sui contributi per i danni presso il tuo Comune e la Regione."
 prepara:
   basico:
-    - "Activa ES-Alert (viene activado por defecto) y sigue a AEMET y al 112 de tu comunidad"
-    - "Saber si tu casa, tu trabajo o el colegio están en zona inundable"
-    - "Documentos en bolsa estanca y copia digital"
-    - "Mochila de emergencia en un piso alto"
-    - "Linterna, radio y powerbank"
+    - "Tieni il telefono aggiornato per IT-alert (è attivo di default) e segui l'allerta della tua Regione e del Comune"
+    - "Sapere se casa, lavoro o scuola sono in area a pericolosità idraulica o da frana"
+    - "Documenti in sacca stagna e copia digitale"
+    - "Zaino di emergenza a un piano alto"
+    - "Torcia, radio e power bank"
   avanzado:
-    - "Barreras anti-inundación o tablones para puertas"
-    - "Bomba de achique y botas altas"
-    - "Plan de evacuación con dos rutas que no crucen cauces"
-    - "Seguro del hogar revisado (cobertura de inundación)"
+    - "Barriere antiallagamento o paratie per porte"
+    - "Pompa a immersione e stivali alti"
+    - "Piano di evacuazione con due percorsi che non attraversino corsi d'acqua"
+    - "Polizza casa verificata (copertura alluvione e frana)"
 categorias: [zaino-72h, documenti-e-denaro, comunicazioni, sicurezza-in-casa]
 comparativas: [radio-di-emergenza, torce-frontali]
-latam: "En Latinoamérica las inundaciones llegan con la temporada de lluvias, huracanes o fenómenos como El Niño. Consulta los sistemas de alerta de tu país: CENAPRED y el Servicio Meteorológico Nacional en México, IDEAM y UNGRD en Colombia, SENAMHI e INDECI en Perú, SENAPRED en Chile."
 faq:
-  - q: "¿Qué es una DANA?"
-    a: "Una Depresión Aislada en Niveles Altos: una bolsa de aire frío en altura que, al chocar con aire cálido y húmedo (por ejemplo, el del Mediterráneo en otoño), puede provocar lluvias torrenciales en muy poco tiempo."
-  - q: "¿Cuánta agua hace falta para arrastrar un coche?"
-    a: "Mucha menos de la que parece. Con unos 30 cm de agua en movimiento un coche puede flotar y ser arrastrado; con 15 cm una persona puede perder el equilibrio. No cruces nunca un tramo inundado."
-  - q: "¿Qué es un ES-Alert?"
-    a: "Es el sistema de alertas a la población de Protección Civil: llega a todos los móviles de una zona con un sonido fuerte, aunque estén en silencio, sin necesidad de apps ni datos."
+  - q: "Cosa significano i colori dell'allerta?"
+    a: "L'allerta meteo-idro della Protezione Civile ha tre livelli: gialla (fenomeni localizzati), arancione (fenomeni diffusi, possibili danni) e rossa (fenomeni gravi e diffusi, pericolo per la vita). Con arancione e rossa il tuo Comune attiva il piano di protezione civile: segui le sue indicazioni."
+  - q: "Quanta acqua serve per trascinare un'auto?"
+    a: "Molto meno di quanto sembri. Con circa 30 cm d'acqua in movimento un'auto può galleggiare ed essere trascinata; con 15 cm una persona può perdere l'equilibrio. Non attraversare mai un tratto allagato."
+  - q: "Cos'è IT-alert?"
+    a: "È il sistema nazionale di allarme pubblico: invia un messaggio a tutti i telefoni presenti in un'area con un suono forte, anche se sono in silenzioso, senza app né registrazione."
+  - q: "Come capisco se casa mia è a rischio frana o alluvione?"
+    a: "Consulta la piattaforma IdroGEO dell'ISPRA, che mostra le aree a pericolosità da frana e idraulica in tutta Italia, e il piano di protezione civile del tuo Comune."
 fuentes:
-  - { nombre: "Protección Civil: recomendaciones ante inundaciones", url: "https://www.proteccioncivil.es/catalogo/naturales/plan-estatal-riesgo-inundaciones/documentacion/recoinun.htm" }
-  - { nombre: "MITECO: qué hacer en caso de inundación", url: "https://www.miteco.gob.es/es/agua/temas/gestion-de-los-riesgos-de-inundacion/cnih/tras-huellas-agua/aprende/hacer-inundacion.html" }
-  - { nombre: "AEMET: avisos meteorológicos", url: "https://www.aemet.es/es/eltiempo/prediccion/avisos" }
-  - { nombre: "Comunidad de Madrid: medidas ante fuertes lluvias e inundaciones", url: "https://www.comunidad.madrid/seguridad-emergencias-asem-112/inuncam-medidas-preventivas-fuertes-lluvias-e-inundaciones" }
+  - { nombre: "Protezione Civile: rischio meteo-idro", url: "https://rischi.protezionecivile.gov.it/it/meteo-idro-0/" }
+  - { nombre: "IT-alert: il sistema di allarme pubblico", url: "https://www.it-alert.gov.it/it/" }
+  - { nombre: "Io non rischio: alluvione", url: "https://www.iononrischio.gov.it/it/" }
+  - { nombre: "ISPRA: piattaforma IdroGEO", url: "https://idrogeo.isprambiente.it/" }
 actualizado: 2026-11-22
 ---
 
-## La regla de oro: sube, no bajes
+## La regola d'oro: sali, non scendere
 
-La DANA de octubre de 2024 en Valencia dejó una lección dolorosa: muchas víctimas estaban en garajes, sótanos, plantas bajas o dentro de sus coches. El agua de una riada sube en minutos, empuja con una fuerza enorme y convierte un garaje en una trampa.
+L'alluvione dell'Emilia-Romagna del maggio 2023 (17 vittime, centinaia di frane) e la DANA di Valencia dell'ottobre 2024 hanno lasciato la stessa lezione dolorosa: molte vittime si trovavano in garage, cantine, piani terra o dentro l'auto. L'acqua di una piena sale in pochi minuti, spinge con una forza enorme e trasforma un garage in una trappola.
 
-Por eso este playbook se resume en una frase: **cuando hay riesgo de inundación, ve hacia arriba**. Un segundo piso, la azotea, una colina. Nunca hacia abajo, nunca a por el coche.
+Per questo il playbook si riassume in una frase: **quando c'è rischio di alluvione, vai verso l'alto**. Un secondo piano, il tetto, una collina. Mai verso il basso, mai a prendere l'auto.
 
-## Cómo saber si estás en zona inundable
+## Come sapere se sei in zona a rischio
 
-En España puedes consultar el **Sistema Nacional de Cartografía de Zonas Inundables** del Ministerio para la Transición Ecológica. Si tu casa, el colegio de tus hijos o tu trabajo están cerca de un barranco, una rambla o un río, aunque esté seco casi todo el año, trata los avisos naranja y rojo con máxima seriedad.
+L'Italia è uno dei Paesi europei più esposti a frane e alluvioni: oltre il 90 % dei Comuni ha aree a pericolosità idrogeologica. Su **IdroGEO dell'ISPRA** puoi cercare il tuo indirizzo e vedere le aree a pericolosità idraulica e da frana. Se casa tua, la scuola dei tuoi figli o il lavoro sono vicini a un fiume, un torrente o un canale, anche se è asciutto quasi tutto l'anno, prendi le allerte arancioni e rosse con la massima serietà.
 
-## Si vas en coche
+## Frane: i segnali da non ignorare
 
-- Si llueve con intensidad y hay aviso, **para en un lugar alto y seguro** y espera.
-- Nunca entres en un paso subterráneo ni cruces un tramo con agua.
-- Si el agua sube alrededor del coche, **sal antes de que cubra las puertas**. Desabróchate el cinturón, baja la ventanilla y sube al techo o a terreno alto.
+- Crepe nuove nei muri o nel terreno, porte e finestre che all'improvviso non si chiudono più.
+- Alberi, pali o recinzioni che si inclinano; muretti che si gonfiano.
+- Rumori sordi, boati o acqua torbida che esce dal versante.
+
+Se li noti, **allontanati e avvisa il Comune o il 112**. Durante piogge intense non sostare sotto pendii ripidi e non percorrere strade di montagna se non è indispensabile.
+
+## Se sei in auto
+
+- Se piove forte e c'è allerta, **fermati in un punto alto e sicuro** e aspetta.
+- Non entrare mai in un sottopasso e non attraversare tratti allagati.
+- Se l'acqua sale intorno all'auto, **esci prima che copra le portiere**. Slaccia la cintura, abbassa il finestrino e sali sul tetto o su un'altura.

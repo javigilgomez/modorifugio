@@ -1,27 +1,27 @@
 ---
-title: "Agua almacenada"
-description: "Cómo almacenar agua en casa para emergencias: bidones alimentarios de 20 L con grifo, Aqua-Tainer de 26,5 L y agua envasada de larga duración para mochila y coche."
+title: "Scorta d'acqua"
+description: "Come conservare l'acqua in casa per le emergenze: taniche per alimenti da 20 L con rubinetto, Aqua-Tainer da 26,5 L e acqua confezionata a lunga conservazione per zaino e auto."
 photo: agua2
 nivel: basico
 categoria: acqua
-intro: "La forma más barata de tener agua para emergencias es agua del grifo bien guardada y rotada. Para eso necesitas recipientes de uso alimentario, opacos y con grifo."
+intro: "Il modo più economico di avere acqua per le emergenze è l'acqua del rubinetto ben conservata e ruotata. Per farlo servono contenitori per uso alimentare, opachi e con rubinetto."
 productos: [helguefer-bg20, reliance-aqua-tainer, datrex-agua]
 criterios:
-  - { nombre: "Uso alimentario", detalle: "El recipiente debe ser apto para contacto con alimentos (HDPE alimentario, libre de BPA)." }
-  - { nombre: "Tamaño", detalle: "20 L es el máximo razonable para mover a mano (pesa más de 20 kg lleno)." }
-  - { nombre: "Grifo y boca ancha", detalle: "El grifo evita derrames y la boca ancha facilita limpiarlo." }
-  - { nombre: "Apilable", detalle: "Ahorra muchísimo espacio en el trastero." }
+  - { nombre: "Uso alimentare", detalle: "Il contenitore deve essere idoneo al contatto con gli alimenti (HDPE alimentare, senza BPA)." }
+  - { nombre: "Dimensione", detalle: "20 L è il massimo ragionevole da spostare a mano (pieno pesa più di 20 kg)." }
+  - { nombre: "Rubinetto e bocca larga", detalle: "Il rubinetto evita perdite e la bocca larga facilita la pulizia." }
+  - { nombre: "Impilabile", detalle: "Fa risparmiare moltissimo spazio in cantina o in ripostiglio." }
 faq:
-  - q: "¿Puedo reutilizar garrafas de agua mineral?"
-    a: "Sí, para periodos cortos. Son finas y no están pensadas para reutilizarse muchas veces. Para la reserva a largo plazo, mejor bidones rígidos alimentarios."
+  - q: "Posso riutilizzare le bottiglie dell'acqua minerale?"
+    a: "Sì, per brevi periodi. Sono sottili e non sono pensate per essere riutilizzate molte volte. Per la scorta a lungo termine meglio taniche rigide per alimenti."
 fuentes:
-  - { nombre: "Ficha Reliance Aqua-Tainer", url: "https://ferrehogar.es/p/reliance-aqua-tainer-bidon-26-5-litros-con-llave-para-agua-potable-00941003" }
+  - { nombre: "Reliance: Aqua-Tainer", url: "https://reliance-outdoors.com/products/aqua-tainer" }
 actualizado: 2026-11-22
 ---
 
-## Cómo llenarlos bien
+## Come riempirle bene
 
-1. Lava el bidón con agua y unas gotas de lejía apta para agua de bebida; aclara.
-2. Llénalo con agua del grifo de la red pública (ya viene tratada).
-3. Cierra, etiqueta con la fecha y guárdalo en un lugar oscuro y fresco.
-4. Renuévalo cada seis meses.
+1. Lava la tanica con acqua e qualche goccia di un disinfettante a base di cloro adatto all'acqua da bere; risciacqua.
+2. Riempila con acqua del rubinetto dell'acquedotto pubblico (è già trattata).
+3. Chiudi, etichetta con la data e conservala in un luogo buio e fresco.
+4. Rinnovala ogni sei mesi.

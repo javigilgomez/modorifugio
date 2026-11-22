@@ -32,7 +32,7 @@ for (const [url, name] of jobs.pdf) {
   await page.evaluate(() => document.fonts.ready);
   const buf = await page.pdf({ format: 'A4', printBackground: true, preferCSSPageSize: true,
     displayHeaderFooter: true, headerTemplate: '<span></span>',
-    footerTemplate: '<div style="font:7px Inter,sans-serif;color:#7D7767;width:100%;padding:0 13mm;display:flex;justify-content:space-between"><span>modorefugio.com · Información divulgativa: sigue siempre las indicaciones oficiales · 112</span><span><span class="pageNumber"></span>/<span class="totalPages"></span></span></div>' });
+    footerTemplate: '<div style="font:7px Inter,sans-serif;color:#7D7767;width:100%;padding:0 13mm;display:flex;justify-content:space-between"><span>modorifugio.it · Información divulgativa: sigue siempre las indicaciones oficiales · 112</span><span><span class="pageNumber"></span>/<span class="totalPages"></span></span></div>' });
   out('pdf', name, buf); console.log('PDF', name, Math.round(buf.length / 1024) + ' kB');
 }
 await page.setViewportSize({ width: 1200, height: 630 });

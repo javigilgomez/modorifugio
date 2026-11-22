@@ -1,101 +1,107 @@
 ---
-title: "Terremoto: el suelo se mueve"
+title: "Terremoto: la terra trema"
 nombre: Terremoto
-subtitle: "El suelo se mueve"
-description: "Agáchate, cúbrete y agárrate. Qué hacer durante la sacudida, en los minutos siguientes y en los días de réplicas, en España y Latinoamérica."
+subtitle: "La terra trema"
+description: "Abbassati, riparati e reggiti. Cosa fare durante la scossa, nei minuti successivi e nei giorni delle repliche, con le indicazioni della Protezione Civile italiana."
 icon: activity
 photo: terremoto
 grupo: naturaleza
 orden: 5
-resumen: "Durante la sacudida: agáchate, cúbrete bajo una mesa firme y agárrate. Después: sal por las escaleras, ojo con el gas, las réplicas y los edificios dañados."
+resumen: "Durante la scossa: abbassati, riparati sotto un tavolo robusto e reggiti. Dopo: esci dalle scale, attenzione al gas, alle repliche e agli edifici danneggiati."
 escena:
-  lugar: "Tercer piso, de madrugada"
+  lugar: "Terzo piano, di notte"
   hora: "03:17"
   texto: >-
-    03:17. Te despierta un rugido grave, como un camión atravesando el edificio. La cama se desliza. Los cristales del armario tintinean, luego vibran, luego golpean. Un cuadro revienta en el pasillo. El suelo se mueve como la cubierta de un barco. En la oscuridad, alguien grita un nombre en otro piso. Tu cuerpo quiere correr hacia la escalera.
+    03:17. Ti sveglia un boato sordo, come un camion che attraversa il palazzo. Il letto scivola. I vetri dell'armadio tintinnano, poi vibrano, poi sbattono. Un quadro si schianta nel corridoio. Il pavimento ondeggia come il ponte di una nave. Nel buio qualcuno grida un nome a un altro piano. Il tuo corpo vuole correre verso le scale.
   gancho: >-
-    No corras. Los próximos treinta segundos se juegan en tres palabras.
+    Non correre. I prossimi trenta secondi si giocano in tre parole.
 senales:
-  - "Notas que el suelo se mueve, cuelgan lámparas balanceándose o caen objetos."
-  - "Suena la <strong>alerta sísmica</strong> (en México, SASMEX) o recibes una alerta oficial en el móvil."
-  - "Tras un terremoto fuerte en costa: el mar se retira de forma anormal (posible tsunami)."
+  - "Senti il pavimento muoversi, i lampadari oscillano o cadono oggetti."
+  - "Ricevi un messaggio ufficiale sul telefono o senti il boato che spesso precede la scossa."
+  - "Dopo un terremoto forte sulla costa: il mare si ritira in modo anomalo (possibile maremoto)."
 primero:
-  - "<strong>Agáchate, cúbrete y agárrate</strong> bajo una mesa firme o junto a un muro interior."
-  - "Aléjate de <strong>ventanas, espejos, estanterías y lámparas</strong>."
-  - "No corras a la calle durante la sacudida: lo que cae de las fachadas es lo más peligroso."
-  - "Cuando pare, <strong>sal por las escaleras</strong>, nunca en ascensor."
-  - "Si estás en la costa y el temblor fue fuerte o largo, <strong>sube a zona alta</strong> sin esperar aviso."
+  - "<strong>Abbassati, riparati e reggiti</strong> sotto un tavolo robusto o accanto a un muro portante interno."
+  - "Stai lontano da <strong>finestre, specchi, scaffali e lampadari</strong>."
+  - "Non correre in strada durante la scossa: ciò che cade dalle facciate è il pericolo maggiore."
+  - "Quando finisce, <strong>esci dalle scale</strong>, mai con l'ascensore."
+  - "Se sei sulla costa e la scossa è stata forte o lunga, <strong>sali in un luogo elevato</strong> senza aspettare l'avviso."
 fases:
-  - titulo: Durante la sacudida
-    cuando: "Segundos"
+  - titulo: Durante la scossa
+    cuando: "Secondi"
     pasos:
-      - { t: "Dentro de un edificio: quédate dentro. Agáchate, cúbrete la cabeza y el cuello bajo una mesa resistente y agárrate a ella hasta que pare.", critico: true }
-      - "Si no hay mesa, agáchate junto a un muro interior y protege la cabeza con los brazos."
-      - "En la cama: quédate en ella y cúbrete la cabeza con la almohada."
-      - "En la calle: aléjate de edificios, muros, postes y cables. Busca un espacio abierto."
-      - "Conduciendo: para en un lugar seguro, lejos de puentes y túneles, y quédate dentro con el cinturón puesto."
-  - titulo: Primeros minutos
+      - { t: "Se sei in un edificio, resta dentro. Abbassati, proteggi testa e collo sotto un tavolo robusto e reggiti finché la scossa non finisce.", critico: true }
+      - "Se non c'è un tavolo, mettiti accanto a un muro portante interno o nel vano di una porta ricavata in un muro portante, e proteggi la testa con le braccia."
+      - "A letto: resta lì e copriti la testa con il cuscino."
+      - "In strada: allontanati da edifici, muri, pali e cavi. Cerca uno spazio aperto."
+      - "Alla guida: fermati in un punto sicuro, lontano da ponti, cavalcavia e gallerie, e resta in auto con la cintura allacciata."
+  - titulo: Primi minuti
     cuando: "0–30 min"
     pasos:
-      - "Comprueba si tú o los demás estáis heridos. No muevas a heridos graves salvo peligro inminente."
-      - { t: "Si hueles a gas, no enciendas luces, mecheros ni interruptores. Cierra la llave general, abre ventanas y sal.", critico: true }
-      - "Cierra la llave del gas y corta la luz si hay daños visibles en la instalación."
-      - "Ponte calzado resistente: habrá cristales y escombros."
-      - "Sal del edificio por las escaleras si está dañado, y aléjate de fachadas."
-      - { t: "En zona costera, tras un temblor fuerte o largo, vete a un lugar alto o tierra adentro inmediatamente.", critico: true }
-  - titulo: Horas y días siguientes
-    cuando: "Réplicas"
+      - "Controlla se tu o gli altri siete feriti. Non spostare i feriti gravi salvo pericolo imminente."
+      - { t: "Se senti odore di gas, non accendere luci, accendini o interruttori. Chiudi il rubinetto generale, apri le finestre ed esci.", critico: true }
+      - "Chiudi il gas e stacca la corrente se vedi danni all'impianto."
+      - "Metti scarpe robuste: ci saranno vetri e calcinacci."
+      - "Esci dall'edificio dalle scale se è danneggiato e raggiungi l'area di attesa indicata dal piano comunale di protezione civile, lontano dalle facciate."
+      - { t: "In zona costiera, dopo una scossa forte o lunga, vai subito in un luogo elevato o verso l'interno.", critico: true }
+  - titulo: Ore e giorni successivi
+    cuando: "Repliche"
     pasos:
-      - "Espera réplicas: pueden derribar estructuras ya dañadas. Repite agáchate-cúbrete-agárrate en cada una."
-      - "No entres en edificios dañados hasta que los revisen técnicos."
-      - "Usa el teléfono solo para emergencias; informa a tu familia con mensajes cortos."
-      - "Escucha la radio y sigue solo instrucciones oficiales (IGN, Protección Civil, 112)."
-      - "Usa el agua y la comida de tu reserva: la red de agua puede estar dañada."
+      - "Aspettati repliche: possono far crollare strutture già danneggiate. Ripeti abbassati-riparati-reggiti a ogni scossa."
+      - "Non rientrare in edifici danneggiati finché non sono stati verificati dai tecnici (agibilità)."
+      - "Usa il telefono solo per le emergenze; informa la famiglia con messaggi brevi."
+      - "Ascolta la radio e segui solo le indicazioni ufficiali (Protezione Civile, Comune, INGV, 112)."
+      - "Usa l'acqua e il cibo della tua scorta: la rete idrica potrebbe essere danneggiata."
 noHagas:
-  - "Salir corriendo durante la sacudida o asomarte a balcones."
-  - "Usar el ascensor."
-  - "Encender llamas o interruptores si puede haber fuga de gas."
-  - "Refugiarte bajo el marco de la puerta en edificios modernos: no es más seguro que una mesa firme."
-  - "Fiarte del «triángulo de la vida»: Protección Civil y la Cruz Roja recomiendan agáchate, cúbrete y agárrate."
-  - "Volver a un edificio dañado a por pertenencias."
+  - "Uscire di corsa durante la scossa o affacciarti ai balconi."
+  - "Usare l'ascensore."
+  - "Accendere fiamme o interruttori se può esserci una fuga di gas."
+  - "Precipitarti per le scale durante la scossa: sono spesso la parte più fragile dell'edificio."
+  - "Fidarti del «triangolo della vita»: la Protezione Civile raccomanda di ripararsi sotto un tavolo robusto o vicino a un muro portante."
+  - "Tornare in un edificio danneggiato a recuperare oggetti."
 despues:
-  - "Revisa grietas en paredes maestras, chimeneas y depósitos antes de volver a usar la casa."
-  - "Repón la reserva de agua, comida y pilas."
-  - "Fija estanterías y objetos pesados que se movieron."
+  - "Controlla crepe nei muri portanti, comignoli e serbatoi prima di tornare a usare la casa."
+  - "Ricostituisci la scorta di acqua, cibo e pile."
+  - "Fissa scaffali e oggetti pesanti che si sono spostati."
 prepara:
   basico:
-    - "Fija a la pared estanterías, armarios altos y el termo"
-    - "Identifica en cada habitación el lugar más seguro (mesa firme, muro interior)"
-    - "Linterna y calzado junto a la cama"
-    - "Mochila de emergencia y agua para 3 días"
-    - "Saber cerrar la llave del gas, el agua y la luz"
+    - "Fissa alla parete scaffali, armadi alti e lo scaldabagno"
+    - "Individua in ogni stanza il punto più sicuro (tavolo robusto, muro portante)"
+    - "Torcia e scarpe accanto al letto"
+    - "Zaino di emergenza e acqua per 3 giorni"
+    - "Sapere come chiudere gas, acqua e luce"
+    - "Conoscere l'area di attesa più vicina nel piano comunale di protezione civile"
   avanzado:
-    - "Silbato y frontal en la mochila de cada miembro de la familia"
-    - "Kit de herramientas básico (llave inglesa para el gas, palanca)"
-    - "Reserva de agua para 2 semanas"
-    - "Plan de reunión familiar con punto fuera de casa"
+    - "Fischietto e frontale nello zaino di ogni membro della famiglia"
+    - "Kit di attrezzi base (chiave inglese per il gas, piede di porco)"
+    - "Scorta d'acqua per 2 settimane"
+    - "Piano di ricongiungimento familiare con un punto fuori casa"
 categorias: [sicurezza-in-casa, zaino-72h, acqua, salute-e-primo-soccorso]
 comparativas: [torce-frontali, radio-di-emergenza]
-latam: "En México, Chile, Perú, Colombia y Ecuador los sismos son frecuentes. En México se usa la alerta sísmica SASMEX y el protocolo «no corro, no grito, no empujo»; en Chile, SENAPRED coordina evacuaciones costeras por tsunami. Si vives en costa y el sismo te impide mantenerte en pie, evacúa a zona alta sin esperar aviso."
 faq:
-  - q: "¿Es mejor ponerse bajo el marco de una puerta?"
-    a: "En viviendas modernas, no. Los marcos no son más resistentes que el resto y la puerta puede golpearte. Lo recomendado es agacharse bajo una mesa firme y agarrarse."
-  - q: "¿Hay terremotos en España?"
-    a: "Sí. Las zonas con más actividad son el sureste (Murcia, Granada, Almería, Alicante), los Pirineos y Canarias. El terremoto de Lorca de 2011 fue el más dañino de las últimas décadas."
+  - q: "È meglio mettersi sotto lo stipite di una porta?"
+    a: "Solo se la porta è ricavata in un muro portante, come negli edifici in muratura più vecchi. Nelle case moderne gli stipiti non sono più resistenti del resto e la porta può colpirti: la prima scelta resta un tavolo robusto sotto cui abbassarsi e reggersi."
+  - q: "Come so se la mia zona è sismica?"
+    a: "Tutta l'Italia è sismica, ma con livelli diversi. La classificazione sismica divide i Comuni in 4 zone (la 1 è la più pericolosa: Appennino centro-meridionale, Calabria, Sicilia orientale, Friuli). La trovi sul sito della Protezione Civile e su quello della tua Regione."
+  - q: "Si possono prevedere i terremoti?"
+    a: "No. Nessuno può prevedere giorno e ora di un terremoto: diffida di chi lo annuncia. Si può però sapere quali zone sono più pericolose e costruire o adeguare le case di conseguenza."
 fuentes:
-  - { nombre: "IGN: qué hacer en caso de terremoto", url: "https://www.ign.es/web/resources/sismologia/qhacer/qhacer.html" }
-  - { nombre: "IGN: folleto terremotos y tsunamis (PDF)", url: "https://www.ign.es/web/resources/docs/IGNCnig/folletos/Quehacer_Terremoto_Tsunami.pdf" }
-  - { nombre: "Protección Civil", url: "https://www.proteccioncivil.es/" }
+  - { nombre: "Protezione Civile: rischio sismico", url: "https://rischi.protezionecivile.gov.it/it/sismico/" }
+  - { nombre: "Io non rischio: terremoto", url: "https://www.iononrischio.gov.it/it/" }
+  - { nombre: "INGV: Istituto Nazionale di Geofisica e Vulcanologia", url: "https://www.ingv.it/" }
+  - { nombre: "Protezione Civile: rischio maremoto", url: "https://rischi.protezionecivile.gov.it/it/maremoto-0/" }
 actualizado: 2026-11-22
 ---
 
-## Por qué «agáchate, cúbrete y agárrate»
+## Perché «abbassati, riparati e reggiti»
 
-La mayoría de heridos en un terremoto no lo son por el derrumbe del edificio, sino por objetos que caen o salen despedidos y por personas que intentan correr mientras el suelo se mueve. Agacharte evita que te caigas, cubrirte te protege de lo que cae y agarrarte hace que tu refugio no se aleje de ti.
+La maggior parte dei feriti in un terremoto non lo è per il crollo dell'edificio, ma per oggetti che cadono o vengono scagliati e per persone che cercano di correre mentre il pavimento si muove. Abbassarti evita di cadere, ripararti ti protegge da ciò che cade e reggerti fa sì che il tuo riparo non si allontani da te.
 
-## Prepara tu casa en una tarde
+L'Italia lo sa bene: L'Aquila 2009, Emilia 2012, Amatrice e Norcia 2016. In molti di quei terremoti la differenza l'hanno fatta pochi gesti nei primi secondi e una casa preparata.
 
-- Fija a la pared estanterías, librerías, armarios altos y el termo del agua caliente.
-- Coloca los objetos pesados en estantes bajos.
-- No pongas cuadros pesados ni espejos encima de la cama.
-- Aprende dónde están y cómo se cierran las llaves del gas, el agua y la electricidad.
+## Prepara la casa in un pomeriggio
+
+- Fissa alla parete scaffali, librerie, armadi alti e lo scaldabagno.
+- Metti gli oggetti pesanti sui ripiani bassi.
+- Non appendere quadri pesanti o specchi sopra il letto.
+- Impara dove sono e come si chiudono i rubinetti di gas e acqua e l'interruttore generale della corrente.
+- Cerca sul sito del tuo Comune il **piano di protezione civile**: indica le aree di attesa dove ritrovarsi dopo la scossa.

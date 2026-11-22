@@ -1,24 +1,30 @@
 ---
-title: "Familia preparada, nivel avanzado: simulacros, roles y redundancia"
-description: "Cómo preparar a toda la familia para emergencias: roles, simulacros, planes de colegio, cuidados de dependientes y documentación médica."
+title: "Famiglia preparata, livello avanzato: esercitazioni, ruoli e ridondanza"
+description: "Come preparare tutta la famiglia alle emergenze: ruoli, esercitazioni, piani della scuola, assistenza alle persone non autosufficienti e documentazione medica."
 categoria: famiglia
 nivel: avanzado
-resumen: "Practicad. Un simulacro al año, roles claros para cada miembro, conocer el plan de emergencia del colegio y del centro de día, y respaldo eléctrico para dependientes."
+resumen: "Esercitatevi. Una prova all'anno, ruoli chiari per ogni membro, conoscere il piano di emergenza della scuola e del centro diurno e una riserva di energia per chi non è autosufficiente."
 checklist:
-  - { item: "Simulacro familiar anual (apagón de una tarde)" }
-  - { item: "Roles asignados: agua, luz, radio, mascotas, vecinos" }
-  - { item: "Conocer el plan de emergencia del colegio y la autorización de recogida" }
-  - { item: "Respaldo de energía dimensionado para equipos médicos" }
-  - { item: "Tarjetas de información médica en el móvil y en papel" }
-  - { item: "Red de apoyo: dos familias o amigos con los que ayudarse" }
+  - { item: "Esercitazione familiare annuale (un pomeriggio di blackout)" }
+  - { item: "Ruoli assegnati: acqua, luce, radio, animali, vicini" }
+  - { item: "Conoscere il piano di emergenza della scuola e le deleghe per il ritiro dei figli" }
+  - { item: "Riserva di energia dimensionata per le apparecchiature mediche" }
+  - { item: "Schede con le informazioni mediche sul telefono e su carta" }
+  - { item: "Rete di supporto: due famiglie o amici con cui aiutarsi" }
+  - { item: "Conoscere il piano di protezione civile del tuo Comune" }
 productos: [anker-solix-c1000]
 comparativas: [power-station-portatili]
 playbooks: [blackout, evacuazione, emergenza-nucleare, pandemia]
 fuentes:
-  - { nombre: "Comisión Europea: preparación inclusiva (nov. 2026)", url: "https://ec.europa.eu/commission/presscorner/api/files/document/print/es/ip_26_2324/IP_26_2324_ES.pdf" }
+  - { nombre: "Commissione europea: preparazione inclusiva (nov. 2026)", url: "https://ec.europa.eu/commission/presscorner/api/files/document/print/it/ip_26_2324/IP_26_2324_IT.pdf" }
+  - { nombre: "Protezione Civile: Io non rischio", url: "https://iononrischio.protezionecivile.it/" }
 actualizado: 2026-11-22
 ---
 
-## El simulacro de una tarde
+## L'esercitazione di un pomeriggio
 
-Una vez al año, un sábado: se apaga el diferencial general durante 4 horas. Sin móviles salvo emergencia. Cenáis con la despensa de emergencia, con luz de frontales y escuchando la radio. Al acabar, cada uno apunta qué faltó. Es la mejor forma de que los niños pierdan el miedo y de detectar fallos reales en el kit.
+Una volta all'anno, di sabato: si abbassa l'interruttore generale per 4 ore. Niente telefoni salvo emergenze. Cenate con la dispensa di emergenza, alla luce delle frontali e ascoltando la radio. Alla fine ognuno annota cosa è mancato. È il modo migliore perché i bambini perdano la paura e per scoprire i veri punti deboli del kit.
+
+## Il piano del tuo Comune
+
+Ogni Comune ha un piano di protezione civile con le aree di attesa e di accoglienza. Cerca sul sito del tuo Comune dove sono le più vicine a casa, a scuola e al lavoro, e mostratele ai bambini durante una passeggiata.

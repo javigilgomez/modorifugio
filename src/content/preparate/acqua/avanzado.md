@@ -1,52 +1,52 @@
 ---
-title: "Agua de emergencia nivel avanzado: reserva de 2 semanas, filtros y potabilización"
-description: "Cómo montar una reserva de agua de 14 días, rotarla, potabilizar con calor, lejía o filtros, y qué fuentes alternativas puedes usar en una emergencia larga."
+title: "Acqua di emergenza livello avanzato: scorta per 2 settimane, filtri e potabilizzazione"
+description: "Come creare una scorta d'acqua per 14 giorni, ruotarla, potabilizzarla con il calore, il cloro o i filtri, e quali fonti alternative usare in un'emergenza lunga."
 categoria: acqua
 nivel: avanzado
-resumen: "Pasa de 3 días a 2 semanas con bidones alimentarios rotados, ten al menos dos métodos para potabilizar (hervir y filtro de 0,1 µm) y localiza fuentes alternativas de agua."
+resumen: "Passa da 3 giorni a 2 settimane con taniche per alimenti a rotazione, tieni almeno due metodi per potabilizzare (bollire e filtro da 0,1 µm) e individua fonti d'acqua alternative."
 checklist:
-  - { item: "Reserva en bidones alimentarios con grifo", cantidad: "3 L × persona × 14 días", nota: "Familia de 4: unos 170 litros (8–9 bidones de 20 L)." }
-  - { item: "Filtro portátil de 0,1 µm (Sawyer, Katadyn)", nota: "Elimina bacterias y protozoos. No virus ni químicos." }
-  - { item: "Hornillo y combustible para hervir agua", nota: "Úsalo siempre en exterior o con ventilación." }
-  - { item: "Lejía con la etiqueta «apta para desinfección de agua de bebida»", nota: "Vigila la fecha: pierde eficacia con el tiempo." }
-  - { item: "Agua envasada de larga duración para mochila y coche", nota: "Bolsas o latas de 5 años." }
-  - { item: "Bidones plegables vacíos", nota: "Para recoger agua de reparto o llenar si avisan de un corte." }
-  - { item: "Etiquetas con fecha de llenado en cada bidón" }
+  - { item: "Scorta in taniche per alimenti con rubinetto", cantidad: "3 L × persona × 14 giorni", nota: "Famiglia di 4: circa 170 litri (8–9 taniche da 20 L)." }
+  - { item: "Filtro portatile da 0,1 µm (Sawyer, Katadyn)", nota: "Elimina batteri e protozoi. Non virus né sostanze chimiche." }
+  - { item: "Fornellino e combustibile per bollire l'acqua", nota: "Usalo sempre all'aperto o con ventilazione." }
+  - { item: "Disinfettante a base di cloro con l'indicazione «per acqua potabile» in etichetta", nota: "Controlla la data: perde efficacia con il tempo." }
+  - { item: "Acqua confezionata a lunga conservazione per zaino e auto", nota: "Buste o lattine da 5 anni." }
+  - { item: "Taniche pieghevoli vuote", nota: "Per prendere l'acqua distribuita dalle autobotti o riempire se annunciano un'interruzione." }
+  - { item: "Etichette con la data di riempimento su ogni tanica" }
 productos: [helguefer-bg20, reliance-aqua-tainer, sawyer-mini, katadyn-befree, datrex-agua]
 comparativas: [conservare-acqua, filtri-acqua]
 playbooks: [interruzione-idrica, alluvione, terremoto, scaffali-vuoti]
 faq:
-  - q: "¿Cada cuánto hay que cambiar el agua de los bidones?"
-    a: "Si es agua de grifo tratada guardada en bidones alimentarios limpios, cada 6 meses. Vacía, lava con agua y unas gotas de lejía apta, aclara y vuelve a llenar."
-  - q: "¿Sirve el agua del termo o del calentador?"
-    a: "En una emergencia, el agua del termo eléctrico es una reserva de decenas de litros. Corta antes la electricidad y la entrada de agua, y deja enfriar. Úsala preferentemente hervida o filtrada."
-  - q: "¿Puedo beber agua de lluvia?"
-    a: "No directamente. Recoge el agua de lluvia para el WC y la limpieza. Para beberla, fíltrala y además hiérvela o desinféctala, y evita la que escurre de tejados con materiales dudosos."
+  - q: "Ogni quanto va cambiata l'acqua delle taniche?"
+    a: "Se è acqua di rubinetto trattata, conservata in taniche per alimenti pulite, ogni 6 mesi. Svuota, lava con acqua e qualche goccia di disinfettante adatto, risciacqua e riempi di nuovo."
+  - q: "Serve l'acqua dello scaldabagno?"
+    a: "In un'emergenza lo scaldabagno elettrico è una riserva di decine di litri. Prima stacca la corrente e chiudi l'ingresso dell'acqua, poi lascia raffreddare. Usala preferibilmente bollita o filtrata."
+  - q: "Posso bere l'acqua piovana?"
+    a: "Non direttamente. Raccogli l'acqua piovana per WC e pulizie. Per berla, filtrala e poi bollila o disinfettala, ed evita quella che scorre da tetti con materiali dubbi."
 fuentes:
-  - { nombre: "OMS: agua para consumo humano", url: "https://www.who.int/es/news-room/fact-sheets/detail/drinking-water" }
-  - { nombre: "Ministerio de Sanidad: agua de consumo", url: "https://www.sanidad.gob.es/areas/sanidadAmbiental/calidadAguas/home.htm" }
+  - { nombre: "OMS: acqua potabile", url: "https://www.who.int/news-room/fact-sheets/detail/drinking-water" }
+  - { nombre: "Ministero della Salute", url: "https://www.salute.gov.it/" }
 actualizado: 2026-11-22
 ---
 
-## Dimensiona tu reserva
+## Dimensiona la tua scorta
 
-| Personas | 3 días (básico) | 14 días (avanzado) |
+| Persone | 3 giorni (base) | 14 giorni (avanzato) |
 |---|---|---|
 | 1 | 9 L | 42 L |
 | 2 | 18 L | 84 L |
 | 4 | 36 L | 168 L |
 
-Añade el agua de tus mascotas y un margen del 20 % para verano. Si te falta sitio, recuerda que el agua no tiene por qué estar toda en la cocina: debajo de camas, en el trastero o en el fondo de armarios sirve igual.
+Aggiungi l'acqua per gli animali e un margine del 20 % per l'estate. Se ti manca spazio, ricorda che l'acqua non deve stare tutta in cucina: sotto i letti, in cantina o in fondo agli armadi va benissimo.
 
-## Tres formas de potabilizar (ten al menos dos)
+## Tre modi per potabilizzare (tienine almeno due)
 
-1. **Hervir.** El método más fiable frente a bacterias, virus y parásitos. Ebullición fuerte durante 1 minuto y enfriar tapada. Necesita combustible.
-2. **Filtrar.** Los filtros de membrana de 0,1 µm retienen bacterias y protozoos. No retienen virus ni químicos. Si el agua viene de una zona inundada, filtra y luego desinfecta.
-3. **Desinfectar con lejía apta.** Solo lejía con la etiqueta «apta para la desinfección del agua de bebida», sin detergentes ni perfumes, siguiendo la dosis del envase y esperando el tiempo indicado (suele ser 30 minutos).
+1. **Bollire.** Il metodo più affidabile contro batteri, virus e parassiti. Ebollizione vivace per 1 minuto e raffreddamento a recipiente coperto. Serve combustibile.
+2. **Filtrare.** I filtri a membrana da 0,1 µm trattengono batteri e protozoi. Non trattengono virus né sostanze chimiche. Se l'acqua viene da una zona alluvionata, filtra e poi disinfetta.
+3. **Disinfettare con il cloro.** Solo prodotti che in etichetta indicano l'uso per l'acqua da bere, senza detergenti né profumi, seguendo la dose riportata e aspettando il tempo indicato (di solito 30 minuti).
 
-## Fuentes alternativas en una emergencia larga
+## Fonti alternative in un'emergenza lunga
 
-- El **termo** o calentador de agua.
-- El agua que queda en las **tuberías**: abre el grifo más bajo de la casa con la llave general cerrada.
-- **Lluvia** recogida (para WC y limpieza; para beber, solo tratada).
-- Puntos de **reparto** que habiliten las autoridades: ten bidones plegables para recogerla.
+- Lo **scaldabagno**.
+- L'acqua rimasta nelle **tubature**: apri il rubinetto più basso della casa con la valvola generale chiusa.
+- La **pioggia** raccolta (per WC e pulizie; da bere solo se trattata).
+- I punti di **distribuzione** (autobotti) attivati dalle autorità: tieni taniche pieghevoli per raccoglierla.

@@ -8,7 +8,9 @@ for (const [p, mod] of Object.entries(files)) {
 }
 export interface Credit { autor: string; autorUrl?: string; fuente: string; url: string; licencia: string; licenciaUrl?: string; alt: string }
 const CR = credits as Record<string, Credit>;
+const ALIAS: Record<string, string> = { acqua: 'agua', cibo: 'alimentos', 'sicurezza-in-casa': 'seguridad', 'animali-domestici': 'mascotas', famiglia: 'familia', blackout: 'apagon', disordini: 'disturbios', evacuazione: 'evacuacion' };
 export function photo(key: string): { src: ImageMetadata; alt: string; credit?: Credit } {
+  key = ALIAS[key] ?? key;
   const src = map[key] ?? map['hero'] ?? Object.values(map)[0];
   if (!src) throw new Error('No hay fotos en src/assets/photos');
   const credit = CR[key] ?? CR['hero'];

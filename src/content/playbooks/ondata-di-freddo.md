@@ -1,86 +1,87 @@
 ---
-title: "Ola de frío y nevada: se va la calefacción"
-nombre: Ola de frío y nevada
-subtitle: "Se va la calefacción"
-description: "Temperaturas bajo cero, nevada o temporal: cómo mantener el calor en casa sin riesgos de monóxido, cuándo no coger el coche y cómo reconocer la hipotermia."
+title: "Ondata di freddo e neve: il riscaldamento si ferma"
+nombre: Ondata di freddo e neve
+subtitle: "Il riscaldamento si ferma"
+description: "Temperature sotto zero, nevicate o bufere: come mantenere il calore in casa senza rischi di monossido, quando non prendere l'auto e come riconoscere l'ipotermia."
 icon: snowflake
 photo: frio
 grupo: naturaleza
 orden: 8
-resumen: "Una sola habitación caliente, capas de ropa y mantas. Nada de braseros ni estufas de combustión sin ventilación. Si viajas, solo si es imprescindible y con depósito lleno, cadenas y manta."
+resumen: "Una sola stanza calda, abiti a strati e coperte. Niente bracieri né stufe a combustione senza ventilazione. Se viaggi, solo se indispensabile e con pieno, catene e coperta."
 escena:
-  lugar: "Casa de pueblo, nevando"
+  lugar: "Casa di paese, mentre nevica"
   hora: "18:50"
   texto: >-
-    18:50. Nieva desde mediodía y la carretera ha desaparecido. La caldera hace clic y se calla: se ha ido la luz. En el salón, 15 grados. En dos horas, 12. El bebé duerme con dos capas. El ayuntamiento dice que la quitanieves no llega hasta mañana. En el trastero tienes una barbacoa de carbón y medio saco de briquetas.
+    18:50. Nevica da mezzogiorno e la strada è sparita. La caldaia fa clic e tace: è saltata la corrente. In salotto 15 gradi. Fra due ore 12. Il bambino dorme con due strati addosso. Il Comune dice che lo spazzaneve non arriva prima di domani. In cantina hai un barbecue a carbonella e mezzo sacco di bricchetti.
   gancho: >-
-    Encenderla dentro parece buena idea. Puede ser la última que tengas.
+    Accenderlo dentro sembra una buona idea. Potrebbe essere l'ultima.
 senales:
-  - "AEMET activa aviso por <strong>temperaturas mínimas o nevadas</strong>."
-  - "La DGT recomienda no circular o cierra puertos y carreteras."
-  - "Tu casa baja de 16–18 °C y no consigues calentarla."
+  - "La Protezione Civile o la Regione diramano un avviso per <strong>neve, gelo o temperature molto basse</strong>."
+  - "Viabilità Italia, ANAS o la Polizia Stradale sconsigliano di mettersi in viaggio o chiudono passi e strade."
+  - "La casa scende sotto i 16–18 °C e non riesci a scaldarla."
 primero:
-  - "Reúne a la familia en <strong>una habitación</strong> y cierra puertas."
-  - "<strong>Capas de ropa</strong>, gorro y mantas. Bebidas calientes."
-  - "Nada de <strong>braseros, barbacoas ni hornos</strong> para calentarte."
-  - "No cojas el coche salvo que sea <strong>imprescindible</strong>."
+  - "Riunisci la famiglia in <strong>una sola stanza</strong> e chiudi le porte."
+  - "<strong>Abiti a strati</strong>, berretto e coperte. Bevande calde."
+  - "Niente <strong>bracieri, barbecue o forno</strong> per scaldarti."
+  - "Non prendere l'auto se non è <strong>indispensabile</strong>."
 fases:
-  - titulo: Antes de que llegue
-    cuando: "Aviso activo"
+  - titulo: Prima che arrivi
+    cuando: "Avviso attivo"
     pasos:
-      - "Haz compra para 3–5 días y revisa medicación."
-      - "Comprueba la calefacción y ten combustible o leña suficiente si los usas."
-      - "Protege con aislante las tuberías expuestas al exterior para que no se congelen."
-      - "Carga powerbanks y ten linternas por si la nieve corta la luz."
-      - "Si debes viajar: depósito lleno, cadenas, manta, agua, comida y el móvil cargado. Consulta la DGT."
-  - titulo: Durante el frío
-    cuando: "Días de frío"
+      - "Fai la spesa per 3–5 giorni e controlla i farmaci."
+      - "Controlla il riscaldamento e tieni combustibile, pellet o legna a sufficienza se li usi."
+      - "Isola i tubi esposti all'esterno perché non gelino."
+      - "Carica i power bank e tieni pronte le torce nel caso la neve faccia saltare la corrente."
+      - "Se devi viaggiare: pieno di carburante, catene o pneumatici invernali (obbligatori su molte strade dal 15 novembre al 15 aprile), coperta, acqua, cibo e telefono carico. Controlla le condizioni delle strade prima di partire."
+  - titulo: Durante il freddo
+    cuando: "Giorni di gelo"
     pasos:
-      - { t: "Si usas estufas de gas, butano, leña o pellets: ventila un poco la habitación cada cierto tiempo y no duermas con ellas encendidas en el dormitorio. Ten un detector de monóxido de carbono.", critico: true }
-      - "Concentra el calor: una habitación, puertas cerradas, burletes en rendijas, alfombras."
-      - "Varias capas finas abrigan más que una gruesa. Cabeza, manos y pies, cubiertos."
-      - "Come caliente y bebe líquidos; evita el alcohol, que da falsa sensación de calor."
-      - "Llama o visita a mayores y personas vulnerables de tu entorno."
-  - titulo: Atrapado en la carretera
-    cuando: "Si te quedas bloqueado"
+      - { t: "Se usi stufe a gas, a legna o a pellet, arieggia un po' la stanza ogni tanto e non dormire con la stufa accesa in camera. Tieni un rilevatore di monossido di carbonio.", critico: true }
+      - "Concentra il calore: una stanza, porte chiuse, paraspifferi sulle fessure, tappeti."
+      - "Più strati sottili scaldano più di uno spesso. Testa, mani e piedi coperti."
+      - "Mangia caldo e bevi liquidi; evita l'alcol, che dà una falsa sensazione di calore."
+      - "Chiama o vai a trovare anziani e persone fragili che conosci."
+  - titulo: Bloccato in strada
+    cuando: "Se resti fermo"
     pasos:
-      - { t: "Quédate en el coche. Llama al 112 y sigue las instrucciones de la Guardia Civil.", critico: true }
-      - { t: "Si arrancas el motor para calentarte, hazlo a ratos cortos, con una ventanilla algo abierta y comprobando que el tubo de escape no está tapado por la nieve.", critico: true }
-      - "Abrígate con todo lo que tengas y muévete dentro del coche para mantener la circulación."
+      - { t: "Resta in auto. Chiama il 112 e segui le indicazioni delle forze dell'ordine.", critico: true }
+      - { t: "Se accendi il motore per scaldarti, fallo per brevi periodi, con un finestrino leggermente aperto e verificando che il tubo di scarico non sia coperto dalla neve.", critico: true }
+      - "Copriti con tutto quello che hai e muoviti dentro l'auto per mantenere la circolazione."
 noHagas:
-  - "Usar braseros de carbón, barbacoas, hornos o cocinas de gas para calentar la casa."
-  - "Dormir con estufas de combustión encendidas sin ventilación."
-  - "Echar agua caliente en el parabrisas helado (se puede romper)."
-  - "Salir a la montaña o a la carretera ignorando los avisos."
+  - "Usare bracieri a carbone, barbecue, forno o fornelli a gas per scaldare la casa."
+  - "Dormire con stufe a combustione accese senza ventilazione."
+  - "Versare acqua calda sul parabrezza ghiacciato (può rompersi)."
+  - "Andare in montagna o mettersi in strada ignorando gli avvisi."
 despues:
-  - "Revisa tuberías y contadores por si hay roturas por congelación."
-  - "Retira nieve de tejados planos y canalones si es seguro hacerlo."
+  - "Controlla tubi e contatori per eventuali rotture da gelo."
+  - "Togli la neve da tetti piani e grondaie solo se puoi farlo in sicurezza."
 prepara:
   basico:
-    - "Mantas, sacos de dormir y ropa térmica para cada persona"
-    - "Detector de monóxido de carbono si usas cualquier aparato de combustión"
-    - "Linternas y powerbanks por si hay cortes de luz"
-    - "Kit de invierno en el coche: manta, cadenas, rascador, agua y barritas"
+    - "Coperte, sacchi a pelo e abbigliamento termico per ogni persona"
+    - "Rilevatore di monossido di carbonio se usi qualsiasi apparecchio a combustione"
+    - "Torce e power bank in caso di blackout"
+    - "Kit invernale in auto: coperta, catene, raschietto, acqua e barrette"
   avanzado:
-    - "Calefactor de combustión apto para interior con sensor de oxígeno, y ventilación"
-    - "Estación de energía para mantas eléctricas de bajo consumo"
-    - "Saco de dormir con temperatura de confort por debajo de 0 °C"
-    - "Leña o combustible para 1 semana si tu calefacción depende de ello"
+    - "Stufa a combustione adatta agli interni con sensore di ossigeno, e ventilazione"
+    - "Power station per coperte elettriche a basso consumo"
+    - "Sacco a pelo con temperatura di comfort sotto 0 °C"
+    - "Legna o combustibile per 1 settimana se il tuo riscaldamento ne dipende"
 categorias: [casa-caldo-e-freddo, sicurezza-in-casa, energia-e-luce, famiglia]
 comparativas: [power-station-portatili]
-latam: "En el sur de Chile y Argentina, el altiplano de Perú y Bolivia o el norte de México, las heladas afectan sobre todo a viviendas sin aislamiento. La causa más común de muerte en invierno es la intoxicación por monóxido de carbono por braseros y calefactores: ventila siempre."
 faq:
-  - q: "¿Cómo reconozco la hipotermia?"
-    a: "Temblores intensos, torpeza, habla lenta, confusión y somnolencia. En bebés, piel fría y roja y muy poca energía. Llama al 112, lleva a la persona a un sitio cálido, quítale la ropa mojada y abrígala poco a poco."
+  - q: "Come riconosco l'ipotermia?"
+    a: "Brividi intensi, movimenti goffi, parola lenta, confusione e sonnolenza. Nei neonati, pelle fredda e arrossata e pochissima energia. Chiama il 112, porta la persona in un luogo caldo, togli i vestiti bagnati e coprila gradualmente."
+  - q: "Quando sono obbligatorie catene o gomme invernali?"
+    a: "Sulle strade dove è esposto l'apposito cartello, di norma dal 15 novembre al 15 aprile, ma gli enti gestori possono anticipare o prolungare il periodo. Le catene vanno tenute a bordo se non hai pneumatici invernali."
 fuentes:
-  - { nombre: "AEMET: avisos meteorológicos", url: "https://www.aemet.es/es/eltiempo/prediccion/avisos" }
-  - { nombre: "DGT: información de tráfico", url: "https://www.dgt.es/" }
-  - { nombre: "Protección Civil", url: "https://www.proteccioncivil.es/" }
+  - { nombre: "Protezione Civile: rischio meteo-idro (neve e gelo)", url: "https://rischi.protezionecivile.gov.it/it/meteo-idro-0/" }
+  - { nombre: "Io non rischio: buone pratiche", url: "https://www.iononrischio.gov.it/it/" }
+  - { nombre: "Ministero della Salute", url: "https://www.salute.gov.it/" }
 actualizado: 2026-11-22
 ---
 
-## El enemigo invisible: el monóxido de carbono
+## Il nemico invisibile: il monossido di carbonio
 
-Cada invierno se repiten las intoxicaciones por monóxido de carbono (CO) en España. El CO no huele, no se ve y produce dolor de cabeza, mareo y somnolencia antes de dejar inconsciente. Lo producen braseros, estufas, calderas en mal estado, barbacoas y generadores.
+Ogni inverno in Italia si ripetono le intossicazioni da monossido di carbonio (CO), con decine di morti l'anno. Il CO non ha odore, non si vede e provoca mal di testa, capogiri e sonnolenza prima di far perdere i sensi. Lo producono bracieri, stufe, caldaie non revisionate, barbecue e generatori.
 
-**Un detector de CO cuesta poco y salva vidas.** Si suena o alguien tiene esos síntomas, abre ventanas, sal de la casa y llama al 112.
+**Un rilevatore di CO costa poco e salva la vita.** Se suona o qualcuno ha quei sintomi, apri le finestre, esci di casa e chiama il 112.

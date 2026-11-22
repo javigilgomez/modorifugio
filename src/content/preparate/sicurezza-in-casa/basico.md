@@ -1,31 +1,32 @@
 ---
-title: "Seguridad en casa ante emergencias: lo básico"
-description: "Detectores de humo y monóxido, extintor, saber cerrar gas, luz y agua, y fijar muebles: lo básico para que tu casa no se convierta en un peligro en una emergencia."
+title: "Sicurezza in casa nelle emergenze: le basi"
+description: "Rilevatori di fumo e di monossido, estintore, saper chiudere gas, luce e acqua e fissare i mobili: le basi perché la casa non diventi un pericolo in un'emergenza."
 categoria: sicurezza-in-casa
 nivel: basico
-resumen: "Detector de humo y de monóxido de carbono, un extintor pequeño, saber cerrar gas, luz y agua, y una linterna junto a cada cama."
+resumen: "Rilevatore di fumo e di monossido di carbonio, un piccolo estintore, saper chiudere gas, luce e acqua e una torcia accanto a ogni letto."
 checklist:
-  - { item: "Detector de humo en pasillo y salón", nota: "Prueba el botón una vez al mes." }
-  - { item: "Detector de monóxido de carbono si hay aparatos de combustión" }
-  - { item: "Extintor de polvo ABC para el hogar", nota: "Junto a la salida, no al lado del fuego." }
-  - { item: "Manta ignífuga en la cocina" }
-  - { item: "Saber dónde y cómo se cierran la llave del gas, el agua y el cuadro eléctrico", nota: "Que lo sepa todo el mundo en casa." }
-  - { item: "Linterna junto a cada cama" }
-  - { item: "Estanterías y armarios altos fijados a la pared" }
+  - { item: "Rilevatore di fumo in corridoio e soggiorno", nota: "Premi il pulsante di prova una volta al mese." }
+  - { item: "Rilevatore di monossido di carbonio se ci sono apparecchi a combustione" }
+  - { item: "Estintore a polvere ABC per la casa", nota: "Vicino all'uscita, non accanto al fuoco." }
+  - { item: "Coperta antifiamma in cucina" }
+  - { item: "Sapere dove e come si chiudono il rubinetto del gas, l'acqua e il quadro elettrico", nota: "Lo devono sapere tutti in casa." }
+  - { item: "Una torcia accanto a ogni letto" }
+  - { item: "Scaffali e armadi alti fissati al muro", nota: "In Italia quasi tutto il territorio è a rischio sismico." }
 comparativas: [torce-frontali]
 playbooks: [terremoto, incendio-boschivo, ondata-di-freddo, disordini]
 faq:
-  - q: "¿Qué extintor necesito en casa?"
-    a: "Para uso doméstico es habitual un extintor de polvo polivalente ABC de pequeño tamaño. Lee las instrucciones al comprarlo y revisa el manómetro periódicamente."
+  - q: "Che estintore mi serve in casa?"
+    a: "Per uso domestico si usa di solito un piccolo estintore a polvere polivalente ABC (da 1–2 kg). Leggi le istruzioni quando lo compri e controlla periodicamente il manometro."
 fuentes:
-  - { nombre: "Protección Civil", url: "https://www.proteccioncivil.es/" }
+  - { nombre: "Vigili del Fuoco", url: "https://www.vigilfuoco.it/" }
+  - { nombre: "Protezione Civile: Io non rischio", url: "https://iononrischio.protezionecivile.it/" }
 actualizado: 2026-11-22
 ---
 
-## Plan de salida en caso de incendio
+## Piano di uscita in caso di incendio
 
-1. Dos salidas por estancia si es posible (puerta y ventana accesible en planta baja).
-2. Si hay humo, sal agachado: el aire limpio está cerca del suelo.
-3. Toca la puerta con el dorso de la mano antes de abrirla: si quema, no la abras.
-4. Cierra puertas al salir para frenar el fuego.
-5. Una vez fuera, no vuelvas a entrar. Llama al 112.
+1. Due vie d'uscita per stanza se possibile (porta e finestra accessibile al piano terra).
+2. Se c'è fumo, esci abbassato: l'aria pulita è vicino al pavimento.
+3. Tocca la porta con il dorso della mano prima di aprirla: se scotta, non aprirla.
+4. Chiudi le porte uscendo per rallentare il fuoco.
+5. Una volta fuori, non rientrare. Chiama il 112 (o il 115 dove non è ancora attivo il numero unico).

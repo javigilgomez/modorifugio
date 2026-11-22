@@ -11,7 +11,7 @@ fs.mkdirSync(OUT, { recursive: true });
 const browser = await chromium.launch({ channel: 'chrome' }).catch(() => chromium.launch());
 const vps = { desktop: { viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1 }, mobile: { viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true } };
 for (const [name, opts] of Object.entries(vps)) {
-  const ctx = await browser.newContext({ ...opts, locale: 'es-ES', colorScheme: THEME });
+  const ctx = await browser.newContext({ ...opts, locale: 'it-IT', colorScheme: THEME });
   await ctx.addInitScript(() => localStorage.setItem('mr-consent-v1', JSON.stringify({ v: 1, analytics: false, ads: false, ts: Date.now() })));
   const page = await ctx.newPage();
   for (const p of pages) {

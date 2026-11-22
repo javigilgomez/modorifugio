@@ -1,59 +1,59 @@
 ---
-title: "Energía nivel Prepper: solar aislada, LiFePO4 y generador dual-fuel"
-description: "Cómo montar una instalación solar aislada con baterías LiFePO4, cuándo tiene sentido un generador dual-fuel, y la verdad sobre la jaula de Faraday y los pulsos electromagnéticos. Con notas de legalidad en España."
+title: "Energia livello Prepper: fotovoltaico a isola, LiFePO4 e generatore dual-fuel"
+description: "Come realizzare un impianto fotovoltaico a isola con batterie LiFePO4, quando ha senso un generatore dual-fuel e la verità su gabbia di Faraday e impulsi elettromagnetici. Con note sulle regole in Italia."
 categoria: energia-e-luce
 nivel: prepper
-resumen: "Para dejar de depender de la red: solar con baterías LiFePO4 como pilar, un generador dual-fuel solo de apoyo (y siempre fuera de casa) y un poco de sentido común con el mito del EMP."
+resumen: "Per smettere di dipendere dalla rete: fotovoltaico con batterie LiFePO4 come pilastro, un generatore dual-fuel solo di supporto (e sempre fuori casa) e un po' di buon senso sul mito dell'EMP."
 checklist:
-  - { item: "Paneles solares rígidos o plegables de 400–800 W", nota: "Orientación sur, sin sombras entre las 10:00 y las 16:00." }
-  - { item: "Regulador de carga MPPT compatible con tus paneles y baterías" }
-  - { item: "Batería LiFePO4 de 12 V o 24 V con BMS", nota: "4.000+ ciclos, seguras y sin mantenimiento. Mide tu consumo antes de comprar." }
-  - { item: "Inversor de onda pura dimensionado para tu pico de potencia" }
-  - { item: "Cableado, fusibles y protecciones de tamaño correcto", nota: "Aquí es donde se producen los incendios. Si dudas, instalador." }
-  - { item: "Generador inverter dual-fuel gasolina/GLP", nota: "Solo en exterior, a 3 m de ventanas y puertas." }
-  - { item: "Conmutador de transferencia manual instalado por electricista", nota: "Evita que la corriente retroceda a la red y mate a un operario." }
-  - { item: "Bidones de combustible homologados con estabilizador", nota: "Pocos litros, fuera de la vivienda y lejos del calor." }
-  - { item: "Detector de monóxido de carbono cerca de cualquier equipo de combustión" }
-  - { item: "Bolsa Faraday para radio, powerbank y dispositivos de repuesto", nota: "Protección barata ante un pulso electromagnético; no es prioridad uno." }
-  - { item: "Linterna recargable y pilas para 6 meses de uso", nota: "Con la instalación solar o sin ella." }
+  - { item: "Pannelli solari rigidi o pieghevoli da 400–800 W", nota: "Orientamento a sud, senza ombre tra le 10:00 e le 16:00." }
+  - { item: "Regolatore di carica MPPT compatibile con pannelli e batterie" }
+  - { item: "Batteria LiFePO4 da 12 V o 24 V con BMS", nota: "4.000+ cicli, sicure e senza manutenzione. Misura i consumi prima di comprare." }
+  - { item: "Inverter a onda sinusoidale pura dimensionato per il tuo picco di potenza" }
+  - { item: "Cablaggio, fusibili e protezioni della sezione corretta", nota: "È qui che nascono gli incendi. Nel dubbio, un installatore." }
+  - { item: "Generatore inverter dual-fuel benzina/GPL", nota: "Solo all'aperto, a 3 m da finestre e porte." }
+  - { item: "Commutatore di rete manuale installato da un elettricista", nota: "Impedisce che la corrente torni in rete e fulmini un tecnico." }
+  - { item: "Taniche per carburante omologate con stabilizzante", nota: "Pochi litri, fuori dall'abitazione e lontano dal calore." }
+  - { item: "Rilevatore di monossido di carbonio vicino a qualsiasi apparecchio a combustione" }
+  - { item: "Borsa Faraday per radio, power bank e dispositivi di riserva", nota: "Protezione economica contro un impulso elettromagnetico; non è la priorità numero uno." }
+  - { item: "Torcia ricaricabile e pile per 6 mesi d'uso", nota: "Con o senza impianto solare." }
 productos: []
 comparativas: [power-station-portatili, power-bank]
 playbooks: [blackout, tempesta-solare, ondata-di-freddo, ondata-di-calore]
 faq:
-  - q: "¿Necesito autorización para una instalación solar aislada de la red?"
-    a: "Las instalaciones que no se conectan a la red quedan fuera del régimen de autoconsumo conectado (RD 244/2019), pero tienen que cumplir el Reglamento Electrotécnico de Baja Tensión. Consulta con un instalador autorizado."
-  - q: "¿Una tormenta solar fríe mi móvil?"
-    a: "No es lo normal. Las tormentas geomagnéticas afectan sobre todo a líneas eléctricas largas y transformadores, al GPS y a las comunicaciones HF. Un aparato pequeño desconectado no suele sufrir daños."
+  - q: "Serve un'autorizzazione per un impianto fotovoltaico non collegato alla rete?"
+    a: "Un impianto a isola non passa dalle pratiche di connessione con il distributore né dal GSE, ma deve rispettare le norme tecniche (CEI) e, se installato in modo fisso nell'abitazione, va realizzato da un installatore abilitato che rilascia la dichiarazione di conformità. In condominio o su edifici vincolati possono servire altri permessi: chiedi al tuo Comune."
+  - q: "Una tempesta solare frigge il mio telefono?"
+    a: "Di norma no. Le tempeste geomagnetiche colpiscono soprattutto linee elettriche lunghe e trasformatori, GPS e comunicazioni HF. Un piccolo apparecchio scollegato di solito non subisce danni."
 fuentes:
-  - { nombre: "Real Decreto 244/2019: autoconsumo de energía eléctrica", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089" }
-  - { nombre: "NOAA SWPC: escalas de meteorología espacial", url: "https://www.swpc.noaa.gov/noaa-scales-explanation" }
-  - { nombre: "ESA: meteorología espacial y red eléctrica", url: "https://swe.ssa.esa.int/pow_pow" }
+  - { nombre: "GSE: Gestore dei Servizi Energetici", url: "https://www.gse.it/" }
+  - { nombre: "NOAA SWPC: scale della meteorologia spaziale", url: "https://www.swpc.noaa.gov/noaa-scales-explanation" }
+  - { nombre: "ESA: meteorologia spaziale e rete elettrica", url: "https://swe.ssa.esa.int/pow_pow" }
 actualizado: 2026-11-22
 ---
 
-## Primero, mide
+## Prima di tutto, misura
 
-El error más común es comprar paneles por impulso. Haz una lista de lo que quieres alimentar (nevera, router, luces, portátil, bomba) con su potencia en vatios y las horas de uso al día. Suma y tendrás los **Wh diarios**. Un hogar que solo quiere luces, router, móviles y nevera eficiente se mueve entre 1 y 2 kWh/día; con aire acondicionado se dispara.
+L'errore più comune è comprare pannelli d'impulso. Fai un elenco di ciò che vuoi alimentare (frigo, router, luci, portatile, pompa) con la potenza in watt e le ore d'uso al giorno. Somma e avrai i **Wh giornalieri**. Una casa che vuole solo luci, router, telefoni e un frigo efficiente sta tra 1 e 2 kWh/giorno; con l'aria condizionata si impenna.
 
-## El pilar: solar + LiFePO4
+## Il pilastro: fotovoltaico + LiFePO4
 
-Una instalación aislada tiene cuatro piezas: **paneles**, **regulador MPPT**, **baterías** e **inversor**. Las baterías de litio-ferrofosfato (LiFePO4) han ganado la partida a las de plomo para uso doméstico: más ciclos, más seguras, no necesitan mantenimiento. Dimensiona con margen: un día sin sol no es un día sin consumo.
+Un impianto a isola ha quattro elementi: **pannelli**, **regolatore MPPT**, **batterie** e **inverter**. Le batterie al litio-ferro-fosfato (LiFePO4) hanno battuto quelle al piombo per l'uso domestico: più cicli, più sicure, nessuna manutenzione. Dimensiona con margine: un giorno senza sole non è un giorno senza consumi.
 
-> **En España:** una instalación aislada, que no se conecta a la red, no sigue el régimen de autoconsumo conectado del RD 244/2019, pero sí el Reglamento Electrotécnico de Baja Tensión. Para la parte de cableado y protecciones, usa un **instalador autorizado**: los incendios de instalaciones caseras empiezan casi siempre en un cable mal calculado.
+> **In Italia:** un impianto a isola, non collegato alla rete, non richiede la connessione con il distributore, ma deve rispettare le norme CEI e, se fisso, essere realizzato da un **installatore abilitato** con dichiarazione di conformità. Gli incendi degli impianti fai-da-te nascono quasi sempre da un cavo sottodimensionato.
 
-## Generador dual-fuel: de apoyo, no de pilar
+## Generatore dual-fuel: di supporto, non pilastro
 
-Un generador inverter que funciona con gasolina y GLP es un buen respaldo de días nublados y de cargas grandes (bomba, taladro, horno eléctrico). Reglas innegociables:
+Un generatore inverter a benzina e GPL è un buon supporto per le giornate nuvolose e i carichi grandi (pompa, trapano, forno elettrico). Regole non negoziabili:
 
-- **Siempre en el exterior**, lejos de ventanas, puertas y tomas de aire. Cada año hay intoxicaciones por monóxido de carbono en garajes y terrazas cerradas.
-- **Nunca enchufes el generador a una toma de casa** sin un conmutador de transferencia instalado por un electricista: puedes electrocutar a un técnico de la compañía.
-- Combustible: poco, en bidones homologados, estabilizado y rotado, en un cobertizo exterior. El almacenamiento doméstico tiene límites y riesgos reales.
-- Ruido: piensa en los vecinos. Un inverter silencioso se agradece.
+- **Sempre all'aperto**, lontano da finestre, porte e prese d'aria. Ogni anno ci sono intossicazioni da monossido di carbonio in garage e verande chiuse.
+- **Non collegare mai il generatore a una presa di casa** senza un commutatore installato da un elettricista: puoi folgorare un tecnico del distributore.
+- Carburante: poco, in taniche omologate, con stabilizzante e a rotazione, in un locale esterno. Lo stoccaggio domestico ha limiti di legge e rischi reali.
+- Rumore: pensa ai vicini. Un inverter silenzioso è apprezzato.
 
-## EMP y jaula de Faraday: la dosis de realidad
+## EMP e gabbia di Faraday: un po' di realismo
 
-Un pulso electromagnético de origen nuclear a gran altitud es un escenario de probabilidad muy baja. Las **tormentas solares** (ver el playbook *Llamarada solar*) afectan sobre todo a **conductores muy largos**: líneas de alta tensión, oleoductos, transformadores. Tu radio de bolsillo desconectada no se achicharra. Aun así, una **bolsa Faraday** cuesta poco y te permite guardar de reserva una radio, un powerbank y un cargador. Pruébala: mete dentro un móvil encendido y llámale; si suena, no sirve. Y no pongas aquí tu presupuesto: primero, baterías y agua.
+Un impulso elettromagnetico di origine nucleare ad alta quota è uno scenario a probabilità molto bassa. Le **tempeste solari** (vedi il playbook *Tempesta solare*) colpiscono soprattutto i **conduttori molto lunghi**: linee ad alta tensione, gasdotti, trasformatori. La tua radio tascabile scollegata non si brucia. Detto questo, una **borsa Faraday** costa poco e ti permette di tenere di riserva una radio, un power bank e un caricatore. Provala: mettici dentro un telefono acceso e chiamalo; se squilla, non funziona. E non metterci il tuo budget: prima batterie e acqua.
 
-## Lo que realmente salva noches
+## Quello che salva davvero le notti
 
-Una linterna frontal por persona, pilas de repuesto, un powerbank cargado y una radio. La instalación solar es el siguiente paso, no el primero.
+Una torcia frontale per persona, pile di ricambio, un power bank carico e una radio. L'impianto solare è il passo successivo, non il primo.

@@ -1,61 +1,64 @@
 ---
-title: "Disturbios: la calle no es segura"
-nombre: Disturbios
-subtitle: "La calle no es segura"
-description: "Altercados en la calle, manifestaciones que se descontrolan o una crisis de seguridad: cómo alejarte, refugiarte y mantener a tu familia a salvo."
+title: "Disordini: la strada non è sicura"
+nombre: Disordini
+subtitle: "La strada non è sicura"
+description: "Scontri in strada, manifestazioni che degenerano o una crisi di sicurezza: come allontanarti, metterti al riparo e tenere al sicuro la tua famiglia."
 icon: megaphone
 photo: disturbios
 grupo: sociedad
 orden: 14
-resumen: "Aléjate, no mires ni grabes, refúgiate en un edificio y sigue las indicaciones de la policía. Si te atrapa una multitud, muévete en diagonal hacia los bordes y protege tu pecho."
+resumen: "Allontanati, non guardare e non filmare, riparati in un edificio e segui le indicazioni delle forze dell'ordine. Se resti intrappolato nella folla, muoviti in diagonale verso i bordi e proteggi il torace."
 escena:
-  lugar: "Centro de la ciudad"
+  lugar: "Centro città"
   hora: "20:15"
   texto: >-
-    20:15. Sales del metro y el aire te pica en la garganta. Humo. Al fondo de la avenida arde un contenedor. Estallidos secos que podrían ser petardos. Una sirena. Otra. La gente corre hacia ti sin saber de qué huye. Las persianas de las tiendas bajan con estruendo. Tu calle está justo al otro lado de la plaza, donde se concentra el ruido.
+    20:15. Esci dalla metro e l'aria ti pizzica la gola. Fumo. In fondo al viale brucia un cassonetto. Botti secchi che potrebbero essere petardi. Una sirena. Un'altra. La gente corre verso di te senza sapere da cosa scappa. Le saracinesche dei negozi si abbassano con fragore. La tua via è proprio dall'altra parte della piazza, dove si concentra il rumore.
   gancho: >-
-    Hoy, el camino más corto a casa no es el más seguro.
+    Oggi la strada più breve per casa non è la più sicura.
 senales:
-  - "Altercados violentos, cargas o barricadas en tu zona o en tu ruta."
-  - "Avisos de las autoridades para evitar una zona."
-  - "Concentraciones que crecen rápido y cambian de ambiente."
+  - "Scontri violenti, cariche o barricate nella tua zona o sul tuo percorso."
+  - "Avvisi delle autorità di evitare una zona."
+  - "Assembramenti che crescono in fretta e cambiano clima."
 primero:
-  - "<strong>Aléjate</strong> en dirección contraria al foco."
-  - "<strong>Refúgiate</strong> en un edificio, comercio o portal y espera."
-  - "Sigue las <strong>indicaciones de la policía</strong>."
-  - "Avisa a tu familia de dónde estás y quedad en un <strong>punto seguro</strong>."
+  - "<strong>Allontanati</strong> nella direzione opposta al focolaio."
+  - "<strong>Riparati</strong> in un edificio, un negozio o un portone e aspetta."
+  - "Segui le <strong>indicazioni delle forze dell'ordine</strong>."
+  - "Avvisa la famiglia di dove sei e datevi appuntamento in un <strong>punto sicuro</strong>."
 fases:
-  - titulo: En el momento
-    cuando: "Minutos"
+  - titulo: Sul momento
+    cuando: "Minuti"
     pasos:
-      - { t: "Sal de la zona por calles laterales, sin correr si no es necesario y sin llamar la atención.", critico: true }
-      - "No te pares a mirar ni a grabar: puedes quedar atrapado entre grupos o en una carga."
-      - "Si estás en casa, quédate dentro, cierra y aléjate de las ventanas."
-      - { t: "En una aglomeración que empuja: no vayas contra la corriente; muévete en diagonal hacia los bordes, con los brazos delante del pecho para poder respirar. Si caes, protégete la cabeza y levántate en cuanto puedas.", critico: true }
-  - titulo: Las horas siguientes
-    cuando: "Mismo día"
+      - { t: "Esci dalla zona per le vie laterali, senza correre se non serve e senza attirare l'attenzione.", critico: true }
+      - "Non fermarti a guardare o filmare: puoi restare intrappolato tra gruppi o in una carica."
+      - "Se sei in casa, resta dentro, chiudi e stai lontano dalle finestre."
+      - { t: "In una calca che spinge, non andare controcorrente; muoviti in diagonale verso i bordi, con le braccia davanti al petto per poter respirare. Se cadi, proteggi la testa e rialzati appena puoi.", critico: true }
+  - titulo: Le ore successive
+    cuando: "In giornata"
     pasos:
-      - "Evita la zona y consulta el transporte público: puede haber cortes."
-      - "Lleva documentación encima y el móvil cargado."
-      - "Si hay heridos, llama al 112 y da la ubicación exacta."
+      - "Evita la zona e controlla i trasporti pubblici: possono esserci deviazioni o chiusure."
+      - "Porta con te un documento e il telefono carico."
+      - "Se ci sono feriti, chiama il 112 e indica la posizione esatta."
 noHagas:
-  - "Acercarte a mirar o grabar."
-  - "Enfrentarte a nadie ni intervenir."
-  - "Compartir vídeos o rumores que puedan alimentar la tensión o identificar a personas."
+  - "Avvicinarti per guardare o filmare."
+  - "Affrontare qualcuno o intervenire."
+  - "Condividere video o voci che possano alimentare la tensione o identificare persone."
 prepara:
   basico:
-    - "Plan familiar con punto de encuentro"
-    - "Móvil cargado y powerbank en la mochila diaria"
-    - "Algo de efectivo"
+    - "Piano familiare con punto d'incontro"
+    - "Telefono carico e power bank nello zaino di tutti i giorni"
+    - "Un po' di contanti"
   avanzado:
-    - "Rutas alternativas a casa, trabajo y colegio memorizadas"
-    - "Reserva en casa para no tener que salir varios días"
+    - "Percorsi alternativi per casa, lavoro e scuola memorizzati"
+    - "Scorte in casa per non dover uscire per qualche giorno"
 categorias: [comunicazioni, documenti-e-denaro, sicurezza-in-casa, cibo]
 fuentes:
-  - { nombre: "Protección Civil", url: "https://www.proteccioncivil.es/" }
+  - { nombre: "Dipartimento della Protezione Civile", url: "https://www.protezionecivile.gov.it/it/" }
+  - { nombre: "Commissione europea: Strategia dell'Unione sulla preparazione", url: "https://ec.europa.eu/commission/presscorner/detail/it/ip_25_856" }
 actualizado: 2026-11-22
 ---
 
-## Lo más importante: distancia
+## La cosa più importante: la distanza
 
-En una situación de disturbios, casi todos los heridos son personas que estaban demasiado cerca: mirando, grabando o atrapadas entre grupos. La mejor herramienta de este playbook es la distancia, y la segunda, tener comida y agua en casa para no tener que salir mientras dure la tensión.
+Durante i disordini quasi tutti i feriti sono persone che erano troppo vicine: guardavano, filmavano o sono rimaste intrappolate tra gruppi. Lo strumento migliore di questo playbook è la distanza; il secondo è avere cibo e acqua in casa per non dover uscire finché dura la tensione.
+
+La calca è un pericolo a sé, anche senza violenza: a Torino, in piazza San Carlo nel 2017, un falso allarme tra la folla provocò tre morti e oltre 1.500 feriti. Conoscere le vie d'uscita di ogni luogo affollato in cui entri è un'abitudine che vale la pena prendere.

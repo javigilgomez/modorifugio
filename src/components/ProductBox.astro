@@ -22,7 +22,7 @@ const ph = tipoPhoto(p.tipo);
       <div>
         {p.destacado && <span class="pbox__tag"><Icon name="award" size={14} /> {p.destacado}</span>}
         <h3>{p.nombre}</h3>
-        <p class="pbox__type">{p.tipo} · <span class={`badge ${p.nivel === 'basico' ? 'badge--basic' : 'badge--advanced'}`}>{p.nivel === 'basico' ? 'Básico' : 'Avanzado'}</span></p>
+        <p class="pbox__type">{p.tipo} · <span class={`badge ${p.nivel === 'basico' ? 'badge--basic' : 'badge--advanced'}`}>{p.nivel === 'basico' ? 'Base' : 'Avanzato'}</span></p>
       </div>
     </div>
     <p>{p.resumen}</p>
@@ -33,12 +33,12 @@ const ph = tipoPhoto(p.tipo);
           <ul class="pros">{p.pros.map((x) => <li><Icon name="check" size={16} /> {x}</li>)}</ul>
           <ul class="cons">{p.contras.map((x) => <li><Icon name="x" size={16} /> {x}</li>)}</ul>
         </div>
-        <p class="pbox__ideal"><strong>Ideal para:</strong> {p.idealPara}</p>
+        <p class="pbox__ideal"><strong>Ideale per:</strong> {p.idealPara}</p>
       </>
     )}
     <div class="pbox__cta">
-      {AFFILIATE.enabled && <a class="btn btn--accent" href={href} rel={AFFILIATE.rel} target="_blank" data-aff={p.id}><Icon name="shopping-cart" size={18} /> Ver precio en Amazon</a>}
-      <a class="pbox__src xs" href={p.fuente} rel="noopener nofollow" target="_blank">Especificaciones del fabricante ↗</a>
+      {AFFILIATE.enabled && <a class="btn btn--accent" href={href} rel={AFFILIATE.rel} target="_blank" data-aff={p.id}><Icon name="shopping-cart" size={18} /> Vedi il prezzo su Amazon</a>}
+      <a class="pbox__src xs" href={p.fuente} rel="noopener nofollow" target="_blank">Specifiche del produttore ↗</a>
     </div>
   </div>
 </article>

@@ -8,29 +8,29 @@ import Faq from '../../../components/Faq.astro';
 import Sources from '../../../components/Sources.astro';
 import Newsletter from '../../../components/Newsletter.astro';
 import AffiliateNote from '../../../components/AffiliateNote.astro';
-const crumbs = [{ name: 'Empieza aquí', href: '/inizia-qui/' }, { name: 'Kit de 72 horas', href: '/inizia-qui/kit-72-ore/' }];
+const crumbs = [{ name: 'Inizia qui', href: '/inizia-qui/' }, { name: 'Kit 72 ore', href: '/inizia-qui/kit-72-ore/' }];
 const grupos = [
-  { t: 'Agua y comida', icon: 'droplets', cat: 'acqua', items: [{ item: 'Agua potable', cantidad: '3 L × persona × día' }, { item: 'Comida que no necesita frío ni cocción', cantidad: '3 días', nota: 'Conservas abre-fácil, legumbres cocidas, atún, frutos secos, barritas, galletas.' }, { item: 'Abrelatas manual, cubiertos y vasos' }, { item: 'Comida y agua para mascotas' }] },
-  { t: 'Luz, energía y radio', icon: 'zap', cat: 'energia-e-luce', items: [{ item: 'Linterna LED (mejor frontal) por persona' }, { item: 'Pilas de repuesto', nota: 'Del tamaño exacto de tus aparatos.' }, { item: 'Radio a pilas, dinamo o solar', nota: 'En un apagón general, la radio es la vía de información oficial.' }, { item: 'Powerbank cargado y cables' }, { item: 'Mechero o cerillas' }] },
-  { t: 'Salud e higiene', icon: 'heart-pulse', cat: 'salute-e-primo-soccorso', items: [{ item: 'Botiquín de primeros auxilios' }, { item: 'Medicación habitual', nota: 'Con copia de las recetas o del informe médico.' }, { item: 'Gel hidroalcohólico, toallitas y papel higiénico' }, { item: 'Bolsas de basura resistentes' }, { item: 'Productos de higiene íntima y pañales si hace falta' }] },
-  { t: 'Documentos y dinero', icon: 'file-lock-2', cat: 'documenti-e-denaro', items: [{ item: 'Copias de DNI/pasaporte, tarjeta sanitaria, seguros', nota: 'En una bolsa estanca.' }, { item: 'Efectivo en billetes pequeños', nota: 'Si cae la red, los datáfonos no funcionan.' }, { item: 'Lista de teléfonos en papel' }, { item: 'Llaves de repuesto de casa y coche' }] },
-  { t: 'Abrigo y herramientas', icon: 'house', cat: 'casa-caldo-e-freddo', items: [{ item: 'Ropa de abrigo y calzado cómodo' }, { item: 'Mantas o saco de dormir, mantas térmicas' }, { item: 'Navaja multiusos' }, { item: 'Cinta americana' }, { item: 'Silbato para pedir ayuda' }] },
+  { t: 'Acqua e cibo', icon: 'droplets', cat: 'acqua', items: [{ item: 'Acqua potabile', cantidad: '3 L × persona × giorno' }, { item: 'Cibo che non richiede frigo né cottura', cantidad: '3 giorni', nota: 'Scatolame con apertura a strappo, legumi lessati, tonno, frutta secca, barrette, crackers e gallette.' }, { item: 'Apriscatole manuale, posate e bicchieri' }, { item: 'Cibo e acqua per gli animali' }] },
+  { t: 'Luce, energia e radio', icon: 'zap', cat: 'energia-e-luce', items: [{ item: 'Torcia LED (meglio frontale) per ogni persona' }, { item: 'Pile di ricambio', nota: 'Del formato esatto dei tuoi apparecchi.' }, { item: 'Radio a pile, a dinamo o solare', nota: 'In un blackout generale, la radio è il canale delle informazioni ufficiali.' }, { item: 'Power bank carico e cavi' }, { item: 'Accendino o fiammiferi' }] },
+  { t: 'Salute e igiene', icon: 'heart-pulse', cat: 'salute-e-primo-soccorso', items: [{ item: 'Kit di pronto soccorso' }, { item: 'Farmaci abituali', nota: 'Con copia delle ricette o del referto medico.' }, { item: 'Gel igienizzante, salviette e carta igienica' }, { item: 'Sacchi della spazzatura resistenti' }, { item: 'Prodotti per l’igiene intima e pannolini se servono' }] },
+  { t: 'Documenti e denaro', icon: 'file-lock-2', cat: 'documenti-e-denaro', items: [{ item: 'Copie di carta d’identità/passaporto, tessera sanitaria, polizze', nota: 'In una busta impermeabile.' }, { item: 'Contanti in banconote di piccolo taglio', nota: 'Se cade la rete, i POS non funzionano.' }, { item: 'Elenco dei numeri di telefono su carta' }, { item: 'Chiavi di riserva di casa e auto' }] },
+  { t: 'Vestiti e attrezzi', icon: 'house', cat: 'casa-caldo-e-freddo', items: [{ item: 'Vestiti caldi e scarpe comode' }, { item: 'Coperte o sacco a pelo, coperte isotermiche' }, { item: 'Coltellino multiuso' }, { item: 'Nastro americano' }, { item: 'Fischietto per chiedere aiuto' }] },
 ];
 const faq = [
-  { q: '¿Por qué 72 horas?', a: 'Es el tiempo que, en una gran emergencia, pueden tardar los servicios de ayuda en llegar a todo el mundo. La Comisión Europea pide en su Estrategia de Preparación (marzo de 2025) que la población esté preparada para ser autosuficiente al menos 72 horas.' },
-  { q: '¿Tengo que comprarlo todo nuevo?', a: 'No. La mayoría de cosas ya están en casa. Lo importante es reunirlas en un sitio conocido por todos y comprobar que funcionan.' },
-  { q: '¿Kit en casa o mochila?', a: 'Las dos cosas. El kit de casa es para quedarte (apagón, ola de frío). La mochila es para salir en minutos (inundación, incendio). Mira la categoría Mochila de evacuación 72 h.' },
+  { q: 'Perché proprio 72 ore?', a: 'È il tempo che, in una grande emergenza, i soccorsi possono impiegare per raggiungere tutti. Nella sua Strategia per l’Unione della preparazione (marzo 2025) la Commissione Europea chiede che la popolazione sia pronta a essere autosufficiente per almeno 72 ore.' },
+  { q: 'Devo comprare tutto nuovo?', a: 'No. La maggior parte delle cose ce l’hai già in casa. L’importante è riunirle in un posto che tutti conoscono e verificare che funzionino.' },
+  { q: 'Kit in casa o zaino?', a: 'Entrambi. Il kit di casa serve se resti (blackout, ondata di gelo). Lo zaino serve per uscire in pochi minuti (alluvione, incendio, evacuazione per rischio vulcanico). Guarda la categoria Zaino di evacuazione 72 h.' },
 ];
 ---
-<Base title="Kit de emergencia de 72 horas: la lista que pide la UE" description="Qué debe tener un kit de emergencia para 72 horas según las recomendaciones de la Unión Europea y Protección Civil: agua, comida, luz, radio, botiquín, documentos y dinero." crumbs={crumbs} type="article"
+<Base title="Kit di emergenza 72 ore: la lista che chiede l’UE" description="Cosa deve contenere un kit di emergenza per 72 ore secondo le raccomandazioni dell’Unione Europea e della Protezione Civile: acqua, cibo, luce, radio, pronto soccorso, documenti e denaro." crumbs={crumbs} type="article"
   schema={[{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }]}>
   <section class="phero">
     <div class="phero__img"><Photo k="mochila" eager sizes="100vw" /></div>
     <div class="container phero__inner">
       <Breadcrumbs items={crumbs} />
-      <p class="eyebrow"><Icon name="backpack" size={16} /> Nivel básico</p>
-      <h1>El kit de 72 horas</h1>
-      <p class="lead">En marzo de 2025 la Comisión Europea pidió a todos los hogares estar preparados para ser autosuficientes durante al menos 72 horas. Esta es la lista práctica, basada en sus recomendaciones y en las de Protección Civil.</p>
+      <p class="eyebrow"><Icon name="backpack" size={16} /> Livello base</p>
+      <h1>Il kit 72 ore</h1>
+      <p class="lead">A marzo 2025 la Commissione Europea ha chiesto a tutte le famiglie di essere pronte a cavarsela da sole per almeno 72 ore. Questa è la lista pratica, basata sulle sue raccomandazioni e su quelle della Protezione Civile.</p>
     </div>
   </section>
   <div class="container container--narrow section--tight">
@@ -39,20 +39,20 @@ const faq = [
         <section class="card k72__g">
           <h2><Icon name={g.icon} size={22} /> {g.t}</h2>
           <Checklist id={`k72-${i}`} items={g.items} />
-          <a class="small" href={`/preparati/${g.cat}/`}>Más en Prepárate →</a>
+          <a class="small" href={`/preparati/${g.cat}/`}>Di più in Preparati →</a>
         </section>
       ))}
       <section class="card k72__g k72__cta">
-        <h2><Icon name="calculator" size={22} /> ¿Cuánto para tu casa?</h2>
-        <p class="muted">Calcula litros de agua y raciones según cuántos sois, mascotas incluidas.</p>
-        <a class="btn btn--accent" href="/strumenti/calcolatore-acqua-cibo/">Abrir la calculadora</a>
+        <h2><Icon name="calculator" size={22} /> Quanto per casa tua?</h2>
+        <p class="muted">Calcola i litri d’acqua e le razioni in base a quanti siete, animali compresi.</p>
+        <a class="btn btn--accent" href="/strumenti/calcolatore-acqua-cibo/">Apri il calcolatore</a>
       </section>
     </div>
-    <div class="callout callout--warning"><Icon name="triangle-alert" size={22} /><div>Adapta el kit a tu casa: bebés, personas mayores, medicación que necesita frío o aparatos médicos eléctricos requieren un plan específico. Mira <a href="/preparati/famiglia/">Niños, mayores y dependientes</a>.</div></div>
+    <div class="callout callout--warning"><Icon name="triangle-alert" size={22} /><div>Adatta il kit a casa tua: neonati, anziani, farmaci da tenere al fresco o apparecchi medici elettrici richiedono un piano specifico. Vedi <a href="/preparati/famiglia/">Bambini, anziani e persone fragili</a>.</div></div>
     <Faq items={faq} />
     <Sources items={[
-      { nombre: 'Comisión Europea: Estrategia de Preparación de la Unión (26/03/2025)', url: 'https://spain.representation.ec.europa.eu/noticias-eventos/noticias-0/estrategia-de-preparacion-de-la-union-para-prevenir-amenazas-y-crisis-emergentes-y-reaccionar-frente-2025-03-26_es' },
-      { nombre: 'IGN: qué hacer antes de un terremoto (kit de emergencia)', url: 'https://www.ign.es/web/resources/sismologia/qhacer/qhacer.html' },
+      { nombre: 'Commissione Europea: Strategia per l’Unione della preparazione (26/03/2025)', url: 'https://ec.europa.eu/commission/presscorner/detail/it/ip_25_856' },
+      { nombre: 'Io non rischio: buone pratiche di protezione civile', url: 'https://www.iononrischio.gov.it/it/' },
     ]} updated={new Date('2026-11-22')} />
     <AffiliateNote />
   </div>

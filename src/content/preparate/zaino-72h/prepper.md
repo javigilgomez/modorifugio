@@ -1,64 +1,64 @@
 ---
-title: "Mochila nivel Prepper: Bug-Out Bag, INCH y bug-out location"
-description: "Diferencias entre mochila de 72 h, Bug-Out Bag, Get-Home Bag e INCH, cómo elegir una localización de refugio, los cachés de suministros y lo que puedes llevar legalmente en España."
+title: "Zaino livello Prepper: Bug-Out Bag, INCH e bug-out location"
+description: "Differenze tra zaino 72 ore, Bug-Out Bag, Get-Home Bag e INCH, come scegliere un luogo di rifugio, i depositi di scorte e cosa puoi portare legalmente in Italia."
 categoria: zaino-72h
 nivel: prepper
-resumen: "La mochila de 72 horas aguanta una evacuación corta. La Bug-Out Bag va más lejos, la INCH («I'm never coming home») es para no volver y la Get-Home Bag es la que llevas en el coche. Lo importante es tener un plan de adónde vas."
+resumen: "Lo zaino 72 ore regge un'evacuazione breve. La Bug-Out Bag va più lontano, la INCH («I'm never coming home») è per non tornare e la Get-Home Bag è quella che tieni in auto. L'importante è avere un piano su dove andare."
 checklist:
-  - { item: "Mochila de 50–65 L con cinturón lumbar", nota: "Probada con carga completa. Lo que no cabe cómodo, se queda." }
-  - { item: "Botas de trekking ya rodadas", nota: "Las botas nuevas el día 1 hacen ampollas el día 2." }
-  - { item: "Tienda de campaña ligera o tarp con cordino", nota: "Recuerda: la acampada libre está restringida en España." }
-  - { item: "Saco de dormir de 3 estaciones" }
-  - { item: "Filtro de agua y botella plegable" }
-  - { item: "Hornillo ligero con cartuchos de gas", nota: "Con el fuego en monte, ojo a las épocas de riesgo de incendio." }
-  - { item: "Comida liofilizada para 5 días" }
-  - { item: "Mapas en papel de tu zona y brújula" }
-  - { item: "Walkie-talkie PMR446 y powerbank solar" }
-  - { item: "Botiquín ampliado con manta térmica" }
-  - { item: "Caja estanca para el caché de suministros de tu segunda ubicación", nota: "Un caché es una caja con material guardada en casa de un familiar o en tu segundo lugar, no enterrada en terreno ajeno." }
-  - { item: "Bug-out location acordada con tu familia o grupo", nota: "Plan, no producto." }
+  - { item: "Zaino da 50–65 L con cintura lombare", nota: "Provato a pieno carico. Ciò che non ci sta comodo, resta a casa." }
+  - { item: "Scarponi da trekking già rodati", nota: "Gli scarponi nuovi il primo giorno fanno vesciche il secondo." }
+  - { item: "Tenda leggera o telo (tarp) con cordino", nota: "Ricorda: il campeggio libero è vietato o limitato in gran parte d'Italia." }
+  - { item: "Sacco a pelo 3 stagioni" }
+  - { item: "Filtro per l'acqua e borraccia pieghevole" }
+  - { item: "Fornellino leggero con cartucce di gas", nota: "Con il fuoco nei boschi, attenzione ai periodi di massima pericolosità per gli incendi." }
+  - { item: "Cibo liofilizzato per 5 giorni" }
+  - { item: "Mappe cartacee della tua zona e bussola" }
+  - { item: "Walkie-talkie PMR446 e power bank solare" }
+  - { item: "Kit di primo soccorso ampliato con coperta isotermica" }
+  - { item: "Cassa stagna per il deposito di scorte nel tuo secondo luogo", nota: "Un deposito è una cassa con materiale tenuta a casa di un parente o nel tuo secondo luogo, non sepolta su un terreno altrui." }
+  - { item: "Bug-out location concordata con la famiglia o il gruppo", nota: "Un piano, non un prodotto." }
 productos: []
 comparativas: [filtri-acqua, torce-frontali, cibo-a-lunga-conservazione]
-playbooks: [evacuazione, incendio-boschivo, alluvione, terremoto]
+playbooks: [evacuazione, incendio-boschivo, alluvione, terremoto, eruzione-vulcanica]
 faq:
-  - q: "¿Qué diferencia hay entre una Bug-Out Bag y una mochila de 72 horas?"
-    a: "En la práctica casi ninguna; cambia la mentalidad. La mochila de 72 h es la del kit de la UE: aguanta lo que tardan los servicios en llegar. La BOB asume que sales de casa y te mueves, así que lleva refugio, comida y agua para más días y ropa para el clima."
-  - q: "¿Puedo llevar navaja en la mochila?"
-    a: "En España hay restricciones sobre armas blancas: los puñales y las navajas automáticas están prohibidos, y llevar una navaja grande en la calle sin motivo puede dar problemas. Una multiherramienta de hoja corta en la mochila es lo habitual."
+  - q: "Che differenza c'è tra una Bug-Out Bag e uno zaino 72 ore?"
+    a: "In pratica quasi nessuna; cambia la mentalità. Lo zaino 72 ore è quello del kit UE: regge il tempo che serve ai soccorsi per arrivare. La BOB presuppone che esci di casa e ti sposti, quindi porta riparo, cibo e acqua per più giorni e abiti adatti al clima."
+  - q: "Posso tenere un coltello nello zaino?"
+    a: "In Italia portare fuori casa senza giustificato motivo strumenti atti a offendere, compresi molti coltelli, è vietato (legge 110/1975), e alcune tipologie sono considerate armi. Un multiattrezzo con lama corta nello zaino di emergenza è la scelta abituale; in caso di controllo, il contesto (escursione, lavoro, evacuazione) conta."
 fuentes:
-  - { nombre: "Reglamento de Armas (Real Decreto 137/1993)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-1993-6202" }
-  - { nombre: "Comisión Europea: preparación de la población (kit de 72 horas)", url: "https://spain.representation.ec.europa.eu/noticias-eventos/noticias-0/estrategia-de-preparacion-de-la-union-para-prevenir-amenazas-y-crisis-emergentes-y-reaccionar-frente-2025-03-26_es" }
-  - { nombre: "Ready.gov: haz un kit de emergencia", url: "https://www.ready.gov/kit" }
+  - { nombre: "Legge 110/1975 su Normattiva", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1975-04-18;110" }
+  - { nombre: "Commissione europea: preparazione della popolazione (kit 72 ore)", url: "https://ec.europa.eu/commission/presscorner/detail/it/ip_25_856" }
+  - { nombre: "Ready.gov: prepara un kit di emergenza", url: "https://www.ready.gov/kit" }
 actualizado: 2026-11-22
 ---
 
-## Una jerga con trampa
+## Un gergo con il trucco
 
-- **Mochila de 72 horas**: lo que coges para esperar ayuda o salir deprisa.
-- **Get-Home Bag**: la que llevas en el coche o la oficina para volver a casa si todo falla.
-- **Bug-Out Bag (BOB)**: más completa, para salir de la zona y sobrevivir unos días lejos.
-- **INCH (I'm Never Coming Home)**: si te vas, no vuelves. Más peso, más herramientas, a veces demasiado.
+- **Zaino 72 ore**: quello che prendi per aspettare i soccorsi o andartene in fretta.
+- **Get-Home Bag**: quella che tieni in auto o in ufficio per tornare a casa se tutto si ferma.
+- **Bug-Out Bag (BOB)**: più completa, per lasciare la zona e cavartela qualche giorno lontano.
+- **INCH (I'm Never Coming Home)**: se te ne vai, non torni. Più peso, più attrezzi, a volte troppi.
 
-Truco: con la INCH la tentación es acabar con 25 kg y pies destrozados. **Ligera, rodada, práctica**. Una mochila que no puedes cargar durante 10 km no es una mochila de evacuación.
+Trucco: con la INCH la tentazione è finire con 25 kg e i piedi distrutti. **Leggera, rodata, pratica**. Uno zaino che non riesci a portare per 10 km non è uno zaino di evacuazione.
 
-## El destino importa más que la bolsa
+## La destinazione conta più della borsa
 
-Las historias de «me voy al monte» suelen acabar mal: no hay refugio, no hay agua y no hay permiso. Tu **bug-out location** debería ser algo realista: casa de un familiar o amigo en otra provincia, segunda vivienda, pueblo de los abuelos. Acordad con antelación **dos rutas** (una por carretera principal, otra secundaria), un punto de encuentro y qué se lleva cada uno. Si no existe un sitio al que ir, la mejor mochila del mundo es solo una mochila.
+Le storie del tipo «me ne vado in montagna» di solito finiscono male: niente riparo, niente acqua e nessun permesso. La tua **bug-out location** dovrebbe essere qualcosa di realistico: la casa di un parente o di un amico in un'altra provincia, una seconda casa, il paese dei nonni. Concordate in anticipo **due percorsi** (uno su strada principale, uno secondario), un punto d'incontro e cosa porta ciascuno. Se non c'è un posto dove andare, il miglior zaino del mondo è solo uno zaino.
 
-> **En España:** la acampada libre está restringida o prohibida en muchas comunidades y parques naturales; el fuego en monte está regulado y suele prohibirse en verano. Tu bug-out debe ser un lugar con permiso, no un bosque.
+> **In Italia:** il campeggio libero è vietato o limitato da norme regionali e regolamenti comunali, e nei parchi è quasi sempre proibito; accendere fuochi nei boschi è regolato e in estate di norma vietato. La tua bug-out location deve essere un luogo dove puoi stare, non un bosco.
 
-## Cachés: suministros fuera de casa
+## Depositi: scorte fuori casa
 
-Un caché es una caja estanca con comida, agua, material y copias de documentos guardada **en otro sitio**: casa de un familiar, trastero alquilado, tu segundo lugar. Si tu casa queda inaccesible, tienes algo esperando. Lo que **no** debes hacer es enterrarlo en terreno ajeno o público: es ilegal y, además, acabará mojado.
+Un deposito è una cassa stagna con cibo, acqua, materiale e copie dei documenti tenuta **altrove**: a casa di un parente, in un box in affitto, nel tuo secondo luogo. Se casa tua diventa inaccessibile, qualcosa ti aspetta. Quello che **non** devi fare è seppellirlo su terreni altrui o pubblici: è illegale e, per di più, finirà bagnato.
 
-## Qué lleva una mochila Prepper (sin extremos)
+## Cosa contiene uno zaino Prepper (senza estremismi)
 
-Refugio ligero, saco, filtro de agua, hornillo con cartuchos, 5 días de comida liofilizada, mapa y brújula, botiquín ampliado con manta térmica, walkie PMR446, powerbank solar, multiherramienta de hoja corta, ropa por capas y botas rodadas. Todo en bolsas estancas.
+Riparo leggero, sacco a pelo, filtro per l'acqua, fornellino con cartucce, 5 giorni di cibo liofilizzato, mappa e bussola, kit di primo soccorso ampliato con coperta isotermica, walkie-talkie PMR446, power bank solare, multiattrezzo a lama corta, abiti a strati e scarponi rodati. Tutto in sacche stagne.
 
-## Navajas y armas: lo legal
+## Coltelli e armi: cosa dice la legge
 
-Una multiherramienta es una herramienta; un puñal no. Las navajas automáticas y los puñales están **prohibidos** en España (Reglamento de Armas). Llevar una navaja en la calle sin justificación puede acarrear sanciones. No tratamos aquí armas de fuego: su tenencia está muy restringida y requiere licencia.
+Un multiattrezzo è un attrezzo; un pugnale no. In Italia il porto di strumenti atti a offendere senza giustificato motivo è vietato, e diverse tipologie di coltello sono equiparate alle armi. Non parliamo qui di armi da fuoco: detenzione e porto sono rigidamente regolati e richiedono licenza.
 
-## Ensayo general
+## Prova generale
 
-Una vez al año, carga la mochila, sal con ella por la ruta planeada y pasa una noche fuera. Lo que se rompa o pese demasiado lo vas a descubrir ese día, no en la emergencia.
+Una volta l'anno carica lo zaino, percorri il tragitto pianificato e passa una notte fuori. Quello che si rompe o pesa troppo lo scoprirai quel giorno, non durante l'emergenza.

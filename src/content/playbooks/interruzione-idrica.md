@@ -1,80 +1,83 @@
 ---
-title: "Corte de agua: el grifo se queda mudo"
-nombre: Corte de agua
-subtitle: "El grifo se queda mudo"
-description: "Sin agua en el grifo o con aviso de agua no potable: cómo racionar, potabilizar con seguridad, mantener la higiene y usar el WC sin agua."
+title: "Interruzione idrica: il rubinetto resta muto"
+nombre: Interruzione idrica
+subtitle: "Il rubinetto resta muto"
+description: "Niente acqua dal rubinetto o avviso di acqua non potabile: come razionare, potabilizzare in sicurezza, mantenere l'igiene e usare il WC senz'acqua."
 icon: droplet-off
 photo: agua2
 grupo: suministros
 orden: 9
-resumen: "Primero beber, después cocinar, después higiene. Si te dicen que el agua no es potable, hiérvela o usa embotellada. Sin cisterna, una bolsa en el inodoro."
+resumen: "Prima bere, poi cucinare, poi l'igiene. Se ti dicono che l'acqua non è potabile, bollila o usa acqua in bottiglia. Senza sciacquone, un sacco nel WC."
 escena:
-  lugar: "Cualquier piso"
+  lugar: "Un appartamento qualsiasi"
   hora: "07:05"
   texto: >-
-    07:05. Abres la ducha. Un gorgoteo. Un escupitajo de aire. Nada. En la cocina, lo mismo. El grupo del edificio echa humo: «¿Os sale agua?». A nadie. La compañía responde: «Avería. Sin hora estimada». Tienes dos botellas de litro y medio, una cisterna llena y cuatro personas en casa. En el súper de la esquina ya hay cola, y los palés de agua menguan a ojos vista.
+    07:05. Apri la doccia. Un gorgoglio. Uno sbuffo d'aria. Niente. In cucina, lo stesso. La chat del condominio è in fiamme: «Vi esce l'acqua?». A nessuno. Il gestore risponde: «Guasto. Nessuna previsione di ripristino». Hai due bottiglie da un litro e mezzo, una cassetta del WC piena e quattro persone in casa. Al supermercato all'angolo c'è già la fila, e i bancali d'acqua si svuotano a vista d'occhio.
   gancho: >-
-    El agua que tienes ahora es toda la que tienes. Decide bien.
+    L'acqua che hai adesso è tutta quella che hai. Decidi bene.
 senales:
-  - "No sale agua del grifo o sale con muy poca presión, y a tus vecinos les pasa lo mismo."
-  - "Tu ayuntamiento o la compañía avisa de corte o de agua <strong>no apta para consumo</strong>."
-  - "El agua sale turbia, con olor o color extraños tras una inundación o una avería."
+  - "Dal rubinetto non esce acqua o esce con pochissima pressione, e ai vicini succede lo stesso."
+  - "Il Comune o il gestore idrico avvisano di un'interruzione o di acqua <strong>non potabile</strong> (ordinanza di non potabilità)."
+  - "L'acqua esce torbida, con odore o colore strani dopo un'alluvione o un guasto."
 primero:
-  - "Reserva el agua embotellada para <strong>beber y cocinar</strong>."
-  - "Si aún sale algo, <strong>llena recipientes</strong> limpios."
-  - "Infórmate en tu <strong>ayuntamiento</strong> o compañía de aguas sobre duración y puntos de reparto."
-  - "Si el agua no es potable: <strong>no la bebas</strong> sin hervirla o desinfectarla."
+  - "Tieni l'acqua in bottiglia per <strong>bere e cucinare</strong>."
+  - "Se esce ancora qualcosa, <strong>riempi contenitori</strong> puliti."
+  - "Informati presso il <strong>Comune</strong> o il gestore idrico su durata e punti di distribuzione (autobotti)."
+  - "Se l'acqua non è potabile: <strong>non berla</strong> senza bollirla o disinfettarla."
 fases:
-  - titulo: Al detectarlo
-    cuando: "Primera hora"
+  - titulo: Appena te ne accorgi
+    cuando: "Prima ora"
     pasos:
-      - "Comprueba si es solo tu vivienda (llave de paso, contador) o general."
-      - "Si sigue saliendo agua y es potable, llena botellas, ollas y la bañera (esta última para el WC y la limpieza)."
-      - "Cierra la llave de paso si hay riesgo de que entre agua sucia en tu instalación al volver."
-  - titulo: Gestión del agua
-    cuando: "Mientras dure"
+      - "Verifica se riguarda solo casa tua (rubinetto d'arresto, contatore) o è generale."
+      - "Se l'acqua esce ancora ed è potabile, riempi bottiglie, pentole e la vasca (quest'ultima per WC e pulizie)."
+      - "Chiudi il rubinetto generale se c'è il rischio che entri acqua sporca nell'impianto al ritorno."
+  - titulo: Gestire l'acqua
+    cuando: "Finché dura"
     pasos:
-      - { t: "Calcula unos 3 litros por persona y día para beber y cocinar, más lo que necesiten bebés, enfermos y mascotas.", critico: true }
-      - { t: "Si el agua puede estar contaminada, hiérvela: llévala a ebullición fuerte durante al menos 1 minuto y deja enfriar tapada.", critico: true }
-      - "Si no puedes hervir, usa solo lejía con la etiqueta «apta para desinfección de agua de bebida», siguiendo la dosis que indica el envase (habitualmente unas 2 gotas por litro y 30 minutos de espera)."
-      - "Lávate las manos con poca agua y jabón, o usa gel hidroalcohólico cuando no estén visiblemente sucias."
-      - "Usa platos desechables o lava todo de una vez con un barreño."
-      - "Para el WC: bolsa de basura resistente dentro de la taza, un poco de serrín, arena de gato o papel, y ciérrala bien después de usarla."
+      - { t: "Calcola circa 3 litri a persona al giorno per bere e cucinare, più quello che serve a neonati, malati e animali.", critico: true }
+      - { t: "Se l'acqua può essere contaminata, bollila: portala a ebollizione piena per almeno 1 minuto e lasciala raffreddare coperta.", critico: true }
+      - "Se non puoi bollirla, usa solo prodotti a base di cloro che in etichetta indicano l'uso per disinfettare l'acqua da bere, seguendo la dose riportata (di solito poche gocce per litro e 30 minuti di attesa)."
+      - "Lavati le mani con poca acqua e sapone, o usa il gel igienizzante quando non sono visibilmente sporche."
+      - "Usa piatti monouso o lava tutto in una volta in una bacinella."
+      - "Per il WC: un sacco della spazzatura resistente dentro la tazza, un po' di segatura, lettiera per gatti o carta, e chiudilo bene dopo l'uso."
 noHagas:
-  - "Beber agua de fuentes, ríos o pozos sin tratarla."
-  - "Usar lejía normal con detergentes o perfumes para potabilizar."
-  - "Gastar el agua potable en la cisterna."
+  - "Bere acqua di fontane, fiumi o pozzi senza trattarla."
+  - "Usare candeggina con detergenti o profumi per potabilizzare."
+  - "Sprecare acqua potabile per lo sciacquone."
 despues:
-  - "Deja correr el agua unos minutos antes de beber cuando vuelva el suministro, salvo que te indiquen otra cosa."
-  - "Limpia y desinfecta los recipientes que hayas usado."
-  - "Repón tu reserva de agua."
+  - "Quando torna l'acqua, lasciala scorrere qualche minuto prima di berla, salvo indicazioni diverse."
+  - "Pulisci e disinfetta i contenitori che hai usato."
+  - "Ricostituisci la tua scorta d'acqua."
 prepara:
   basico:
-    - "Agua embotellada: 3 L por persona y día para 3 días"
-    - "Bidones o garrafas limpias para llenar si avisan del corte"
-    - "Toallitas, gel hidroalcohólico y bolsas de basura resistentes"
+    - "Acqua in bottiglia: 3 L a persona al giorno per 3 giorni"
+    - "Taniche pulite da riempire se annunciano l'interruzione"
+    - "Salviette, gel igienizzante e sacchi della spazzatura resistenti"
   avanzado:
-    - "Reserva de 2 semanas en bidones alimentarios rotados cada 6 meses"
-    - "Filtro portátil de 0,1 micras y hornillo para hervir"
-    - "Lejía apta para agua de bebida (con fecha controlada)"
-    - "Inodoro portátil de camping o kit de WC de emergencia"
+    - "Scorta per 2 settimane in taniche per alimenti ruotate ogni 6 mesi"
+    - "Filtro portatile da 0,1 micron e fornellino per bollire"
+    - "Disinfettante a base di cloro adatto all'acqua da bere (con scadenza controllata)"
+    - "WC portatile da campeggio o kit WC di emergenza"
 categorias: [acqua, igiene-e-servizi]
 comparativas: [conservare-acqua, filtri-acqua]
 faq:
-  - q: "¿Cuánto tiempo hay que hervir el agua?"
-    a: "La OMS recomienda llevarla a ebullición fuerte. En la práctica, un minuto de hervor fuerte basta para eliminar bacterias, virus y parásitos a altitudes normales. No elimina químicos ni metales."
-  - q: "¿Los filtros portátiles hacen el agua potable?"
-    a: "Los de 0,1 a 0,2 micras eliminan bacterias y protozoos, pero no virus ni contaminación química. Si el agua puede tener virus (por ejemplo, tras una inundación con aguas residuales), filtra y además hierve o desinfecta."
+  - q: "Per quanto tempo bisogna bollire l'acqua?"
+    a: "L'OMS raccomanda di portarla a ebollizione piena. In pratica, un minuto di bollore vivace basta per eliminare batteri, virus e parassiti alle quote normali. Non elimina sostanze chimiche né metalli."
+  - q: "I filtri portatili rendono l'acqua potabile?"
+    a: "Quelli da 0,1–0,2 micron eliminano batteri e protozoi, ma non virus né contaminazione chimica. Se l'acqua può contenere virus (per esempio dopo un'alluvione con acque reflue), filtrala e poi bollila o disinfettala."
+  - q: "La siccità può lasciarmi senz'acqua?"
+    a: "Sì. In estati di grave siccità alcuni Comuni del Sud e delle isole hanno introdotto turnazioni e chiusure notturne. Una scorta per 3 giorni e qualche tanica vuota pronta da riempire evitano il panico."
 fuentes:
-  - { nombre: "OMS: agua para consumo humano", url: "https://www.who.int/es/news-room/fact-sheets/detail/drinking-water" }
-  - { nombre: "Ministerio de Sanidad: agua de consumo", url: "https://www.sanidad.gob.es/areas/sanidadAmbiental/calidadAguas/home.htm" }
+  - { nombre: "OMS: acqua potabile", url: "https://www.who.int/news-room/fact-sheets/detail/drinking-water" }
+  - { nombre: "Ministero della Salute", url: "https://www.salute.gov.it/" }
+  - { nombre: "Io non rischio: buone pratiche", url: "https://www.iononrischio.gov.it/it/" }
 actualizado: 2026-11-22
 ---
 
-## El orden importa: beber, cocinar, higiene
+## L'ordine conta: bere, cucinare, igiene
 
-Cuando no hay agua corriente, el error más habitual es gastar el agua buena en la cisterna o en fregar. Organiza la reserva en tres usos:
+Quando manca l'acqua corrente, l'errore più comune è sprecare l'acqua buona per lo sciacquone o per lavare i piatti. Organizza la scorta in tre usi:
 
-1. **Beber y cocinar**: agua embotellada o potabilizada. Intocable para otra cosa.
-2. **Higiene personal**: agua potable mínima o reutilizada de lavar verduras.
-3. **WC y limpieza**: agua no potable (la de la bañera, la lluvia) o el sistema de bolsa.
+1. **Bere e cucinare**: acqua in bottiglia o potabilizzata. Intoccabile per altro.
+2. **Igiene personale**: il minimo di acqua potabile o acqua riutilizzata dal lavaggio delle verdure.
+3. **WC e pulizie**: acqua non potabile (quella della vasca, piovana) o il sistema del sacco.

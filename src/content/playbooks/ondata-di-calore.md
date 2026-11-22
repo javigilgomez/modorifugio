@@ -1,96 +1,97 @@
 ---
-title: "Ola de calor: el termómetro no baja"
-nombre: Ola de calor
-subtitle: "El termómetro no baja"
-description: "Aviso por calor extremo: cómo mantener la casa fresca, proteger a mayores, bebés y mascotas, y reconocer un golpe de calor a tiempo."
+title: "Ondata di calore: il termometro non scende"
+nombre: Ondata di calore
+subtitle: "Il termometro non scende"
+description: "Bollettino di calore a livello 2 o 3: come tenere fresca la casa, proteggere anziani, bambini e animali, e riconoscere in tempo un colpo di calore."
 icon: thermometer-sun
 photo: calor
 grupo: naturaleza
 orden: 7
-resumen: "Bebe agua aunque no tengas sed, evita el sol en las horas centrales, mantén la casa a oscuras de día y ventila de noche. Vigila a mayores y bebés. Golpe de calor = 112."
+resumen: "Bevi anche senza sete, evita il sole nelle ore centrali, tieni la casa al buio di giorno e arieggia di notte. Controlla anziani e bambini. Colpo di calore = 112."
 escena:
-  lugar: "Un piso sin aire acondicionado"
+  lugar: "Un appartamento senza aria condizionata"
   hora: "16:00"
   texto: >-
-    16:00. El termómetro del balcón marca 43. Dentro, 33, y de noche no baja de 29. El ventilador solo remueve aire caliente. Tu madre, 81 años, vive sola a dos calles. Esta mañana dijo que estaba «bien, un poco cansada». Desde entonces no coge el teléfono. Te pesa la cabeza. Tienes la boca seca y no recuerdas cuándo bebiste agua por última vez.
+    16:00. Il termometro sul balcone segna 43. Dentro 33, e di notte non scende sotto i 29. Il ventilatore smuove solo aria calda. Tua madre, 81 anni, vive da sola a due isolati. Stamattina ha detto che stava «bene, un po' stanca». Da allora non risponde al telefono. Hai la testa pesante. La bocca secca, e non ricordi quando hai bevuto l'ultima volta.
   gancho: >-
-    El calor no avisa. Por eso tienes que adelantarte.
+    Il caldo non avvisa. Per questo devi giocare d'anticipo.
 senales:
-  - "AEMET activa <strong>aviso amarillo, naranja o rojo</strong> por temperaturas máximas."
-  - "Las noches no bajan de 20–25 °C (noches tropicales o tórridas) varios días seguidos."
-  - "Tu casa supera los 27–28 °C de forma sostenida."
+  - "Il <strong>bollettino ondate di calore</strong> del Ministero della Salute segna livello 2 o 3 nella tua città, o la Regione dirama un avviso."
+  - "Le notti non scendono sotto i 20–25 °C (notti tropicali) per diversi giorni di fila."
+  - "In casa si superano stabilmente i 27–28 °C."
 primero:
-  - "<strong>Bebe agua</strong> con frecuencia, aunque no tengas sed. Evita el alcohol."
-  - "Cierra <strong>persianas y ventanas</strong> de día; abre y crea corriente de noche."
-  - "Evita salir y hacer esfuerzo en las <strong>horas centrales</strong> del día."
-  - "<strong>Llama o visita</strong> a las personas mayores que viven solas."
-  - "Si alguien tiene <strong>confusión, piel muy caliente o pierde el conocimiento</strong>: 112 y enfriarle ya."
+  - "<strong>Bevi acqua</strong> spesso, anche senza sete. Evita l'alcol."
+  - "Chiudi <strong>tapparelle e finestre</strong> di giorno; apri e crea corrente di notte."
+  - "Evita di uscire e di fare sforzi nelle <strong>ore centrali</strong> (11–18)."
+  - "<strong>Chiama o vai a trovare</strong> gli anziani che vivono da soli."
+  - "Se qualcuno è <strong>confuso, ha la pelle bollente o perde conoscenza</strong>: 112 e raffreddarlo subito."
 fases:
-  - titulo: Al activarse el aviso
-    cuando: "Día 0"
+  - titulo: All'avviso
+    cuando: "Giorno 0"
     pasos:
-      - "Revisa la previsión de AEMET y planifica: compras y paseos a primera hora o al anochecer."
-      - "Prepara la casa: toldos, persianas, cortinas claras, ventiladores limpios."
-      - "Llena botellas de agua y ten hielo en el congelador."
-      - "Revisa con tu médico o farmacéutico si alguno de tus medicamentos aumenta el riesgo con calor (diuréticos, algunos antihipertensivos o psicofármacos) y cómo conservarlos."
-      - "Localiza los refugios climáticos de tu ciudad (bibliotecas, centros cívicos con aire acondicionado)."
-  - titulo: Cada día de calor
-    cuando: "Día a día"
+      - "Controlla il bollettino e organizzati: spesa e passeggiate al mattino presto o la sera."
+      - "Prepara la casa: tende da sole, tapparelle, tende chiare, ventilatori puliti."
+      - "Riempi bottiglie d'acqua e tieni del ghiaccio nel congelatore."
+      - "Chiedi al medico o al farmacista se qualcuno dei tuoi farmaci aumenta il rischio con il caldo (diuretici, alcuni antipertensivi o psicofarmaci) e come conservarli."
+      - "Informati sui luoghi climatizzati aperti al pubblico nel tuo Comune (biblioteche, centri anziani, spazi comunali)."
+  - titulo: Ogni giorno di caldo
+    cuando: "Giorno per giorno"
     pasos:
-      - { t: "Bebe agua de forma regular. Los mayores y los niños pequeños no siempre notan la sed: ofréceles agua cada poco.", critico: true }
-      - "Come ligero: frutas, verduras, ensaladas, gazpacho."
-      - "Viste ropa clara, holgada y de tejidos naturales; gorra y protector solar si sales."
-      - "Duchas o paños de agua templada para bajar la temperatura corporal."
-      - { t: "Nunca dejes a nadie (niños, mayores, mascotas) dentro de un coche aparcado, ni unos minutos.", critico: true }
-      - "Pasea a los perros temprano o de noche y comprueba que el asfalto no queme (prueba con el dorso de la mano)."
-  - titulo: Si alguien se encuentra mal
-    cuando: "Golpe de calor"
+      - { t: "Bevi con regolarità. Anziani e bambini piccoli non sempre sentono la sete: offri loro acqua spesso.", critico: true }
+      - "Mangia leggero: frutta, verdura, insalate, piatti freddi."
+      - "Vesti abiti chiari, larghi e di fibre naturali; cappello e crema solare se esci."
+      - "Docce o panni di acqua tiepida per abbassare la temperatura corporea."
+      - { t: "Non lasciare mai nessuno (bambini, anziani, animali) in un'auto parcheggiata, nemmeno per pochi minuti.", critico: true }
+      - "Porta fuori il cane presto o la sera e controlla che l'asfalto non scotti (prova con il dorso della mano)."
+  - titulo: Se qualcuno sta male
+    cuando: "Colpo di calore"
     pasos:
-      - { t: "Señales de alarma: temperatura corporal muy alta, piel caliente y seca o muy sudorosa, confusión, mareo intenso, vómitos o pérdida de conocimiento. Llama al 112.", critico: true }
-      - "Mientras llega la ayuda: llévale a la sombra o a un lugar fresco, aflójale la ropa y enfríale con agua, paños húmedos y abanico."
-      - "Si está consciente y puede tragar, dale sorbos de agua. Si no, no le des nada."
-      - "Calambres o agotamiento sin confusión: descanso en lugar fresco, agua y vigilar; si no mejora en una hora, al médico."
+      - { t: "Segnali d'allarme: temperatura corporea molto alta, pelle calda e secca o molto sudata, confusione, forte capogiro, vomito o perdita di conoscenza. Chiama il 112.", critico: true }
+      - "In attesa dei soccorsi: portalo all'ombra o in un luogo fresco, allenta i vestiti e raffreddalo con acqua, panni bagnati e aria."
+      - "Se è cosciente e riesce a deglutire, dagli acqua a piccoli sorsi. Altrimenti non dargli nulla."
+      - "Crampi o spossatezza senza confusione: riposo al fresco, acqua e sorveglianza; se non migliora entro un'ora, dal medico."
 noHagas:
-  - "Hacer deporte o trabajos pesados en las horas de más calor."
-  - "Dejar a nadie dentro de un coche cerrado."
-  - "Beber alcohol o bebidas muy azucaradas para refrescarte."
-  - "Usar ventiladores como única medida cuando la casa supera los 35 °C: muévete a un lugar más fresco."
-  - "Suspender o cambiar tu medicación por tu cuenta."
+  - "Fare sport o lavori pesanti nelle ore più calde."
+  - "Lasciare qualcuno in un'auto chiusa."
+  - "Bere alcolici o bevande molto zuccherate per rinfrescarti."
+  - "Usare il ventilatore come unica misura quando in casa si superano i 35 °C: spostati in un luogo più fresco."
+  - "Sospendere o modificare i farmaci di tua iniziativa."
 prepara:
   basico:
-    - "Agua embotellada y botellas en el congelador"
-    - "Ventilador (o dos) y persianas/toldos en buen estado"
-    - "Termómetro interior para saber cuándo la casa es un riesgo"
-    - "Lista de refugios climáticos de tu municipio"
+    - "Acqua in bottiglia e bottiglie nel congelatore"
+    - "Ventilatore (o due) e tapparelle/tende da sole in buono stato"
+    - "Termometro da interno per capire quando la casa diventa un rischio"
+    - "Elenco dei luoghi climatizzati del tuo Comune"
   avanzado:
-    - "Estación de energía para mantener un ventilador si se va la luz"
-    - "Láminas reflectantes o toldos exteriores en fachadas al sol"
-    - "Ventiladores USB a batería para dormitorios"
-    - "Plan de vigilancia diaria para mayores de la familia"
+    - "Power station per tenere acceso un ventilatore se salta la corrente"
+    - "Pellicole riflettenti o tende da sole esterne sulle facciate al sole"
+    - "Ventilatori USB a batteria per le camere da letto"
+    - "Piano di controllo quotidiano per gli anziani di famiglia"
 categorias: [casa-caldo-e-freddo, acqua, famiglia, salute-e-primo-soccorso]
 comparativas: [power-station-portatili]
-latam: "Las olas de calor afectan cada vez más a México, Argentina, Paraguay y el norte de Chile. Las pautas son las mismas; consulta los avisos del servicio meteorológico de tu país."
 faq:
-  - q: "¿A partir de qué temperatura es peligrosa una ola de calor?"
-    a: "Depende de la zona y de la persona. Los umbrales de aviso cambian en cada provincia según lo habitual allí. Las personas mayores, los bebés, las embarazadas y quienes tienen enfermedades crónicas tienen más riesgo con temperaturas menores."
-  - q: "¿Qué diferencia hay entre golpe de calor y agotamiento por calor?"
-    a: "El agotamiento produce cansancio, sudor, mareo y sed, y mejora con descanso y agua. El golpe de calor es una emergencia: la temperatura corporal se dispara, aparece confusión o pérdida de conciencia. Llama al 112."
+  - q: "Come funzionano i livelli del bollettino?"
+    a: "Il Ministero della Salute pubblica ogni giorno da maggio a settembre un bollettino per 27 città: livello 0 (nessun rischio), 1 (pre-allerta), 2 (condizioni a rischio per i più fragili) e 3 (ondata di calore per tre o più giorni consecutivi). Con il livello 3 aumenta la mortalità tra anziani e malati cronici."
+  - q: "Che differenza c'è tra colpo di calore e spossatezza da calore?"
+    a: "La spossatezza provoca stanchezza, sudore, capogiri e sete, e migliora con riposo e acqua. Il colpo di calore è un'emergenza: la temperatura corporea schizza in alto e compaiono confusione o perdita di coscienza. Chiama il 112."
+  - q: "C'è un numero per informazioni sul caldo?"
+    a: "Il numero di pubblica utilità 1500 del Ministero della Salute fornisce informazioni durante l'estate. Per un malore, sempre il 112."
 fuentes:
-  - { nombre: "AEMET: avisos meteorológicos", url: "https://www.aemet.es/es/eltiempo/prediccion/avisos" }
-  - { nombre: "Ministerio de Sanidad: calor y salud", url: "https://www.sanidad.gob.es/areas/sanidadAmbiental/riesgosAmbientales/calorExtremo/home.htm" }
-  - { nombre: "OMS: calor y salud", url: "https://www.who.int/es/news-room/fact-sheets/detail/climate-change-heat-and-health" }
+  - { nombre: "Ministero della Salute: caldo e salute", url: "https://www.salute.gov.it/new/it/tema/caldo-e-salute/" }
+  - { nombre: "Protezione Civile: rischio sanitario", url: "https://rischi.protezionecivile.gov.it/it/sanitario/" }
+  - { nombre: "OMS: calore e salute", url: "https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health" }
 actualizado: 2026-11-22
 ---
 
-## El calor mata en silencio
+## Il caldo uccide in silenzio
 
-Las olas de calor son el fenómeno meteorológico que más muertes causa en España, muy por delante de inundaciones o tormentas. La mayoría de víctimas son personas mayores que viven solas en pisos muy calurosos y que no notan la sed ni el peligro.
+Le ondate di calore sono il fenomeno meteorologico che causa più morti in Italia, molto più di alluvioni o tempeste: nelle estati 2022 e 2023 gli studi hanno stimato decine di migliaia di decessi in eccesso in Europa, e l'Italia è tra i Paesi più colpiti. La maggior parte delle vittime sono anziani che vivono soli in appartamenti molto caldi e che non avvertono né la sete né il pericolo.
 
-Por eso la medida más eficaz de este playbook no es un aparato: es **llamar cada día a tus mayores** durante el aviso.
+Per questo la misura più efficace di questo playbook non è un apparecchio: è **chiamare ogni giorno i tuoi anziani** durante l'ondata.
 
-## Cómo enfriar la casa sin aire acondicionado
+## Come rinfrescare la casa senza aria condizionata
 
-1. De día, todo cerrado: persianas bajadas, ventanas cerradas y cortinas echadas en las fachadas al sol.
-2. De noche, abre ventanas en fachadas opuestas para crear corriente.
-3. Apaga luces y aparatos que den calor. Cocina temprano o en frío.
-4. Un ventilador junto a una ventana abierta por la noche, empujando aire hacia fuera, ayuda a sacar el calor acumulado.
+1. Di giorno tutto chiuso: tapparelle abbassate, finestre chiuse e tende tirate sulle facciate al sole.
+2. Di notte apri le finestre su facciate opposte per creare corrente.
+3. Spegni luci e apparecchi che scaldano. Cucina presto o piatti freddi.
+4. Di notte un ventilatore vicino a una finestra aperta, che spinge l'aria verso fuori, aiuta a smaltire il calore accumulato.

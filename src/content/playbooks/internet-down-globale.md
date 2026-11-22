@@ -1,93 +1,93 @@
 ---
-title: "Caída mundial de internet: la pantalla se apaga"
-nombre: Caída mundial de internet
-subtitle: "La pantalla se apaga"
-description: "Qué hacer si se cae internet a gran escala (o tu operador y la red móvil): cómo informarte, contactar con tu familia, pagar y moverte cuando la red desaparece."
+title: "Internet down globale: lo schermo si spegne"
+nombre: Internet down globale
+subtitle: "Lo schermo si spegne"
+description: "Cosa fare se internet cade su larga scala (o il tuo operatore e la rete mobile): come informarti, contattare la famiglia, pagare e spostarti quando la rete sparisce."
 icon: globe-lock
 photo: internet
 grupo: suministros
 orden: 3
-resumen: "Un día, la pantalla se queda en blanco para todo el mundo a la vez. Radio para informarte, SMS y llamadas para contactar, efectivo para pagar y un plan familiar en papel. El 112 funciona con cualquier operador que tenga cobertura."
+resumen: "Un giorno lo schermo resta bianco per tutti nello stesso momento. Radio per informarti, SMS e chiamate per contattare, contanti per pagare e un piano familiare su carta. Il 112 funziona con qualsiasi operatore che abbia campo."
 escena:
-  lugar: "Supermercado, a mediodía"
+  lugar: "Supermercato, a mezzogiorno"
   hora: "11:58"
   texto: >-
-    11:58. El datáfono pita en rojo: «Error de conexión». La cajera lo intenta otra vez. Detrás, la cola resopla. Sacas el móvil para pagar: la app gira y gira. Google no carga. Las redes, en blanco. Una señora pregunta en voz alta si a alguien le funciona algo. Nadie contesta. En el bar de al lado suben el volumen de la radio: «…una incidencia a escala mundial…». Llevas 8 euros en la cartera.
+    11:58. Il POS suona in rosso: «Errore di connessione». La cassiera riprova. Dietro, la fila sbuffa. Tiri fuori il telefono per pagare: l'app gira e gira. Google non carica. I social, bianchi. Una signora chiede ad alta voce se a qualcuno funziona qualcosa. Nessuno risponde. Nel bar accanto alzano il volume della radio: «…un guasto su scala mondiale…». Nel portafoglio hai 8 euro.
   gancho: >-
-    Y tu hijo sale del colegio en una hora.
+    E tuo figlio esce da scuola tra un'ora.
 senales:
-  - "Ninguna web ni app carga (ni buscadores, ni redes, ni mensajería), aunque el móvil marque cobertura."
-  - "Ni datos ni llamadas en tu móvil, y tus vecinos tampoco tienen."
-  - "Caen a la vez la fibra de casa y el móvil, o falla un operador entero."
-  - "Los pagos con tarjeta y las apps dejan de funcionar."
+  - "Nessun sito né app si carica (né motori di ricerca, né social, né messaggistica), anche se il telefono ha campo."
+  - "Niente dati né chiamate sul telefono, e nemmeno i vicini li hanno."
+  - "Cadono insieme la fibra di casa e il cellulare, oppure si blocca un intero operatore."
+  - "I pagamenti con carta e le app smettono di funzionare."
 primero:
-  - "Comprueba si es tu dispositivo (reinicia) o es general (pregunta a otros)."
-  - "Enciende la <strong>radio</strong>: si es un fallo grande, darán información."
-  - "Prueba <strong>SMS y llamadas normales</strong>: la red telefónica puede seguir funcionando aunque internet no."
-  - "Activa el <strong>plan familiar</strong>: puntos y horas de encuentro acordados."
+  - "Verifica se è il tuo dispositivo (riavvia) o se è un problema generale (chiedi ad altri)."
+  - "Accendi la <strong>radio</strong>: se è un guasto grande, daranno informazioni."
+  - "Prova <strong>SMS e chiamate normali</strong>: la rete telefonica può funzionare anche se internet no."
+  - "Attiva il <strong>piano familiare</strong>: punti e orari d'incontro concordati."
 fases:
-  - titulo: Primera hora
+  - titulo: Prima ora
     cuando: "0–1 h"
     pasos:
-      - "Reinicia el router y el móvil; prueba en modo avión y vuelve a conectar."
-      - "Si tienes dos SIM o un amigo con otro operador, comprueba si funciona otra red."
-      - { t: "Para emergencias, el 112 puede funcionar con la red de otro operador aunque tu tarjeta no tenga cobertura propia. Pruébalo solo si es una emergencia real.", critico: true }
-      - "Escucha la radio cada hora en punto para saber la causa y la duración prevista."
-  - titulo: Si dura horas
+      - "Riavvia router e telefono; prova la modalità aereo e riconnettiti."
+      - "Se hai due SIM o un amico con un altro operatore, controlla se un'altra rete funziona."
+      - { t: "Per le emergenze, il 112 può passare dalla rete di un altro operatore anche se la tua SIM non ha copertura propria. Provalo solo per una vera emergenza.", critico: true }
+      - "Ascolta la radio ogni ora per conoscere la causa e la durata prevista."
+  - titulo: Se dura ore
     cuando: "1–24 h"
     pasos:
-      - "Usa efectivo; los datáfonos y Bizum pueden no funcionar."
-      - { t: "Si no consigues contactar con tu familia, aplicad el plan acordado: quién recoge a los niños y dónde os reunís.", critico: true }
-      - "Si teletrabajas, guarda tu trabajo en local y avisa por otra vía cuando puedas."
-      - "Usa mapas descargados sin conexión si necesitas desplazarte."
-      - "Ahorra batería: puede que haya que esperar a que vuelva la red."
-  - titulo: Si dura días
-    cuando: "Más de 24 h"
+      - "Usa i contanti; POS, app di pagamento e bonifici istantanei potrebbero non funzionare."
+      - { t: "Se non riesci a contattare la famiglia, applicate il piano concordato: chi prende i bambini e dove vi ritrovate.", critico: true }
+      - "Se lavori da remoto, salva il lavoro in locale e avvisa per un'altra via appena puoi."
+      - "Usa mappe scaricate offline se devi spostarti."
+      - "Risparmia batteria: potrebbe essere necessario aspettare che torni la rete."
+  - titulo: Se dura giorni
+    cuando: "Oltre 24 h"
     pasos:
-      - "Acude a puntos de información oficiales (ayuntamiento, protección civil local) si los habilitan."
-      - "Coordínate con tus vecinos: un tablón en el portal funciona."
-      - "Si tienes walkie-talkies PMR446 (de uso libre en la UE), úsalos para hablar con familia y vecinos cercanos."
+      - "Rivolgiti ai punti informativi ufficiali (Comune, protezione civile locale) se vengono attivati."
+      - "Coordinati con i vicini: una bacheca nell'androne funziona."
+      - "Se hai walkie-talkie PMR446 (uso libero nell'UE), usali per parlare con familiari e vicini."
 noHagas:
-  - "Saturar la red con llamadas repetidas: usa SMS."
-  - "Creer y reenviar rumores cuando vuelva la conexión sin comprobar la fuente."
-  - "Desplazarte a buscar a alguien sin un punto de encuentro acordado: podéis cruzaros."
+  - "Saturare la rete con chiamate ripetute: usa gli SMS."
+  - "Credere e inoltrare voci quando torna la connessione senza verificare la fonte."
+  - "Spostarti a cercare qualcuno senza un punto d'incontro concordato: rischiate di incrociarvi."
 prepara:
   basico:
-    - "Radio a pilas o de manivela"
-    - "Plan de contacto familiar escrito en papel con teléfonos y puntos de encuentro"
-    - "Efectivo en billetes pequeños"
-    - "Mapas de tu zona descargados sin conexión"
+    - "Radio a pile o a manovella"
+    - "Piano di contatto familiare scritto su carta con numeri e punti d'incontro"
+    - "Contanti in banconote di piccolo taglio"
+    - "Mappe della tua zona scaricate offline"
   avanzado:
-    - "Segunda línea móvil de otro operador (eSIM)"
-    - "Walkie-talkies PMR446"
-    - "SAI para el router y la ONT de fibra"
-    - "Radio con onda corta para información internacional"
+    - "Seconda linea mobile di un altro operatore (eSIM)"
+    - "Walkie-talkie PMR446"
+    - "UPS per il router e l'ONT della fibra"
+    - "Radio con onde corte per le notizie internazionali"
 categorias: [comunicazioni, documenti-e-denaro, energia-e-luce, famiglia]
 comparativas: [radio-di-emergenza, power-bank]
 faq:
-  - q: "¿Funciona el ES-Alert si no tengo datos?"
-    a: "Sí. ES-Alert usa la tecnología de difusión celular (cell broadcast), que no necesita datos ni apps. Basta con que el móvil esté encendido y con algo de cobertura."
-  - q: "¿Qué es PMR446?"
-    a: "Una banda de radio de uso libre en Europa para walkie-talkies de baja potencia. No necesita licencia y permite hablar a distancias cortas, normalmente de unos cientos de metros a pocos kilómetros según el terreno."
+  - q: "IT-alert funziona se non ho dati?"
+    a: "Sì. IT-alert usa la tecnologia cell broadcast, che non richiede dati né app. Basta che il telefono sia acceso e abbia un minimo di campo."
+  - q: "Cos'è il PMR446?"
+    a: "Una banda radio a uso libero in Europa per walkie-talkie a bassa potenza. In Italia non serve licenza individuale e permette di parlare a brevi distanze, di solito da qualche centinaio di metri a pochi chilometri a seconda del terreno."
 fuentes:
-  - { nombre: "Microsoft: incidente de CrowdStrike del 19 de julio de 2024 (8,5 millones de dispositivos)", url: "https://blogs.microsoft.com/blog/2024/07/20/helping-our-customers-through-the-crowdstrike-outage/" }
-  - { nombre: "Protección Civil: ES-Alert", url: "https://www.proteccioncivil.es/coordinacion/redes/ran/public-warning-system" }
-  - { nombre: "Comisión Europea: preparación de la población (72 horas)", url: "https://spain.representation.ec.europa.eu/noticias-eventos/noticias-0/estrategia-de-preparacion-de-la-union-para-prevenir-amenazas-y-crisis-emergentes-y-reaccionar-frente-2025-03-26_es" }
+  - { nombre: "Microsoft: l'incidente CrowdStrike del 19 luglio 2024 (8,5 milioni di dispositivi)", url: "https://blogs.microsoft.com/blog/2024/07/20/helping-our-customers-through-the-crowdstrike-outage/" }
+  - { nombre: "IT-alert: il sistema di allarme pubblico", url: "https://www.it-alert.gov.it/it/" }
+  - { nombre: "Commissione europea: preparazione della popolazione (72 ore)", url: "https://ec.europa.eu/commission/presscorner/detail/it/ip_25_856" }
 actualizado: 2026-11-22
 ---
 
-## El día que se apaga la pantalla
+## Il giorno in cui si spegne lo schermo
 
-Imagina que a media mañana WhatsApp deja de enviar, Google no carga, el datáfono del súper da error, Bizum no responde y el tren no puede validar tu billete. No es tu móvil. Es **todo el mundo, a la vez**.
+Immagina che a metà mattina WhatsApp smetta di inviare, Google non carichi, il POS del supermercato dia errore, l'app della banca non risponda e il tornello della metro non legga il biglietto. Non è il tuo telefono. È **tutto il mondo, nello stesso momento**.
 
-No es ciencia ficción. El 19 de julio de 2024, una actualización defectuosa de la empresa de ciberseguridad CrowdStrike tumbó unos 8,5 millones de ordenadores Windows en todo el planeta: aeropuertos, hospitales, bancos y televisiones paralizados durante horas. Cada año se cortan cables submarinos por accidentes con anclas, y una gran tormenta solar como la de 1859 —que dejó fuera de servicio el telégrafo de medio mundo— podría dañar hoy satélites y redes. Y el 28 de abril de 2025, en el apagón ibérico, millones de personas se quedaron a la vez sin luz, sin datos y sin poder pagar con tarjeta.
+Non è fantascienza. Il 19 luglio 2024 un aggiornamento difettoso dell'azienda di cybersicurezza CrowdStrike ha mandato in tilt circa 8,5 milioni di computer Windows in tutto il pianeta: aeroporti, ospedali, banche e televisioni paralizzati per ore. Ogni anno vengono tranciati cavi sottomarini da ancore e incidenti, e una grande tempesta solare come quella del 1859, che mise fuori uso il telegrafo di mezzo mondo, oggi potrebbe danneggiare satelliti e reti. E il 28 aprile 2025, nel blackout iberico, milioni di persone sono rimaste insieme senza luce, senza dati e senza poter pagare con la carta.
 
-¿Probabilidad de un apagón total y prolongado de internet en todo el planeta? Baja. ¿Probabilidad de que una caída grande te deje horas o días sin servicios digitales? Real, y ya ha pasado.
+Probabilità di un blackout totale e prolungato di internet in tutto il pianeta? Bassa. Probabilità che un grande guasto ti lasci ore o giorni senza servizi digitali? Reale, ed è già successo.
 
-## Lo que dependes de internet (y no lo sabes)
+## Quanto dipendi da internet (senza saperlo)
 
-Pagos, Bizum, el billete del tren, la puerta del garaje, el termostato, el trabajo, la cita médica, el mapa para volver a casa, las contraseñas guardadas en la nube.
+Pagamenti, app della banca, biglietto del treno, cancello del garage, termostato, lavoro, prenotazione medica, la mappa per tornare a casa, le password salvate nel cloud.
 
-Una buena noticia: **internet y la red telefónica no son lo mismo**. Aunque caigan las apps y las webs, las llamadas, los SMS, la radio y la televisión por antena pueden seguir funcionando.
+Una buona notizia: **internet e la rete telefonica non sono la stessa cosa**. Anche se cadono app e siti, chiamate, SMS, radio e TV via antenna possono continuare a funzionare.
 
-La solución no es tecnológica: es **tener un plan en papel**. Teléfonos apuntados, un punto de encuentro y un horario acordados (por ejemplo, «si no hay forma de hablar, nos vemos en casa de la abuela a las 20:00»), efectivo y mapas descargados.
+La soluzione non è tecnologica: è **avere un piano su carta**. Numeri annotati, un punto e un orario d'incontro concordati (per esempio «se non riusciamo a sentirci, ci vediamo a casa della nonna alle 20:00»), contanti e mappe scaricate.

@@ -13,14 +13,14 @@ const pbs = (await getCollection('playbooks')).sort((a, b) => a.data.orden - b.d
 const crumbs = [{ name: 'The Playbook', href: '/playbook/' }];
 const schema = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'The Playbook', url: `${SITE.url}/playbook/`, hasPart: pbs.map((p) => ({ '@type': 'Article', name: p.data.title, url: `${SITE.url}/playbook/${p.id}/` })) }];
 ---
-<Base title="The Playbook: qué hacer cuando pasa una emergencia" description="Planes paso a paso para el momento en que ocurre: apagón, DANA, terremoto, ciberataque, ola de calor, emergencia nuclear, IA y más. Descargables en PDF para tenerlos sin conexión." crumbs={crumbs} image="/og/playbook.png" schema={schema}>
+<Base title="The Playbook: cosa fare quando scatta un’emergenza" description="Piani passo passo per il momento in cui succede: blackout, alluvione, terremoto, eruzione vulcanica, attacco informatico, ondata di calore, emergenza nucleare e altro. Scaricabili in PDF per averli anche offline." crumbs={crumbs} image="/og/playbook.png" schema={schema}>
   <section class="phero phero--playbook pbhero">
     <div class="phero__img"><Photo k="incendio" eager sizes="100vw" /></div>
     <div class="container phero__inner">
       <Breadcrumbs items={crumbs} />
       <p class="eyebrow"><span class="badge badge--playbook"><Icon name="siren" size={14} /> The Playbook</span></p>
-      <h1>Qué hacer cuando pasa</h1>
-      <p class="lead">Prepararse es para antes. El Playbook es para <strong>el momento</strong>: pasos concretos para los primeros minutos, las primeras horas y los días siguientes. Sin teoría. Imprímelos.</p>
+      <h1>Cosa fare quando succede</h1>
+      <p class="lead">Prepararsi serve per il prima. Il Playbook è per <strong>il momento</strong>: passi concreti per i primi minuti, le prime ore e i giorni successivi. Niente teoria. Stampali.</p>
       <div class="quick" role="list">
         {pbs.map((p) => <a role="listitem" href={`/playbook/${p.id}/`} class="qchip"><Icon name={p.data.icon} size={18} /> {p.data.nombre}</a>)}
       </div>
@@ -29,8 +29,8 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', n
 
   <section class="sos">
     <div class="container sos__in">
-      <p><Icon name="phone" size={20} /> <strong>¿Hay peligro para alguien ahora mismo?</strong> Llama al <a href="tel:112">112</a> (España y UE).</p>
-      <p class="small">{TELEFONOS.filter((t) => !['España', 'Unión Europea'].includes(t.pais)).map((t) => `${t.flag} ${t.principal}`).join(' · ')} · <a href="/numeri-di-emergenza/">Todos los teléfonos</a></p>
+      <p><Icon name="phone" size={20} /> <strong>Qualcuno è in pericolo in questo momento?</strong> Chiama il <a href="tel:112">112</a> (Italia e UE).</p>
+      <p class="small">{TELEFONOS.filter((t) => !['Italia', 'Unione Europea'].includes(t.pais)).map((t) => `${t.flag} ${t.principal}`).join(' · ')} · <a href="/numeri-di-emergenza/">Tutti i numeri</a></p>
     </div>
   </section>
 
@@ -49,9 +49,9 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', n
     <div class="container pack">
       <div>
         <p class="eyebrow"><Icon name="printer" size={16} /> Offline</p>
-        <h2>Todos los playbooks en un solo PDF</h2>
-        <p class="muted">Imprímelo, grápalo y guárdalo con tu kit de emergencia. Cuando no hay luz ni internet, el papel siempre funciona.</p>
-        <a href="/pdf/modo-rifugio-playbook-completo.pdf" class="btn btn--playbook btn--lg" download><Icon name="file-down" size={20} /> Descargar el pack completo</a>
+        <h2>Tutti i playbook in un unico PDF</h2>
+        <p class="muted">Stampalo, pinzalo e conservalo con il tuo kit di emergenza. Quando mancano luce e internet, la carta funziona sempre.</p>
+        <a href="/pdf/modo-rifugio-playbook-completo.pdf" class="btn btn--playbook btn--lg" download><Icon name="file-down" size={20} /> Scarica il pacchetto completo</a>
       </div>
       <ul class="pdflist">{pbs.map((p) => <li><a href={`/pdf/playbook-${p.id}.pdf`} download><Icon name="file-text" size={16} /> {p.data.nombre}</a></li>)}</ul>
     </div>
@@ -59,11 +59,11 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', n
 
   <section class="section">
     <div class="container howto">
-      <h2>Cómo están hechos</h2>
+      <h2>Come sono fatti</h2>
       <div class="grid grid--3">
-        <div><Icon name="timer" size={28} /><h3>Por tiempo</h3><p class="muted">Cada playbook se ordena por fases: primeros minutos, primeras horas y si se alarga. Lo marcado como <strong>Clave</strong> es lo que no puedes saltarte.</p></div>
-        <div><Icon name="badge-check" size={28} /><h3>Con fuentes oficiales</h3><p class="muted">Basados en las recomendaciones de Protección Civil, el 112, AEMET, IGN, CSN, INCIBE, OMS y la Comisión Europea, enlazadas en cada página.</p></div>
-        <div><Icon name="link" size={28} /><h3>Conectados con «Prepárate»</h3><p class="muted">Cada playbook enlaza a lo que conviene tener antes, en nivel básico y avanzado.</p></div>
+        <div><Icon name="timer" size={28} /><h3>Per tempi</h3><p class="muted">Ogni playbook è ordinato per fasi: primi minuti, prime ore e se la situazione si prolunga. Ciò che è segnato come <strong>Chiave</strong> non va saltato.</p></div>
+        <div><Icon name="badge-check" size={28} /><h3>Con fonti ufficiali</h3><p class="muted">Basati sulle raccomandazioni della Protezione Civile, del 112, dell’INGV, dell’ISIN, dell’ACN, del Ministero della Salute, dell’OMS e della Commissione Europea, linkate in ogni pagina.</p></div>
+        <div><Icon name="link" size={28} /><h3>Collegati a «Preparati»</h3><p class="muted">Ogni playbook rimanda a ciò che conviene avere prima, nei livelli base e avanzato.</p></div>
       </div>
     </div>
   </section>

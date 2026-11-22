@@ -1,92 +1,94 @@
 ---
-title: "Emergencia nuclear: quédate dentro, ahora"
-nombre: Emergencia nuclear
-subtitle: "Quédate dentro, ahora"
-description: "Accidente en una central, incidente radiológico o alerta nuclear: entra, quédate dentro y sintoniza. Cómo confinarte, cuándo tomar yoduro potásico (solo si lo indican) y qué hacer si estabas fuera."
+title: "Emergenza nucleare: resta al chiuso, adesso"
+nombre: Emergenza nucleare
+subtitle: "Resta al chiuso, adesso"
+description: "Incidente a una centrale oltreconfine, evento radiologico o allarme nucleare: entra, resta dentro e sintonizzati. Come ripararti al chiuso, quando prendere lo iodio stabile (solo se indicato) e cosa fare se eri all'aperto."
 icon: radiation
 photo: nuclear
 grupo: sociedad
 orden: 11
-resumen: "Entra en un edificio, quédate dentro y sintoniza la radio. Cierra puertas y ventanas, apaga la ventilación y sigue solo las instrucciones oficiales. Yoduro potásico, únicamente si lo ordenan las autoridades sanitarias."
+resumen: "Entra in un edificio, resta dentro e ascolta la radio. Chiudi porte e finestre, spegni la ventilazione e segui solo le istruzioni ufficiali. Iodio stabile (ioduro di potassio) solo se lo dispongono le autorità sanitarie."
 escena:
-  lugar: "Oficina a 15 km de la central"
+  lugar: "Ufficio, in una mattina qualunque"
   hora: "10:15"
   texto: >-
-    10:15. Suenan todos los móviles a la vez, con un pitido que atraviesa las paredes. ES-Alert: «Accidente en la central nuclear. Permanezca en el interior. Cierre puertas y ventanas». Un segundo de silencio. Luego todos hablan a la vez. Alguien dice que hay que ir corriendo a la farmacia a por pastillas de yodo. Otro ya busca las llaves del coche para salir de la zona.
+    10:15. Suonano tutti i telefoni nello stesso istante, con un segnale che attraversa i muri. IT-alert: «Incidente nucleare oltreconfine. Restate al chiuso. Chiudete porte e finestre». Un secondo di silenzio. Poi parlano tutti insieme. Qualcuno dice che bisogna correre in farmacia a prendere le pastiglie di iodio. Un altro cerca già le chiavi dell'auto per andarsene.
   gancho: >-
-    Las dos ideas son malas. La buena es más sencilla.
+    Sono due cattive idee. Quella buona è più semplice.
 senales:
-  - "Las autoridades activan un plan de emergencia nuclear o radiológica (ES-Alert, megafonía, radio)."
-  - "Se informa de un accidente en una central o instalación con material radiactivo cercana."
+  - "Le autorità attivano il piano per le emergenze radiologiche e nucleari (IT-alert, altoparlanti, radio)."
+  - "Viene comunicato un incidente in una centrale nucleare, anche all'estero, o in un impianto con materiale radioattivo."
 primero:
-  - "<strong>Entra</strong> en el edificio sólido más cercano."
-  - "<strong>Quédate dentro</strong>: cierra puertas y ventanas y apaga ventiladores y aire acondicionado."
-  - "<strong>Sintoniza</strong> la radio o la TV y sigue solo las instrucciones oficiales."
-  - "<strong>No tomes yoduro potásico</strong> por tu cuenta: solo si lo indican las autoridades."
+  - "<strong>Entra</strong> nell'edificio solido più vicino."
+  - "<strong>Resta dentro</strong>: chiudi porte e finestre e spegni ventilatori e aria condizionata."
+  - "<strong>Sintonizzati</strong> su radio o TV e segui solo le istruzioni ufficiali."
+  - "<strong>Non prendere ioduro di potassio</strong> di tua iniziativa: solo se lo indicano le autorità."
 fases:
-  - titulo: Primeros minutos
-    cuando: "Al recibir el aviso"
+  - titulo: Primi minuti
+    cuando: "All'avviso"
     pasos:
-      - { t: "Si estás fuera, entra en el edificio más cercano. Un sótano o una habitación interior, lejos de ventanas, protege más.", critico: true }
-      - "Cierra puertas y ventanas, baja persianas y apaga ventilación, climatización y extractores."
-      - { t: "Si estabas al aire libre, al entrar quítate la ropa exterior y métela en una bolsa cerrada: elimina gran parte de la posible contaminación. Dúchate con agua templada y jabón, sin frotar fuerte.", critico: true }
-      - "Enciende la radio o la TV. Ten el móvil cargado para recibir ES-Alert."
-  - titulo: Confinamiento
-    cuando: "Horas o días"
+      - { t: "Se sei fuori, entra nell'edificio più vicino. Una cantina o una stanza interna, lontana dalle finestre, protegge di più.", critico: true }
+      - "Chiudi porte e finestre, abbassa le tapparelle e spegni ventilazione, climatizzazione e cappe."
+      - { t: "Se eri all'aperto, appena entri togli gli abiti esterni e mettili in un sacco chiuso: elimina gran parte della possibile contaminazione. Fai una doccia con acqua tiepida e sapone, senza strofinare forte.", critico: true }
+      - "Accendi radio o TV. Tieni il telefono carico per ricevere IT-alert."
+  - titulo: Riparo al chiuso
+    cuando: "Ore o giorni"
     pasos:
-      - "Permanece dentro hasta que te indiquen lo contrario. El confinamiento suele durar horas, no semanas."
-      - "Tapa rendijas de puertas y ventanas con paños húmedos o cinta."
-      - "Consume agua embotellada y alimentos envasados o que estuvieran dentro de casa."
-      - "No vayas a recoger a los niños al colegio: los centros educativos tienen sus propios planes de protección."
-      - { t: "Toma yoduro potásico solo si las autoridades sanitarias lo indican, en la dosis que señalen. Solo protege la tiroides frente al yodo radiactivo y tiene contraindicaciones.", critico: true }
-  - titulo: Si ordenan evacuar
-    cuando: "Por indicación oficial"
+      - "Resta dentro finché non ti dicono il contrario. Il riparo al chiuso di solito dura ore, non settimane."
+      - "Sigilla le fessure di porte e finestre con panni umidi o nastro."
+      - "Consuma acqua in bottiglia e alimenti confezionati o che erano già in casa."
+      - "Non andare a prendere i bambini a scuola: le scuole hanno i propri piani di protezione."
+      - { t: "Prendi lo ioduro di potassio solo se le autorità sanitarie lo indicano, alla dose stabilita. Protegge solo la tiroide dallo iodio radioattivo e ha controindicazioni.", critico: true }
+  - titulo: Se ordinano di evacuare
+    cuando: "Su indicazione ufficiale"
     pasos:
-      - "Lleva documentos, medicación, mochila de emergencia y mascotas."
-      - "Cierra gas, luz y agua."
-      - "Sigue la ruta y el medio de transporte indicados y regístrate en el punto de recepción."
+      - "Porta documenti, farmaci, zaino di emergenza e animali."
+      - "Chiudi gas, luce e acqua."
+      - "Segui il percorso e il mezzo indicati e registrati al punto di accoglienza."
 noHagas:
-  - "Salir a la calle para ver qué pasa o huir por tu cuenta sin indicación."
-  - "Tomar yoduro potásico sin indicación oficial, ni sustituirlo por desinfectantes con yodo (son tóxicos)."
-  - "Consumir alimentos que estuvieran al aire libre o productos de huerta de la zona hasta que lo autoricen."
-  - "Difundir información no oficial."
+  - "Uscire in strada per vedere cosa succede o fuggire per conto tuo senza indicazioni."
+  - "Prendere ioduro di potassio senza indicazione ufficiale, o sostituirlo con disinfettanti allo iodio (sono tossici)."
+  - "Consumare alimenti rimasti all'aperto o prodotti dell'orto della zona finché non lo autorizzano."
+  - "Diffondere informazioni non ufficiali."
 prepara:
   basico:
-    - "Radio a pilas o de manivela"
-    - "Agua y comida envasada para 3 días"
-    - "Cinta americana ancha"
-    - "Lámina de plástico de polietileno para sellar ventanas y rendijas"
-    - "Tijeras"
-    - "Toallas o trapos para rendijas"
-    - "Mochila 72 h por si ordenan evacuar"
+    - "Radio a pile o a manovella"
+    - "Acqua e cibo confezionato per 3 giorni"
+    - "Nastro americano largo"
+    - "Telo di plastica in polietilene per sigillare finestre e fessure"
+    - "Forbici"
+    - "Asciugamani o stracci per le fessure"
+    - "Zaino 72 ore nel caso ordinino di evacuare"
   avanzado:
-    - "Saber si vives en la zona de planificación de una central (planes PENBU, PENCA, PENGUA, PENTA, PENVA)"
-    - "Habitación interior o sótano preparado para confinamiento, con reserva"
-    - "Mascarillas FFP2/FFP3 y ropa de recambio en bolsa"
-    - "Medidor Geiger o dosímetro"
-    - "Traje de protección química tipo Tyvek, guantes de nitrilo y cubrebotas"
+    - "Conoscere il Piano nazionale per le emergenze radiologiche e nucleari e le centrali entro 200 km dal confine"
+    - "Stanza interna o cantina preparata per il riparo al chiuso, con scorte"
+    - "Mascherine FFP2/FFP3 e abiti di ricambio in un sacco"
+    - "Contatore Geiger o dosimetro"
+    - "Tuta di protezione chimica tipo Tyvek, guanti in nitrile e copriscarpe"
 categorias: [acqua, cibo, comunicazioni, casa-caldo-e-freddo, salute-e-primo-soccorso]
 comparativas: [radio-di-emergenza]
 faq:
-  - q: "¿Debo tener pastillas de yoduro potásico en casa?"
-    a: "En España, la distribución de yoduro potásico a la población está prevista en los planes de emergencia nuclear de las zonas cercanas a centrales, y su toma siempre se hace por indicación de las autoridades sanitarias. No lo tomes por tu cuenta: no protege contra otros elementos radiactivos y puede tener efectos adversos."
-  - q: "¿Qué protege más, irse o quedarse en casa?"
-    a: "En los primeros momentos, quedarse dentro de un edificio cerrado reduce mucho la exposición. Evacuar sin indicación puede exponerte más en el exterior. Sigue siempre la instrucción oficial."
-  - q: "¿Me sirve un medidor Geiger?"
-    a: "Un dosímetro o un contador Geiger doméstico mide sobre todo radiación gamma y beta (en CPM y en µSv/h) y te ayuda a contrastar con la información oficial. No sustituye las instrucciones de Protección Civil ni del CSN. Más detalle, límites y el equipo de protección en la página de Salud nivel Prepper."
-  - q: "¿Es lo mismo confinarse por radiación que por una nube química?"
-    a: "No del todo. Frente a la radiación, un sótano o una habitación interior baja protege más porque hay más material sobre tu cabeza. En una nube tóxica, muchos gases son más densos que el aire: evitas sótanos y garajes y te confinas en una habitación interior alta. El plan para una fuga o un ataque químico está en su propio playbook."
+  - q: "In Italia non ci sono centrali: perché preoccuparsi?"
+    a: "Perché ce ne sono diverse a meno di 200 km dal confine, in Francia, Svizzera e Slovenia, e una nube radioattiva non si ferma alla frontiera. Il Piano nazionale per le emergenze radiologiche e nucleari prevede proprio questi scenari, oltre a incidenti nel trasporto di materiale radioattivo o in porti con navi a propulsione nucleare."
+  - q: "Devo tenere in casa pastiglie di ioduro di potassio?"
+    a: "No di tua iniziativa. Il Piano nazionale prevede la iodoprofilassi in casi specifici, sempre su indicazione delle autorità sanitarie e soprattutto per bambini, ragazzi e donne in gravidanza o allattamento. Non protegge da altri elementi radioattivi e può avere effetti avversi."
+  - q: "Cosa protegge di più, andarsene o restare in casa?"
+    a: "Nei primi momenti restare dentro un edificio chiuso riduce molto l'esposizione. Evacuare senza indicazione può esporti di più all'esterno. Segui sempre l'istruzione ufficiale."
+  - q: "Mi serve un contatore Geiger?"
+    a: "Un dosimetro o un contatore Geiger domestico misura soprattutto radiazioni gamma e beta (in CPM e µSv/h) e ti aiuta a confrontare i valori con le informazioni ufficiali. Non sostituisce le istruzioni di Protezione Civile e ISIN. Più dettagli, limiti e attrezzatura di protezione nella pagina Salute livello Prepper."
+  - q: "Ripararsi dalle radiazioni è come ripararsi da una nube chimica?"
+    a: "Non del tutto. Contro le radiazioni protegge di più una cantina o una stanza interna in basso, perché c'è più materiale sopra la tua testa. In una nube tossica molti gas sono più pesanti dell'aria: si evitano cantine e garage e ci si ripara in una stanza interna ai piani alti. Il piano per una fuga o un attacco chimico ha il suo playbook."
 fuentes:
-  - { nombre: "Protección Civil: riesgo nuclear", url: "https://www.proteccioncivil.es/coordinacion/gestion-de-riesgos/tecnologicos/riesgo-nuclear" }
-  - { nombre: "CSN: información en emergencias", url: "https://www.csn.es/emergencias/informacion-en-emergencias" }
-  - { nombre: "Ministerio del Interior: información a la población sobre los planes de emergencia nuclear (PDF)", url: "https://www.interior.gob.es/opencms/pdf/archivos-y-documentacion/documentacion-y-publicaciones/publicaciones-descargables/proteccion-civil/Informacion-a-la-poblacion-sobre-medidas-de-proteccion-previstas-en-los-planes-de-emergencia-nuclear-NIPO-126-12-031-2.pdf" }
+  - { nombre: "Protezione Civile: rischio nucleare", url: "https://rischi.protezionecivile.gov.it/it/nucleare/" }
+  - { nombre: "ISIN: Ispettorato nazionale per la sicurezza nucleare e la radioprotezione", url: "https://www.isinucleare.it/" }
+  - { nombre: "Io non rischio: buone pratiche", url: "https://www.iononrischio.gov.it/it/" }
 actualizado: 2026-11-22
 ---
 
-## Sin alarmismo: qué es realista
+## Senza allarmismi: cosa è realistico
 
-Una emergencia nuclear grave es muy improbable, pero es uno de los riesgos que más preguntas genera. En España, las zonas alrededor de las centrales tienen planes de emergencia específicos coordinados por Protección Civil y el Consejo de Seguridad Nuclear (CSN).
+Un'emergenza nucleare grave è molto improbabile, ma è uno dei rischi che suscita più domande. L'Italia ha chiuso le sue centrali dopo il referendum del 1987, ma ce ne sono diverse vicino ai confini e dal 2022 esiste un **Piano nazionale per le emergenze radiologiche e nucleari** coordinato dal Dipartimento della Protezione Civile, con il supporto tecnico dell'ISIN.
 
-La medida más eficaz es también la más sencilla: **entrar, quedarse dentro y sintonizar**. Las paredes y el techo de un edificio reducen mucho la exposición, y la información oficial te dirá cuándo y cómo actuar.
+La misura più efficace è anche la più semplice: **entra, resta dentro e sintonizzati**. Muri e tetto di un edificio riducono molto l'esposizione, e le informazioni ufficiali ti diranno quando e come agire.
 
-Un **medidor Geiger** o un dosímetro te permite contrastar lecturas (CPM y µSv/h) con lo que digan el CSN y Protección Civil; no sirve para decidir una evacuación por tu cuenta. Y un apunte importante: el sitio de la casa que más protege **no es el mismo** que en una [nube tóxica](/playbook/attacco-chimico/). Aquí conviene un sótano o una estancia interior con mucho material encima; allí, una habitación alta, porque muchos gases se acumulan abajo. El equipo (máscara, traje tipo Tyvek, kit de sellado) está detallado en [Salud nivel Prepper](/preparati/salute-e-primo-soccorso/prepper/).
+Un **contatore Geiger** o un dosimetro ti permette di confrontare le letture (CPM e µSv/h) con quanto comunicano ISIN e Protezione Civile; non serve per decidere da solo un'evacuazione. E una nota importante: il punto della casa che protegge di più **non è lo stesso** di una [nube tossica](/playbook/attacco-chimico/). Qui conviene una cantina o una stanza interna con molto materiale sopra; lì una stanza ai piani alti, perché molti gas si accumulano in basso. L'attrezzatura (maschera, tuta tipo Tyvek, kit di sigillatura) è descritta in [Salute livello Prepper](/preparati/salute-e-primo-soccorso/prepper/).

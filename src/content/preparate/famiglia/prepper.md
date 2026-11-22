@@ -1,61 +1,61 @@
 ---
-title: "Familia nivel Prepper: plan para meses, niños y mayores"
-description: "Cómo coordinar una familia en una crisis larga: reparto de roles, simulacros, reservas específicas para bebés, niños y mayores, y comunicación con la comunidad."
+title: "Famiglia livello Prepper: un piano per mesi, bambini e anziani"
+description: "Come coordinare una famiglia in una crisi lunga: divisione dei ruoli, esercitazioni, scorte specifiche per neonati, bambini e anziani e comunicazione con la comunità."
 categoria: famiglia
 nivel: prepper
-resumen: "El mejor equipo del mundo no sirve si cada miembro hace una cosa distinta. Nivel Prepper: un plan escrito, roles claros, simulacros anuales y reservas pensadas para bebés, niños y mayores."
+resumen: "La migliore attrezzatura del mondo non serve se ognuno fa una cosa diversa. Livello Prepper: un piano scritto, ruoli chiari, esercitazioni annuali e scorte pensate per neonati, bambini e anziani."
 checklist:
-  - { item: "Plan familiar escrito con roles, rutas y puntos de encuentro", nota: "Un papel plastificado en cada mochila." }
-  - { item: "Reserva específica para bebé: leche en polvo, pañales y toallitas para 3 meses" }
-  - { item: "Bastón, andador, audífonos y gafas de repuesto para mayores", nota: "Más la medicación habitual para 3 meses, acordada con su médico." }
-  - { item: "Juegos de mesa, libros y material escolar", nota: "La rutina y el juego mantienen la cordura." }
-  - { item: "Biblioteca de supervivencia en papel (manuales, mapas, guías)" }
-  - { item: "Lista de contactos de la comunidad y vecinos con habilidades útiles" }
-  - { item: "Simulacro anual de evacuación o apagón de 24 horas", nota: "Con cronómetro y con risas." }
-  - { item: "Mochila ligera para cada niño con una muda y su peluche" }
-  - { item: "Radios y frecuencias acordadas entre los miembros" }
-  - { item: "Seguro de hogar y de vida revisado", nota: "Una crisis no es el momento de descubrir una exclusión." }
+  - { item: "Piano familiare scritto con ruoli, percorsi e punti di ritrovo", nota: "Un foglio plastificato in ogni zaino." }
+  - { item: "Scorta specifica per il neonato: latte in polvere, pannolini e salviette per 3 mesi" }
+  - { item: "Bastone, deambulatore, apparecchi acustici e occhiali di ricambio per gli anziani", nota: "Più i farmaci abituali per 3 mesi, concordati con il medico." }
+  - { item: "Giochi da tavolo, libri e materiale scolastico", nota: "La routine e il gioco mantengono la testa a posto." }
+  - { item: "Biblioteca di sopravvivenza su carta (manuali, mappe, guide)" }
+  - { item: "Elenco dei contatti della comunità e dei vicini con competenze utili" }
+  - { item: "Esercitazione annuale di evacuazione o blackout di 24 ore", nota: "Con cronometro e con un sorriso." }
+  - { item: "Zaino leggero per ogni bambino con un cambio e il suo peluche" }
+  - { item: "Radio e frequenze concordate tra i membri" }
+  - { item: "Polizza casa e vita ricontrollate", nota: "Una crisi non è il momento di scoprire un'esclusione." }
 productos: []
 comparativas: [radio-di-emergenza]
 playbooks: [evacuazione, blackout, scaffali-vuoti, pandemia]
 faq:
-  - q: "¿Cómo se lo cuento a los niños sin asustarlos?"
-    a: "Con calma, sin dramatizar, como una actividad de aventura: «tenemos un plan por si pasa algo». Practica y celebra los simulacros. Los niños que saben qué hacer se asustan menos."
-  - q: "¿Y si mi pareja no quiere saber nada del tema?"
-    a: "Empieza por lo que ya les da seguridad: agua, linterna, botiquín. No hables de apocalipsis, habla de apagones y de comodidad. Con el tiempo suelen venir solos."
+  - q: "Come lo spiego ai bambini senza spaventarli?"
+    a: "Con calma, senza drammi, come un'avventura: «abbiamo un piano se succede qualcosa». Esercitatevi e festeggiate le prove. I bambini che sanno cosa fare hanno meno paura."
+  - q: "E se il mio partner non ne vuole sapere?"
+    a: "Parti da ciò che dà già sicurezza: acqua, torcia, kit di primo soccorso. Non parlare di apocalisse, parla di blackout e di comodità. Col tempo di solito arrivano da soli."
 fuentes:
-  - { nombre: "Cruz Roja Española: preparación ante emergencias", url: "https://www.cruzroja.es/" }
-  - { nombre: "Ready.gov: planes familiares de comunicación", url: "https://www.ready.gov/plan" }
-  - { nombre: "Comisión Europea: kit de preparación de 72 horas", url: "https://spain.representation.ec.europa.eu/noticias-eventos/noticias-0/estrategia-de-preparacion-de-la-union-para-prevenir-amenazas-y-crisis-emergentes-y-reaccionar-frente-2025-03-26_es" }
+  - { nombre: "Croce Rossa Italiana", url: "https://cri.it/" }
+  - { nombre: "Ready.gov: piani di comunicazione familiare", url: "https://www.ready.gov/plan" }
+  - { nombre: "Protezione Civile: Io non rischio", url: "https://iononrischio.protezionecivile.it/" }
 actualizado: 2026-11-22
 ---
 
-## La persona es el sistema
+## La persona è il sistema
 
-Todo lo anterior (agua, comida, energía) se resuelve con dinero y trabajo. Lo que decide si una familia aguanta meses es **cómo funcionan juntos**. Un plan escrito y practicado elimina discusiones en el peor momento.
+Tutto il resto (acqua, cibo, energia) si risolve con soldi e lavoro. Quello che decide se una famiglia regge per mesi è **come funziona insieme**. Un piano scritto e provato elimina le discussioni nel momento peggiore.
 
-## Roles claros
+## Ruoli chiari
 
-Reparte funciones: quién cierra agua y gas, quién coge las mochilas, quién recoge a los niños, quién avisa a la familia. Así nadie duda. Escribe quién sustituye a quién si falta alguien.
+Distribuite i compiti: chi chiude acqua e gas, chi prende gli zaini, chi va a prendere i bambini, chi avvisa la famiglia. Così nessuno esita. Scrivete chi sostituisce chi se qualcuno manca.
 
-## Bebés y niños
+## Neonati e bambini
 
-Las necesidades infantiles son las primeras que se agotan en una crisis. **Leche en polvo, pañales, toallitas, cremas, medicamentos** para 3 meses es una reserva razonable. Cada niño, una mochila ligera con una muda y su peluche. Los juguetes y los juegos de mesa son un recurso de salud mental, no un capricho.
+I bisogni dei bambini sono i primi a esaurirsi in una crisi. **Latte in polvere, pannolini, salviette, creme, farmaci** per 3 mesi è una scorta ragionevole. Ogni bambino, uno zaino leggero con un cambio e il suo peluche. Giocattoli e giochi da tavolo sono una risorsa di salute mentale, non un capriccio.
 
-> **En España:** los medicamentos pediátricos requieren receta; pregunta a tu pediatra cómo mantener una reserva de los que uses con frecuencia. No improvises dosis.
+> **In Italia:** molti farmaci pediatrici richiedono la ricetta; chiedi al tuo pediatra come mantenere una scorta di quelli che usate spesso. Non improvvisare le dosi.
 
-## Mayores y personas con movilidad reducida
+## Anziani e persone con mobilità ridotta
 
-Medicación crónica, audífonos y pilas, gafas de repuesto, bastón, silla o andador. Si hay oxígeno o equipos eléctricos médicos, la **energía** es la prioridad: baterías y un plan con tu compañía eléctrica y con los servicios sociales de tu ayuntamiento si dependes de un equipo médico.
+Farmaci cronici, apparecchi acustici e pile, occhiali di ricambio, bastone, carrozzina o deambulatore. Se ci sono ossigeno o apparecchiature elettromedicali, l'**energia** è la priorità: batterie e un piano concordato con il fornitore di energia, con l'ASL e con i servizi sociali del tuo Comune.
 
-## El simulacro anual
+## L'esercitazione annuale
 
-Una vez al año: **24 horas sin electricidad** o una evacuación cronometrada. Se descubren fallos (la linterna sin pilas, el filtro sin cartucho) que en la crisis serían caros. Con humor, que es una actividad familiar.
+Una volta all'anno: **24 ore senza elettricità** o un'evacuazione cronometrata. Si scoprono difetti (la torcia senza pile, il filtro senza cartuccia) che in una crisi costerebbero cari. Con il sorriso: è un'attività di famiglia.
 
-## La comunidad
+## La comunità
 
-Los vecinos con oficio (médico, mecánico, electricista, agricultor) son tan importantes como cualquier reserva. Una comunidad que se conoce aguanta mejor. Ofrece ayuda antes de necesitarla.
+I vicini con un mestiere (medico, meccanico, elettricista, agricoltore) sono importanti quanto qualsiasi scorta. Una comunità che si conosce resiste meglio. Offri aiuto prima di averne bisogno.
 
-## Biblioteca en papel
+## Biblioteca su carta
 
-Un par de manuales de primeros auxilios, mapas, guías de plantas comestibles de tu zona y este mismo checklist impreso. Cuando falla internet, el papel sigue.
+Un paio di manuali di primo soccorso, mappe, guide alle piante commestibili della tua zona e questa stessa checklist stampata. Quando internet non c'è, la carta funziona ancora.

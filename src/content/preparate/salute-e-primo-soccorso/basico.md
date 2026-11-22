@@ -1,42 +1,42 @@
 ---
-title: "Botiquín de emergencia y medicación: lista básica"
-description: "Qué debe tener un botiquín de emergencia en casa, cuánta medicación guardar y qué documentos médicos tener a mano. Lista básica revisada con fuentes oficiales."
+title: "Kit di primo soccorso e farmaci per le emergenze: lista base"
+description: "Cosa deve contenere una cassetta di primo soccorso di emergenza in casa, quanti farmaci tenere e quali documenti medici avere a portata di mano. Lista base verificata con fonti ufficiali."
 categoria: salute-e-primo-soccorso
 nivel: basico
-resumen: "Un botiquín sencillo y completo, al menos 7 días de tu medicación habitual con copia de las recetas e informes, y gafas o audífonos de repuesto."
+resumen: "Un kit di primo soccorso semplice e completo, almeno 7 giorni dei tuoi farmaci abituali con copia di ricette e referti, e occhiali o pile per apparecchi acustici di ricambio."
 checklist:
-  - { item: "Medicación habitual de cada persona", cantidad: "mínimo 7 días", nota: "Pide a tu médico o farmacéutico cómo tener un pequeño margen." }
-  - { item: "Copia de recetas, informe médico y lista de alergias" }
-  - { item: "Gasas estériles, vendas, esparadrapo y tiritas de varios tamaños" }
-  - { item: "Antiséptico (clorhexidina o povidona yodada) y suero fisiológico en monodosis" }
-  - { item: "Guantes desechables, tijeras de punta roma y pinzas" }
-  - { item: "Termómetro" }
-  - { item: "Analgésico/antitérmico que uséis habitualmente", nota: "Siempre según prospecto y tu situación de salud." }
-  - { item: "Sales de rehidratación oral" }
-  - { item: "Manta térmica" }
-  - { item: "Mascarillas FFP2" }
-  - { item: "Gafas, lentillas o pilas de audífono de repuesto" }
+  - { item: "Farmaci abituali di ogni persona", cantidad: "minimo 7 giorni", nota: "Chiedi al medico o al farmacista come avere un piccolo margine." }
+  - { item: "Copia di ricette, referti medici ed elenco delle allergie" }
+  - { item: "Garze sterili, bende, cerotto in rotolo e cerotti di varie misure" }
+  - { item: "Disinfettante (clorexidina o iodopovidone) e soluzione fisiologica monodose" }
+  - { item: "Guanti monouso, forbici a punta arrotondata e pinzette" }
+  - { item: "Termometro" }
+  - { item: "Antidolorifico/antipiretico che usate di solito", nota: "Sempre secondo il foglietto illustrativo e la tua condizione di salute." }
+  - { item: "Sali reidratanti orali" }
+  - { item: "Coperta isotermica" }
+  - { item: "Mascherine FFP2" }
+  - { item: "Occhiali, lenti a contatto o pile per apparecchi acustici di ricambio" }
 comparativas: []
 playbooks: [pandemia, terremoto, ondata-di-calore, evacuazione]
 faq:
-  - q: "¿Cuánta medicación debo tener de reserva?"
-    a: "Como mínimo, la necesaria para una semana. Habla con tu médico o tu farmacéutico: te dirán cómo organizarlo según tu tratamiento y si hay medicamentos que requieren conservación especial."
-  - q: "¿Qué hago con los medicamentos que van en nevera si se va la luz?"
-    a: "No les pongas hielo directamente. Muchos toleran un tiempo a temperatura ambiente, pero depende de cada uno: consulta el prospecto o pregunta en la farmacia antes de usarlos o desecharlos."
+  - q: "Quanti farmaci devo tenere di scorta?"
+    a: "Come minimo quelli necessari per una settimana. Parlane con il medico o il farmacista: ti diranno come organizzarti in base alla terapia e se ci sono farmaci che richiedono una conservazione particolare."
+  - q: "Cosa faccio con i farmaci da frigo se salta la corrente?"
+    a: "Non metterli a contatto diretto con il ghiaccio. Molti tollerano per un po' la temperatura ambiente, ma dipende dal farmaco: leggi il foglietto illustrativo o chiedi in farmacia prima di usarli o buttarli."
 fuentes:
-  - { nombre: "Cruz Roja Española (cursos de primeros auxilios)", url: "https://www2.cruzroja.es/" }
-  - { nombre: "112 Andalucía: medicamentos en nevera durante un apagón", url: "https://www.juntadeandalucia.es/presidencia/portavoz/emergencias112/204138/junta/activa/situacion2/plan/emergencias/proteccion/civil/apagon" }
+  - { nombre: "Croce Rossa Italiana (corsi di primo soccorso)", url: "https://cri.it/" }
+  - { nombre: "Ministero della Salute", url: "https://www.salute.gov.it/" }
 actualizado: 2026-11-22
 ---
 
-## Un aviso importante
+## Un avviso importante
 
-Esta guía es informativa y **no sustituye el consejo de tu médico o farmacéutico**, sobre todo si tienes enfermedades crónicas, tomas varios medicamentos o cuidas de bebés, embarazadas o personas mayores.
+Questa guida è informativa e **non sostituisce il parere del tuo medico o farmacista**, soprattutto se hai malattie croniche, prendi più farmaci o assisti neonati, donne in gravidanza o anziani.
 
-## Dónde guardar el botiquín
+## Dove tenere il kit
 
-En una caja que cierre bien, en un lugar **fresco y seco** (el baño, por la humedad, no es el mejor), fuera del alcance de los niños y que todos en casa conozcan. Revisa caducidades cada seis meses.
+In una scatola che si chiuda bene, in un luogo **fresco e asciutto** (il bagno, per l'umidità, non è il migliore), fuori dalla portata dei bambini e noto a tutti in casa. Controlla le scadenze ogni sei mesi.
 
-## El botiquín de la mochila
+## Il kit dello zaino
 
-Además del de casa, tu [mochila de 72 horas](/preparati/zaino-72h/) debe llevar una versión mini: tiritas, gasas, antiséptico, guantes, manta térmica y tu medicación para 3 días.
+Oltre a quello di casa, il tuo [zaino 72 ore](/preparati/zaino-72h/) deve contenere una versione mini: cerotti, garze, disinfettante, guanti, coperta isotermica e i tuoi farmaci per 3 giorni.

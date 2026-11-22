@@ -1,30 +1,30 @@
-/** Las 12 categorías de "Prepárate". Cada una tiene página Básico y Avanzado (src/content/preparate). */
+/** Le 12 categorie di "Preparati". Ognuna ha pagina Base, Avanzato e Prepper (src/content/preparate). */
 export interface Categoria {
   id: string;
   nombre: string;
-  icon: string; // nombre lucide (kebab-case)
-  photo: string; // clave en data/photos.ts
-  claim: string; // frase corta para tarjetas
+  icon: string; // nome lucide (kebab-case)
+  photo: string; // chiave in data/photos.ts
+  claim: string; // frase breve per le schede
 }
 export const CATEGORIAS: Categoria[] = [
-  { id: 'acqua', nombre: 'Agua', icon: 'droplets', photo: 'acqua', claim: 'Cuánta guardar, cómo rotarla y cómo potabilizarla.' },
-  { id: 'cibo', nombre: 'Alimentos', icon: 'wheat', photo: 'cibo', claim: 'Despensa que no necesita nevera ni fuego.' },
-  { id: 'energia-e-luce', nombre: 'Energía y luz', icon: 'zap', photo: 'energia', claim: 'Linternas, pilas, powerbanks y estaciones solares.' },
-  { id: 'comunicazioni', nombre: 'Comunicaciones', icon: 'radio', photo: 'radio', claim: 'Radio, plan de contacto y qué hacer sin cobertura.' },
-  { id: 'salute-e-primo-soccorso', nombre: 'Salud y botiquín', icon: 'heart-pulse', photo: 'salud', claim: 'Botiquín, medicación crónica y primeros auxilios.' },
-  { id: 'casa-caldo-e-freddo', nombre: 'Refugio, calor y frío', icon: 'house', photo: 'refugio', claim: 'Mantener la casa habitable sin calefacción ni aire.' },
-  { id: 'igiene-e-servizi', nombre: 'Higiene y saneamiento', icon: 'hand-heart', photo: 'higiene', claim: 'Aseo, basura y WC cuando no hay agua.' },
-  { id: 'documenti-e-denaro', nombre: 'Documentos y dinero', icon: 'file-lock-2', photo: 'documentos', claim: 'Efectivo, copias y tus datos a salvo.' },
-  { id: 'sicurezza-in-casa', nombre: 'Seguridad en casa', icon: 'shield-check', photo: 'sicurezza-in-casa', claim: 'Incendios, gas, CO y una casa que no se vuelva trampa.' },
-  { id: 'zaino-72h', nombre: 'Mochila de evacuación 72 h', icon: 'backpack', photo: 'mochila', claim: 'Lo que coges si tienes 10 minutos para salir.' },
-  { id: 'animali-domestici', nombre: 'Mascotas', icon: 'paw-print', photo: 'animali-domestici', claim: 'Comida, agua, papeles y transportín listos.' },
-  { id: 'famiglia', nombre: 'Niños, mayores y dependientes', icon: 'users', photo: 'famiglia', claim: 'Bebés, personas mayores y quien depende de un enchufe.' },
+  { id: 'acqua', nombre: 'Acqua', icon: 'droplets', photo: 'agua', claim: 'Quanta conservarne, come ruotarla e come renderla potabile.' },
+  { id: 'cibo', nombre: 'Cibo', icon: 'wheat', photo: 'alimentos', claim: 'Una dispensa che non ha bisogno di frigo né di fuoco.' },
+  { id: 'energia-e-luce', nombre: 'Energia e luce', icon: 'zap', photo: 'energia', claim: 'Torce, pile, power bank e power station solari.' },
+  { id: 'comunicazioni', nombre: 'Comunicazioni', icon: 'radio', photo: 'radio', claim: 'Radio, piano di contatto e cosa fare senza campo.' },
+  { id: 'salute-e-primo-soccorso', nombre: 'Salute e primo soccorso', icon: 'heart-pulse', photo: 'salud', claim: 'Kit di pronto soccorso, farmaci abituali e primo soccorso.' },
+  { id: 'casa-caldo-e-freddo', nombre: 'Casa, caldo e freddo', icon: 'house', photo: 'refugio', claim: 'Tenere la casa vivibile senza riscaldamento né condizionatore.' },
+  { id: 'igiene-e-servizi', nombre: 'Igiene e servizi', icon: 'hand-heart', photo: 'higiene', claim: 'Igiene personale, rifiuti e WC quando manca l’acqua.' },
+  { id: 'documenti-e-denaro', nombre: 'Documenti e denaro', icon: 'file-lock-2', photo: 'documentos', claim: 'Contanti, copie e i tuoi dati al sicuro.' },
+  { id: 'sicurezza-in-casa', nombre: 'Sicurezza in casa', icon: 'shield-check', photo: 'seguridad', claim: 'Incendi, gas, monossido e una casa che non diventi una trappola.' },
+  { id: 'zaino-72h', nombre: 'Zaino di evacuazione 72 h', icon: 'backpack', photo: 'mochila', claim: 'Cosa prendi se hai 10 minuti per uscire.' },
+  { id: 'animali-domestici', nombre: 'Animali domestici', icon: 'paw-print', photo: 'mascotas', claim: 'Cibo, acqua, documenti e trasportino pronti.' },
+  { id: 'famiglia', nombre: 'Bambini, anziani e persone fragili', icon: 'users', photo: 'familia', claim: 'Neonati, anziani e chi dipende da una presa elettrica.' },
 ];
 export const catById = (id: string) => CATEGORIAS.find((c) => c.id === id)!;
 
 export const GRUPOS_PLAYBOOK = {
-  suministros: { nombre: 'Cortes de suministro', icon: 'plug-zap', desc: 'Luz, agua, internet, comida: cuando falla lo que damos por hecho.' },
-  naturaleza: { nombre: 'Fenómenos naturales', icon: 'cloud-lightning', desc: 'DANA, terremotos, incendios, calor y frío extremos.' },
-  sociedad: { nombre: 'Crisis tecnológicas y sociales', icon: 'radiation', desc: 'Ciberataques, IA, emergencias nucleares y químicas, pandemias y disturbios.' },
+  suministros: { nombre: 'Interruzioni dei servizi', icon: 'plug-zap', desc: 'Luce, acqua, internet, cibo: quando viene a mancare ciò che diamo per scontato.' },
+  naturaleza: { nombre: 'Fenomeni naturali', icon: 'cloud-lightning', desc: 'Alluvioni e frane, terremoti, vulcani, incendi, caldo e freddo estremi.' },
+  sociedad: { nombre: 'Crisi tecnologiche e sociali', icon: 'radiation', desc: 'Attacchi informatici, IA, emergenze nucleari e chimiche, pandemie e disordini.' },
 } as const;
 export type GrupoPlaybook = keyof typeof GRUPOS_PLAYBOOK;

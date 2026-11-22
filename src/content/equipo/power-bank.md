@@ -1,25 +1,25 @@
 ---
-title: "Powerbank"
-description: "Qué batería externa tener para un apagón: powerbanks de 20.000 mAh (Anker Zolo 30 W y Xiaomi Redmi) y cómo calcular cuántas cargas te dan."
+title: "Power bank"
+description: "Quale power bank tenere per un blackout: modelli da 20.000 mAh (Anker 30 W con cavo integrato e Xiaomi Redmi) e come calcolare quante ricariche ti danno."
 photo: internet
 nivel: basico
 categoria: energia-e-luce
-intro: "El móvil es tu linterna de reserva, tu radio, tu mapa y tu forma de pedir ayuda. Un powerbank de 20.000 mAh cargado es el accesorio más barato y útil de cualquier kit."
+intro: "Il telefono è la tua torcia di riserva, la tua radio, la tua mappa e il modo per chiedere aiuto. Un power bank da 20.000 mAh carico è l'accessorio più economico e utile di qualsiasi kit."
 productos: [anker-zolo-20000, redmi-20000-18w]
 criterios:
-  - { nombre: "Capacidad", detalle: "20.000 mAh (unos 74 Wh) es el punto dulce: 3–4 cargas de móvil y todavía se puede llevar en avión." }
-  - { nombre: "Cables integrados", detalle: "En un apagón, el cable que nunca encuentras está ya pegado al powerbank." }
-  - { nombre: "Potencia de salida", detalle: "Más vatios = carga más rápida. Para emergencias, más que suficiente con 18–30 W." }
-  - { nombre: "Puertos", detalle: "USB-C para móviles actuales y al menos un USB-A para radios, frontales y aparatos antiguos." }
+  - { nombre: "Capacità", detalle: "20.000 mAh (circa 74 Wh) è il punto ideale: 3–4 ricariche del telefono e si può ancora portare in aereo." }
+  - { nombre: "Cavi integrati", detalle: "Durante un blackout, il cavo che non trovi mai è già attaccato al power bank." }
+  - { nombre: "Potenza in uscita", detalle: "Più watt = ricarica più veloce. Per le emergenze 18–30 W sono più che sufficienti." }
+  - { nombre: "Porte", detalle: "USB-C per i telefoni attuali e almeno una USB-A per radio, frontali e apparecchi più vecchi." }
 faq:
-  - q: "¿Cuánto tiempo mantiene la carga un powerbank guardado?"
-    a: "Las baterías de litio pierden carga poco a poco. Revísalo y recárgalo cada tres meses."
+  - q: "Quanto tiene la carica un power bank inutilizzato?"
+    a: "Le batterie al litio perdono carica lentamente. Controllalo e ricaricalo ogni tre mesi."
 fuentes:
-  - { nombre: "Ficha Anker Zolo 20.000 mAh 30 W", url: "https://www.mrmicro.es/tablets-smartphones/baterias-externas/powerbank-anker-20000-mah-22-5w-con-cable-usb-c-integrado_84439/especificaciones/" }
+  - { nombre: "Anker: power bank", url: "https://www.anker.com/it" }
   - { nombre: "Xiaomi: Redmi Power Bank 20.000 mAh", url: "https://www.mi.com/mx/product/20000mah-redmi-fast-charge-power-bank/specs/" }
 actualizado: 2026-11-22
 ---
 
-## mAh no es todo
+## I mAh non sono tutto
 
-Los 20.000 mAh están medidos a la tensión de la batería interna (3,7 V). Al convertir a 5 V o más para el móvil hay pérdidas. Por eso un powerbank de 20.000 mAh no da 4 cargas de un móvil de 5.000 mAh, sino algo menos. Fíjate en los **Wh** (74 Wh en estos modelos) para comparar.
+I 20.000 mAh sono misurati alla tensione della batteria interna (3,7 V). Nella conversione a 5 V o più per il telefono ci sono perdite. Per questo un power bank da 20.000 mAh non dà 4 ricariche a un telefono da 5.000 mAh, ma qualcosa meno. Guarda i **Wh** (74 Wh in questi modelli) per confrontare.

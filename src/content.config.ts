@@ -12,7 +12,7 @@ const playbooks = defineCollection({
   loader: glob({ pattern: '*.md', base: './src/content/playbooks' }),
   schema: z.object({
     title: z.string(), // H1 / SEO title
-    nombre: z.string(), // nombre corto (H1 / tarjetas / nav): "Apagón"
+    nombre: z.string(), // titolo breve (H1 / schede / nav): "Blackout"
     subtitle: z.string(), // gancho de 4–6 palabras bajo el H1
     description: z.string(),
     icon: z.string(),
@@ -21,7 +21,7 @@ const playbooks = defineCollection({
     orden: z.number(),
     resumen: z.string(), // 1 frase: qué hacer en lo esencial
     escena: z.object({ lugar: z.string(), hora: z.string(), texto: z.string(), gancho: z.string() }).optional(), // entradilla narrativa (thriller)
-    senales: z.array(z.string()), // cómo saber que está pasando / cuándo activar
+    senales: z.array(z.string()), // come capire che sta succedendo / quando attivare
     primero: z.array(z.string()).min(3).max(5), // "Lo primero" (3-5 acciones clave en grande)
     fases: z.array(z.object({ titulo: z.string(), cuando: z.string(), pasos: z.array(paso) })),
     noHagas: z.array(z.string()),

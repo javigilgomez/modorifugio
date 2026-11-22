@@ -1,24 +1,24 @@
 ---
-title: "Comida de larga duración"
-description: "Qué comida de larga duración tiene sentido: raciones compactas tipo Datrex, NRG-5 y alternativas de supermercado, con ventajas e inconvenientes."
+title: "Cibo a lunga conservazione"
+description: "Quale cibo a lunga conservazione ha senso: razioni compatte tipo Datrex, NRG-5 e alternative da supermercato, con pro e contro."
 photo: alimentos
 nivel: avanzado
 categoria: cibo
-intro: "Para casa, lo mejor es comida normal rotada. Pero para la mochila, el coche o una reserva que no quieres revisar cada mes, las raciones de larga duración tienen su sitio."
+intro: "Per casa la cosa migliore è il cibo normale a rotazione. Ma per lo zaino, l'auto o una scorta che non vuoi controllare ogni mese, le razioni a lunga conservazione hanno il loro posto."
 productos: [datrex-3600, convar-7]
 criterios:
-  - { nombre: "Vida útil", detalle: "De 5 años (Datrex) a hasta 20 años según referencia (NRG-5)." }
-  - { nombre: "Densidad calórica", detalle: "Calorías por peso y volumen: clave en mochila." }
-  - { nombre: "Necesita agua o fuego", detalle: "Las raciones compactas no; los liofilizados necesitan agua caliente." }
-  - { nombre: "Sabor y aceptación", detalle: "Prueba antes. Una ración que nadie quiere comer no sirve." }
+  - { nombre: "Durata", detalle: "Da 5 anni (Datrex) fino a 20 anni a seconda del prodotto (NRG-5)." }
+  - { nombre: "Densità calorica", detalle: "Calorie per peso e volume: fondamentale nello zaino." }
+  - { nombre: "Serve acqua o fuoco", detalle: "Le razioni compatte no; i liofilizzati richiedono acqua calda." }
+  - { nombre: "Gusto e gradimento", detalle: "Assaggia prima. Una razione che nessuno vuole mangiare non serve." }
 faq:
-  - q: "¿Las raciones de emergencia sustituyen a una despensa normal?"
-    a: "No. Son un complemento para mochila y coche. Para casa, una despensa rotativa de comida habitual es más barata, más sana y más agradable."
+  - q: "Le razioni di emergenza sostituiscono una dispensa normale?"
+    a: "No. Sono un complemento per zaino e auto. Per casa una dispensa a rotazione con il cibo di tutti i giorni è più economica, più sana e più piacevole."
 fuentes:
-  - { nombre: "Datrex: ración 3.600 kcal", url: "https://www.datrex.com/product/datrex-emergency-food-ration-20-pack-case/" }
+  - { nombre: "Datrex: razione da 3.600 kcal", url: "https://www.datrex.com/product/datrex-emergency-food-ration-20-pack-case/" }
 actualizado: 2026-11-22
 ---
 
-## La alternativa de supermercado
+## L'alternativa del supermercato
 
-Antes de comprar raciones especiales, piensa en lo que ya existe en cualquier súper con fechas largas: legumbres cocidas en bote, conservas de pescado, frutos secos envasados, barritas, leche UHT, chocolate. Para el [nivel básico](/preparati/cibo/) es todo lo que necesitas.
+Prima di comprare razioni speciali, pensa a quello che c'è già in qualsiasi supermercato con scadenze lunghe: legumi cotti in barattolo, scatolame di pesce, frutta secca confezionata, barrette, latte UHT, cioccolato. Per il [livello base](/preparati/cibo/) è tutto ciò che ti serve.

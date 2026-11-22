@@ -11,8 +11,8 @@ const { c } = Astro.props;
     <h3><a href={`/preparati/${c.id}/`}><Icon name={c.icon} size={20} /> {c.nombre}</a></h3>
     <p class="muted small">{c.claim}</p>
     <div class="ccard__lv">
-      <a href={`/preparati/${c.id}/`} class="badge badge--basic"><Icon name="circle-dot" size={12} /> Básico</a>
-      <a href={`/preparati/${c.id}/avanzato/`} class="badge badge--advanced"><Icon name="layers" size={12} /> Avanzado</a>
+      <a href={`/preparati/${c.id}/`} class="badge badge--basic"><Icon name="circle-dot" size={12} /> Base</a>
+      <a href={`/preparati/${c.id}/avanzato/`} class="badge badge--advanced"><Icon name="layers" size={12} /> Avanzato</a>
       <a href={`/preparati/${c.id}/prepper/`} class="badge badge--prepper"><Icon name="flame" size={12} /> Prepper</a>
     </div>
   </div>

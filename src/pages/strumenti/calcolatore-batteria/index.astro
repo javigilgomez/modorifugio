@@ -2,42 +2,42 @@
 import Base from '../../../layouts/Base.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import Icon from '../../../components/Icon.astro';
-const crumbs = [{ name: 'Herramientas', href: '/strumenti/' }, { name: 'Calculadora de batería', href: '/strumenti/calcolatore-batteria/' }];
+const crumbs = [{ name: 'Strumenti', href: '/strumenti/' }, { name: 'Calcolatore della batteria', href: '/strumenti/calcolatore-batteria/' }];
 const devs = [
-  { id: 'movil', n: 'Cargar un móvil (carga completa)', wh: 15, unit: 'cargas' },
-  { id: 'router', n: 'Router wifi + ONT de fibra', w: 15 },
-  { id: 'led', n: 'Bombilla o lámpara LED', w: 8 },
-  { id: 'portatil', n: 'Portátil', w: 50 },
-  { id: 'nevera', n: 'Nevera doméstica (media real)', w: 60 },
-  { id: 'cpap', n: 'CPAP sin humidificador', w: 40 },
-  { id: 'ventilador', n: 'Ventilador', w: 40 },
+  { id: 'movil', n: 'Caricare un cellulare (ricarica completa)', wh: 15, unit: 'ricariche' },
+  { id: 'router', n: 'Router wi-fi + ONT della fibra', w: 15 },
+  { id: 'led', n: 'Lampadina o lampada LED', w: 8 },
+  { id: 'portatil', n: 'Portatile', w: 50 },
+  { id: 'nevera', n: 'Frigorifero domestico (media reale)', w: 60 },
+  { id: 'cpap', n: 'CPAP senza umidificatore', w: 40 },
+  { id: 'ventilador', n: 'Ventilatore', w: 40 },
 ];
 ---
-<Base title="Calculadora de autonomía de batería: ¿cuánto dura mi estación de energía?" description="Calcula cuántas horas aguanta una estación de energía portátil o un powerbank con tu router, nevera, luces, portátil o CPAP durante un apagón." crumbs={crumbs}>
+<Base title="Calcolatore dell’autonomia della batteria: quanto dura la mia power station?" description="Calcola quante ore resiste una power station portatile o un power bank con router, frigorifero, luci, portatile o CPAP durante un blackout." crumbs={crumbs}>
   <section class="container container--narrow section--tight">
     <Breadcrumbs items={crumbs} />
-    <p class="eyebrow"><Icon name="battery-charging" size={16} /> Herramienta</p>
-    <h1>¿Cuánto me dura la batería?</h1>
-    <p class="lead">Elige la capacidad y lo que quieres conectar. Aplicamos un 85 % de eficiencia real (las pérdidas del inversor son normales). Los consumos son orientativos: mira la etiqueta de tus aparatos.</p>
+    <p class="eyebrow"><Icon name="battery-charging" size={16} /> Strumento</p>
+    <h1>Quanto mi dura la batteria?</h1>
+    <p class="lead">Scegli la capacità e cosa vuoi collegare. Applichiamo un’efficienza reale dell’85 % (le perdite dell’inverter sono normali). I consumi sono indicativi: guarda l’etichetta dei tuoi apparecchi.</p>
     <form id="bat" class="bat">
-      <label class="cap">Capacidad de la batería (Wh)
+      <label class="cap">Capacità della batteria (Wh)
         <input type="number" name="wh" min="20" max="10000" value="1024" />
-        <small>Un powerbank de 20.000 mAh ≈ 74 Wh. Mira la capacidad en Wh en la ficha del fabricante.</small>
+        <small>Un power bank da 20.000 mAh ≈ 74 Wh. Controlla la capacità in Wh nella scheda del produttore.</small>
       </label>
       <fieldset>
-        <legend>Aparatos conectados a la vez</legend>
+        <legend>Apparecchi collegati contemporaneamente</legend>
         {devs.filter((d) => d.w).map((d) => (
-          <label class="dev"><span>{d.n}</span><span class="w"><input type="number" name={`w-${d.id}`} value={d.w} min="0" max="3000" aria-label={`Vatios ${d.n}`} /> W</span><span class="qty"><input type="number" name={`q-${d.id}`} value={d.id === 'router' || d.id === 'led' ? 1 : 0} min="0" max="10" aria-label={`Cantidad ${d.n}`} /> uds.</span></label>
+          <label class="dev"><span>{d.n}</span><span class="w"><input type="number" name={`w-${d.id}`} value={d.w} min="0" max="3000" aria-label={`Watt ${d.n}`} /> W</span><span class="qty"><input type="number" name={`q-${d.id}`} value={d.id === 'router' || d.id === 'led' ? 1 : 0} min="0" max="10" aria-label={`Quantità ${d.n}`} /> pz.</span></label>
         ))}
       </fieldset>
     </form>
     <div class="res" aria-live="polite">
-      <div><strong id="h">–</strong><span>horas de autonomía</span></div>
-      <div><strong id="w">–</strong><span>W de consumo total</span></div>
-      <div><strong id="m">–</strong><span>cargas de móvil (si solo cargas móviles)</span></div>
+      <div><strong id="h">–</strong><span>ore di autonomia</span></div>
+      <div><strong id="w">–</strong><span>W di consumo totale</span></div>
+      <div><strong id="m">–</strong><span>ricariche di cellulare (se carichi solo cellulari)</span></div>
     </div>
-    <p class="muted small">Una nevera no consume de forma continua: el compresor arranca y para. Por eso usamos una media de 60 W, pero el pico de arranque puede ser de varios cientos de vatios: comprueba que tu estación lo soporta.</p>
-    <p><a class="btn btn--primary" href="/indispensabili/power-station-portatili/">Estación de energía portátil</a> <a class="btn btn--ghost" href="/indispensabili/power-bank/">Powerbank</a></p>
+    <p class="muted small">Un frigorifero non consuma in modo continuo: il compressore si accende e si spegne. Per questo usiamo una media di 60 W, ma il picco di avvio può arrivare a diverse centinaia di watt: verifica che la tua power station lo regga.</p>
+    <p><a class="btn btn--primary" href="/indispensabili/power-station-portatili/">Power station portatile</a> <a class="btn btn--ghost" href="/indispensabili/power-bank/">Power bank</a></p>
   </section>
 </Base>
 <script>
@@ -48,7 +48,7 @@ const devs = [
     let w = 0;
     f.querySelectorAll<HTMLInputElement>('input[name^="w-"]').forEach((i) => { w += g(i.name) * g('q-' + i.name.slice(2)); });
     document.getElementById('w')!.textContent = String(Math.round(w));
-    document.getElementById('h')!.textContent = w ? (wh / w).toLocaleString('es-ES', { maximumFractionDigits: 1 }) : '—';
+    document.getElementById('h')!.textContent = w ? (wh / w).toLocaleString('it-IT', { maximumFractionDigits: 1 }) : '—';
     document.getElementById('m')!.textContent = String(Math.floor(wh / 15));
   }
   f.addEventListener('input', run); run();

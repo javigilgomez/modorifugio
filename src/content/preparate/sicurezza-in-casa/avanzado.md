@@ -1,23 +1,23 @@
 ---
-title: "Seguridad del hogar, nivel avanzado: casa resiliente y vecindario preparado"
-description: "Medidas avanzadas para proteger tu casa y tu familia en emergencias largas: protección contra incendios, puertas y accesos, iluminación autónoma y redes vecinales."
+title: "Sicurezza in casa, livello avanzato: casa resiliente e vicinato preparato"
+description: "Misure avanzate per proteggere casa e famiglia nelle emergenze lunghe: protezione antincendio, porte e accessi, illuminazione autonoma e reti di vicinato."
 categoria: sicurezza-in-casa
 nivel: avanzado
-resumen: "Mejora la resistencia de la casa (fijaciones, puertas, iluminación autónoma), practica simulacros familiares y organiza una red de apoyo con tus vecinos."
+resumen: "Migliora la resistenza della casa (fissaggi, porte, illuminazione autonoma), fate esercitazioni in famiglia e organizza una rete di supporto con i vicini."
 checklist:
-  - { item: "Detectores interconectados o con batería de larga duración" }
-  - { item: "Luces de emergencia automáticas en pasillo y escaleras" }
-  - { item: "Puerta de entrada y cerradura en buen estado" }
-  - { item: "Escalera de evacuación plegable si vives en un primer o segundo piso" }
-  - { item: "Simulacro familiar de evacuación una vez al año" }
-  - { item: "Grupo vecinal con teléfonos y quién necesita ayuda" }
+  - { item: "Rilevatori interconnessi o con batteria a lunga durata" }
+  - { item: "Luci di emergenza automatiche in corridoio e scale" }
+  - { item: "Porta d'ingresso e serratura in buono stato" }
+  - { item: "Scala di evacuazione pieghevole se vivi al primo o al secondo piano" }
+  - { item: "Esercitazione familiare di evacuazione una volta all'anno" }
+  - { item: "Gruppo di vicinato con i numeri e chi ha bisogno di aiuto" }
 comparativas: [torce-frontali]
 playbooks: [terremoto, incendio-boschivo, disordini, evacuazione]
 fuentes:
-  - { nombre: "Protección Civil", url: "https://www.proteccioncivil.es/" }
+  - { nombre: "Protezione Civile: Io non rischio", url: "https://iononrischio.protezionecivile.it/" }
 actualizado: 2026-11-22
 ---
 
-## La red vecinal: el recurso más infravalorado
+## La rete di vicinato: la risorsa più sottovalutata
 
-En la DANA de Valencia y en el apagón de 2025, los primeros en ayudar fueron los vecinos. Organiza un grupo con tu escalera o tu calle: quién vive solo, quién tiene movilidad reducida, quién tiene una estación de energía, un botiquín o formación sanitaria. En una emergencia, esa lista vale más que cualquier aparato.
+Nelle alluvioni dell'Emilia-Romagna del 2023 e dopo i terremoti, i primi ad aiutare sono stati i vicini. Organizza un gruppo con il tuo condominio o la tua via: chi vive solo, chi ha mobilità ridotta, chi ha una power station, un kit di primo soccorso o una formazione sanitaria. In un'emergenza quell'elenco vale più di qualsiasi apparecchio.

@@ -12,15 +12,15 @@ export async function getStaticPaths() {
 const { c, basico, avanzado, prepper } = Astro.props;
 ---
 <Print title={`Checklist ${c.nombre}`}>
-  <PrintHeader kicker="Prepárate · Checklist" title={c.nombre} subtitle={basico.data.resumen} url={`${SITE.url}/preparati/${c.id}/`} color="#1A648C" />
+  <PrintHeader kicker="Preparati · Checklist" title={c.nombre} subtitle={basico.data.resumen} url={`${SITE.url}/preparati/${c.id}/`} color="#1A648C" />
   {[basico, avanzado, prepper].filter(Boolean).map((e) => (
     <section class:list={['lv', e.data.nivel]}>
-      <h2>{e.data.nivel === 'basico' ? 'Nivel básico' : e.data.nivel === 'prepper' ? 'Nivel Prepper' : 'Nivel avanzado'}</h2>
-      <ul>{e.data.checklist.map((it) => <li><span class="box" /><span><strong>{it.item}</strong>{it.cantidad && <> · {it.cantidad}</>}{it.nota && <em> — {it.nota}</em>}{findRecs(it.item).length > 0 && <em class="rec"> Recomendado</em>}</span></li>)}</ul>
+      <h2>{e.data.nivel === 'basico' ? 'Livello base' : e.data.nivel === 'prepper' ? 'Livello Prepper' : 'Livello avanzato'}</h2>
+      <ul>{e.data.checklist.map((it) => <li><span class="box" /><span><strong>{it.item}</strong>{it.cantidad && <> · {it.cantidad}</>}{it.nota && <em> — {it.nota}</em>}{findRecs(it.item).length > 0 && <em class="rec"> Consigliato</em>}</span></li>)}</ul>
     </section>
   ))}
-  <p class="rev">Revisado: ____ / ____ / ______ &nbsp;&nbsp; Próxima revisión (6 meses): ____ / ____ / ______</p>
-  <footer class="pf"><span>modorefugio.com/preparati/{c.id}/</span><span>Información divulgativa. Sigue las indicaciones de Protección Civil.</span></footer>
+  <p class="rev">Controllato il: ____ / ____ / ______ &nbsp;&nbsp; Prossimo controllo (6 mesi): ____ / ____ / ______</p>
+  <footer class="pf"><span>modorifugio.it/preparati/{c.id}/</span><span>Informazioni divulgative. Segui le indicazioni della Protezione Civile.</span></footer>
 </Print>
 <style>
   .lv{border-radius:3mm;padding:3.5mm 4.5mm;margin-bottom:4mm;break-inside:avoid}

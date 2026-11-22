@@ -3,45 +3,45 @@ import Base from '../../../layouts/Base.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import Icon from '../../../components/Icon.astro';
 import Sources from '../../../components/Sources.astro';
-const crumbs = [{ name: 'Herramientas', href: '/strumenti/' }, { name: 'Calculadora de agua y comida', href: '/strumenti/calcolatore-acqua-cibo/' }];
+const crumbs = [{ name: 'Strumenti', href: '/strumenti/' }, { name: 'Calcolatore di acqua e cibo', href: '/strumenti/calcolatore-acqua-cibo/' }];
 ---
-<Base title="Calculadora de agua y comida de emergencia" description="Calcula cuánta agua y comida guardar para una emergencia según las personas de tu casa, mascotas y días de autonomía." crumbs={crumbs}>
+<Base title="Calcolatore di acqua e cibo per le emergenze" description="Calcola quanta acqua e quanto cibo conservare per un’emergenza in base alle persone in casa, agli animali e ai giorni di autonomia." crumbs={crumbs}>
   <section class="container container--narrow section--tight">
     <Breadcrumbs items={crumbs} />
-    <p class="eyebrow"><Icon name="calculator" size={16} /> Herramienta</p>
-    <h1>¿Cuánta agua y comida necesito?</h1>
-    <p class="lead">Calcula tu reserva de emergencia. Usamos 3 litros por persona y día (beber, cocinar e higiene mínima) y unas 2.000 kcal por adulto y día.</p>
+    <p class="eyebrow"><Icon name="calculator" size={16} /> Strumento</p>
+    <h1>Quanta acqua e quanto cibo mi servono?</h1>
+    <p class="lead">Calcola la tua scorta di emergenza. Usiamo 3 litri a persona al giorno (bere, cucinare e igiene minima) e circa 2.000 kcal per adulto al giorno.</p>
     <form class="calc" id="calc">
-      <label>Adultos <input type="number" name="adultos" min="0" max="20" value="2" /></label>
-      <label>Niños (menores de 12) <input type="number" name="ninos" min="0" max="20" value="1" /></label>
-      <label>Perros o gatos <input type="number" name="animali-domestici" min="0" max="10" value="0" /></label>
-      <label>Peso medio mascota (kg) <input type="number" name="peso" min="1" max="80" value="10" /></label>
-      <label class="full">Días de autonomía
-        <select name="dias"><option value="3" selected>3 días (básico, recomendación UE)</option><option value="7">7 días</option><option value="14">14 días (avanzado)</option></select>
+      <label>Adulti <input type="number" name="adultos" min="0" max="20" value="2" /></label>
+      <label>Bambini (sotto i 12 anni) <input type="number" name="ninos" min="0" max="20" value="1" /></label>
+      <label>Cani o gatti <input type="number" name="animali-domestici" min="0" max="10" value="0" /></label>
+      <label>Peso medio dell’animale (kg) <input type="number" name="peso" min="1" max="80" value="10" /></label>
+      <label class="full">Giorni di autonomia
+        <select name="dias"><option value="3" selected>3 giorni (base, raccomandazione UE)</option><option value="7">7 giorni</option><option value="14">14 giorni (avanzato)</option></select>
       </label>
-      <label class="full chk"><input type="checkbox" name="calor" /> Ola de calor o zona muy calurosa (+30 % de agua)</label>
+      <label class="full chk"><input type="checkbox" name="calor" /> Ondata di calore o zona molto calda (+30 % di acqua)</label>
     </form>
     <div class="out" aria-live="polite">
-      <div class="out__c"><Icon name="droplets" size={28} /><strong id="o-agua">–</strong><span>litros de agua</span><small id="o-agua2"></small></div>
-      <div class="out__c"><Icon name="wheat" size={28} /><strong id="o-kcal">–</strong><span>kcal en total</span><small id="o-kcal2"></small></div>
-      <div class="out__c"><Icon name="paw-print" size={28} /><strong id="o-mas">–</strong><span>litros para mascotas</span><small>Incluidos en el total</small></div>
+      <div class="out__c"><Icon name="droplets" size={28} /><strong id="o-agua">–</strong><span>litri di acqua</span><small id="o-agua2"></small></div>
+      <div class="out__c"><Icon name="wheat" size={28} /><strong id="o-kcal">–</strong><span>kcal in totale</span><small id="o-kcal2"></small></div>
+      <div class="out__c"><Icon name="paw-print" size={28} /><strong id="o-mas">–</strong><span>litri per gli animali</span><small>Inclusi nel totale</small></div>
     </div>
     <div class="prose">
-      <h2>Cómo traducirlo a la compra</h2>
+      <h2>Come tradurlo nella spesa</h2>
       <ul>
-        <li><strong>Agua:</strong> garrafas de 5–8 L son lo más práctico. Rota: bebe la más antigua y repón.</li>
-        <li><strong>Comida:</strong> una lata de legumbres cocidas de 400 g aporta unas 300–400 kcal; un puñado de frutos secos (30 g), unas 180 kcal. Mira las etiquetas de lo que compras.</li>
-        <li>Los niños necesitan menos calorías pero igual de agua; embarazadas, lactantes y personas que hacen esfuerzo, más.</li>
+        <li><strong>Acqua:</strong> le confezioni da 6 bottiglie da 1,5 L o le taniche da 5–8 L sono le più pratiche. Ruota: bevi la più vecchia e rimpiazzala.</li>
+        <li><strong>Cibo:</strong> una scatola di legumi lessati da 400 g apporta circa 300–400 kcal; una manciata di frutta secca (30 g), circa 180 kcal. Leggi le etichette di ciò che compri.</li>
+        <li>I bambini hanno bisogno di meno calorie ma della stessa quantità d’acqua; donne in gravidanza, che allattano e chi fa sforzi fisici, di più.</li>
       </ul>
-      <p>Siguiente: <a href="/preparati/acqua/">Agua</a> · <a href="/preparati/cibo/">Alimentos</a> · <a href="/inizia-qui/kit-72-ore/">Kit de 72 horas</a></p>
+      <p>Prossimi passi: <a href="/preparati/acqua/">Acqua</a> · <a href="/preparati/cibo/">Cibo</a> · <a href="/inizia-qui/kit-72-ore/">Kit 72 ore</a></p>
     </div>
-    <Sources items={[{ nombre: 'Comisión Europea: Estrategia de Preparación (72 horas)', url: 'https://spain.representation.ec.europa.eu/noticias-eventos/noticias-0/estrategia-de-preparacion-de-la-union-para-prevenir-amenazas-y-crisis-emergentes-y-reaccionar-frente-2025-03-26_es' }, { nombre: 'EFSA: valores dietéticos de referencia (energía)', url: 'https://www.efsa.europa.eu/es/topics/topic/dietary-reference-values' }]} updated={new Date('2026-11-22')} />
+    <Sources items={[{ nombre: 'Commissione Europea: Strategia per l’Unione della preparazione (72 ore)', url: 'https://ec.europa.eu/commission/presscorner/detail/it/ip_25_856' }, { nombre: 'EFSA: valori dietetici di riferimento (energia)', url: 'https://www.efsa.europa.eu/it/topics/topic/dietary-reference-values' }]} updated={new Date('2026-11-22')} />
   </section>
 </Base>
 <script>
   const f = document.getElementById('calc') as HTMLFormElement;
   const $ = (id: string) => document.getElementById(id)!;
-  const fmt = (n: number) => Math.round(n).toLocaleString('es-ES');
+  const fmt = (n: number) => Math.round(n).toLocaleString('it-IT');
   function calc() {
     const v = (n: string) => Math.max(0, Number((f.elements.namedItem(n) as HTMLInputElement).value) || 0);
     const dias = v('dias'); const calor = (f.elements.namedItem('calor') as HTMLInputElement).checked ? 1.3 : 1;
@@ -50,9 +50,9 @@ const crumbs = [{ name: 'Herramientas', href: '/strumenti/' }, { name: 'Calculad
     const agua = personas * 3 * dias * calor + masc;
     const kcal = (v('adultos') * 2000 + v('ninos') * 1500) * dias;
     $('o-agua').textContent = fmt(agua);
-    $('o-agua2').textContent = `≈ ${Math.ceil(agua / 8)} garrafas de 8 L`;
+    $('o-agua2').textContent = `≈ ${Math.ceil(agua / 9)} confezioni da 6 × 1,5 L`;
     $('o-kcal').textContent = fmt(kcal);
-    $('o-kcal2').textContent = `≈ ${Math.ceil(kcal / 350)} latas de legumbres (o equivalente)`;
+    $('o-kcal2').textContent = `≈ ${Math.ceil(kcal / 350)} scatole di legumi (o equivalente)`;
     $('o-mas').textContent = fmt(masc);
   }
   f.addEventListener('input', calc); calc();

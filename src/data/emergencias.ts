@@ -1,10 +1,7 @@
-/** Teléfonos de emergencia por país. Verificar periódicamente con fuentes oficiales. */
+/** Numeri di emergenza per paese. Verificare periodicamente con le fonti ufficiali. */
 export const TELEFONOS = [
-  { pais: 'España', flag: '🇪🇸', principal: '112', otros: 'Guardia Civil 062 · Policía Nacional 091 · Toxicología 91 562 04 20 · INCIBE (ciberseguridad) 017' },
-  { pais: 'Unión Europea', flag: '🇪🇺', principal: '112', otros: 'Funciona en todos los países de la UE, también desde móviles sin saldo' },
-  { pais: 'México', flag: '🇲🇽', principal: '911', otros: 'Alertas sísmicas: sigue a CENAPRED y Protección Civil' },
-  { pais: 'Colombia', flag: '🇨🇴', principal: '123', otros: 'Gestión del riesgo: UNGRD' },
-  { pais: 'Chile', flag: '🇨🇱', principal: '131 · 132 · 133', otros: 'Ambulancia 131 · Bomberos 132 · Carabineros 133 · SENAPRED' },
-  { pais: 'Argentina', flag: '🇦🇷', principal: '911', otros: 'Emergencias médicas 107 · Bomberos 100 (según jurisdicción)' },
-  { pais: 'Perú', flag: '🇵🇪', principal: '105 · 116 · 106', otros: 'Policía 105 · Bomberos 116 · SAMU 106 · INDECI' },
+  { pais: 'Italia', flag: '🇮🇹', principal: '112', otros: 'NUE 112 per tutte le emergenze · Polizia 113 · Vigili del Fuoco 115 · Emergenza sanitaria 118 · Guardia Costiera 1530 · Antiviolenza 1522' },
+  { pais: 'Unione Europea', flag: '🇪🇺', principal: '112', otros: 'Funziona in tutti i paesi dell’UE, anche da cellulari senza credito' },
+  { pais: 'Svizzera', flag: '🇨🇭', principal: '112', otros: 'Polizia 117 · Pompieri 118 · Ambulanza 144 · Tox Info Suisse 145' },
+  { pais: 'San Marino', flag: '🇸🇲', principal: '112', otros: 'Polizia 113 · Vigili del Fuoco 115 · Emergenza sanitaria 118' },
 ];

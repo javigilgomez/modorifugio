@@ -6,14 +6,14 @@ const is = (p: string) => path.startsWith(p);
 ---
 <header class="site">
   <div class="container container--wide bar">
-    <a href="/" class="logo" aria-label="Modo Refugio, inicio">
-      <img src="/brand/logo-horizontal-simple.svg" alt="Modo Refugio" width="193" height="40" class="logo-light" />
+    <a href="/" class="logo" aria-label="Modo Rifugio, home">
+      <img src="/brand/logo-horizontal-simple.svg" alt="Modo Rifugio" width="193" height="40" class="logo-light" />
       <img src="/brand/logo-horizontal-simple-dark.svg" alt="" width="193" height="40" class="logo-dark" aria-hidden="true" />
     </a>
     <nav class="nav nav--desktop" aria-label="Principal">
       <a href="/playbook/" class="nav__pb" aria-current={is('/playbook') ? 'page' : undefined}><Icon name="siren" size={18} /> The Playbook</a>
       <div class="nav__drop">
-        <a href="/preparati/" aria-current={is('/preparate') ? 'page' : undefined}>Prepárate <Icon name="chevron-down" size={16} /></a>
+        <a href="/preparati/" aria-current={is('/preparati') ? 'page' : undefined}>Preparati <Icon name="chevron-down" size={16} /></a>
         <div class="mega">
           <div class="mega__grid">
             {CATEGORIAS.map((c) => (
@@ -21,20 +21,20 @@ const is = (p: string) => path.startsWith(p);
             ))}
           </div>
           <div class="mega__foot">
-            <a href="/preparati/#por-riesgo">Prepárate por riesgo →</a>
-            <span><span class="badge badge--basic">Básico</span> <span class="badge badge--advanced">Avanzado</span> <a class="badge badge--prepper" href="/preparati/prepper/">Prepper</a></span>
+            <a href="/preparati/#per-rischio">Preparati per rischio →</a>
+            <span><span class="badge badge--basic">Base</span> <span class="badge badge--advanced">Avanzato</span> <a class="badge badge--prepper" href="/preparati/prepper/">Prepper</a></span>
           </div>
         </div>
       </div>
-      <a href="/inizia-qui/" aria-current={is('/empieza-aqui') ? 'page' : undefined}>Empieza aquí</a>
-      <a href="/indispensabili/" aria-current={is('/imprescindibles') ? 'page' : undefined}>Imprescindibles</a>
-      <a href="/strumenti/" aria-current={is('/herramientas') ? 'page' : undefined}>Herramientas</a>
-      <a href="/download/" class="nav__dl" aria-current={is('/descargas') ? 'page' : undefined}><Icon name="download" size={16} /> PDFs</a>
+      <a href="/inizia-qui/" aria-current={is('/inizia-qui') ? 'page' : undefined}>Inizia qui</a>
+      <a href="/indispensabili/" aria-current={is('/indispensabili') ? 'page' : undefined}>Indispensabili</a>
+      <a href="/strumenti/" aria-current={is('/strumenti') ? 'page' : undefined}>Strumenti</a>
+      <a href="/download/" class="nav__dl" aria-current={is('/download') ? 'page' : undefined}><Icon name="download" size={16} /> PDFs</a>
     </nav>
     <div class="bar__end">
-      <button class="iconbtn theme-btn" id="theme-toggle" type="button" aria-label="Activar modo oscuro" title="Modo claro / oscuro"><span class="t-moon"><Icon name="moon" size={20} /></span><span class="t-sun"><Icon name="sun" size={20} /></span></button>
-      <a href="/playbook/" class="btn btn--playbook btn--sm now"><Icon name="siren" size={16} /> ¿Pasa ahora?</a>
-      <button class="iconbtn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú">
+      <button class="iconbtn theme-btn" id="theme-toggle" type="button" aria-label="Attiva modalità scura" title="Modalità chiara / scura"><span class="t-moon"><Icon name="moon" size={20} /></span><span class="t-sun"><Icon name="sun" size={20} /></span></button>
+      <a href="/playbook/" class="btn btn--playbook btn--sm now"><Icon name="siren" size={16} /> Succede ora?</a>
+      <button class="iconbtn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Apri menu">
         <span class="menu-icon menu-icon--open"><Icon name="menu" size={24} /></span>
         <span class="menu-icon menu-icon--close"><Icon name="x" size={24} /></span>
       </button>
@@ -44,7 +44,7 @@ const is = (p: string) => path.startsWith(p);
 <nav class="nav nav--drawer" id="nav" aria-label="Principal" aria-hidden="true" inert>
   <a href="/playbook/" class="nav__pb" aria-current={is('/playbook') ? 'page' : undefined}><Icon name="siren" size={18} /> The Playbook</a>
   <div class="nav__drop">
-    <a href="/preparati/" aria-current={is('/preparate') ? 'page' : undefined}>Prepárate <Icon name="chevron-down" size={16} /></a>
+    <a href="/preparati/" aria-current={is('/preparati') ? 'page' : undefined}>Preparati <Icon name="chevron-down" size={16} /></a>
     <div class="mega">
       <div class="mega__grid">
         {CATEGORIAS.map((c) => (
@@ -52,15 +52,15 @@ const is = (p: string) => path.startsWith(p);
         ))}
       </div>
       <div class="mega__foot">
-        <a href="/preparati/#por-riesgo">Prepárate por riesgo →</a>
-        <span><span class="badge badge--basic">Básico</span> <span class="badge badge--advanced">Avanzado</span> <a class="badge badge--prepper" href="/preparati/prepper/">Prepper</a></span>
+        <a href="/preparati/#per-rischio">Preparati per rischio →</a>
+        <span><span class="badge badge--basic">Base</span> <span class="badge badge--advanced">Avanzato</span> <a class="badge badge--prepper" href="/preparati/prepper/">Prepper</a></span>
       </div>
     </div>
   </div>
-  <a href="/inizia-qui/" aria-current={is('/empieza-aqui') ? 'page' : undefined}>Empieza aquí</a>
-  <a href="/indispensabili/" aria-current={is('/imprescindibles') ? 'page' : undefined}>Imprescindibles</a>
-  <a href="/strumenti/" aria-current={is('/herramientas') ? 'page' : undefined}>Herramientas</a>
-  <a href="/download/" class="nav__dl" aria-current={is('/descargas') ? 'page' : undefined}><Icon name="download" size={16} /> PDFs</a>
+  <a href="/inizia-qui/" aria-current={is('/inizia-qui') ? 'page' : undefined}>Inizia qui</a>
+  <a href="/indispensabili/" aria-current={is('/indispensabili') ? 'page' : undefined}>Indispensabili</a>
+  <a href="/strumenti/" aria-current={is('/strumenti') ? 'page' : undefined}>Strumenti</a>
+  <a href="/download/" class="nav__dl" aria-current={is('/download') ? 'page' : undefined}><Icon name="download" size={16} /> PDFs</a>
 </nav>
 <script>
   const btn = document.getElementById('menu-btn');
@@ -69,7 +69,7 @@ const is = (p: string) => path.startsWith(p);
   function setOpen(open: boolean) {
     nav?.classList.toggle('open', open);
     btn?.setAttribute('aria-expanded', String(open));
-    btn?.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+    btn?.setAttribute('aria-label', open ? 'Chiudi menu' : 'Apri menu');
     document.documentElement.classList.toggle('nav-open', open);
     document.body.classList.toggle('nav-open', open);
     if (open) {

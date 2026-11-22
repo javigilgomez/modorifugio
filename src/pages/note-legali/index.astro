@@ -2,22 +2,22 @@
 import LegalPage from '../../components/LegalPage.astro';
 import { OWNER, SITE } from '../../data/site';
 ---
-<LegalPage title="Aviso legal" description="Aviso legal de Modo Refugio (modorefugio.com): datos del titular, condiciones de uso y responsabilidad." href="/note-legali/">
-  <h2>1. Datos del titular</h2>
-  <p>En cumplimiento del artículo 10 de la Ley 34/2002, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE), se informa de:</p>
-  {/* TODO: añadir titular, NIF y domicilio cuando estén disponibles. */}
+<LegalPage title="Note legali" description="Note legali di Modo Rifugio (modorifugio.it): titolare del sito, condizioni d’uso e responsabilità." href="/note-legali/">
+  <h2>1. Titolare del sito</h2>
+  <p>Ai sensi dell’art. 7 del D.Lgs. 70/2003 (commercio elettronico), si informa che il sito è gestito da:</p>
   <ul>
-    <li>Correo electrónico: <a href={`mailto:${OWNER.email}`}>{OWNER.email}</a></li>
-    <li>Sitio web: {SITE.url}</li>
+    <li>Titolare: {OWNER.nombre}</li>
+    <li>Email: <a href={`mailto:${OWNER.email}`}>{OWNER.email}</a></li>
+    <li>Sito web: {SITE.url}</li>
   </ul>
-  <h2>2. Objeto</h2>
-  <p>{SITE.name} es un sitio web divulgativo sobre preparación ante emergencias. El acceso es gratuito y no requiere registro.</p>
-  <h2>3. Carácter informativo de los contenidos</h2>
-  <p>La información de este sitio es general y divulgativa. <strong>No sustituye las indicaciones de las autoridades, de los servicios de emergencia ni de profesionales sanitarios.</strong> Ante una emergencia, llama al 112 y sigue las instrucciones oficiales. El titular no se responsabiliza de los daños derivados de un uso inadecuado de la información.</p>
-  <h2>4. Propiedad intelectual</h2>
-  <p>Los textos, el diseño, el logotipo y los PDFs son propiedad del titular, salvo las fotografías y recursos de terceros, que se usan con sus licencias (ver <a href="/chi-siamo/#creditos">créditos</a>). Puedes imprimir y compartir los PDFs para uso personal y no comercial citando la fuente.</p>
-  <h2>5. Enlaces</h2>
-  <p>El sitio contiene enlaces a webs de terceros (organismos oficiales y tiendas). El titular no controla ni se responsabiliza de sus contenidos. Algunos enlaces son de afiliado: consulta la <a href="/informativa-affiliazione/">divulgación de afiliados</a>.</p>
-  <h2>6. Legislación aplicable</h2>
-  <p>Este aviso legal se rige por la legislación española. Para cualquier controversia serán competentes los juzgados y tribunales que correspondan conforme a la normativa aplicable, en particular la de protección de consumidores.</p>
+  <h2>2. Oggetto</h2>
+  <p>{SITE.name} è un sito divulgativo sulla preparazione alle emergenze. L’accesso è gratuito e non richiede registrazione.</p>
+  <h2>3. Natura informativa dei contenuti</h2>
+  <p>Le informazioni di questo sito sono generali e divulgative. <strong>Non sostituiscono le indicazioni delle autorità, della Protezione Civile, dei servizi di emergenza né dei professionisti sanitari.</strong> In caso di emergenza chiama il 112 e segui le istruzioni ufficiali. Il titolare non risponde di danni derivanti da un uso improprio delle informazioni.</p>
+  <h2>4. Proprietà intellettuale</h2>
+  <p>Testi, grafica, logo e PDF appartengono al titolare, salvo fotografie e risorse di terzi, utilizzate secondo le rispettive licenze (vedi <a href="/chi-siamo/#crediti">crediti</a>). Puoi stampare e condividere i PDF per uso personale e non commerciale, citando la fonte.</p>
+  <h2>5. Link</h2>
+  <p>Il sito contiene link a siti di terzi (enti ufficiali e negozi). Il titolare non ne controlla i contenuti e non ne è responsabile. Alcuni link sono di affiliazione: consulta l’<a href="/informativa-affiliazione/">informativa sull’affiliazione</a>.</p>
+  <h2>6. Legge applicabile</h2>
+  <p>Le presenti note legali sono regolate dalla normativa dell’Unione Europea applicabile e, per quanto riguarda gli utenti consumatori, dalle norme inderogabili del paese di residenza del consumatore.</p>
 </LegalPage>

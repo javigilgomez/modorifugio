@@ -1,59 +1,59 @@
 ---
-title: "Seguridad nivel Prepper: OPSEC, grey man y casa difícil de abrir"
-description: "Seguridad pasiva, discreción en redes (OPSEC), el 'hombre gris' y cómo proteger tu despensa sin salirte de la ley en España. Sin armas: el Reglamento de Armas lo deja muy claro."
+title: "Sicurezza livello Prepper: OPSEC, grey man e una casa difficile da aprire"
+description: "Sicurezza passiva, discrezione sui social (OPSEC), l'«uomo grigio» e come proteggere la tua dispensa restando nella legge in Italia. Niente armi: la normativa italiana è molto chiara."
 categoria: sicurezza-in-casa
 nivel: prepper
-resumen: "La mejor seguridad Prepper es que nadie sepa que tienes nada. Discreción, una casa que dé trabajo abrir y vecinos que te quieran. Lo demás, dentro de la ley."
+resumen: "La migliore sicurezza Prepper è che nessuno sappia che hai qualcosa. Discrezione, una casa che dia filo da torcere a chi vuole aprirla e vicini che ti vogliono bene. Il resto, nella legge."
 checklist:
-  - { item: "Cerradura de seguridad multipunto o cerrojo de refuerzo para la puerta", nota: "Una puerta blindada con una cerradura floja sigue siendo floja." }
-  - { item: "Barra o cadena de seguridad para la puerta de entrada" }
-  - { item: "Alarma con sirena y sensores de apertura", nota: "Alarmas conectadas a central: contrato aparte. Las autónomas sirven para disuadir." }
-  - { item: "Cámara de seguridad solo para tu propiedad", nota: "No grabes la vía pública ni zonas comunes de la comunidad: hay normativa de protección de datos." }
-  - { item: "Luces solares con sensor de movimiento en el exterior" }
-  - { item: "Caja fuerte ignífuga anclada a la pared o al suelo" }
-  - { item: "Detector de humo y de monóxido de carbono en cada planta" }
-  - { item: "Extintor de polvo ABC y manta ignífuga" }
-  - { item: "Cuaderno de OPSEC familiar: qué no se cuenta a nadie", nota: "Qué no se publica, a quién se avisa y cuál es la «historia oficial»." }
+  - { item: "Serratura di sicurezza a più punti di chiusura o catenaccio di rinforzo", nota: "Una porta blindata con una serratura debole resta debole." }
+  - { item: "Barra o catenella di sicurezza per la porta d'ingresso" }
+  - { item: "Allarme con sirena e sensori di apertura", nota: "Gli allarmi collegati a una centrale richiedono un contratto. Quelli autonomi servono a dissuadere." }
+  - { item: "Telecamera di sicurezza solo sulla tua proprietà", nota: "Non riprendere la via pubblica né le parti comuni del condominio: valgono le regole sulla privacy." }
+  - { item: "Luci solari con sensore di movimento all'esterno" }
+  - { item: "Cassaforte ignifuga ancorata al muro o al pavimento" }
+  - { item: "Rilevatore di fumo e di monossido di carbonio su ogni piano" }
+  - { item: "Estintore a polvere ABC e coperta antifiamma" }
+  - { item: "Quaderno OPSEC di famiglia: cosa non si racconta a nessuno", nota: "Cosa non si pubblica, chi si avvisa e qual è la «versione ufficiale»." }
 productos: []
 comparativas: []
 playbooks: [disordini, scaffali-vuoti, blackout, evacuazione]
 faq:
-  - q: "¿Puedo tener un arma para defenderme en casa en España?"
-    a: "La tenencia de armas en España está muy restringida y requiere licencia. La defensa personal con armas de fuego no es una vía habitual. Este nivel Prepper no incluye armas: céntrate en prevención, discreción y seguridad pasiva."
-  - q: "¿Puedo instalar una cámara que grabe a mis vecinos?"
-    a: "No. Una cámara debe enfocar tu propiedad. Grabar vía pública o zonas comunes sin cumplir la normativa puede acarrear sanciones por protección de datos."
+  - q: "Posso tenere un'arma in casa per difendermi in Italia?"
+    a: "La detenzione di armi in Italia è strettamente regolata (TULPS e legge 110/1975) e richiede denuncia e, per il porto, una licenza. Questo livello Prepper non include armi: concentrati su prevenzione, discrezione e sicurezza passiva."
+  - q: "Posso installare una telecamera che riprende i vicini?"
+    a: "No. La telecamera deve inquadrare la tua proprietà. Riprendere la via pubblica o le parti comuni senza rispettare le regole del Garante privacy può portare a sanzioni."
 fuentes:
-  - { nombre: "Reglamento de Armas (Real Decreto 137/1993)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-1993-6202" }
-  - { nombre: "Protección Civil: autoprotección", url: "https://www.proteccioncivil.es/" }
+  - { nombre: "Legge 110/1975 sul controllo delle armi", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1975-04-18;110" }
+  - { nombre: "Garante privacy: videosorveglianza", url: "https://www.garanteprivacy.it/temi/videosorveglianza" }
 actualizado: 2026-11-22
 ---
 
-## OPSEC: lo que no cuentas, no te lo piden
+## OPSEC: quello che non racconti, nessuno te lo chiede
 
-OPSEC (seguridad operacional) es una idea militar convertida en hábito doméstico: **no regales información a quien podría usarla contra ti**. En una crisis larga, lo que más protege a una familia no es una cerradura: es que los demás no sepan que tienes comida, agua o generador.
+OPSEC (sicurezza operativa) è un'idea militare diventata abitudine domestica: **non regalare informazioni a chi potrebbe usarle contro di te**. In una crisi lunga, ciò che protegge di più una famiglia non è una serratura: è che gli altri non sappiano che hai cibo, acqua o un generatore.
 
-- **No publiques** en redes tu despensa, tu instalación solar o tu bug-out.
-- Que no sepas «quién pregunta»: no hables de tu preparación en el portal.
-- **Historia oficial**: «yo tampoco tengo mucho; compro cada semana». Y que los niños la sepan.
+- **Non pubblicare** sui social la tua dispensa, il tuo impianto solare o il tuo piano di fuga.
+- Non sai mai «chi chiede»: non parlare della tua preparazione sul pianerottolo.
+- **Versione ufficiale**: «neanch'io ho molto; faccio la spesa ogni settimana». E che la sappiano anche i bambini.
 
-## El hombre gris
+## L'uomo grigio
 
-El *grey man* es el que no llama la atención: ropa discreta, coche sin pegatinas, mochila de aspecto normal. La mejor táctica de seguridad en un barrio con tensión no es parecer duro, sino **parecer irrelevante**. Si necesitas llevar equipo, que parezca de senderismo, no de «Rambo».
+Il *grey man* è chi non attira l'attenzione: abiti sobri, auto senza adesivi, zaino dall'aspetto normale. La miglior tattica di sicurezza in un quartiere teso non è sembrare duri, ma **sembrare irrilevanti**. Se devi portare attrezzatura, che sembri da escursionismo, non da «Rambo».
 
-## Una casa difícil de abrir (y de ver)
+## Una casa difficile da aprire (e da vedere)
 
-La mayoría de los robos en viviendas son de oportunidad: puerta fácil, ventana abierta, nadie en casa. Lo que desanima es el **tiempo**: puerta con cerradura multipunto, barra de seguridad, luces con sensor, alarma audible. Con eso, el ladrón busca otra casa.
+La maggior parte dei furti in casa è di opportunità: porta facile, finestra aperta, nessuno in casa. Quello che scoraggia è il **tempo**: porta con serratura a più punti, barra di sicurezza, luci con sensore, allarme sonoro. Con questo, il ladro cerca un'altra casa.
 
-> **En España:** puedes instalar cámaras en tu propiedad, pero no enfocar la vía pública ni zonas comunes sin cumplir la normativa de protección de datos. Los sistemas de alarma conectados a central los instalan empresas homologadas.
+> **In Italia:** puoi installare telecamere sulla tua proprietà, ma non inquadrare la via pubblica o le parti comuni senza rispettare le regole sulla protezione dei dati. Gli impianti collegati a una centrale di vigilanza li installano ditte specializzate.
 
-## Fuego: la amenaza más probable
+## Il fuoco: la minaccia più probabile
 
-En una crisis, lo más probable no es el asalto sino el **incendio**: velas, estufas improvisadas, generadores mal ubicados. Detectores de humo y CO en cada planta, un extintor ABC visible y una manta ignífuga en la cocina valen más que cualquier otra inversión de seguridad. Revísalos cada seis meses.
+In una crisi il rischio più probabile non è l'aggressione ma l'**incendio**: candele, stufe improvvisate, generatori messi nel posto sbagliato. Rilevatori di fumo e CO su ogni piano, un estintore ABC in vista e una coperta antifiamma in cucina valgono più di qualsiasi altro investimento in sicurezza. Controllali ogni sei mesi.
 
-## Armas: aquí no
+## Armi: qui no
 
-La tenencia de armas está regulada por el Reglamento de Armas y muy restringida en España. No hablamos de ellas en este nivel; el consejo Prepper más inteligente es **evitar la confrontación**, no ganarla. Un buen vecino vale más que una puerta de acero.
+La detenzione di armi in Italia è regolata dal TULPS e dalla legge 110/1975 ed è molto restrittiva. Non ne parliamo in questo livello; il consiglio Prepper più intelligente è **evitare lo scontro**, non vincerlo. Un buon vicino vale più di una porta d'acciaio.
 
-## Comunidad: el seguro que no se compra
+## Comunità: l'assicurazione che non si compra
 
-Los grupos que mejor aguantan crisis son los que se conocen antes. Conoce a tus vecinos, ofrece ayuda y ten un grupo de aviso por vecindario. Quien te debe un favor te cuida las espaldas mejor que cualquier alarma.
+I gruppi che reggono meglio le crisi sono quelli che si conoscono prima. Conosci i tuoi vicini, offri aiuto e crea un gruppo di avviso nel quartiere. Chi ti deve un favore ti guarda le spalle meglio di qualsiasi allarme.

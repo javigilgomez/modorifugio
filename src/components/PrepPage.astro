@@ -28,27 +28,27 @@ const allPbs = await getCollection('playbooks');
 const backlinks = allPbs.filter((p) => p.data.categorias.includes(cat.id) && !d.playbooks.includes(p.id));
 const equipo = (await getCollection('equipo')).filter((e) => d.comparativas.includes(e.id));
 const base = `/preparati/${cat.id}/`;
-const url = isBasic ? base : isPrep ? `${base}prepper/` : `${base}avanzado/`;
+const url = isBasic ? base : isPrep ? `${base}prepper/` : `${base}avanzato/`;
 const hasRecs = d.checklist.some((it) => findRecs(typeof it === 'string' ? it : it.item).length > 0);
-const crumbs = [{ name: 'Prepárate', href: '/preparati/' }, { name: cat.nombre, href: base }, ...(isBasic ? [] : [{ name: isPrep ? 'Prepper' : 'Avanzado', href: url }])];
+const crumbs = [{ name: 'Preparati', href: '/preparati/' }, { name: cat.nombre, href: base }, ...(isBasic ? [] : [{ name: isPrep ? 'Prepper' : 'Avanzato', href: url }])];
 const idx = CATEGORIAS.findIndex((c) => c.id === cat.id);
 const next = CATEGORIAS[(idx + 1) % CATEGORIAS.length];
 const schema = [
-  { '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.description, inLanguage: 'es', dateModified: d.actualizado.toISOString(), mainEntityOfPage: SITE.url + url, image: `${SITE.url}/og/preparate-${cat.id}.png`, author: { '@type': 'Organization', name: SITE.name, url: SITE.url }, publisher: { '@type': 'Organization', name: SITE.name, logo: { '@type': 'ImageObject', url: `${SITE.url}/icon-512.png` } } },
+  { '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.description, inLanguage: 'it', dateModified: d.actualizado.toISOString(), mainEntityOfPage: SITE.url + url, image: `${SITE.url}/og/preparati-${cat.id}.png`, author: { '@type': 'Organization', name: SITE.name, url: SITE.url }, publisher: { '@type': 'Organization', name: SITE.name, logo: { '@type': 'ImageObject', url: `${SITE.url}/icon-512.png` } } },
   ...(d.faq.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: d.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a.replace(/<[^>]+>/g, '') } })) }] : []),
 ];
 ---
-<Base title={d.title} description={d.description} type="article" image={`/og/preparate-${cat.id}.png`} crumbs={crumbs} schema={schema}>
+<Base title={d.title} description={d.description} type="article" image={`/og/preparati-${cat.id}.png`} crumbs={crumbs} schema={schema}>
   <section class="phero">
     <div class="phero__img"><Photo k={cat.photo} eager sizes="100vw" /></div>
     <div class="container phero__inner">
       <Breadcrumbs items={crumbs} />
-      <p class="eyebrow"><Icon name={cat.icon} size={16} /> Prepárate · {cat.nombre}</p>
+      <p class="eyebrow"><Icon name={cat.icon} size={16} /> Preparati · {cat.nombre}</p>
       <h1>{d.title}</h1>
       <p class="lead">{d.resumen}</p>
-      <nav class="levels" aria-label="Nivel">
-        <a href={base} class="is-basic" aria-current={isBasic ? 'page' : undefined}><Icon name="circle-dot" size={16} /> Básico</a>
-        <a href={`${base}avanzado/`} class="is-adv" aria-current={d.nivel === 'avanzado' ? 'page' : undefined}><Icon name="layers" size={16} /> Avanzado</a>
+      <nav class="levels" aria-label="Livello">
+        <a href={base} class="is-basic" aria-current={isBasic ? 'page' : undefined}><Icon name="circle-dot" size={16} /> Base</a>
+        <a href={`${base}avanzato/`} class="is-adv" aria-current={d.nivel === 'avanzado' ? 'page' : undefined}><Icon name="layers" size={16} /> Avanzato</a>
         <a href={`${base}prepper/`} class="is-prep" aria-current={isPrep ? 'page' : undefined}><Icon name="flame" size={16} /> Prepper</a>
       </nav>
     </div>
@@ -59,16 +59,16 @@ const schema = [
       <div>
         <section class:list={['listbox', isBasic ? 'listbox--basic' : isPrep ? 'listbox--prep' : 'listbox--adv']}>
           <header>
-            <span class={`badge ${isBasic ? 'badge--basic' : isPrep ? 'badge--prepper' : 'badge--advanced'}`}>{isBasic ? 'Nivel básico' : isPrep ? 'Nivel Prepper' : 'Nivel avanzado'}</span>
-            <h2>{isBasic ? 'Tu lista, sin rodeos' : isPrep ? 'La lista Prepper' : 'La lista avanzada'}</h2>
-            <p class="muted small">Marca lo que ya tienes: se guarda en este dispositivo.</p>
+            <span class={`badge ${isBasic ? 'badge--basic' : isPrep ? 'badge--prepper' : 'badge--advanced'}`}>{isBasic ? 'Livello base' : isPrep ? 'Livello Prepper' : 'Livello avanzato'}</span>
+            <h2>{isBasic ? 'La tua lista, senza giri di parole' : isPrep ? 'La lista Prepper' : 'La lista avanzata'}</h2>
+            <p class="muted small">Spunta quello che hai già: viene salvato su questo dispositivo.</p>
           </header>
           <Checklist id={`prep-${entry.id.replace('/', '-')}`} items={d.checklist} />
           <div class="listbox__cta">
-            <a class="btn btn--primary" href={`/pdf/checklist-${cat.id}.pdf`} download><Icon name="file-down" size={18} /> Descargar checklist (PDF)</a>
-            {isBasic && <a class="btn btn--ghost" href={`${base}avanzado/`}>Ver nivel avanzado <Icon name="arrow-right" size={16} /></a>}
-            {d.nivel === 'avanzado' && <><a class="btn btn--ghost" href={base}><Icon name="arrow-left" size={16} /> Volver al básico</a><a class="btn btn--ghost" href={`${base}prepper/`}>Subir a Prepper <Icon name="arrow-right" size={16} /></a></>}
-            {isPrep && <a class="btn btn--ghost" href={`${base}avanzado/`}><Icon name="arrow-left" size={16} /> Volver al avanzado</a>}
+            <a class="btn btn--primary" href={`/pdf/checklist-${cat.id}.pdf`} download><Icon name="file-down" size={18} /> Scarica la checklist (PDF)</a>
+            {isBasic && <a class="btn btn--ghost" href={`${base}avanzato/`}>Vedi il livello avanzato <Icon name="arrow-right" size={16} /></a>}
+            {d.nivel === 'avanzado' && <><a class="btn btn--ghost" href={base}><Icon name="arrow-left" size={16} /> Torna al livello base</a><a class="btn btn--ghost" href={`${base}prepper/`}>Passa a Prepper <Icon name="arrow-right" size={16} /></a></>}
+            {isPrep && <a class="btn btn--ghost" href={`${base}avanzato/`}><Icon name="arrow-left" size={16} /> Torna all’avanzato</a>}
           </div>
         </section>
 
@@ -76,12 +76,12 @@ const schema = [
 
         {d.productos.length > 0 && (
           <section class="prods">
-            <h2>Imprescindibles</h2>
+            <h2>Indispensabili</h2>
             <div class="grid grid--2">{d.productos.map((p) => <ProductBox id={p} compact />)}</div>
-            {equipo.length > 0 && <p class="small">Para completar el kit: {equipo.map((e, i) => <>{i > 0 && ' · '}<a href={`/indispensabili/${e.id}/`}>{e.data.title}</a></>)}</p>}
+            {equipo.length > 0 && <p class="small">Per completare il kit: {equipo.map((e, i) => <>{i > 0 && ' · '}<a href={`/indispensabili/${e.id}/`}>{e.data.title}</a></>)}</p>}
           </section>
         )}
-        {isPrep && <p class="small muted prepnote"><strong>Aviso:</strong> contenido para personas que quieren ir más allá. Lo marcamos con la legalidad en España; en Latinoamérica cambia por país. Nada de esto sustituye a Protección Civil, a tu médico ni a un profesional.</p>}
+        {isPrep && <p class="small muted prepnote"><strong>Avviso:</strong> contenuti per chi vuole spingersi oltre, sempre nel rispetto della normativa italiana. Nulla di tutto ciò sostituisce la Protezione Civile, il tuo medico o un professionista.</p>}
         <AdSlot slot="inArticle" />
         <Faq items={d.faq} />
         <Sources items={d.fuentes} updated={d.actualizado} />
@@ -90,18 +90,18 @@ const schema = [
       <aside>
         <div class="aside-sticky">
           <div class="aside-box pbx">
-            <h3><Icon name="siren" size={18} /> ¿Ya está pasando?</h3>
+            <h3><Icon name="siren" size={18} /> Sta già succedendo?</h3>
             <ul>{pbs.map((p) => <li><a href={`/playbook/${p.id}/`}><Icon name={p.data.icon} size={18} /> Playbook: {p.data.nombre}</a></li>)}</ul>
           </div>
           {backlinks.length > 0 && (
             <div class="aside-box">
-              <h3>También útil para</h3>
+              <h3>Utile anche per</h3>
               <ul>{backlinks.map((p) => <li><a href={`/preparati/rischio/${p.id}/`}><Icon name={p.data.icon} size={18} /> {p.data.nombre}</a></li>)}</ul>
             </div>
           )}
           <div class="aside-box">
-            <h3>Otras categorías</h3>
-            <ul>{CATEGORIAS.filter((c) => c.id !== cat.id).slice(0, 6).map((c) => <li><a href={`/preparati/${c.id}/`}><Icon name={c.icon} size={18} /> {c.nombre}</a></li>)}<li><a href="/preparati/">Ver las 12 →</a></li></ul>
+            <h3>Altre categorie</h3>
+            <ul>{CATEGORIAS.filter((c) => c.id !== cat.id).slice(0, 6).map((c) => <li><a href={`/preparati/${c.id}/`}><Icon name={c.icon} size={18} /> {c.nombre}</a></li>)}<li><a href="/preparati/">Vedi tutte e 12 →</a></li></ul>
           </div>
         </div>
       </aside>
@@ -110,7 +110,7 @@ const schema = [
 
   <section class="section section--subtle">
     <div class="container">
-      <div class="section-head"><h2>Playbooks relacionados</h2><a class="btn btn--ghost" href={`/preparati/${next.id}/`}>Siguiente: {next.nombre} <Icon name="arrow-right" size={16} /></a></div>
+      <div class="section-head"><h2>Playbook correlati</h2><a class="btn btn--ghost" href={`/preparati/${next.id}/`}>Successiva: {next.nombre} <Icon name="arrow-right" size={16} /></a></div>
       <div class="grid grid--4">{pbs.map((p) => <PlaybookCard pb={p} size="sm" />)}</div>
     </div>
   </section>

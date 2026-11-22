@@ -1,43 +1,46 @@
 ---
-title: "Comunicaciones en emergencias: radio y plan familiar (nivel básico)"
-description: "Cómo informarte y contactar con tu familia si falla la luz, internet o el móvil: radio, plan de contacto en papel, ES-Alert y buenas prácticas."
+title: "Comunicazioni in emergenza: radio e piano familiare (livello base)"
+description: "Come informarti e contattare la famiglia se mancano corrente, internet o telefono: radio, piano di contatto su carta, IT-alert e buone pratiche."
 categoria: comunicazioni
 nivel: basico
-resumen: "Una radio que no dependa del enchufe, un plan familiar en papel con teléfonos y punto de encuentro, y saber usar SMS y el 112 correctamente."
+resumen: "Una radio che non dipenda dalla presa, un piano familiare su carta con numeri e punto d'incontro, e saper usare bene SMS e 112."
 checklist:
-  - { item: "Radio AM/FM a pilas, de manivela o solar" }
-  - { item: "Plan familiar en papel: teléfonos, punto de encuentro y quién recoge a quién", nota: "Una copia en cada mochila y en la cartera." }
-  - { item: "Un contacto familiar fuera de tu ciudad", nota: "Suele ser más fácil comunicar con alguien lejos que con alguien en la zona afectada." }
-  - { item: "Contacto ICE («en caso de emergencia») configurado en el móvil", nota: "Visible desde la pantalla de bloqueo." }
-  - { item: "Powerbank cargado" }
-  - { item: "Emisoras apuntadas: RNE y la emisora local de tu zona" }
+  - { item: "Radio AM/FM a pile, a manovella o solare" }
+  - { item: "Piano familiare su carta: numeri, punto d'incontro e chi va a prendere chi", nota: "Una copia in ogni zaino e nel portafoglio." }
+  - { item: "Un contatto familiare fuori città", nota: "Spesso è più facile comunicare con qualcuno lontano che con chi è nella zona colpita." }
+  - { item: "Contatto ICE («in caso di emergenza») impostato sul telefono", nota: "Visibile dalla schermata di blocco." }
+  - { item: "Power bank carico" }
+  - { item: "Frequenze annotate: RAI Radio1, Isoradio e l'emittente locale della tua zona" }
 productos: [midland-er300, sangean-mmr-88, anker-zolo-20000]
 comparativas: [radio-di-emergenza, power-bank]
 playbooks: [internet-down-globale, blackout, attacco-informatico, alluvione, ia-fuori-controllo]
 faq:
-  - q: "¿Qué emisora escucho en una emergencia en España?"
-    a: "Radio Nacional de España (RNE) tiene la obligación de servicio público y suele ser la referencia, junto con las emisoras regionales y locales. Apunta sus frecuencias en tu zona."
-  - q: "¿Puedo llamar al 112 sin cobertura de mi operador?"
-    a: "Los móviles intentan conectar con cualquier red disponible para las llamadas de emergencia. Si hay cobertura de otro operador, es probable que la llamada al 112 entre."
+  - q: "Quale radio ascolto durante un'emergenza in Italia?"
+    a: "La RAI, concessionaria del servizio pubblico, è il riferimento (Radio1 e, per la viabilità, Isoradio), insieme alle emittenti regionali e locali che spesso collaborano con la Protezione Civile. Annota le loro frequenze nella tua zona."
+  - q: "Posso chiamare il 112 senza copertura del mio operatore?"
+    a: "Per le chiamate di emergenza i telefoni cercano di agganciarsi a qualsiasi rete disponibile. Se c'è copertura di un altro operatore, è probabile che la chiamata al 112 passi."
+  - q: "Cos'è IT-alert?"
+    a: "Il sistema di allarme pubblico nazionale: invia messaggi a tutti i telefoni presenti in un'area colpita da un'emergenza grave, con un suono forte, senza app né iscrizione."
 fuentes:
-  - { nombre: "Protección Civil: ES-Alert", url: "https://www.proteccioncivil.es/coordinacion/redes/ran/public-warning-system" }
+  - { nombre: "IT-alert: il sistema di allarme pubblico", url: "https://www.it-alert.gov.it/it/" }
+  - { nombre: "Io non rischio: buone pratiche", url: "https://www.iononrischio.gov.it/it/" }
 actualizado: 2026-11-22
 ---
 
-## El plan familiar en una hoja
+## Il piano familiare in un foglio
 
-Escribe en una tarjeta para cada miembro de la familia:
+Scrivi su un cartoncino per ogni membro della famiglia:
 
-1. Teléfonos de todos (de memoria ya no los sabe nadie).
-2. Un **punto de encuentro cerca de casa** y otro **fuera del barrio**.
-3. Un **contacto fuera de la ciudad** al que todos avisarán.
-4. Quién recoge a los niños del colegio y quién se ocupa de los mayores.
-5. Una regla para cuando no haya forma de comunicarse: «si no sabemos nada en 2 horas, nos vemos en…».
+1. I numeri di tutti (a memoria ormai non li sa più nessuno).
+2. Un **punto d'incontro vicino a casa** e uno **fuori dal quartiere** (l'area di attesa del piano comunale è un'ottima scelta).
+3. Un **contatto fuori città** che tutti avviseranno.
+4. Chi va a prendere i bambini a scuola e chi si occupa degli anziani.
+5. Una regola per quando non c'è modo di comunicare: «se non sappiamo niente entro 2 ore, ci vediamo a…».
 
-## Buenas prácticas en una emergencia
+## Buone pratiche in un'emergenza
 
-- **SMS y mensajes cortos** antes que llamadas: saturan menos la red.
-- Llama al **112** solo si hay una emergencia; no para preguntar.
-- Comparte solo información oficial.
+- **SMS e messaggi brevi** prima delle chiamate: intasano meno la rete.
+- Chiama il **112** solo per un'emergenza, non per chiedere informazioni.
+- Condividi solo informazioni ufficiali.
 
-> **¿Quieres más?** El [nivel avanzado](/preparati/comunicazioni/avanzato/) cubre walkie-talkies, onda corta, redes en malla y una segunda línea móvil.
+> **Vuoi di più?** Il [livello avanzato](/preparati/comunicazioni/avanzato/) parla di walkie-talkie, onde corte, reti mesh e seconda linea mobile.

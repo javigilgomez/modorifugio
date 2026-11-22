@@ -1,35 +1,35 @@
 ---
-title: "Calor y frío en casa sin luz: lo básico"
-description: "Cómo mantener la casa habitable en un apagón o emergencia sin calefacción ni aire acondicionado: mantas, ropa, una habitación refugio y trucos para el calor."
+title: "Caldo e freddo in casa senza corrente: le basi"
+description: "Come mantenere la casa vivibile durante un blackout o un'emergenza senza riscaldamento né aria condizionata: coperte, vestiti, una stanza rifugio e trucchi per il caldo."
 categoria: casa-caldo-e-freddo
 nivel: basico
-resumen: "En invierno: una habitación, capas y mantas. En verano: casa cerrada de día, abierta de noche, agua y ventilador a pilas. Y nunca braseros ni hornillos dentro."
+resumen: "D'inverno: una stanza, strati e coperte. D'estate: casa chiusa di giorno, aperta di notte, acqua e ventilatore a pile. E mai bracieri o fornelli dentro."
 checklist:
-  - { item: "Mantas o edredones extra", cantidad: "1–2 por persona" }
-  - { item: "Ropa térmica, gorros y calcetines de lana" }
-  - { item: "Saco de dormir por persona (opcional pero muy útil)" }
-  - { item: "Burletes o toallas para tapar rendijas" }
-  - { item: "Ventilador a pilas o USB y abanicos" }
-  - { item: "Termómetro de interior" }
-  - { item: "Detector de monóxido de carbono si usas estufas o calderas de combustión" }
+  - { item: "Coperte o piumoni in più", cantidad: "1–2 a persona" }
+  - { item: "Abbigliamento termico, berretti e calze di lana" }
+  - { item: "Sacco a pelo per persona (facoltativo ma utilissimo)" }
+  - { item: "Paraspifferi o asciugamani per tappare le fessure" }
+  - { item: "Ventilatore a pile o USB e ventagli" }
+  - { item: "Termometro da interno" }
+  - { item: "Rilevatore di monossido di carbonio se usi stufe o caldaie a combustione" }
 productos: [anker-zolo-20000]
 comparativas: [power-station-portatili]
 playbooks: [ondata-di-freddo, ondata-di-calore, blackout]
 faq:
-  - q: "¿A qué temperatura es peligrosa una casa?"
-    a: "Como referencia, la OMS considera que por debajo de unos 18 °C aumentan los riesgos para la salud, sobre todo en mayores y bebés. Con calor, a partir de 27–28 °C sostenidos conviene tomar medidas, sobre todo si en casa hay personas mayores, bebés o enfermos crónicos."
+  - q: "A che temperatura una casa diventa pericolosa?"
+    a: "Come riferimento, l'OMS ritiene che sotto i 18 °C circa aumentino i rischi per la salute, soprattutto per anziani e neonati. Con il caldo, oltre i 27–28 °C costanti conviene prendere provvedimenti, soprattutto se in casa ci sono anziani, neonati o malati cronici."
 fuentes:
-  - { nombre: "OMS: directrices sobre vivienda y salud", url: "https://www.who.int/publications/i/item/9789241550376" }
+  - { nombre: "OMS: linee guida su abitazione e salute", url: "https://www.who.int/publications/i/item/9789241550376" }
 actualizado: 2026-11-22
 ---
 
-## La habitación refugio
+## La stanza rifugio
 
-En un apagón de invierno, no intentes calentar toda la casa. Elige **una habitación pequeña**, preferiblemente interior o con sol de mañana, y reúne allí a la familia: cierra puertas, tapa rendijas, pon alfombras y mantas en el suelo y dormid juntos.
+In un blackout invernale non cercare di scaldare tutta la casa. Scegli **una stanza piccola**, preferibilmente interna o con il sole del mattino, e riunisci lì la famiglia: chiudi le porte, tappa le fessure, metti tappeti e coperte sul pavimento e dormite vicini.
 
-## Contra el calor
+## Contro il caldo
 
-1. Persianas y ventanas cerradas de día en las fachadas al sol.
-2. Ventila de noche creando corriente.
-3. Paños húmedos en nuca y muñecas, duchas templadas.
-4. Bebe agua de forma regular.
+1. Tapparelle e finestre chiuse di giorno sulle facciate al sole.
+2. Arieggia di notte creando corrente.
+3. Panni umidi su nuca e polsi, docce tiepide.
+4. Bevi acqua con regolarità.

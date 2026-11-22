@@ -8,22 +8,22 @@ import AffiliateNote from '../../components/AffiliateNote.astro';
 import ProductBox from '../../components/ProductBox.astro';
 import { catById } from '../../data/categorias';
 const eq = await getCollection('equipo');
-const crumbs = [{ name: 'Imprescindibles', href: '/indispensabili/' }];
+const crumbs = [{ name: 'Indispensabili', href: '/indispensabili/' }];
 ---
-<Base title="Imprescindibles: el equipo de emergencia que de verdad usarás" description="Qué estación de energía, radio, linterna frontal, powerbank, filtro o reserva de agua y comida tiene sentido en casa. Sin rankings: qué necesitas y cuál elegir." crumbs={crumbs}>
+<Base title="Indispensabili: l’attrezzatura di emergenza che userai davvero" description="Quale power station, radio, torcia frontale, power bank, filtro o scorta di acqua e cibo ha senso avere in casa. Niente classifiche: cosa ti serve e quale scegliere." crumbs={crumbs}>
   <section class="container section--tight">
     <Breadcrumbs items={crumbs} />
-    <p class="eyebrow"><Icon name="star" size={16} /> Imprescindibles</p>
-    <h1>Imprescindibles</h1>
-    <p class="lead">Lo que de verdad usarás en una emergencia, explicado sin humo. Empieza por lo básico (luz, radio, batería, agua) y amplía cuando lo tengas.</p>
+    <p class="eyebrow"><Icon name="star" size={16} /> Indispensabili</p>
+    <h1>Indispensabili</h1>
+    <p class="lead">Quello che userai davvero in un’emergenza, spiegato senza fumo. Parti dalle basi (luce, radio, batteria, acqua) e amplia quando le hai.</p>
     <div class="grid grid--3 eq">
       {eq.map((e) => (
         <a class="card" href={`/indispensabili/${e.id}/`}>
           <Photo k={e.data.photo} widths={[400, 700]} sizes="(min-width:1000px) 33vw, 100vw" ratio="16/9" />
           <div class="card__body">
-            <span class={`badge ${e.data.nivel === 'basico' ? 'badge--basic' : 'badge--advanced'}`}>{e.data.nivel === 'basico' ? 'Básico' : 'Avanzado'}</span>
+            <span class={`badge ${e.data.nivel === 'basico' ? 'badge--basic' : 'badge--advanced'}`}>{e.data.nivel === 'basico' ? 'Base' : 'Avanzato'}</span>
             <h2 class="h3">{e.data.title}</h2>
-            <p class="small muted">{catById(e.data.categoria).nombre} · {e.data.productos.length} opciones</p>
+            <p class="small muted">{catById(e.data.categoria).nombre} · {e.data.productos.length} opzioni</p>
           </div>
         </a>
       ))}
@@ -31,8 +31,8 @@ const crumbs = [{ name: 'Imprescindibles', href: '/indispensabili/' }];
   </section>
   <section class="section section--subtle">
     <div class="container">
-      <h2>Si solo compras tres cosas</h2>
-      <p class="muted">Lo mínimo para que un apagón sea una anécdota.</p>
+      <h2>Se compri solo tre cose</h2>
+      <p class="muted">Il minimo perché un blackout resti un aneddoto.</p>
       <div class="grid grid--3">
         <ProductBox id="petzl-actik-core" compact />
         <ProductBox id="midland-er300" compact />

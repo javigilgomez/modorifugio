@@ -1,136 +1,136 @@
 ---
-title: "Ataque químico: entra, cierra y sintoniza"
-nombre: Ataque químico
-subtitle: "Entra, cierra y sintoniza"
-description: "Qué hacer ante una nube tóxica, una fuga industrial o un ataque químico: señales, alejarse a contraviento o confinarse, descontaminación, ES-Alert y 112. Plan civil basado en Protección Civil, Ready.gov y la OMS."
+title: "Attacco chimico: entra, chiudi e sintonizzati"
+nombre: Attacco chimico
+subtitle: "Entra, chiudi e sintonizzati"
+description: "Cosa fare davanti a una nube tossica, una fuga industriale o un attacco chimico: segnali, allontanarsi controvento o ripararsi al chiuso, decontaminazione, IT-alert e 112. Piano civile basato su Protezione Civile, Ready.gov e OMS."
 icon: biohazard
 photo: quimico
 grupo: sociedad
 orden: 17
-resumen: "Sigue el ES-Alert y el 112. Si estás fuera, aléjate de la nube a contraviento y cuesta arriba, o entra en el edificio más cercano. Si te confinas: habitación interior alta, ventanas cerradas, ventilación apagada y rendijas selladas."
+resumen: "Segui IT-alert e il 112. Se sei fuori, allontanati dalla nube controvento e in salita, o entra nell'edificio più vicino. Se ti ripari al chiuso: stanza interna ai piani alti, finestre chiuse, ventilazione spenta e fessure sigillate."
 escena:
-  lugar: "Barrio junto a un polígono"
+  lugar: "Quartiere accanto alla zona industriale"
   hora: "18:40"
   texto: >-
-    18:40. En la calle huele raro: dulce, a lejía, a algo que no debería estar ahí. Un vecino se tapa la cara con la camiseta. En la acera hay pájaros quietos. Al fondo, hacia el polígono, se ve una niebla baja que no estaba hace diez minutos. Suenan los móviles a la vez. ES-Alert: «Incidente químico. Permanezca en el interior. Cierre puertas y ventanas. No salga hasta nuevo aviso». Alguien ya busca las llaves del coche. Otro quiere ir al colegio a recoger a su hijo.
+    18:40. In strada c'è un odore strano: dolciastro, di candeggina, di qualcosa che non dovrebbe esserci. Un vicino si copre il viso con la maglietta. Sul marciapiede ci sono uccelli immobili. In fondo, verso la zona industriale, si vede una nebbia bassa che dieci minuti fa non c'era. Suonano i telefoni tutti insieme. IT-alert: «Incidente chimico. Restate al chiuso. Chiudete porte e finestre. Non uscite fino a nuovo avviso». Qualcuno cerca già le chiavi dell'auto. Un altro vuole andare a scuola a prendere il figlio.
   gancho: >-
-    Las dos ideas son malas. El plan es más sencillo, y es el mismo si la causa es un accidente industrial o un acto deliberado.
+    Sono due cattive idee. Il piano è più semplice, ed è lo stesso che la causa sia un incidente industriale o un atto deliberato.
 senales:
-  - "Las autoridades envían un <strong>ES-Alert</strong>, suenan sirenas o la radio y la megafonía piden confinamiento o evacuación por un incidente químico."
-  - "Un olor extraño e intenso (a lejía, a almendra, a huevo, a hierba recién cortada o simplemente «a químico») o una <strong>niebla o bruma que no se explica</strong>."
-  - "Varias personas a la vez con irritación de ojos, tos, ahogo, náuseas o pérdida de coordinación, o gente que se desploma en la misma zona."
-  - "Aves, insectos u otros animales muertos o atontados en un área concreta, sin una causa evidente."
+  - "Le autorità inviano un <strong>IT-alert</strong>, suonano le sirene oppure radio e altoparlanti chiedono di ripararsi al chiuso o di evacuare per un incidente chimico."
+  - "Un odore strano e intenso (di candeggina, di mandorla, di uova marce, di erba tagliata o semplicemente «di chimico») o una <strong>nebbia o foschia senza spiegazione</strong>."
+  - "Più persone insieme con bruciore agli occhi, tosse, fiato corto, nausea o perdita di coordinazione, o gente che crolla nella stessa zona."
+  - "Uccelli, insetti o altri animali morti o storditi in un'area precisa, senza una causa evidente."
 primero:
-  - "<strong>Sigue el ES-Alert y el 112</strong>: si ordenan evacuar o confinar, haz exactamente eso."
-  - "<strong>Si estás fuera</strong> y no hay aún instrucción: aléjate de la nube a contraviento y cuesta arriba, o entra en el edificio sólido más cercano. No pases a través de la niebla."
-  - "<strong>Si te confinas</strong>: habitación interior alta, con pocas ventanas. Cierra, apaga la ventilación y sella rendijas con plástico y cinta."
-  - "<strong>Si te has expuesto</strong>: quítate la ropa (córtala si se saca por la cabeza), métela en una bolsa y lávate con agua y jabón, sin restregar."
-  - "<strong>No vayas a recoger a nadie</strong> y no salgas hasta el aviso oficial."
+  - "<strong>Segui IT-alert e il 112</strong>: se ordinano di evacuare o di restare al chiuso, fai esattamente quello."
+  - "<strong>Se sei fuori</strong> e non c'è ancora un'istruzione: allontanati dalla nube controvento e in salita, o entra nell'edificio solido più vicino. Non attraversare la nebbia."
+  - "<strong>Se ti ripari al chiuso</strong>: stanza interna ai piani alti, con poche finestre. Chiudi, spegni la ventilazione e sigilla le fessure con plastica e nastro."
+  - "<strong>Se sei stato esposto</strong>: togli i vestiti (tagliali se si sfilano dalla testa), mettili in un sacco e lavati con acqua e sapone, senza strofinare."
+  - "<strong>Non andare a prendere nessuno</strong> e non uscire fino all'avviso ufficiale."
 fases:
-  - titulo: Primeros minutos
-    cuando: "Al notar la nube o recibir el aviso"
+  - titulo: Primi minuti
+    cuando: "Quando noti la nube o ricevi l'avviso"
     pasos:
-      - { t: "Obedece el ES-Alert, la radio oficial o las indicaciones del 112. Si dicen evacuar, evacúa; si dicen confinarte, confínate. No improvises en contra de la instrucción.", critico: true }
-      - { t: "Si estás en la calle y no hay aún instrucción clara: aléjate de la fuente a contraviento (o de través) y cuesta arriba. No entres en la niebla ni pises charcos o polvo. Entra en el primer edificio sólido que encuentres.", critico: true }
-      - "Un coche no sirve para confinarse: en ciudad, aparca y métete en un edificio. Si vas por carretera y no hay nada cerca, sube las ventanillas, apaga la climatización y no pares hasta el siguiente edificio."
-      - "Tápate nariz y boca con un paño o una mascarilla mientras te pones a cubierto: reduce molestias, pero no es una protección completa."
-      - "Enciende la radio a pilas y ten el móvil a mano para el ES-Alert. Llama al 112 solo si hay heridos, si no te encuentras bien o si puedes dar una ubicación útil del incidente; no satures la línea para preguntar."
-  - titulo: Confinamiento
-    cuando: "Mientras dure el aviso"
+      - { t: "Obbedisci a IT-alert, alla radio ufficiale o alle indicazioni del 112. Se dicono di evacuare, evacua; se dicono di restare al chiuso, resta. Non improvvisare contro l'istruzione.", critico: true }
+      - { t: "Se sei in strada e non c'è ancora un'istruzione chiara, allontanati dalla sorgente controvento (o di traverso) e in salita. Non entrare nella nebbia né calpestare pozzanghere o polvere. Entra nel primo edificio solido che trovi.", critico: true }
+      - "L'auto non serve come riparo: in città parcheggia ed entra in un edificio. Se sei su strada extraurbana e non c'è nulla vicino, chiudi i finestrini, spegni la climatizzazione e non fermarti fino al prossimo edificio."
+      - "Copri naso e bocca con un panno o una mascherina mentre ti metti al riparo: riduce il fastidio, ma non è una protezione completa."
+      - "Accendi la radio a pile e tieni il telefono a portata per IT-alert. Chiama il 112 solo se ci sono feriti, se stai male o se puoi dare una posizione utile dell'incidente; non intasare la linea per chiedere informazioni."
+  - titulo: Riparo al chiuso
+    cuando: "Finché dura l'avviso"
     pasos:
-      - { t: "Quédate en una habitación interior de una planta alta, con el menor número de ventanas posible. Evita sótanos y garajes: muchos gases se acumulan abajo (al revés que en una emergencia nuclear).", critico: true }
-      - "Cierra puertas y ventanas, baja persianas y apaga ventiladores, aire acondicionado, calefacción por aire y extractores. Tapa desagües (tapón en fregaderos, tapa del váter)."
-      - "Sella rendijas de puertas, ventanas y rejillas con cinta americana y lámina de plástico, o con toallas o trapos húmedos si no tienes plástico. El sellado es temporal: las autoridades no suelen pedir más de unas horas."
-      - "Trae a las mascotas. Consume solo agua embotellada y alimentos que estuvieran cerrados dentro de casa."
-      - "No vayas a recoger a los niños al colegio ni a familiares a residencias: esos centros tienen su propio plan. Al salir, te pones en peligro tú y a ellos."
-  - titulo: Si te has expuesto
-    cuando: "En cuanto estés a cubierto"
+      - { t: "Resta in una stanza interna di un piano alto, con meno finestre possibile. Evita cantine e garage: molti gas si accumulano in basso (al contrario di un'emergenza nucleare).", critico: true }
+      - "Chiudi porte e finestre, abbassa le tapparelle e spegni ventilatori, aria condizionata, riscaldamento ad aria e cappe. Tappa gli scarichi (tappo nei lavandini, coperchio del WC)."
+      - "Sigilla le fessure di porte, finestre e griglie con nastro americano e telo di plastica, o con asciugamani o stracci bagnati se non hai la plastica. La sigillatura è temporanea: di solito le autorità non chiedono più di qualche ora."
+      - "Fai entrare gli animali. Consuma solo acqua in bottiglia e alimenti che erano chiusi dentro casa."
+      - "Non andare a prendere i bambini a scuola né i parenti in RSA: quelle strutture hanno il loro piano. Uscendo metti in pericolo te e loro."
+  - titulo: Se sei stato esposto
+    cuando: "Appena sei al riparo"
     pasos:
-      - { t: "Quítate toda la ropa que haya estado en contacto con el exterior. Si se saca por la cabeza, córtala para no pasarla por ojos, nariz y boca. Métela en una bolsa de plástico y ciérrala.", critico: true }
-      - { t: "Lávate la piel y el pelo con agua templada y jabón, sin restregar con fuerza. Aclara los ojos con agua. No uses lejía ni otros productos en la piel.", critico: true }
-      - "Si ayudas a otra persona a descontaminarse, evita el contacto con su ropa y lávate después las manos y la piel expuesta."
-      - "Las lentillas se desechan. Las gafas se pueden aclarar con agua (o, si lo indican los sanitarios, desinfectar y enjuagar bien) antes de volver a usarlas."
-      - "Si hay ahogo, quemazón, vómitos, confusión o alguien no responde, llama al 112. Di que puede tratarse de una exposición química y dónde estáis."
-  - titulo: Si ordenan evacuar
-    cuando: "Por indicación oficial"
+      - { t: "Togli tutti i vestiti che sono stati a contatto con l'esterno. Se si sfilano dalla testa, tagliali per non farli passare su occhi, naso e bocca. Mettili in un sacco di plastica e chiudilo.", critico: true }
+      - { t: "Lava pelle e capelli con acqua tiepida e sapone, senza strofinare forte. Sciacqua gli occhi con acqua. Non usare candeggina né altri prodotti sulla pelle.", critico: true }
+      - "Se aiuti un'altra persona a decontaminarsi, evita il contatto con i suoi vestiti e poi lavati mani e pelle esposta."
+      - "Le lenti a contatto vanno buttate. Gli occhiali si possono sciacquare con acqua (o, se lo indicano i sanitari, disinfettare e risciacquare bene) prima di rimetterli."
+      - "Se c'è fiato corto, bruciore, vomito, confusione o qualcuno non risponde, chiama il 112. Di' che può trattarsi di un'esposizione chimica e dove siete."
+  - titulo: Se ordinano di evacuare
+    cuando: "Su indicazione ufficiale"
     pasos:
-      - "Sal por la ruta que indiquen, no por la que te parezca más corta si pasa por la zona afectada."
-      - "Lleva documentos, medicación, mochila de emergencia y mascotas. Cierra gas, luz y agua si da tiempo."
-      - "No vuelvas a casa ni salgas a «echar una mano» en la calle hasta que las autoridades digan que es seguro."
+      - "Esci dal percorso indicato, non da quello che ti sembra più breve se attraversa la zona colpita."
+      - "Porta documenti, farmaci, zaino di emergenza e animali. Chiudi gas, luce e acqua se c'è tempo."
+      - "Non tornare a casa e non uscire a «dare una mano» in strada finché le autorità non dicono che è sicuro."
 noHagas:
-  - "Acercarte a la nube, a un charco o a una bruma «a ver qué es», ni grabar el incidente de cerca."
-  - "Usar el coche como refugio, salvo el tiempo justo para llegar a un edificio, con ventanillas subidas y climatización apagada."
-  - "Confinarte en un sótano o un garaje si se trata de una nube tóxica."
-  - "Ir a recoger a niños o mayores a colegios y residencias mientras rige el confinamiento."
-  - "Fumar, encender fuego o hacer chispas: algunos vapores son inflamables."
-  - "Restregar la piel, usar lejía en el cuerpo o «neutralizar» con productos de limpieza."
-  - "Salir a ayudar a extraños en la calle antes de que lo autoricen: puedes convertirte en otra víctima."
-  - "Difundir rumores o audios no oficiales."
+  - "Avvicinarti alla nube, a una pozza o a una foschia «per vedere cos'è», o filmare l'incidente da vicino."
+  - "Usare l'auto come riparo, se non per il tempo strettamente necessario a raggiungere un edificio, con i finestrini chiusi e la climatizzazione spenta."
+  - "Ripararti in una cantina o in un garage se si tratta di una nube tossica."
+  - "Andare a prendere bambini o anziani a scuole e RSA mentre vige il riparo al chiuso."
+  - "Fumare, accendere fuochi o fare scintille: alcuni vapori sono infiammabili."
+  - "Strofinare la pelle, usare candeggina sul corpo o «neutralizzare» con prodotti per la pulizia."
+  - "Uscire ad aiutare sconosciuti in strada prima dell'autorizzazione: puoi diventare un'altra vittima."
+  - "Diffondere voci o audio non ufficiali."
 despues:
-  - "No salgas ni ventiles hasta que lo digan las autoridades. Cuando den el aviso, abre ventanas y deja entrar aire limpio: el aire que quedó sellado dentro puede no ser el mejor."
-  - "No consumas alimentos que estuvieran al aire libre, ni productos de huerta de la zona, hasta que lo autoricen."
-  - "Si tuviste síntomas o te descontaminaste, sigue las indicaciones sanitarias y consérvalas por si hay un seguimiento."
-  - "La ropa que metiste en la bolsa no se lava en casa sin indicación: pregunta a los servicios de emergencia qué hacer con ella."
-  - "Revisa el kit de sellado y reponlo. Anota qué falló (cinta, plástico recortado, radio, quién se encarga de las mascotas)."
+  - "Non uscire né arieggiare finché non lo dicono le autorità. Quando arriva l'avviso, apri le finestre e fai entrare aria pulita: l'aria rimasta sigillata dentro potrebbe non essere la migliore."
+  - "Non consumare alimenti rimasti all'aperto né prodotti degli orti della zona finché non lo autorizzano."
+  - "Se hai avuto sintomi o ti sei decontaminato, segui le indicazioni sanitarie e conservale in caso di controlli successivi."
+  - "I vestiti chiusi nel sacco non si lavano a casa senza indicazione: chiedi ai soccorritori cosa farne."
+  - "Controlla il kit di sigillatura e reintegralo. Annota cosa non ha funzionato (nastro, plastica pretagliata, radio, chi si occupa degli animali)."
 prepara:
   basico:
-    - "Radio a pilas o de manivela"
-    - "Cinta americana ancha"
-    - "Lámina de plástico de polietileno para sellar ventanas y rendijas"
-    - "Tijeras"
-    - "Toallas o trapos para rendijas"
-    - "Agua y comida envasada para 3 días"
-    - "Habitación interior alta, con pocas ventanas, identificada de antemano"
+    - "Radio a pile o a manovella"
+    - "Nastro americano largo"
+    - "Telo di plastica in polietilene per sigillare finestre e fessure"
+    - "Forbici"
+    - "Asciugamani o stracci per le fessure"
+    - "Acqua e cibo confezionato per 3 giorni"
+    - "Stanza interna ai piani alti, con poche finestre, individuata in anticipo"
   avanzado:
-    - "Máscara antigás con filtros NBC de 40 mm, con práctica de ajuste"
-    - "Traje de protección química tipo Tyvek, guantes de nitrilo, cubrebotas y cinta americana para las costuras"
-    - "Mascarillas FFP3 (ayudan a reducir molestias, no sustituyen a una máscara con filtro ni al confinamiento)"
-    - "Plástico recortado y etiquetado de antemano para tus ventanas y rejillas"
-    - "Mochila 72 h por si ordenan evacuar"
+    - "Maschera antigas con filtri NBC da 40 mm, con prova di tenuta"
+    - "Tuta di protezione chimica tipo Tyvek, guanti in nitrile, copriscarpe e nastro americano per le cuciture"
+    - "Mascherine FFP3 (riducono il fastidio, non sostituiscono una maschera con filtro né il riparo al chiuso)"
+    - "Plastica pretagliata ed etichettata in anticipo per finestre e griglie"
+    - "Zaino 72 ore nel caso ordinino di evacuare"
 categorias: [salute-e-primo-soccorso, comunicazioni, casa-caldo-e-freddo, zaino-72h]
 comparativas: [radio-di-emergenza]
-latam: "En México, Colombia, Chile, Perú o Argentina los pasos son los mismos (confinarse o alejarse a contraviento, según indiquen las autoridades). Cambia el número de emergencias (911 en México y Argentina, 123 en Colombia, 131/132/133 en Chile, 105/116/106 en Perú). <a href='/numeri-di-emergenza/'>Ver todos los teléfonos</a>."
 faq:
-  - q: "¿Me confino o salgo corriendo?"
-    a: "Haz lo que indiquen las autoridades. Si no hay aún instrucción y estás fuera, lo más seguro suele ser alejarte de la nube a contraviento y cuesta arriba, o entrar en el edificio sólido más cercano. Si ya estás dentro, o si llega un aviso de confinamiento, quédate, cierra y sella. Evacuar por tu cuenta puede meterte en la nube."
-  - q: "¿Puedo ir a buscar a los niños al colegio?"
-    a: "No, mientras rija el confinamiento. Los centros escolares y las residencias tienen planes propios y saben cómo proteger a quien está a su cargo. Salir te expone a ti y puede exponerles a ellos."
-  - q: "¿El sótano protege?"
-    a: "En una emergencia nuclear, sí: hay más material sobre tu cabeza. En una nube tóxica, no: muchos gases son más densos que el aire y se acumulan en sótanos y garajes. Elige una habitación interior de una planta alta. El plan nuclear está en su propio playbook."
-  - q: "¿Una mascarilla FFP2 o FFP3 es suficiente?"
-    a: "No del todo. Protección Civil y los servicios de emergencias recuerdan que las mascarillas convencionales, incluidas las FFP2 y FFP3, no protegen por completo frente a una nube tóxica, aunque pueden reducir el daño y las molestias mientras te pones a cubierto. Lo que de verdad protege es el edificio cerrado y, si lo tienes y sabes usarla, una máscara antigás con filtro adecuado."
-  - q: "¿Debo tener un traje hazmat en casa?"
-    a: "Un buzo desechable de categoría III tipo 5/6 (tipo Tyvek) barre partículas y salpicaduras, no gases, y no es un traje militar NBQ. Es un complemento, no un plan. Detalles, límites y el resto del equipo están en la página de Salud nivel Prepper."
+  - q: "Mi riparo al chiuso o scappo?"
+    a: "Fai ciò che indicano le autorità. Se non c'è ancora un'istruzione e sei fuori, di solito la cosa più sicura è allontanarti dalla nube controvento e in salita, o entrare nell'edificio solido più vicino. Se sei già dentro, o arriva un avviso di riparo al chiuso, resta, chiudi e sigilla. Evacuare di tua iniziativa può portarti dentro la nube."
+  - q: "Posso andare a prendere i bambini a scuola?"
+    a: "No, finché vige il riparo al chiuso. Scuole e RSA hanno piani propri e sanno come proteggere chi è affidato a loro. Uscire espone te e può esporre anche loro."
+  - q: "La cantina protegge?"
+    a: "In un'emergenza nucleare sì: c'è più materiale sopra la tua testa. In una nube tossica no: molti gas sono più densi dell'aria e si accumulano in cantine e garage. Scegli una stanza interna ai piani alti. Il piano nucleare ha il suo playbook."
+  - q: "Una mascherina FFP2 o FFP3 basta?"
+    a: "Non del tutto. Le mascherine comuni, comprese FFP2 e FFP3, non proteggono completamente da una nube tossica, anche se possono ridurre danni e fastidi mentre ti metti al riparo. Ciò che protegge davvero è l'edificio chiuso e, se ce l'hai e sai usarla, una maschera antigas con il filtro adeguato."
+  - q: "Devo tenere in casa una tuta hazmat?"
+    a: "Una tuta monouso di categoria III tipo 5/6 (tipo Tyvek) ferma particelle e schizzi, non i gas, e non è una tuta militare NBC. È un complemento, non un piano. Dettagli, limiti e il resto dell'attrezzatura sono nella pagina Salute livello Prepper."
+  - q: "Come so se vicino a casa c'è un impianto a rischio?"
+    a: "Gli stabilimenti a rischio di incidente rilevante (direttiva Seveso) sono censiti dal Ministero dell'Ambiente e hanno piani di emergenza esterna preparati dalle Prefetture. Il tuo Comune deve informare la popolazione su cosa fare: cerca il piano sul sito comunale o della Prefettura."
 fuentes:
-  - { nombre: "Protección Civil: sistema de avisos a la población (ES-Alert)", url: "https://www.proteccioncivil.es/coordinacion/redes/ran/public-warning-system" }
-  - { nombre: "Generalitat de Catalunya: cómo confinarse ante un riesgo químico", url: "https://interior.gencat.cat/es/arees_dactuacio/proteccio_civil/consells_autoproteccio_emergencia/riscos_tecnologics/risc_quimic/faqs-risc-quimic/si-sindica-el-confinament-com-ho-he-de-fer/index.html" }
-  - { nombre: "Gobierno Vasco: recomendaciones a la población en emergencia química", url: "https://www.euskadi.eus/recomendaciones-riesgo-quimico/web01-s2segur/es/" }
-  - { nombre: "Ready.gov (FEMA): incidentes con productos químicos y materiales peligrosos", url: "https://www.ready.gov/hazmat" }
-  - { nombre: "CDC: qué hacer en una emergencia química", url: "https://www.cdc.gov/chemical-emergencies/response/" }
-  - { nombre: "OMS: qué hacer en caso de una liberación química", url: "https://www.who.int/news-room/questions-and-answers/item/deliberate-events-chemical-release" }
+  - { nombre: "Protezione Civile: rischio industriale", url: "https://rischi.protezionecivile.gov.it/it/industriale/" }
+  - { nombre: "IT-alert: il sistema di allarme pubblico", url: "https://www.it-alert.gov.it/it/" }
+  - { nombre: "Ready.gov (FEMA): incidenti con sostanze chimiche e materiali pericolosi", url: "https://www.ready.gov/hazmat" }
+  - { nombre: "CDC: cosa fare in un'emergenza chimica", url: "https://www.cdc.gov/chemical-emergencies/response/" }
+  - { nombre: "OMS: cosa fare in caso di rilascio chimico", url: "https://www.who.int/news-room/questions-and-answers/item/deliberate-events-chemical-release" }
 actualizado: 2026-11-22
 ---
 
-## Accidente o ataque: el plan civil es el mismo
+## Incidente o attacco: il piano civile è lo stesso
 
-Una nube tóxica en una ciudad española es, de largo, más probable por un **accidente industrial** o un incidente en el transporte que por un acto deliberado. Los pasos para la población son los mismos. Este playbook no entra en agentes, ni en cómo se obtienen ni en cómo se usan: solo en **cómo protegerte**, siguiendo a Protección Civil, a los servicios de emergencias, a Ready.gov y a la OMS.
+Una nube tossica in una città italiana è di gran lunga più probabile per un **incidente industriale** o un incidente nel trasporto di merci pericolose che per un atto deliberato. L'Italia lo sa dal 1976: la nube di diossina di Seveso ha dato il nome alla direttiva europea sugli impianti a rischio. I passi per la popolazione sono gli stessi. Questo playbook non parla di agenti, né di come si ottengono o si usano: solo di **come proteggerti**, seguendo Protezione Civile, soccorritori, Ready.gov e OMS.
 
-Lo que de verdad reduce la exposición es **un edificio cerrado** o **salir de la trayectoria de la nube**. El material (cinta, plástico, una máscara, un traje tipo Tyvek) es un complemento. El detalle del equipo y de sus límites está en [Salud nivel Prepper](/preparati/salute-e-primo-soccorso/prepper/).
+Quello che riduce davvero l'esposizione è **un edificio chiuso** o **uscire dalla traiettoria della nube**. Il materiale (nastro, plastica, una maschera, una tuta tipo Tyvek) è un complemento. Il dettaglio dell'attrezzatura e dei suoi limiti è in [Salute livello Prepper](/preparati/salute-e-primo-soccorso/prepper/).
 
-## Contraviento, cuesta arriba, o dentro
+## Controvento, in salita, o dentro
 
-Si estás al aire libre y puedes moverte sin atravesar la nube, aléjate **a contraviento** (o de través) y **cuesta arriba**. Las guías de FEMA y de la OMS coinciden en eso. En cuanto puedas, entra en un edificio: las paredes y el hecho de cerrar ventanas y ventilación cortan gran parte de lo que flota fuera.
+Se sei all'aperto e puoi muoverti senza attraversare la nube, allontanati **controvento** (o di traverso) e **in salita**. Le guide di FEMA e OMS concordano. Appena puoi, entra in un edificio: i muri e la chiusura di finestre e ventilazione bloccano gran parte di ciò che fluttua fuori.
 
-Si el aviso es de **confinamiento**, o si ya estás dentro, no salgas. Elige una habitación **interior y alta**, con pocas ventanas. Evita sótanos y garajes. Ahí está la diferencia con una [emergencia nuclear](/playbook/emergenza-nucleare/): frente a la radiación conviene estar bajo más material; frente a una nube tóxica, conviene no estar en el punto más bajo del edificio.
+Se l'avviso è di **riparo al chiuso**, o sei già dentro, non uscire. Scegli una stanza **interna e alta**, con poche finestre. Evita cantine e garage. Qui sta la differenza con un'[emergenza nucleare](/playbook/emergenza-nucleare/): contro le radiazioni conviene avere più materiale sopra di sé; contro una nube tossica conviene non stare nel punto più basso dell'edificio.
 
-El sellado con **plástico y cinta americana** (o toallas húmedas) es una medida temporal. Ready.gov recuerda que las autoridades rara vez piden más de dos o tres horas de habitación sellada: pasado ese tiempo, el aire del exterior se va colando y, cuando den el aviso, hay que ventilar.
+La sigillatura con **plastica e nastro americano** (o asciugamani bagnati) è una misura temporanea. Ready.gov ricorda che le autorità raramente chiedono più di due o tre ore di stanza sigillata: passato quel tempo l'aria esterna filtra comunque e, quando arriva l'avviso, bisogna arieggiare.
 
-## Descontaminar sin hacer más daño
+## Decontaminarsi senza fare altri danni
 
-Si has estado fuera, la ropa se lleva una buena parte de lo que te ha podido quedar encima. Quítala, guárdala en una bolsa cerrada y lávate con **agua y jabón, sin restregar**. No uses lejía ni «trucos» de limpieza en la piel. Si no te encuentras bien, el 112.
+Se sei stato fuori, i vestiti portano via una buona parte di ciò che ti si è depositato addosso. Toglili, chiudili in un sacco e lavati con **acqua e sapone, senza strofinare**. Niente candeggina né «trucchi» di pulizia sulla pelle. Se stai male, il 112.
 
-Ayudar a otros solo tiene sentido si puedes hacerlo **sin exponerte**: no salgas a la calle a socorrer antes de que lo autoricen. Dentro, si ayudas a alguien a descontaminarse, evita su ropa y lávate después.
+Aiutare gli altri ha senso solo se puoi farlo **senza esporti**: non uscire in strada a soccorrere prima dell'autorizzazione. In casa, se aiuti qualcuno a decontaminarsi, evita i suoi vestiti e poi lavati.
 
-## Lo que no te va a salvar por sí solo
+## Cosa non ti salverà da solo
 
-Una FFP2 o una FFP3 **no equivalen** a una máscara con filtro, y un traje tipo Tyvek **no es un traje estanco a gases**. Tenerlos puede ayudar; creer que con eso puedes pasear por la nube es un error peligroso. El plan es obedecer el aviso, alejarte o confinarte, y descontaminarte si hace falta.
+Una FFP2 o una FFP3 **non equivalgono** a una maschera con filtro, e una tuta tipo Tyvek **non è a tenuta di gas**. Averle può aiutare; credere che bastino per passeggiare nella nube è un errore pericoloso. Il piano è obbedire all'avviso, allontanarsi o ripararsi al chiuso, e decontaminarsi se serve.

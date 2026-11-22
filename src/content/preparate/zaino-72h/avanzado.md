@@ -1,31 +1,31 @@
 ---
-title: "Mochila de evacuación avanzada: más autonomía, mismo peso"
-description: "Mochila de evacuación avanzada (bug-out bag): filtrado de agua, cocina ligera, refugio, navegación y kit de coche, con criterios para no pasarte de peso."
+title: "Zaino di evacuazione avanzato: più autonomia, stesso peso"
+description: "Zaino di evacuazione avanzato (bug-out bag): filtraggio dell'acqua, cucina leggera, riparo, orientamento e kit per l'auto, con criteri per non esagerare con il peso."
 categoria: zaino-72h
 nivel: avanzado
-resumen: "Sustituye peso por capacidad: filtro en vez de litros de agua, liofilizados, refugio ligero, navegación sin móvil y un kit complementario en el coche."
+resumen: "Sostituisci peso con capacità: un filtro invece di litri d'acqua, liofilizzati, riparo leggero, orientamento senza telefono e un kit complementare in auto."
 checklist:
-  - { item: "Filtro de agua de 0,1 µm + botella plegable" }
-  - { item: "Comida liofilizada o raciones de emergencia" }
-  - { item: "Hornillo ligero, cartucho y cerillas o encendedor" }
-  - { item: "Saco de dormir ligero o saco de vivac" }
-  - { item: "Toldo (tarp) o poncho-refugio y cordino" }
-  - { item: "Mapa de tu provincia y brújula" }
-  - { item: "Capas de ropa técnica y guantes" }
-  - { item: "Botiquín ampliado" }
-  - { item: "Kit de coche: agua, mantas, cargador, chaleco y triángulos o baliza V16" }
+  - { item: "Filtro per l'acqua da 0,1 µm + borraccia pieghevole" }
+  - { item: "Cibo liofilizzato o razioni di emergenza" }
+  - { item: "Fornellino leggero, cartuccia e fiammiferi o accendino" }
+  - { item: "Sacco a pelo leggero o sacco da bivacco" }
+  - { item: "Telo (tarp) o poncho-riparo e cordino" }
+  - { item: "Mappa della tua provincia e bussola" }
+  - { item: "Strati di abbigliamento tecnico e guanti" }
+  - { item: "Kit di primo soccorso ampliato" }
+  - { item: "Kit per l'auto: acqua, coperte, caricatore, giubbotto retroriflettente e triangolo" }
 productos: [sawyer-mini, katadyn-befree, kaito-ka500, datrex-3600, petzl-actik-core]
 comparativas: [filtri-acqua, torce-frontali, cibo-a-lunga-conservazione]
-playbooks: [evacuazione, incendio-boschivo, terremoto]
+playbooks: [evacuazione, incendio-boschivo, terremoto, eruzione-vulcanica]
 fuentes:
-  - { nombre: "Comisión Europea: Estrategia de Preparación de la Unión", url: "https://spain.representation.ec.europa.eu/noticias-eventos/noticias-0/estrategia-de-preparacion-de-la-union-para-prevenir-amenazas-y-crisis-emergentes-y-reaccionar-frente-2025-03-26_es" }
+  - { nombre: "Commissione europea: Strategia dell'Unione sulla preparazione", url: "https://ec.europa.eu/commission/presscorner/detail/it/ip_25_856" }
 actualizado: 2026-11-22
 ---
 
-## Peso frente a capacidad
+## Peso contro capacità
 
-El agua pesa 1 kg por litro: tres días de agua para una persona son casi 9 kg. Por eso la mochila avanzada **lleva un filtro y poca agua**, y sabe dónde encontrar más. Lo mismo con la comida: los liofilizados pesan muy poco por caloría, a cambio de necesitar agua caliente.
+L'acqua pesa 1 kg al litro: tre giorni d'acqua per una persona sono quasi 9 kg. Per questo lo zaino avanzato **porta un filtro e poca acqua**, e sa dove trovarne altra. Lo stesso vale per il cibo: i liofilizzati pesano pochissimo per caloria, ma richiedono acqua calda.
 
-## Pruébala
+## Mettilo alla prova
 
-Sal un fin de semana con tu mochila de evacuación y nada más. Descubrirás qué sobra, qué falta y qué te hace daño en la espalda.
+Esci per un fine settimana con il tuo zaino di evacuazione e nient'altro. Scoprirai cosa avanza, cosa manca e cosa ti fa male alla schiena.

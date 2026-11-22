@@ -9,41 +9,41 @@ const pbs = (await getCollection('playbooks')).sort((a, b) => a.data.orden - b.d
   <div class="container container--wide">
     <div class="top">
       <div class="brand">
-        <img src="/brand/logo-horizontal-simple-dark.svg" alt="Modo Refugio" width="193" height="40" loading="lazy" />
-        <p>{SITE.tagline} Guías claras para España y Latinoamérica, basadas en fuentes oficiales y sin alarmismo.</p>
-        <p class="sos"><Icon name="phone" size={18} /> En una emergencia real llama al <strong>112</strong> (España y UE). <a href="/numeri-di-emergenza/">Otros países →</a></p>
+        <img src="/brand/logo-horizontal-simple-dark.svg" alt="Modo Rifugio" width="193" height="40" loading="lazy" />
+        <p>{SITE.tagline} Guide chiare per l’Italia, basate su fonti ufficiali e senza allarmismi.</p>
+        <p class="sos"><Icon name="phone" size={18} /> In una vera emergenza chiama il <strong>112</strong> (Italia e UE). <a href="/numeri-di-emergenza/">Altri numeri →</a></p>
       </div>
       <div>
         <h3>The Playbook</h3>
-        <ul>{pbs.slice(0, 8).map((p) => <li><a href={`/playbook/${p.id}/`}>{p.data.nombre}</a></li>)}<li><a href="/playbook/">Ver todos →</a></li></ul>
+        <ul>{pbs.slice(0, 8).map((p) => <li><a href={`/playbook/${p.id}/`}>{p.data.nombre}</a></li>)}<li><a href="/playbook/">Vedi tutti →</a></li></ul>
       </div>
       <div>
-        <h3>Prepárate</h3>
-        <ul>{CATEGORIAS.slice(0, 8).map((c) => <li><a href={`/preparati/${c.id}/`}>{c.nombre}</a></li>)}<li><a href="/preparati/">Ver todo →</a></li></ul>
+        <h3>Preparati</h3>
+        <ul>{CATEGORIAS.slice(0, 8).map((c) => <li><a href={`/preparati/${c.id}/`}>{c.nombre}</a></li>)}<li><a href="/preparati/">Vedi tutto →</a></li></ul>
       </div>
       <div>
-        <h3>Modo Refugio</h3>
+        <h3>Modo Rifugio</h3>
         <ul>
-          <li><a href="/inizia-qui/">Empieza aquí</a></li>
-          <li><a href="/indispensabili/">Imprescindibles</a></li>
-          <li><a href="/strumenti/">Herramientas</a></li>
-          <li><a href="/download/">Descargas PDF</a></li>
-          <li><a href="/chi-siamo/">Quiénes somos y método</a></li>
+          <li><a href="/inizia-qui/">Inizia qui</a></li>
+          <li><a href="/indispensabili/">Indispensabili</a></li>
+          <li><a href="/strumenti/">Strumenti</a></li>
+          <li><a href="/download/">Download PDF</a></li>
+          <li><a href="/chi-siamo/">Chi siamo e metodo</a></li>
           <li><a href={`mailto:${OWNER.email}`}>{OWNER.email}</a></li>
-          <li><a href="/numeri-di-emergenza/">Teléfonos de emergencia</a></li>
+          <li><a href="/numeri-di-emergenza/">Numeri di emergenza</a></li>
         </ul>
       </div>
     </div>
-    <p class="disclosure"><Icon name="info" size={16} /> {AFFILIATE.amazonDisclosure} Algunos enlaces de esta web son de afiliado: si compras a través de ellos, recibimos una pequeña comisión sin coste para ti. <a href="/informativa-affiliazione/">Más información</a>.</p>
-    <p class="disclaimer">La información de Modo Refugio es divulgativa y no sustituye las indicaciones de Protección Civil, el 112, las autoridades sanitarias ni de tu médico. Ante una emergencia, sigue siempre las instrucciones oficiales.</p>
+    <p class="disclosure"><Icon name="info" size={16} /> {AFFILIATE.amazonDisclosure} Alcuni link di questo sito sono di affiliazione: se acquisti tramite questi link riceviamo una piccola commissione, senza costi aggiuntivi per te. <a href="/informativa-affiliazione/">Maggiori informazioni</a>.</p>
+    <p class="disclaimer">Le informazioni di Modo Rifugio sono divulgative e non sostituiscono le indicazioni della Protezione Civile, del 112, delle autorità sanitarie o del tuo medico. In caso di emergenza segui sempre le istruzioni ufficiali.</p>
     <div class="bottom">
-      <span>© {new Date().getFullYear()} Modo Refugio · <a href={`mailto:${OWNER.email}`}>{OWNER.email}</a></span>
+      <span>© {new Date().getFullYear()} Modo Rifugio · <a href={`mailto:${OWNER.email}`}>{OWNER.email}</a></span>
       <nav aria-label="Legal">
-        <a href="/note-legali/">Aviso legal</a>
-        <a href="/privacy/">Privacidad</a>
-        <a href="/cookie/">Cookies</a>
-        <a href="/informativa-affiliazione/">Afiliados</a>
-        <button type="button" class="linkbtn" data-cookie-open>Preferencias de cookies</button>
+        <a href="/note-legali/">Note legali</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/cookie/">Cookie</a>
+        <a href="/informativa-affiliazione/">Affiliazione</a>
+        <button type="button" class="linkbtn" data-cookie-open>Preferenze cookie</button>
       </nav>
     </div>
   </div>

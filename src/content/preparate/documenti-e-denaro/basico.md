@@ -1,29 +1,29 @@
 ---
-title: "Documentos y dinero para emergencias: lo básico"
-description: "Qué documentos tener copiados y a mano, cuánto efectivo guardar y cómo protegerlo todo para una emergencia o una evacuación."
+title: "Documenti e soldi per le emergenze: le basi"
+description: "Quali documenti tenere in copia e a portata di mano, quanti contanti conservare e come proteggere tutto per un'emergenza o un'evacuazione."
 categoria: documenti-e-denaro
 nivel: basico
-resumen: "Efectivo en billetes pequeños para unos días, copias de los documentos importantes en una funda estanca y una lista de contactos en papel."
+resumen: "Contanti in banconote di piccolo taglio per qualche giorno, copie dei documenti importanti in una busta stagna e un elenco dei contatti su carta."
 checklist:
-  - { item: "Efectivo en billetes pequeños y monedas", nota: "Lo suficiente para unos días de gastos básicos de tu hogar (comida, farmacia, transporte)." }
-  - { item: "Copias de DNI/NIE/pasaporte de toda la familia" }
-  - { item: "Tarjeta sanitaria, informes médicos y recetas" }
-  - { item: "Pólizas de seguro (hogar, vida, coche) con teléfonos de asistencia" }
-  - { item: "Libro de familia y documentos de los niños" }
-  - { item: "Lista de contactos y teléfonos del banco en papel" }
-  - { item: "Funda o bolsa estanca para guardarlo todo" }
+  - { item: "Contanti in banconote di piccolo taglio e monete", nota: "Abbastanza per qualche giorno di spese essenziali della tua famiglia (cibo, farmacia, trasporti)." }
+  - { item: "Copie di carta d'identità, passaporto o permesso di soggiorno di tutta la famiglia" }
+  - { item: "Tessera sanitaria, referti medici e ricette" }
+  - { item: "Polizze assicurative (casa, vita, auto) con i numeri di assistenza" }
+  - { item: "Documenti dei bambini e certificati di famiglia" }
+  - { item: "Elenco dei contatti e numeri della banca su carta" }
+  - { item: "Busta o sacca stagna per conservare tutto" }
 comparativas: []
 playbooks: [evacuazione, blackout, attacco-informatico, alluvione, ia-fuori-controllo]
 faq:
-  - q: "¿Cuánto efectivo debo tener en casa para emergencias?"
-    a: "No hay una cifra oficial única. La recomendación europea es tener algo de efectivo para cubrir lo básico durante unos días. Calcula lo que gastarías en comida, farmacia y transporte en 3 días y guárdalo en billetes pequeños."
+  - q: "Quanti contanti devo tenere in casa per le emergenze?"
+    a: "Non c'è una cifra ufficiale unica. La raccomandazione europea è avere un po' di contanti per coprire l'essenziale per qualche giorno. Calcola quanto spenderesti in 3 giorni per cibo, farmacia e trasporti e conservalo in banconote di piccolo taglio."
 fuentes:
-  - { nombre: "Euronews: nuevas directrices de la UE para los hogares (nov. 2026)", url: "https://es.euronews.com/2026/11/20/nuevas-directrices-de-la-ue-instan-a-los-hogares-europeos-a-prepararse-para-la-crisis" }
+  - { nombre: "Commissione europea: Strategia dell'Unione sulla preparazione (72 ore)", url: "https://ec.europa.eu/commission/presscorner/detail/it/ip_25_856" }
 actualizado: 2026-11-22
 ---
 
-## Por qué efectivo
+## Perché i contanti
 
-Durante el apagón de abril de 2025, datáfonos, cajeros y pagos móviles dejaron de funcionar durante horas. Quien tenía efectivo pudo comprar agua, pan o pilas en los comercios que seguían abiertos.
+Durante il blackout iberico dell'aprile 2025, POS, bancomat e pagamenti da telefono smisero di funzionare per ore. Chi aveva contanti ha potuto comprare acqua, pane o pile nei negozi rimasti aperti. In Italia, nel blackout del 2003, successe lo stesso.
 
-Guárdalo en billetes de 5, 10 y 20 € (o la moneda local) y algo de monedas: en una emergencia es difícil que te den cambio.
+Tienili in banconote da 5, 10 e 20 € e qualche moneta: in un'emergenza è difficile ricevere il resto.

@@ -4,8 +4,8 @@ interface Props { slot: keyof typeof ADS.slots; format?: string }
 const { slot, format = 'auto' } = Astro.props;
 ---
 {ADS.enabled && (
-  <div class="ad-slot" aria-label="Publicidad">
-    <span class="ad-slot__l">Publicidad</span>
+  <div class="ad-slot" aria-label="Pubblicità">
+    <span class="ad-slot__l">Pubblicità</span>
     <ins class="adsbygoogle" style="display:block" data-ad-client={ADS.client} data-ad-slot={ADS.slots[slot]} data-ad-format={format} data-full-width-responsive="true"></ins>
     <script is:inline>document.addEventListener('mr:consent',function(e){if(e.detail&&e.detail.ads){(window.adsbygoogle=window.adsbygoogle||[]).push({})}},{once:true});</script>
   </div>

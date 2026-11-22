@@ -1,74 +1,73 @@
 ---
-title: "Comunicaciones nivel Prepper: radio HF, CB, LoRa y licencias en España"
-description: "Cómo comunicarte cuando cae todo: licencia de radioaficionado en España, HF y VHF, banda ciudadana CB-27, Meshtastic en LoRa, mensajeros satelitales, Starlink y el plan PACE."
+title: "Comunicazioni livello Prepper: radio HF, CB, LoRa e licenze in Italia"
+description: "Come comunicare quando cade tutto: patente di radioamatore in Italia, HF e VHF, banda cittadina CB-27, Meshtastic su LoRa, messaggeri satellitari, Starlink e il piano PACE."
 categoria: comunicazioni
 nivel: prepper
-resumen: "Con el PMR446 hablas con tu calle. Con HF hablas con otro continente. Pero esto no se improvisa: tiene examen, licencia y práctica. Lo bueno es que existe una red de radioaficionados que apoya a Protección Civil."
+resumen: "Con il PMR446 parli con la tua via. Con l'HF parli con un altro continente. Ma non si improvvisa: ci sono esame, patente e pratica. La buona notizia è che esiste una rete di radioamatori che supporta la Protezione Civile."
 checklist:
-  - { item: "Walkie-talkies PMR446 para toda la familia", nota: "De uso libre: no necesitan licencia." }
-  - { item: "Radio CB de 27 MHz homologada con antena", nota: "Uso común: no requiere licencia. Canal 9 reservado a emergencias." }
-  - { item: "Transceptor HF para banda de aficionados", nota: "Requiere certificado y autorización de radioaficionado." }
-  - { item: "Antena dipolo HF de hilo y coaxial", nota: "Ligera y barata: una antena de hilo bien colgada vale más que una cara mal puesta." }
-  - { item: "Batería LiFePO4 de 12 V para alimentar la estación de radio" }
-  - { item: "Nodos Meshtastic LoRa con antena", nota: "Mensajes de texto sin red móvil: límite de potencia y duty cycle." }
-  - { item: "Receptor de radio de onda corta SW de buen rendimiento" }
-  - { item: "Receptor SDR para escuchar frecuencias", nota: "Solo escuchar: no emitas." }
-  - { item: "Mensajero satelital tipo Garmin inReach", nota: "Funciona sin cobertura móvil. Pago de suscripción." }
-  - { item: "Starlink (kit Mini o Standard) como internet por satélite de respaldo", nota: "Compra oficial en starlink.com. El Mini gasta unos 25–40 W y el Standard, a menudo 75–150 W: sin luz o batería, no hay internet. Requiere cielo despejado y suscripción." }
-  - { item: "Bolsa Faraday para un equipo de repuesto" }
-  - { item: "Libreta con frecuencias, canales y plan PACE", nota: "Primario, Alternativo, Contingencia, Emergencia." }
+  - { item: "Walkie-talkie PMR446 per tutta la famiglia", nota: "Libero uso: non serve licenza." }
+  - { item: "Radio CB 27 MHz conforme con antenna", nota: "Libero uso con apparati conformi. Il canale 9 è riservato alle emergenze." }
+  - { item: "Ricetrasmettitore HF per le bande radioamatoriali", nota: "Serve la patente di radioamatore e il nominativo." }
+  - { item: "Antenna dipolo HF a filo e cavo coassiale", nota: "Leggera ed economica: un'antena a filo ben tesa vale più di una costosa montata male." }
+  - { item: "Batteria LiFePO4 da 12 V per alimentare la stazione radio" }
+  - { item: "Nodi Meshtastic LoRa con antenna", nota: "Messaggi di testo senza rete mobile: limiti di potenza e duty cycle." }
+  - { item: "Ricevitore a onde corte SW di buona qualità" }
+  - { item: "Ricevitore SDR per ascoltare le frequenze", nota: "Solo ascolto: non trasmettere." }
+  - { item: "Messaggero satellitare tipo Garmin inReach", nota: "Funziona senza copertura mobile. Richiede abbonamento." }
+  - { item: "Starlink (kit Mini o Standard) come internet satellitare di riserva", nota: "Acquisto ufficiale su starlink.com. Il Mini consuma circa 25–40 W, lo Standard spesso 75–150 W: senza corrente o batteria, niente internet. Serve cielo libero e abbonamento." }
+  - { item: "Borsa Faraday per un apparato di riserva" }
+  - { item: "Quaderno con frequenze, canali e piano PACE", nota: "Primario, Alternativo, Contingenza, Emergenza." }
 productos: []
 comparativas: [radio-di-emergenza]
 playbooks: [internet-down-globale, tempesta-solare, blackout, attacco-informatico]
 faq:
-  - q: "¿Necesito licencia para usar el walkie?"
-    a: "No para los PMR446 (de uso libre en la UE). Para HF y VHF/UHF de aficionados necesitas aprobar un examen y obtener la autorización de radioaficionado."
-  - q: "¿Qué es REMER?"
-    a: "Es la Red Nacional de Radio de Emergencia: radioaficionados voluntarios que apoyan las comunicaciones de Protección Civil cuando las redes habituales fallan. Para colaborar hay que tener autorización de radioaficionado en vigor."
-  - q: "¿Starlink funciona en un apagón?"
-    a: "Solo si le das electricidad. El Mini pide unos 25–40 W de forma continua y el Standard, a menudo 75–150 W: no se alimenta con un powerbank de móvil. Necesitas una estación de energía (o un generador) y margen de batería, más cielo despejado y la suscripción al día. No sustituye a la radio a pilas."
+  - q: "Serve una licenza per il walkie-talkie?"
+    a: "Non per i PMR446 (libero uso nell'UE e in Italia). Per HF e VHF/UHF radioamatoriali serve superare un esame, ottenere la patente di operatore e poi l'autorizzazione generale con il tuo nominativo."
+  - q: "I radioamatori aiutano davvero nelle emergenze?"
+    a: "Sì. Diverse associazioni di radioamatori sono organizzazioni di volontariato di protezione civile e hanno garantito i collegamenti in molti terremoti e alluvioni, quando le reti ordinarie erano saturate o fuori uso. Per partecipare servono patente e nominativo in regola."
+  - q: "Starlink funziona durante un blackout?"
+    a: "Solo se gli dai corrente. Il Mini assorbe circa 25–40 W in modo continuo e lo Standard spesso 75–150 W: non si alimenta con un power bank da telefono. Serve una power station (o un generatore) con margine di batteria, più cielo libero e abbonamento attivo. Non sostituisce la radio a pile."
 fuentes:
-  - { nombre: "Ministerio para la Transformación Digital: exámenes de radioaficionado", url: "https://digital.gob.es/telecomunicaciones-infraestructuras-digitales/areas-interes/espectro-radioelectrico/radioaficionados-cb27/examenes-radioaficionado" }
-  - { nombre: "Unión de Radioaficionados Españoles (URE): obtener la autorización", url: "https://www.ure.es/obtener-autorizacion/" }
-  - { nombre: "Protección Civil: REMER (Red de Radio de Emergencia)", url: "https://www.proteccioncivil.es/coordinacion/redes/remer" }
-  - { nombre: "BOE: interfaz reglamentada IR-10 de banda ciudadana CB-27", url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2015-9309" }
-  - { nombre: "Meshtastic: ajustes de radio por región", url: "https://meshtastic.org/docs/overview/radio-settings/" }
+  - { nombre: "MIMIT: Ministero delle Imprese e del Made in Italy (radioamatori)", url: "https://www.mimit.gov.it/" }
+  - { nombre: "ARI: Associazione Radioamatori Italiani", url: "https://www.ari.it/" }
+  - { nombre: "Meshtastic: impostazioni radio per regione", url: "https://meshtastic.org/docs/overview/radio-settings/" }
+  - { nombre: "Starlink Italia", url: "https://www.starlink.com/it" }
 actualizado: 2026-11-22
 ---
 
-## Una escalera de alcance
+## Una scala di portata
 
-Comunicarse es una escalera, y cada peldaño tiene su regla:
+Comunicare è una scala, e ogni gradino ha la sua regola:
 
-| Tecnología | Alcance típico | ¿Licencia en España? |
+| Tecnologia | Portata tipica | Licenza in Italia? |
 |---|---|---|
-| PMR446 | cientos de metros a pocos km | No |
-| CB 27 MHz | pocos a decenas de km | No (equipo homologado, hasta 4 W) |
-| LoRa / Meshtastic | km a decenas de km en cadena | No (869 MHz, con límites) |
-| VHF/UHF y HF de aficionados | de local a otro continente | **Sí**: examen y autorización |
-| Satélite (inReach) | todo el planeta | No (suscripción) |
-| Starlink (internet satelital) | banda ancha donde hay cielo libre | No (suscripción; necesita electricidad) |
+| PMR446 | da centinaia di metri a pochi km | No |
+| CB 27 MHz | da pochi a decine di km | No (apparato conforme, max 4 W) |
+| LoRa / Meshtastic | km o decine di km in catena | No (868 MHz, con limiti) |
+| VHF/UHF e HF radioamatoriali | da locale a intercontinentale | **Sì**: esame, patente e nominativo |
+| Satellite (inReach) | tutto il pianeta | No (abbonamento) |
+| Starlink (internet satellitare) | banda larga dove il cielo è libero | No (abbonamento; serve corrente) |
 
-## Radioafición: la red que sigue funcionando
+## Radioamatori: la rete che continua a funzionare
 
-La banda HF rebota en la ionosfera y permite comunicar a cientos o miles de kilómetros con una antena de hilo y una batería. Es el sistema que usan los radioaficionados en catástrofes. **En España** hay que aprobar un examen del Ministerio para la Transformación Digital (electricidad y normativa) y solicitar después la autorización con tu indicativo. La URE ofrece información y cursos. Una estación fija requiere además licencia propia.
+La banda HF rimbalza sulla ionosfera e permette di comunicare a centinaia o migliaia di chilometri con un'antenna a filo e una batteria. È il sistema usato dai radioamatori nelle catastrofi. **In Italia** bisogna superare l'esame per la patente di radioamatore (elettronica, radiotecnica e normativa) presso gli uffici territoriali del Ministero e poi chiedere l'autorizzazione generale con il proprio nominativo. L'ARI e le altre associazioni organizzano corsi.
 
-> **En España:** emitir en bandas de aficionados sin autorización es una infracción. Escuchar, en cambio, es libre. Y existe **REMER**, la Red Nacional de Radio de Emergencia, que organiza a radioaficionados voluntarios para apoyar a Protección Civil.
+> **In Italia:** trasmettere sulle bande radioamatoriali senza patente e autorizzazione è un illecito. Ascoltare, invece, è libero. E diverse associazioni di radioamatori sono iscritte al volontariato di protezione civile e attivano reti radio di emergenza quando le comunicazioni ordinarie cadono.
 
-## CB y LoRa: sin papeles
+## CB e LoRa: senza scartoffie
 
-La banda ciudadana CB-27 es de **uso común**: sin licencia, con equipo homologado y hasta 4 W; el canal 9 se reserva a emergencias. **Meshtastic** funciona en 869 MHz en la UE, también sin licencia, con límites de potencia y de ocupación de canal. Sirve para mensajes de texto en tu barrio o en el valle, no para videollamadas.
+La banda cittadina CB-27 è a **libero uso**: niente licenza, apparato conforme e fino a 4 W; il canale 9 è riservato alle emergenze. **Meshtastic** funziona a 868 MHz nell'UE, anch'esso senza licenza, con limiti di potenza e di occupazione del canale. Serve per messaggi di testo nel quartiere o nella valle, non per videochiamate.
 
-## La tormenta solar y la radio
+## Tempesta solare e radio
 
-Una gran tormenta geomagnética degrada las comunicaciones HF y el GPS durante horas o días. Ahí un receptor de onda corta, un transmisor VHF local y un **plan PACE** (primario, alternativo, contingencia, emergencia) te dan opciones. Escribe tus frecuencias en papel.
+Una grande tempesta geomagnetica disturba le comunicazioni HF e il GPS per ore o giorni. Lì un ricevitore a onde corte, un trasmettitore VHF locale e un **piano PACE** (primario, alternativo, contingenza, emergenza) ti danno opzioni. Scrivi le frequenze su carta.
 
-## Satélite y mucha prudencia
+## Satellite, con molta prudenza
 
-Un mensajero satelital tipo inReach envía mensajes y un SOS desde cualquier punto, sin red móvil. Es una póliza de seguro con cuota mensual. Si la red eléctrica se cae, necesitarás cargarlo: de ahí el powerbank solar.
+Un messaggero satellitare tipo inReach invia messaggi e un SOS da qualsiasi punto, senza rete mobile. È una polizza assicurativa con canone mensile. Se cade la rete elettrica dovrai ricaricarlo: da qui il power bank solare.
 
-**Starlink** es otra cosa: internet de verdad (videollamadas, banca, noticias) a través de satélites, no un mensajero. El kit Mini es el más razonable para un plan de contingencia: consume unos **25–40 W**. El Standard, pensado para casa, suele irse a **75–150 W** según modelo y temperatura. Eso se nota: una estación de energía de 500 Wh puede aguantar el Mini varias horas, y el Standard, muchas menos. Sin electricidad o una batería a la altura, la antena no sirve. También necesita **vista libre al cielo**, una **suscripción** activa y, si hay una tormenta solar intensa, el servicio puede degradarse. Cómpralo en la web oficial de Starlink; en Amazon aparecen kits de terceros que no son el canal oficial y pueden dar problemas de activación o garantía.
+**Starlink** è un'altra cosa: internet vero (videochiamate, banca, notizie) via satellite, non un messaggero. Il kit Mini è il più sensato per un piano di emergenza: consuma circa **25–40 W**. Lo Standard, pensato per la casa, arriva spesso a **75–150 W** a seconda del modello e della temperatura. La differenza si sente: una power station da 500 Wh può tenere acceso il Mini per diverse ore, lo Standard molte meno. Senza corrente o una batteria adeguata, l'antenna non serve. Richiede anche **vista libera sul cielo**, un **abbonamento** attivo e, durante una tempesta solare intensa, il servizio può peggiorare. Compralo sul sito ufficiale di Starlink; su Amazon compaiono kit di terzi che non sono il canale ufficiale e possono dare problemi di attivazione o garanzia.
 
-## Practicar antes
+## Esercitarsi prima
 
-Una radio que no has usado no vale nada. Reservad una tarde al año para hacer un simulacro de comunicación con la familia. Los radioaficionados locales suelen recibir con los brazos abiertos a los novatos.
+Una radio che non hai mai usato non vale nulla. Riservate un pomeriggio all'anno a una simulazione di comunicazione in famiglia. I radioamatori locali di solito accolgono i principianti a braccia aperte.

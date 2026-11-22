@@ -23,12 +23,12 @@ const ld: Record<string, unknown>[] = [...schema];
 if (crumbs?.length) {
   ld.push({
     '@context': 'https://schema.org', '@type': 'BreadcrumbList',
-    itemListElement: [{ name: 'Inicio', href: '/' }, ...crumbs].map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: new URL(c.href, SITE.url).toString() })),
+    itemListElement: [{ name: 'Home', href: '/' }, ...crumbs].map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: new URL(c.href, SITE.url).toString() })),
   });
 }
 ---
 <!doctype html>
-<html lang="es">
+<html lang="it">
 <head>
   <meta charset="utf-8" />
   <script is:inline>(function(){var d=document.documentElement,t;try{t=localStorage.getItem('mr-theme')}catch(e){}if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.dataset.theme=t;try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',function(e){var s;try{s=localStorage.getItem('mr-theme')}catch(x){}if(!s)d.dataset.theme=e.matches?'dark':'light'})}catch(e){}})()</script>
@@ -47,7 +47,7 @@ if (crumbs?.length) {
   <title>{fullTitle}</title>
   <meta name="description" content={description} />
   <link rel="canonical" href={canonical} />
-  <link rel="alternate" hreflang="es" href={canonical} />
+  <link rel="alternate" hreflang="it" href={canonical} />
   <link rel="alternate" hreflang="x-default" href={canonical} />
   {noindex && <meta name="robots" content="noindex, follow" />}
   <meta name="theme-color" content="#FAF7F0" media="(prefers-color-scheme: light)" />
@@ -78,7 +78,7 @@ if (crumbs?.length) {
   <slot name="head" />
 </head>
 <body>
-  <a class="skip" href="#main">Saltar al contenido</a>
+  <a class="skip" href="#main">Vai al contenuto</a>
   <Header />
   <main id="main"><slot /></main>
   <Footer />

@@ -1,90 +1,90 @@
 ---
-title: "Ciberataque: tus archivos, rehenes"
-nombre: Ciberataque
-subtitle: "Tus archivos, rehenes"
-description: "Ciberataque masivo a bancos o servicios, o un ataque contra ti (cuenta robada, ransomware, estafa): qué hacer en los primeros minutos y cómo recuperarte. Con la línea 017 de INCIBE."
+title: "Attacco informatico: i tuoi file in ostaggio"
+nombre: Attacco informatico
+subtitle: "I tuoi file in ostaggio"
+description: "Attacco informatico di massa a banche o servizi, oppure un attacco contro di te (account rubato, ransomware, truffa): cosa fare nei primi minuti e come riprenderti. Con la Polizia Postale e l'ACN."
 icon: shield-alert
 photo: ciber
 grupo: sociedad
 orden: 4
-resumen: "Desconecta el dispositivo afectado, no pagues rescates, cambia contraseñas desde otro dispositivo seguro, llama a tu banco y al 017 de INCIBE. Si el ataque es masivo: efectivo y fuentes oficiales."
+resumen: "Scollega il dispositivo colpito, non pagare riscatti, cambia le password da un altro dispositivo sicuro, chiama la banca e segnala alla Polizia Postale. Se l'attacco è di massa: contanti e fonti ufficiali."
 escena:
-  lugar: "Tu escritorio"
+  lugar: "La tua scrivania"
   hora: "08:31"
   texto: >-
-    08:31. Abres el portátil y el fondo de pantalla ya no es el tuyo. Letras rojas. Una cuenta atrás: 71:59:43. «Tus archivos han sido cifrados». Te acuerdas del correo de ayer, el que parecía del banco. El móvil vibra: un SMS pide «confirmar un código». Otro. Otro más. El ratón todavía se mueve. Tus fotos tienen extensiones que no reconoces.
+    08:31. Apri il portatile e lo sfondo non è più il tuo. Scritte rosse. Un conto alla rovescia: 71:59:43. «I tuoi file sono stati cifrati». Ti torna in mente l'email di ieri, quella che sembrava della banca. Il telefono vibra: un SMS chiede di «confermare un codice». Un altro. Un altro ancora. Il mouse si muove ancora. Le tue foto hanno estensioni che non riconosci.
   gancho: >-
-    El instinto te dice que pagues. No toques nada hasta leer esto.
+    L'istinto ti dice di pagare. Non toccare niente prima di aver letto qui.
 senales:
-  - "Servicios esenciales (bancos, hospitales, administraciones, transporte) caen a la vez y las noticias hablan de ciberataque."
-  - "Tu ordenador muestra un mensaje pidiendo un rescate o tus archivos no se abren."
-  - "Te llegan avisos de inicio de sesión o cargos que no reconoces, o no puedes entrar en tus cuentas."
+  - "Servizi essenziali (banche, ospedali, pubblica amministrazione, trasporti) cadono insieme e i notiziari parlano di attacco informatico."
+  - "Il computer mostra un messaggio che chiede un riscatto oppure i tuoi file non si aprono."
+  - "Ricevi avvisi di accesso o addebiti che non riconosci, o non riesci più a entrare nei tuoi account."
 primero:
-  - "<strong>Desconecta</strong> de internet el dispositivo afectado (wifi y cable). No lo apagues si hay ransomware."
-  - "<strong>No pagues</strong> ningún rescate ni sigas instrucciones de los atacantes."
-  - "Llama a tu <strong>banco</strong> si puede haber acceso a tus cuentas o tarjetas."
-  - "Pide ayuda gratis al <strong>017</strong> (INCIBE, Tu Ayuda en Ciberseguridad)."
+  - "<strong>Scollega</strong> da internet il dispositivo colpito (wifi e cavo). Non spegnerlo se c'è un ransomware."
+  - "<strong>Non pagare</strong> nessun riscatto e non seguire le istruzioni degli attaccanti."
+  - "Chiama la tua <strong>banca</strong> se qualcuno può aver avuto accesso a conti o carte."
+  - "Segnala alla <strong>Polizia Postale</strong> (Commissariato di PS Online) e conserva le prove."
 fases:
-  - titulo: Si el ataque es contra ti
-    cuando: "Primeros 30 minutos"
+  - titulo: Se l'attacco è contro di te
+    cuando: "Primi 30 minuti"
     pasos:
-      - { t: "Aísla el equipo: desconecta wifi y cable de red. No conectes memorias USB ni discos de copia de seguridad a ese equipo.", critico: true }
-      - { t: "Desde otro dispositivo limpio, cambia la contraseña del correo electrónico primero (es la llave de todo) y después la del banco y las redes sociales. Activa la verificación en dos pasos.", critico: true }
-      - "Llama a tu banco por el teléfono oficial (el de la tarjeta o su web, nunca el de un SMS) para bloquear tarjetas y revisar movimientos."
-      - "Haz capturas de pantalla de mensajes, correos y cargos: son pruebas."
-      - "Avisa a tus contactos si te han suplantado en WhatsApp o redes."
-  - titulo: Las horas siguientes
-    cuando: "Mismo día"
+      - { t: "Isola il dispositivo: stacca wifi e cavo di rete. Non collegare chiavette USB né dischi di backup a quel computer.", critico: true }
+      - { t: "Da un altro dispositivo pulito, cambia prima la password dell'email (è la chiave di tutto) e poi quelle di banca e social. Attiva l'autenticazione a due fattori.", critico: true }
+      - "Chiama la banca al numero ufficiale (quello sulla carta o sul sito, mai quello di un SMS) per bloccare le carte e controllare i movimenti."
+      - "Fai screenshot di messaggi, email e addebiti: sono prove."
+      - "Avvisa i tuoi contatti se qualcuno si è spacciato per te su WhatsApp o sui social."
+  - titulo: Le ore successive
+    cuando: "In giornata"
     pasos:
-      - "Llama al 017 o escribe a INCIBE para recibir orientación gratuita y confidencial."
-      - "Denuncia ante la Policía Nacional o la Guardia Civil, sobre todo si hay pérdidas económicas."
-      - "Restaura archivos solo desde copias de seguridad que no estuvieran conectadas durante el ataque."
-      - "Revisa sesiones abiertas y dispositivos vinculados en tus cuentas principales y ciérralos."
-  - titulo: Si el ataque es masivo
-    cuando: "Caída de servicios"
+      - "Fai una segnalazione sul portale del Commissariato di PS Online della Polizia Postale e, se ci sono perdite economiche, sporgi denuncia."
+      - "Disconosci le operazioni non autorizzate con la banca il prima possibile: i tempi contano per il rimborso."
+      - "Ripristina i file solo da backup che non erano collegati durante l'attacco."
+      - "Controlla sessioni aperte e dispositivi collegati nei tuoi account principali e chiudili."
+  - titulo: Se l'attacco è di massa
+    cuando: "Servizi giù"
     pasos:
-      - "Ten efectivo para unos días: tarjetas, Bizum y cajeros pueden fallar."
-      - { t: "Desconfía de cualquier SMS, llamada o correo que «te ayude» con el problema: los estafadores aprovechan las crisis.", critico: true }
-      - "Infórmate solo por canales oficiales (INCIBE, tu banco, el Gobierno) y medios reconocidos."
-      - "Si tienes citas médicas o trámites, llama o acude en persona antes de dar nada por perdido."
+      - "Tieni contanti per qualche giorno: carte, app di pagamento e bancomat possono non funzionare."
+      - { t: "Diffida di qualsiasi SMS, chiamata o email che «ti aiuta» con il problema: i truffatori approfittano delle crisi.", critico: true }
+      - "Informati solo da canali ufficiali (ACN, la tua banca, il Governo) e media riconosciuti."
+      - "Se hai visite mediche o pratiche, chiama o vai di persona prima di darle per perse."
 noHagas:
-  - "Pagar rescates: no garantiza recuperar nada y financia nuevos ataques."
-  - "Pulsar enlaces de SMS o correos que dicen venir de tu banco, Hacienda, Correos o la DGT."
-  - "Dar códigos de verificación por teléfono a nadie, aunque diga ser del banco."
-  - "Reinstalar o formatear sin guardar pruebas si vas a denunciar."
+  - "Pagare riscatti: non garantisce di recuperare nulla e finanzia nuovi attacchi."
+  - "Cliccare link in SMS o email che dicono di arrivare dalla tua banca, dall'Agenzia delle Entrate, da Poste o dall'INPS."
+  - "Comunicare codici di verifica al telefono a chiunque, anche se dice di essere della banca."
+  - "Reinstallare o formattare senza salvare le prove se vuoi denunciare."
 despues:
-  - "Activa la verificación en dos pasos en correo, banco, redes y tienda online."
-  - "Usa un gestor de contraseñas y contraseñas distintas en cada servicio."
-  - "Haz copias de seguridad periódicas en un disco que desconectes después."
-  - "Mantén actualizados el sistema y las apps."
+  - "Attiva l'autenticazione a due fattori su email, banca, social e negozi online."
+  - "Usa un password manager e password diverse per ogni servizio."
+  - "Fai backup periodici su un disco che poi scolleghi."
+  - "Tieni aggiornati sistema operativo e app."
 prepara:
   basico:
-    - "Verificación en dos pasos en correo y banco"
-    - "Gestor de contraseñas"
-    - "Copia de seguridad de fotos y documentos fuera del ordenador"
-    - "Efectivo de reserva y teléfono del banco apuntado en papel"
+    - "Autenticazione a due fattori su email e banca"
+    - "Password manager"
+    - "Backup di foto e documenti fuori dal computer"
+    - "Contanti di riserva e numero della banca annotato su carta"
   avanzado:
-    - "Llaves de seguridad físicas (FIDO2) para cuentas críticas"
-    - "Copias 3-2-1: tres copias, dos soportes, una fuera de casa"
-    - "Router con firmware actualizado y red de invitados para aparatos domésticos"
-    - "Copia en papel de los códigos de recuperación"
+    - "Chiavi di sicurezza fisiche (FIDO2) per gli account critici"
+    - "Backup 3-2-1: tre copie, due supporti, una fuori casa"
+    - "Router con firmware aggiornato e rete ospiti per gli apparecchi domestici"
+    - "Copia su carta dei codici di recupero"
 categorias: [documenti-e-denaro, comunicazioni]
 faq:
-  - q: "¿Qué es el 017?"
-    a: "Es la línea gratuita y confidencial de Tu Ayuda en Ciberseguridad del INCIBE (Instituto Nacional de Ciberseguridad). Atiende a particulares, empresas y menores con problemas de ciberseguridad."
-  - q: "¿Debo apagar el ordenador si tiene ransomware?"
-    a: "Lo prioritario es desconectarlo de la red. Si vas a pedir ayuda técnica, no lo apagues ni lo formatees hasta que te lo indiquen: puede haber información útil en memoria."
+  - q: "A chi mi rivolgo in Italia?"
+    a: "Per truffe, furti di account ed estorsioni online alla Polizia Postale e delle Comunicazioni, tramite il portale del Commissariato di PS Online o un qualsiasi ufficio di polizia. L'Agenzia per la Cybersicurezza Nazionale (ACN) pubblica avvisi e consigli sugli attacchi in corso."
+  - q: "Devo spegnere il computer se ha un ransomware?"
+    a: "La priorità è scollegarlo dalla rete. Se chiederai assistenza tecnica, non spegnerlo né formattarlo finché non te lo dicono: in memoria possono esserci informazioni utili."
 fuentes:
-  - { nombre: "INCIBE: Tu Ayuda en Ciberseguridad (017)", url: "https://www.incibe.es/linea-de-ayuda-en-ciberseguridad" }
-  - { nombre: "INCIBE: ciudadanía", url: "https://www.incibe.es/ciudadania" }
-  - { nombre: "Policía Nacional: denuncias", url: "https://www.policia.es/" }
+  - { nombre: "Polizia Postale: Commissariato di PS Online", url: "https://www.commissariatodips.it/" }
+  - { nombre: "Agenzia per la Cybersicurezza Nazionale (ACN)", url: "https://www.acn.gov.it/portale/" }
+  - { nombre: "Commissione europea: Strategia dell'Unione sulla preparazione", url: "https://ec.europa.eu/commission/presscorner/detail/it/ip_25_856" }
 actualizado: 2026-11-22
 ---
 
-## Dos tipos de ciberataque, dos respuestas
+## Due tipi di attacco, due risposte
 
-**El ataque contra ti** (te roban la cuenta, te cifran el ordenador, te vacían la tarjeta) se resuelve con rapidez: aislar, cambiar contraseñas, avisar al banco y pedir ayuda.
+**L'attacco contro di te** (ti rubano l'account, ti cifrano il computer, ti svuotano la carta) si gestisce con rapidità: isolare, cambiare password, avvisare la banca e chiedere aiuto.
 
-**El ataque masivo** (bancos, hospitales, una gran operadora) se vive como un apagón digital: no depende de ti arreglarlo, pero sí estar preparado con efectivo, información en papel y desconfianza ante cualquiera que «te ayude» por SMS.
+**L'attacco di massa** (banche, ospedali, un grande operatore) si vive come un blackout digitale: non dipende da te risolverlo, ma puoi essere pronto con contanti, informazioni su carta e diffidenza verso chiunque «ti aiuti» via SMS.
 
-La Comisión Europea incluye los ciberataques entre los riesgos para los que recomienda que los hogares puedan valerse por sí mismos durante 72 horas.
+La Commissione europea include gli attacchi informatici tra i rischi per cui raccomanda che ogni famiglia sia in grado di cavarsela da sola per 72 ore.

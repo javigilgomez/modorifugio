@@ -10,26 +10,26 @@ const pbs = (await getCollection('playbooks')).sort((a, b) => a.data.orden - b.d
 ---
 <Print title="The Playbook completo">
   <section class="cover">
-    <img src="/brand/logo-stacked.svg" alt="Modo Refugio" width="260" />
+    <img src="/brand/logo-stacked.svg" alt="Modo Rifugio" width="260" />
     <h1>The Playbook</h1>
-    <p>Qué hacer cuando pasa. {pbs.length} planes paso a paso para tenerlos impresos junto a tu kit de emergencia.</p>
+    <p>Cosa fare quando succede. {pbs.length} piani passo passo da tenere stampati insieme al tuo kit di emergenza.</p>
     <ol class="toc">{pbs.map((p) => <li><strong>{p.data.nombre}</strong>{p.data.subtitle && <> — {p.data.subtitle}</>}</li>)}</ol>
-    <div class="tels"><strong>Emergencias:</strong> {TELEFONOS.filter((t) => t.pais !== 'Unión Europea').map((t) => `${t.pais} ${t.principal}`).join(' · ')}</div>
-    <p class="small">modorefugio.com · Información divulgativa: sigue siempre las indicaciones oficiales.</p>
+    <div class="tels"><strong>Emergenze:</strong> {TELEFONOS.filter((t) => t.pais !== 'Unione Europea').map((t) => `${t.pais} ${t.principal}`).join(' · ')}</div>
+    <p class="small">modorifugio.it · Informazioni divulgative: segui sempre le indicazioni ufficiali.</p>
   </section>
   {pbs.map((pb) => (
     <section class="pb">
       <PrintHeader kicker="The Playbook" title={pb.data.nombre} subtitle={pb.data.subtitle ?? pb.data.resumen} url={`${SITE.url}/playbook/${pb.id}/`} />
-      <div class="first"><h2>Lo primero</h2><ol>{pb.data.primero.map((x) => <li set:html={x} />)}</ol></div>
+      <div class="first"><h2>Prima di tutto</h2><ol>{pb.data.primero.map((x) => <li set:html={x} />)}</ol></div>
       {pb.data.fases.map((f, i) => (
         <div class="phase"><h2>{i + 1}. {f.titulo} <small>{f.cuando}</small></h2>
           <ul>{f.pasos.map((s) => { const st = stepText(s); return <li class:list={{ crit: st.critico }}><span class="box" /><span set:html={st.t} /></li>; })}</ul>
         </div>
       ))}
-      <div class="dont"><h2>NO hagas</h2><ul>{pb.data.noHagas.map((x) => <li set:html={x} />)}</ul></div>
-      <div class="kitp"><h2>Qué tener</h2>
-        <p><strong>Básico.</strong> {pb.data.prepara.basico.map((x, i) => <><span set:html={x} />{findRecs(x).length > 0 && ' (Recomendado)'}{i < pb.data.prepara.basico.length - 1 && ' · '}</>)}</p>
-        <p><strong>Avanzado.</strong> {pb.data.prepara.avanzado.map((x, i) => <><span set:html={x} />{findRecs(x).length > 0 && ' (Recomendado)'}{i < pb.data.prepara.avanzado.length - 1 && ' · '}</>)}</p>
+      <div class="dont"><h2>NON fare</h2><ul>{pb.data.noHagas.map((x) => <li set:html={x} />)}</ul></div>
+      <div class="kitp"><h2>Cosa avere</h2>
+        <p><strong>Base.</strong> {pb.data.prepara.basico.map((x, i) => <><span set:html={x} />{findRecs(x).length > 0 && ' (Consigliato)'}{i < pb.data.prepara.basico.length - 1 && ' · '}</>)}</p>
+        <p><strong>Avanzato.</strong> {pb.data.prepara.avanzado.map((x, i) => <><span set:html={x} />{findRecs(x).length > 0 && ' (Consigliato)'}{i < pb.data.prepara.avanzado.length - 1 && ' · '}</>)}</p>
       </div>
     </section>
   ))}

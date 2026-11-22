@@ -1,28 +1,28 @@
 ---
-title: "Mascotas en emergencias: kit básico"
-description: "Qué preparar para tu perro o gato ante una emergencia o evacuación: comida, agua, transportín, documentos y medicación."
+title: "Animali domestici nelle emergenze: il kit base"
+description: "Cosa preparare per il tuo cane o gatto in vista di un'emergenza o di un'evacuazione: cibo, acqua, trasportino, documenti e farmaci."
 categoria: animali-domestici
 nivel: basico
-resumen: "Comida y agua para 3–7 días, transportín o correa, cartilla y chip al día, medicación y una foto reciente por si se pierde."
+resumen: "Cibo e acqua per 3–7 giorni, trasportino o guinzaglio, libretto sanitario e microchip aggiornati, farmaci e una foto recente nel caso si perda."
 checklist:
-  - { item: "Pienso o comida habitual", cantidad: "3–7 días" }
-  - { item: "Agua", cantidad: "≈ 50–60 ml por kg y día", nota: "Referencia orientativa: pregunta a tu veterinario." }
-  - { item: "Comedero y bebedero plegables" }
-  - { item: "Transportín (gatos, perros pequeños) o correa y arnés" }
-  - { item: "Cartilla sanitaria y número de microchip con tus datos actualizados" }
-  - { item: "Medicación que tome y copia de la receta veterinaria" }
-  - { item: "Foto reciente contigo (prueba de propiedad)" }
-  - { item: "Bolsas, arena y empapadores" }
+  - { item: "Crocchette o cibo abituale", cantidad: "3–7 giorni" }
+  - { item: "Acqua", cantidad: "≈ 50–60 ml per kg al giorno", nota: "Riferimento indicativo: chiedi al tuo veterinario." }
+  - { item: "Ciotole pieghevoli per cibo e acqua" }
+  - { item: "Trasportino (gatti, cani piccoli) o guinzaglio e pettorina" }
+  - { item: "Libretto sanitario e numero di microchip con i tuoi dati aggiornati in anagrafe" }
+  - { item: "Farmaci che assume e copia della ricetta veterinaria" }
+  - { item: "Una foto recente insieme a te (prova di proprietà)" }
+  - { item: "Sacchetti, lettiera e traversine assorbenti" }
 comparativas: []
 playbooks: [evacuazione, incendio-boschivo, alluvione, ondata-di-calore]
 faq:
-  - q: "¿Puedo llevar a mi mascota a un albergue de evacuación?"
-    a: "Depende del dispositivo que se habilite. Pregunta a las autoridades al llegar e infórmate antes en tu ayuntamiento. Tener transportín, cartilla y comida facilita mucho que se acepte."
+  - q: "Posso portare il mio animale in un'area di accoglienza?"
+    a: "Dipende da come viene organizzata. Chiedi alle autorità quando arrivi e informati prima sul piano di protezione civile del tuo Comune. Trasportino, libretto e cibo rendono molto più facile essere accettati."
 fuentes:
-  - { nombre: "Protección Civil", url: "https://www.proteccioncivil.es/" }
+  - { nombre: "Dipartimento della Protezione Civile", url: "https://www.protezionecivile.gov.it/" }
 actualizado: 2026-11-22
 ---
 
-## No los dejes atrás
+## Non lasciarli indietro
 
-Si te ordenan evacuar, lleva a tus animales contigo siempre que sea posible. Si es imposible, déjalos en una habitación interior con agua y comida abundante, nunca atados, y avisa a las autoridades.
+Se ti ordinano di evacuare, porta con te i tuoi animali ogni volta che è possibile. Se è impossibile, lasciali in una stanza interna con abbondante acqua e cibo, mai legati, e avvisa le autorità.

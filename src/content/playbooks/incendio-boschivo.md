@@ -1,88 +1,89 @@
 ---
-title: "Incendio forestal: el humo llega ya"
-nombre: Incendio forestal
-subtitle: "El humo llega ya"
-description: "Humo cerca de casa, orden de evacuación o fuego en carretera: qué hacer paso a paso ante un incendio forestal y cómo protegerte si no puedes salir."
+title: "Incendio boschivo: il fumo è già qui"
+nombre: Incendio boschivo
+subtitle: "Il fumo è già qui"
+description: "Fumo vicino a casa, ordine di evacuazione o fuoco lungo la strada: cosa fare passo dopo passo durante un incendio boschivo e come proteggerti se non puoi andartene."
 icon: flame
 photo: incendio
 grupo: naturaleza
 orden: 6
-resumen: "Si te mandan evacuar, sal ya y por la ruta indicada. Si el fuego te alcanza, aléjate del avance hacia zonas sin vegetación, protege las vías respiratorias y cubre la piel con ropa de algodón."
+resumen: "Se ti dicono di evacuare, esci subito e dal percorso indicato. Se il fuoco ti raggiunge, allontanati dal fronte verso zone senza vegetazione, proteggi le vie respiratorie e copri la pelle con abiti di cotone."
 escena:
-  lugar: "Urbanización junto al pinar"
+  lugar: "Villette accanto alla pineta"
   hora: "17:25"
   texto: >-
-    17:25. El cielo se ha vuelto naranja y el sol es una moneda de cobre. Cae ceniza fina sobre el coche, como nieve sucia. Huele a resina quemada. Detrás de la loma sube una columna de humo que hace una hora no estaba. Un helicóptero pasa bajo, con el cubo colgando. El viento ha girado: ahora sopla hacia aquí. En el grupo de vecinos, alguien escribe: «¿Nos vamos?».
+    17:25. Il cielo è diventato arancione e il sole è una moneta di rame. Cade cenere sottile sull'auto, come neve sporca. Odore di resina bruciata. Dietro la collina sale una colonna di fumo che un'ora fa non c'era. Un elicottero passa basso, con la benna appesa. Il vento ha girato: adesso soffia verso di te. Nel gruppo dei vicini qualcuno scrive: «Ce ne andiamo?».
   gancho: >-
-    Si te lo estás preguntando, ya vas tarde.
+    Se te lo stai chiedendo, sei già in ritardo.
 senales:
-  - "Ves humo o llamas cerca de tu casa, urbanización o carretera."
-  - "Recibes un <strong>ES-Alert</strong> o una orden de confinamiento o evacuación."
-  - "Hay ceniza cayendo, olor intenso a humo o el cielo se vuelve naranja."
+  - "Vedi fumo o fiamme vicino a casa, al quartiere o alla strada."
+  - "Ricevi un messaggio <strong>IT-alert</strong> o un ordine di riparo al chiuso o di evacuazione."
+  - "Cade cenere, c'è un forte odore di fumo o il cielo diventa arancione."
 primero:
-  - "Si ves fuego y nadie ha avisado, llama al <strong>112</strong> con la ubicación exacta."
-  - "Si te ordenan <strong>evacuar, sal ya</strong> por la ruta que indiquen. No esperes."
-  - "Si te ordenan <strong>confinarte</strong>, cierra puertas y ventanas y quédate dentro."
-  - "Ponte ropa de <strong>algodón o lana</strong>, calzado cerrado y ten agua a mano."
+  - "Se vedi fuoco e nessuno ha avvisato, chiama il <strong>112</strong> (o il 115) con la posizione esatta."
+  - "Se ti ordinano di <strong>evacuare, esci subito</strong> dal percorso indicato. Non aspettare."
+  - "Se ti dicono di <strong>restare al chiuso</strong>, chiudi porte e finestre e resta dentro."
+  - "Indossa abiti di <strong>cotone o lana</strong>, scarpe chiuse e tieni acqua a portata di mano."
 fases:
-  - titulo: Si el fuego está cerca
-    cuando: "Aviso o humo visible"
+  - titulo: Se il fuoco è vicino
+    cuando: "Avviso o fumo visibile"
     pasos:
-      - { t: "Avisa al 112 si eres el primero en verlo: lugar, dirección del humo y si hay casas cerca.", critico: true }
-      - "Prepara la mochila, documentos, medicación y mascotas, y deja el coche aparcado mirando hacia la salida."
-      - "Cierra puertas, ventanas y persianas. Retira cortinas y objetos inflamables de las ventanas."
-      - "Mete dentro muebles de jardín, toldos y bombonas de gas, o aléjalas de la casa."
-      - "Llena recipientes de agua y ten mangueras listas, pero no te arriesgues a apagar el fuego tú."
-  - titulo: Evacuación
-    cuando: "Cuando lo ordenen"
+      - { t: "Avvisa il 112 o il 115 se sei il primo a vederlo: luogo, direzione del fumo e se ci sono case vicine.", critico: true }
+      - "Prepara zaino, documenti, farmaci e animali, e parcheggia l'auto in direzione dell'uscita."
+      - "Chiudi porte, finestre e tapparelle. Togli tende e oggetti infiammabili dalle finestre."
+      - "Porta dentro mobili da giardino, tende da sole e bombole del gas, o allontanale dalla casa."
+      - "Riempi contenitori d'acqua e tieni pronte le canne, ma non rischiare per spegnere il fuoco da solo."
+  - titulo: Evacuazione
+    cuando: "Quando la ordinano"
     pasos:
-      - { t: "Sal inmediatamente por la ruta indicada. Las evacuaciones tardías son las más peligrosas.", critico: true }
-      - "Conduce con luces encendidas, ventanillas cerradas y ventilación en recirculación."
-      - "Nunca vayas hacia donde avanza el fuego ni por caminos forestales desconocidos."
-      - "Avisa a tu familia de adónde vas y regístrate en el punto de acogida si lo hay."
-  - titulo: Si el fuego te alcanza
-    cuando: "Situación límite"
+      - { t: "Esci immediatamente dal percorso indicato. Le evacuazioni tardive sono le più pericolose.", critico: true }
+      - "Guida con le luci accese, i finestrini chiusi e la ventilazione su ricircolo."
+      - "Non andare mai verso dove avanza il fuoco né su strade forestali che non conosci."
+      - "Avvisa la famiglia di dove vai e registrati all'area di accoglienza se c'è."
+  - titulo: Se il fuoco ti raggiunge
+    cuando: "Situazione limite"
     pasos:
-      - { t: "Si estás en casa y no puedes salir: quédate dentro. Una casa ofrece más protección que el exterior. Tapa rendijas con toallas mojadas y aléjate de las ventanas.", critico: true }
-      - "Si vas a pie: aléjate en dirección contraria al avance y en perpendicular al viento, hacia zonas ya quemadas, sin vegetación o con agua."
-      - "Respira cerca del suelo, a través de un paño húmedo, y cubre toda la piel."
-      - "Si vas en coche y te rodea el fuego: para en una zona sin vegetación, deja el motor y las luces encendidos, cierra ventanillas, túmbate bajo la línea de las ventanas y cúbrete con una manta."
+      - { t: "Se sei in casa e non puoi uscire, resta dentro. Una casa protegge più dell'esterno. Tappa le fessure con asciugamani bagnati e stai lontano dalle finestre.", critico: true }
+      - "Se sei a piedi, allontanati nella direzione opposta al fronte e perpendicolare al vento, verso zone già bruciate, senza vegetazione o con acqua."
+      - "Respira vicino al suolo attraverso un panno umido e copri tutta la pelle."
+      - "Se sei in auto e il fuoco ti circonda, fermati in una zona senza vegetazione, lascia motore e luci accesi, chiudi i finestrini, sdraiati sotto la linea dei finestrini e copriti con una coperta."
 noHagas:
-  - "Esperar a ver cómo evoluciona cuando ya hay orden de evacuar."
-  - "Ir a mirar el incendio o hacer fotos."
-  - "Huir ladera arriba: el fuego sube más rápido de lo que puedes correr."
-  - "Usar ropa sintética, que se funde con el calor."
-  - "Volver a casa antes de que lo autoricen."
+  - "Aspettare di vedere come evolve quando c'è già l'ordine di evacuare."
+  - "Andare a guardare l'incendio o fare foto."
+  - "Fuggire in salita: il fuoco sale più veloce di quanto tu possa correre."
+  - "Indossare abiti sintetici, che si fondono con il calore."
+  - "Rientrare a casa prima che lo autorizzino."
 despues:
-  - "Vuelve solo cuando lo autoricen y revisa brasas en tejados, canalones y alrededores."
-  - "Ten cuidado con árboles debilitados y postes dañados."
-  - "Si hay ceniza, usa mascarilla FFP2 al limpiar."
+  - "Rientra solo quando lo autorizzano e controlla braci su tetti, grondaie e dintorni."
+  - "Attenzione agli alberi indeboliti e ai pali danneggiati."
+  - "Se c'è cenere, usa una mascherina FFP2 quando pulisci."
 prepara:
   basico:
-    - "Mochila de evacuación junto a la puerta en temporada de incendios"
-    - "Documentos y medicación listos para coger en 5 minutos"
-    - "Mascarillas FFP2 para el humo"
-    - "Depósito del coche por encima de la mitad"
+    - "Zaino di emergenza vicino alla porta nella stagione degli incendi"
+    - "Documenti e farmaci pronti da prendere in 5 minuti"
+    - "Mascherine FFP2 per il fumo"
+    - "Serbatoio dell'auto sopra la metà"
   avanzado:
-    - "Franja de 30 m alrededor de la casa libre de matorral y leña"
-    - "Mangueras que lleguen a todo el perímetro y bomba si hay piscina o aljibe"
-    - "Plan de evacuación con dos rutas"
-    - "Ropa de algodón y gafas para cada persona"
+    - "Fascia di 30 m intorno alla casa libera da sterpaglie e legna"
+    - "Canne che arrivino a tutto il perimetro e una pompa se c'è piscina o cisterna"
+    - "Piano di evacuazione con due percorsi"
+    - "Abiti di cotone e occhiali protettivi per ogni persona"
 categorias: [zaino-72h, sicurezza-in-casa, salute-e-primo-soccorso, documenti-e-denaro]
 comparativas: [torce-frontali]
-latam: "En Chile, Argentina, México y Colombia la temporada de incendios coincide con la época seca. En Chile, SENAPRED coordina las evacuaciones y CONAF el combate del fuego. Mantén la misma regla: si te dicen que salgas, sal ya."
 faq:
-  - q: "¿Me quedo en casa o me voy?"
-    a: "Sigue siempre la orden de las autoridades: confinamiento o evacuación. Si no hay orden y el fuego llega sin dejar salida segura, una casa sólida protege más que el exterior."
+  - q: "Resto in casa o me ne vado?"
+    a: "Segui sempre l'indicazione delle autorità: riparo al chiuso o evacuazione. Se non c'è un ordine e il fuoco arriva senza lasciare una via d'uscita sicura, una casa solida protegge più dell'esterno."
+  - q: "Chi chiamo se vedo un incendio?"
+    a: "Il 112, numero unico di emergenza, oppure il 115 dei Vigili del Fuoco. Indica il luogo nel modo più preciso possibile (strada, località, punti di riferimento) e la direzione in cui si muove il fumo."
 fuentes:
-  - { nombre: "Protección Civil", url: "https://www.proteccioncivil.es/" }
-  - { nombre: "112 Comunitat Valenciana (avisos y consejos)", url: "https://www.112cv.gva.es/es/" }
-  - { nombre: "Generalitat de Catalunya: incendios forestales, consejos", url: "https://interior.gencat.cat/es/arees_dactuacio/proteccio_civil/consells_autoproteccio_emergencia/" }
+  - { nombre: "Protezione Civile: rischio incendi boschivi", url: "https://rischi.protezionecivile.gov.it/it/incendi-boschivi-0/" }
+  - { nombre: "Vigili del Fuoco", url: "https://www.vigilfuoco.it/" }
+  - { nombre: "Io non rischio: buone pratiche", url: "https://www.iononrischio.gov.it/it/" }
 actualizado: 2026-11-22
 ---
 
-## La interfaz urbano-forestal
+## L'interfaccia urbano-rurale
 
-En España, cada vez más casas están en contacto directo con el monte: urbanizaciones, casas de campo, pueblos rodeados de pinar. Es la llamada interfaz urbano-forestal, y ahí es donde un incendio forestal se convierte en una emergencia para las personas.
+In Italia sempre più case sono a contatto diretto con boschi e macchia mediterranea: villette, case di campagna, paesi circondati da pinete e uliveti. È la cosiddetta interfaccia urbano-rurale, ed è lì che un incendio boschivo diventa un'emergenza per le persone. Sardegna, Sicilia, Calabria, Puglia e Liguria sono le regioni più colpite ogni estate.
 
-Si vives en una de estas zonas, el trabajo importante se hace **antes del verano**: limpiar matorral, poda, leña lejos de la casa y canalones sin hojas.
+Se vivi in una di queste zone, il lavoro importante si fa **prima dell'estate**: pulire le sterpaglie, potare, tenere la legna lontana dalla casa e le grondaie libere da foglie. Molte Regioni e Comuni lo rendono obbligatorio con apposite ordinanze nel periodo di massima pericolosità.

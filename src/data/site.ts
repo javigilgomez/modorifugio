@@ -1,65 +1,59 @@
 /**
- * Configuración central de Modo Refugio.
- * Todo lo que el dueño tiene que cambiar al crear cuentas está aquí.
+ * Configurazione centrale di Modo Rifugio.
+ * Tutto ciò che va cambiato quando si creano gli account è qui.
  */
 export const SITE = {
-  name: 'Modo Refugio',
-  url: 'https://modorefugio.com',
-  tagline: 'Prepárate sin miedo. Actúa con un plan.',
+  name: 'Modo Rifugio',
+  url: 'https://modorifugio.it',
+  tagline: 'Preparati senza paura. Agisci con un piano.',
   description:
-    'La guía en español para prepararte ante apagones, DANAs, olas de calor, ciberataques y cualquier emergencia. Listas básicas, nivel avanzado y playbooks descargables para el momento en que pasa.',
-  locale: 'es_ES',
-  lang: 'es',
-  social: {
-    x: 'https://x.com/modorefugio',
-    instagram: 'https://www.instagram.com/modorefugio',
-    youtube: 'https://www.youtube.com/@modorefugio',
-    pinterest: 'https://www.pinterest.es/modorefugio',
-    tiktok: 'https://www.tiktok.com/@modorefugio',
-  },
-  /** Fecha de la última revisión editorial general */
+    'La guida in italiano per prepararsi a blackout, alluvioni, terremoti, ondate di calore, attacchi informatici e qualsiasi emergenza. Liste base, livello avanzato e playbook scaricabili per il momento in cui succede.',
+  locale: 'it_IT',
+  lang: 'it',
+  social: {} as Record<string, string>,
+  /** Data dell'ultima revisione editoriale generale */
   revisado: '2026-11-22',
 };
 
-/** Amazon Afiliados. Cambia el tag cuando Amazon apruebe la cuenta. */
+/** Programma di affiliazione Amazon.it. Cambia il tag qui (unico punto) quando Amazon approva l'account. */
+export const AMAZON_TAG = 'modorifugio-21';
+
 export const AFFILIATE = {
   enabled: true,
-  amazonTag: 'modorefugio-21',
-  amazonDomain: 'www.amazon.es',
+  amazonTag: AMAZON_TAG,
+  amazonDomain: 'www.amazon.it',
   rel: 'sponsored nofollow noopener',
-  /** Texto obligatorio del Acuerdo Operativo de Amazon Afiliados (versión ES). */
-  amazonDisclosure:
-    'En calidad de Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables.',
+  /** Testo obbligatorio dell'Accordo Operativo del Programma Affiliazione Amazon (versione IT). */
+  amazonDisclosure: 'In qualità di Affiliato Amazon io ricevo un guadagno dagli acquisti idonei.',
 };
 
-/** Google AdSense: desactivado hasta que la cuenta esté aprobada. */
+/** Google AdSense: disattivato finché l'account non viene approvato. */
 export const ADS = {
   enabled: false,
   client: 'ca-pub-0000000000000000',
   slots: { inArticle: '0000000000', sidebar: '0000000000', footer: '0000000000' },
 };
 
-/** Google Analytics 4. El script gtag solo se carga tras el consentimiento de analítica. */
+/** Google Analytics 4. Lo script gtag si carica solo dopo il consenso. Inserire l'ID (G-XXXXXXXXXX) e mettere enabled: true. */
 export const ANALYTICS = {
-  enabled: true,
-  measurementId: 'G-PB2ZFNC5SW',
+  enabled: false,
+  measurementId: '',
 };
 
-/** Newsletter: proveedor pendiente (MailerLite o Brevo). */
+/** Newsletter: fornitore da definire (MailerLite o Brevo). */
 export const NEWSLETTER = {
-  enabled: false, // cuando haya proveedor, poner true y rellenar action
-  provider: 'PENDIENTE',
+  enabled: false, // quando c'è un fornitore, mettere true e compilare action
+  provider: 'DA DEFINIRE',
   action: '#',
   leadMagnet: '/pdf/kit-base-blackout.pdf',
 };
 
-/** Datos del titular (LSSI). */
+/** Dati del titolare. */
 export const OWNER = {
-  // TODO: rellenar nombre, NIF, domicilio y (si aplica) datos registrales antes de publicar.
-  nombre: '',
+  nombre: 'Javier',
   nif: '',
   direccion: '',
-  email: 'hola@modorefugio.com',
+  email: 'ciao@modorifugio.it',
   registro: '',
 };
 

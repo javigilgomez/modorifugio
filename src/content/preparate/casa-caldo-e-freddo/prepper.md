@@ -1,58 +1,58 @@
 ---
-title: "Refugio nivel Prepper: estufa de leña, aire limpio y habitación sellada"
-description: "Calentar y refrescar la casa sin red: estufa de leña o pellets, aislamiento, detector de CO, purificación de aire con HEPA y cómo preparar una habitación refugio."
+title: "Casa livello Prepper: stufa a legna, aria pulita e stanza sigillata"
+description: "Scaldare e rinfrescare la casa senza rete: stufa a legna o a pellet, isolamento, rilevatore di CO, purificazione dell'aria con HEPA e come preparare una stanza rifugio."
 categoria: casa-caldo-e-freddo
 nivel: prepper
-resumen: "El refugio Prepper es una casa que se calienta (o se refresca) sin electricidad, con aire respirable y combustible seco guardado. Y con un detector de CO que funcione, porque calentar es lo que más mata."
+resumen: "La casa Prepper si scalda (o si rinfresca) senza elettricità, con aria respirabile e combustibile asciutto da parte. E con un rilevatore di CO funzionante, perché scaldarsi è ciò che uccide di più."
 checklist:
-  - { item: "Estufa de leña o de pellets homologada y bien instalada", nota: "Con instalador y chimenea limpia. Nada de improvisar." }
-  - { item: "Leña seca para 3 meses de invierno", nota: "Apilada, tapada y ventilada. Verde, no quema bien." }
-  - { item: "Detector de monóxido de carbono con pilas de larga duración" }
-  - { item: "Purificador de aire HEPA con filtros de repuesto" }
-  - { item: "Medidor de CO2 para la habitación refugio", nota: "Si el aire de una habitación cerrada se carga, lo notarás en el número." }
-  - { item: "Plástico y cinta para sellar ventanas en una emergencia NBQ", nota: "Por indicación de las autoridades; no se improvisa." }
-  - { item: "Saco de dormir con confort bajo cero para cada persona" }
-  - { item: "Mantas de lana y ropa térmica de repuesto" }
-  - { item: "Cortinas térmicas y burletes en puertas y ventanas" }
-  - { item: "Láminas reflectantes para las ventanas al sol", nota: "Para el verano: bajan la temperatura interior varios grados." }
-  - { item: "Ventiladores USB recargables" }
+  - { item: "Stufa a legna o a pellet certificata e installata a regola d'arte", nota: "Con installatore e canna fumaria pulita. Niente improvvisazioni." }
+  - { item: "Legna secca per 3 mesi d'inverno", nota: "Accatastata, coperta e ventilata. Quella verde brucia male." }
+  - { item: "Rilevatore di monossido di carbonio con batteria a lunga durata" }
+  - { item: "Purificatore d'aria HEPA con filtri di ricambio" }
+  - { item: "Misuratore di CO2 per la stanza rifugio", nota: "Se l'aria di una stanza chiusa si appesantisce, lo vedrai dal numero." }
+  - { item: "Plastica e nastro per sigillare le finestre in un'emergenza NBC", nota: "Su indicazione delle autorità; non si improvvisa." }
+  - { item: "Sacco a pelo con comfort sotto zero per ogni persona" }
+  - { item: "Coperte di lana e abbigliamento termico di ricambio" }
+  - { item: "Tende termiche e paraspifferi su porte e finestre" }
+  - { item: "Pellicole riflettenti per le finestre al sole", nota: "Per l'estate: abbassano la temperatura interna di qualche grado." }
+  - { item: "Ventilatori USB ricaricabili" }
 productos: []
 comparativas: [power-station-portatili]
 playbooks: [ondata-di-freddo, ondata-di-calore, emergenza-nucleare, blackout]
 faq:
-  - q: "¿Puedo poner una estufa de leña en un piso?"
-    a: "Depende de si tienes salida de humos individual y de los estatutos de tu comunidad y normativa municipal. En un piso suele ser inviable o requerir proyecto. Consulta con un instalador y con tu administrador."
-  - q: "¿Cuándo sellar una habitación con plástico y cinta?"
-    a: "Solo si las autoridades ordenan el confinamiento (por ejemplo, por una nube química o radiactiva). Hazlo en una habitación interior, cierra ventilación y escucha la radio. No lo hagas «por si acaso»: sin ventilación el CO2 sube."
+  - q: "Posso installare una stufa a legna in un appartamento?"
+    a: "Dipende dalla presenza di una canna fumaria idonea, dal regolamento condominiale e dalle norme comunali e regionali (alcune Regioni del bacino padano limitano le stufe meno efficienti). In appartamento spesso è difficile o richiede un progetto. Chiedi a un installatore abilitato e all'amministratore."
+  - q: "Quando sigillare una stanza con plastica e nastro?"
+    a: "Solo se le autorità dispongono il riparo al chiuso (per esempio per una nube chimica o radioattiva). Fallo in una stanza interna, spegni la ventilazione e ascolta la radio. Non farlo «per sicurezza»: senza ricambio d'aria la CO2 sale."
 fuentes:
-  - { nombre: "Protección Civil: autoprotección y consejos", url: "https://www.proteccioncivil.es/" }
-  - { nombre: "Ministerio de Sanidad: ola de frío y calor", url: "https://www.sanidad.gob.es/" }
-  - { nombre: "Ready.gov: refugio en el lugar (shelter in place)", url: "https://www.ready.gov/shelter" }
+  - { nombre: "Vigili del Fuoco", url: "https://www.vigilfuoco.it/" }
+  - { nombre: "Ministero della Salute", url: "https://www.salute.gov.it/" }
+  - { nombre: "Ready.gov: riparo sul posto (shelter in place)", url: "https://www.ready.gov/shelter" }
 actualizado: 2026-11-22
 ---
 
-## Calor de verdad
+## Calore vero
 
-Una estufa de leña o de pellets es la solución definitiva para un invierno sin gas ni electricidad. Pero la palabra clave es **instalación**: tiro correcto, conducto limpio, distancia a materiales combustibles y detector de monóxido de carbono **a la vista**. La mayoría de las intoxicaciones graves no vienen de la leña, sino de la mala combustión.
+Una stufa a legna o a pellet è la soluzione definitiva per un inverno senza gas né elettricità. Ma la parola chiave è **installazione**: tiraggio corretto, canna fumaria pulita, distanza dai materiali combustibili e rilevatore di monossido di carbonio **ben in vista**. La maggior parte delle intossicazioni gravi non viene dalla legna, ma dalla cattiva combustione. Nota bene: le stufe a pellet hanno bisogno di corrente per ventola e coclea, a meno di modelli specifici.
 
-> **En España:** una estufa de leña en un piso suele requerir salida de humos individual, autorización de la comunidad y proyecto; en casa unifamiliar, instalador y normativa municipal. No te lances a instalarla tú mismo.
+> **In Italia:** l'installazione di una stufa va fatta da un installatore abilitato con dichiarazione di conformità, e la canna fumaria deve rispettare le norme UNI. In condominio serve rispettare il regolamento; alcune Regioni limitano l'uso degli apparecchi a biomassa meno efficienti nei mesi invernali.
 
-## Leña: la reserva silenciosa
+## La legna: la riserva silenziosa
 
-La leña seca (menos del 20 % de humedad) tarda de 6 a 24 meses en secar al aire. Compra con antelación, apila bajo cobertizo ventilado y rota. Con 3 m³ de leña de encina o roble una estufa mediana pasa buena parte de un invierno. Guarda un poco de yesca y un buen mechero.
+La legna secca (meno del 20 % di umidità) impiega da 6 a 24 mesi ad asciugare all'aria. Comprala con anticipo, accatastala sotto una tettoia ventilata e falla ruotare. Con 3 m³ di legna di quercia o faggio una stufa media copre buona parte di un inverno. Tieni da parte un po' di esca e un buon accendino.
 
-## Aislamiento: lo barato rinde más
+## Isolamento: l'economico rende di più
 
-Cortinas térmicas, burletes en puertas y ventanas, y una habitación refugio reducen la pérdida de calor más que cualquier estufa. En verano, **láminas reflectantes** en los cristales soleados, persianas bajadas de día y ventilación cruzada de noche bajan la temperatura interior varios grados.
+Tende termiche, paraspifferi su porte e finestre e una stanza rifugio riducono la dispersione di calore più di qualsiasi stufa. D'estate, **pellicole riflettenti** sui vetri al sole, tapparelle abbassate di giorno e ventilazione incrociata di notte abbassano la temperatura interna di qualche grado.
 
-## Aire limpio: de los incendios a la ceniza
+## Aria pulita: dagli incendi alla cenere
 
-Si vives cerca de monte, un **purificador HEPA** con filtros de repuesto en el dormitorio protege de las partículas del humo. Un **medidor de CO2** te dice si tu habitación sellada se vuelve irrespirable. No sustituye al detector de monóxido de carbono, que es otro gas y otro riesgo.
+Se vivi vicino ai boschi o in una zona vulcanica, un **purificatore HEPA** con filtri di ricambio in camera protegge dalle particelle di fumo e di cenere. Un **misuratore di CO2** ti dice se la stanza sigillata sta diventando irrespirabile. Non sostituisce il rilevatore di monossido di carbonio, che è un altro gas e un altro rischio.
 
-## La habitación refugio NBQ
+## La stanza rifugio NBC
 
-Cuando Protección Civil ordena el confinamiento por una nube química o radiactiva, la regla es: **una habitación interior, ventanas cerradas, ventilación apagada, radio puesta**. Plástico y cinta para sellar rendijas son una ayuda **si las autoridades lo indican**; si te sellas sin motivo, sube el CO2. Tampoco es una sentencia: son medidas por horas, no semanas.
+Quando la Protezione Civile dispone il riparo al chiuso per una nube chimica o radioattiva, la regola è: **una stanza interna, finestre chiuse, ventilazione spenta, radio accesa**. Plastica e nastro per sigillare le fessure aiutano **se lo indicano le autorità**; se ti sigilli senza motivo, la CO2 sale. E non è una condanna: sono misure da ore, non da settimane.
 
-## Dormir con frío
+## Dormire al freddo
 
-Un saco con confort bajo cero por persona, mantas de lana y ropa térmica son más baratos que cualquier calefactor y no se estropean. Si hay niños o mayores, el calor corporal compartido salva noches.
+Un sacco a pelo con comfort sotto zero per persona, coperte di lana e abbigliamento termico costano meno di qualsiasi stufetta e non si rompono. Con bambini o anziani, il calore corporeo condiviso salva le notti.

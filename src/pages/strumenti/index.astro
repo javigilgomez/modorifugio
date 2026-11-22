@@ -2,21 +2,21 @@
 import Base from '../../layouts/Base.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import Icon from '../../components/Icon.astro';
-const crumbs = [{ name: 'Herramientas', href: '/strumenti/' }];
+const crumbs = [{ name: 'Strumenti', href: '/strumenti/' }];
 const tools = [
-  { href: '/strumenti/calcolatore-acqua-cibo/', icon: 'calculator', t: 'Calculadora de agua y comida', d: 'Litros y raciones para tu hogar según personas, mascotas y días.' },
-  { href: '/strumenti/calcolatore-batteria/', icon: 'battery-charging', t: 'Calculadora de batería', d: 'Cuántas horas te dura una estación de energía o un powerbank con tus aparatos.' },
-  { href: '/inizia-qui/che-livello-sei/', icon: 'sparkles', t: 'Test: ¿qué nivel eres?', d: '10 preguntas para saber cómo de preparado está tu hogar.' },
-  { href: '/numeri-di-emergenza/', icon: 'phone', t: 'Teléfonos de emergencia', d: 'España, UE y Latinoamérica, listos para imprimir.' },
-  { href: '/download/', icon: 'file-down', t: 'PDFs para imprimir', d: 'Todos los playbooks y checklists en A4.' },
+  { href: '/strumenti/calcolatore-acqua-cibo/', icon: 'calculator', t: 'Calcolatore di acqua e cibo', d: 'Litri e razioni per la tua famiglia in base a persone, animali e giorni.' },
+  { href: '/strumenti/calcolatore-batteria/', icon: 'battery-charging', t: 'Calcolatore della batteria', d: 'Quante ore ti dura una power station o un power bank con i tuoi apparecchi.' },
+  { href: '/inizia-qui/che-livello-sei/', icon: 'sparkles', t: 'Test: che livello sei?', d: '10 domande per capire quanto è preparata la tua casa.' },
+  { href: '/numeri-di-emergenza/', icon: 'phone', t: 'Numeri di emergenza', d: 'Italia, UE, Svizzera e San Marino, pronti da stampare.' },
+  { href: '/download/', icon: 'file-down', t: 'PDF da stampare', d: 'Tutti i playbook e le checklist in A4.' },
 ];
 ---
-<Base title="Herramientas de preparación: calculadoras y test" description="Calculadora de agua y comida de emergencia, calculadora de autonomía de baterías, test de nivel de preparación y teléfonos de emergencia." crumbs={crumbs}>
+<Base title="Strumenti per prepararsi: calcolatori e test" description="Calcolatore di acqua e cibo di emergenza, calcolatore dell’autonomia delle batterie, test sul livello di preparazione e numeri di emergenza." crumbs={crumbs}>
   <section class="container section--tight">
     <Breadcrumbs items={crumbs} />
-    <p class="eyebrow"><Icon name="wrench" size={16} /> Herramientas</p>
-    <h1>Herramientas</h1>
-    <p class="lead">Calcula, comprueba y descarga. Funcionan en el navegador, sin registro.</p>
+    <p class="eyebrow"><Icon name="wrench" size={16} /> Strumenti</p>
+    <h1>Strumenti</h1>
+    <p class="lead">Calcola, verifica e scarica. Funzionano nel browser, senza registrazione.</p>
     <div class="grid grid--3 tools">
       {tools.map((t) => <a class="card tool" href={t.href}><span class="tool__i"><Icon name={t.icon} size={26} /></span><h2>{t.t}</h2><p class="muted small">{t.d}</p></a>)}
     </div>

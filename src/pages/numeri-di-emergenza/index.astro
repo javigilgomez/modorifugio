@@ -4,34 +4,36 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import Icon from '../../components/Icon.astro';
 import Sources from '../../components/Sources.astro';
 import { TELEFONOS } from '../../data/emergencias';
-const crumbs = [{ name: 'Teléfonos de emergencia', href: '/numeri-di-emergenza/' }];
+const crumbs = [{ name: 'Numeri di emergenza', href: '/numeri-di-emergenza/' }];
 ---
-<Base title="Teléfonos de emergencia en España, Europa y Latinoamérica" description="112 en España y la UE, y los números de emergencia de México, Colombia, Chile, Argentina y Perú. Qué decir cuando llamas y cómo recibir alertas en el móvil." crumbs={crumbs}>
+<Base title="Numeri di emergenza in Italia: 112, 113, 115, 118 e IT-alert" description="Il 112 (Numero Unico Europeo) e gli altri numeri di emergenza in Italia, Svizzera e San Marino. Cosa dire quando chiami e come funzionano gli avvisi IT-alert sul cellulare." crumbs={crumbs}>
   <section class="container container--narrow section--tight">
     <Breadcrumbs items={crumbs} />
-    <p class="eyebrow"><Icon name="phone" size={16} /> Teléfonos</p>
-    <h1>Teléfonos de emergencia</h1>
-    <p class="lead">Apúntalos en papel y guárdalos con tu kit. Si no hay cobertura de tu operador, el 112 puede funcionar a través de otra red disponible.</p>
-    <div class="big"><a href="tel:112"><strong>112</strong><span>Emergencias en España y en toda la Unión Europea. Gratuito, 24 horas.</span></a></div>
+    <p class="eyebrow"><Icon name="phone" size={16} /> Numeri utili</p>
+    <h1>Numeri di emergenza</h1>
+    <p class="lead">Scrivili su un foglio e tienili con il tuo kit. Se il tuo operatore non ha campo, il 112 può funzionare appoggiandosi a un’altra rete disponibile.</p>
+    <div class="big"><a href="tel:112"><strong>112</strong><span>Numero Unico Europeo per tutte le emergenze, in Italia e in tutta l’Unione Europea. Gratuito, 24 ore su 24.</span></a></div>
     <div class="tels">
       {TELEFONOS.map((t) => (
         <div class="tel"><span class="flag" aria-hidden="true">{t.flag}</span><div><h2>{t.pais}</h2><p class="num">{t.principal}</p><p class="muted small">{t.otros}</p></div></div>
       ))}
     </div>
     <div class="prose">
-      <h2>Qué decir cuando llamas al 112</h2>
+      <h2>112, 113, 115 e 118: quale chiamare</h2>
+      <p>Nella maggior parte d’Italia il <strong>112 NUE</strong> è attivo: una centrale unica risponde, ti localizza e passa la chiamata a Carabinieri, Polizia, Vigili del Fuoco o 118. Dove il NUE non è ancora attivo, il 112 risponde comunque (Carabinieri) e i numeri storici 113, 115 e 118 funzionano ovunque. Nel dubbio, chiama il 112.</p>
+      <h2>Cosa dire quando chiami il 112</h2>
       <ol>
-        <li><strong>Dónde estás:</strong> dirección, kilómetro o referencias visibles.</li>
-        <li><strong>Qué pasa:</strong> incendio, inundación, accidente, persona inconsciente…</li>
-        <li><strong>Cuántas personas</strong> y si hay heridos o atrapados.</li>
-        <li><strong>No cuelgues</strong> hasta que te lo indiquen.</li>
+        <li><strong>Dove sei:</strong> indirizzo, chilometro o punti di riferimento visibili.</li>
+        <li><strong>Cosa succede:</strong> incendio, alluvione, incidente, persona incosciente…</li>
+        <li><strong>Quante persone</strong> e se ci sono feriti o persone intrappolate.</li>
+        <li><strong>Non riattaccare</strong> finché non te lo dicono.</li>
       </ol>
-      <h2>Alertas en el móvil (ES-Alert)</h2>
-      <p>En España, Protección Civil puede enviar avisos a todos los móviles de una zona mediante ES-Alert. Aparecen en pantalla con un sonido fuerte aunque el móvil esté en silencio. Las «Alertas de Protección Civil» llegan siempre; las «Pre-alertas» se pueden desactivar, así que comprueba en los ajustes de alertas de emergencia de tu móvil que están activadas. Si te llega una, <strong>lee y sigue las instrucciones</strong>.</p>
-      <p>Para personas sordas o con dificultades del habla existen apps oficiales de acceso al 112 en varias comunidades autónomas. Consulta la de la tuya.</p>
-      <p class="muted small">Los números pueden cambiar. Verifica siempre con las autoridades de tu país. Si encuentras un error, <a href="/chi-siamo/#contacto">avísanos</a>.</p>
+      <h2>Avvisi sul cellulare (IT-alert)</h2>
+      <p>IT-alert è il sistema pubblico di allarme della Protezione Civile: invia un messaggio a tutti i cellulari presenti in una zona, senza bisogno di app né di registrazione. Il messaggio compare sullo schermo con un suono forte anche se il telefono è in silenzioso. Oggi viene usato per maremoti, collasso di grandi dighe, attività vulcanica (Vesuvio, Campi Flegrei, Vulcano, Stromboli), incidenti nucleari o emergenze radiologiche, incidenti rilevanti negli impianti industriali e precipitazioni intense. Se ne ricevi uno, <strong>leggilo e segui le istruzioni</strong>. Controlla nelle impostazioni del telefono che gli avvisi di emergenza siano attivi.</p>
+      <p>Per le persone sorde o con difficoltà di parola esiste l’app ufficiale <strong>Where ARE U</strong>, che permette di contattare il 112 via chat e invia la tua posizione.</p>
+      <p class="muted small">I numeri possono cambiare. Verifica sempre con le autorità. Se trovi un errore, <a href="/chi-siamo/#contatti">avvisaci</a>.</p>
     </div>
-    <Sources items={[{ nombre: 'Comisión Europea: el número europeo de emergencia 112', url: 'https://digital-strategy.ec.europa.eu/es/policies/112' }, { nombre: 'Protección Civil: ES-Alert (Public Warning System)', url: 'https://www.proteccioncivil.es/coordinacion/redes/ran/public-warning-system' }]} updated={new Date('2026-11-22')} />
+    <Sources items={[{ nombre: 'Commissione Europea: il numero di emergenza europeo 112', url: 'https://digital-strategy.ec.europa.eu/it/policies/112' }, { nombre: 'IT-alert: il sistema di allarme pubblico', url: 'https://www.it-alert.gov.it/it/' }, { nombre: 'Ministero dell’Interno: Numero Unico Europeo 112', url: 'https://www.interno.gov.it/it/temi/sicurezza/112-numero-unico-europeo-emergenza' }]} updated={new Date('2026-11-22')} />
   </section>
 </Base>
 <style>

@@ -5,25 +5,25 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import Icon from '../../components/Icon.astro';
 import { CATEGORIAS } from '../../data/categorias';
 const pbs = (await getCollection('playbooks')).sort((a, b) => a.data.orden - b.data.orden);
-const crumbs = [{ name: 'Descargas', href: '/download/' }];
+const crumbs = [{ name: 'Download', href: '/download/' }];
 ---
-<Base title="PDFs para imprimir: playbooks y checklists de emergencia" description="Descarga gratis en PDF (A4) todos los playbooks de emergencia y las checklists de preparación para tenerlos impresos y sin conexión." crumbs={crumbs}>
+<Base title="PDF da stampare: playbook e checklist per le emergenze" description="Scarica gratis in PDF (A4) tutti i playbook di emergenza e le checklist per prepararti, da tenere stampati e offline." crumbs={crumbs}>
   <section class="container section--tight">
     <Breadcrumbs items={crumbs} />
-    <p class="eyebrow"><Icon name="printer" size={16} /> Descargas</p>
-    <h1>PDFs para imprimir</h1>
-    <p class="lead">Cuando falla la luz o internet, el papel sigue funcionando. Todos los PDFs son A4, gratis y llevan un código QR a la versión actualizada.</p>
+    <p class="eyebrow"><Icon name="printer" size={16} /> Download</p>
+    <h1>PDF da stampare</h1>
+    <p class="lead">Quando mancano luce o internet, la carta continua a funzionare. Tutti i PDF sono in A4, gratuiti e hanno un codice QR che porta alla versione aggiornata.</p>
     <div class="feat">
-      <a class="fcard fcard--pb" href="/pdf/modo-rifugio-playbook-completo.pdf" download><Icon name="book-open" size={32} /><div><strong>The Playbook completo</strong><span>Los {pbs.length} playbooks en un solo PDF</span></div><Icon name="download" size={22} /></a>
-      <a class="fcard fcard--lm" href="/pdf/kit-base-blackout.pdf" download><Icon name="zap-off" size={32} /><div><strong>Kit básico para un apagón</strong><span>1 página · para la puerta de la nevera</span></div><Icon name="download" size={22} /></a>
+      <a class="fcard fcard--pb" href="/pdf/modo-rifugio-playbook-completo.pdf" download><Icon name="book-open" size={32} /><div><strong>The Playbook completo</strong><span>Tutti i {pbs.length} playbook in un unico PDF</span></div><Icon name="download" size={22} /></a>
+      <a class="fcard fcard--lm" href="/pdf/kit-base-blackout.pdf" download><Icon name="zap-off" size={32} /><div><strong>Kit base per un blackout</strong><span>1 pagina · da attaccare al frigo</span></div><Icon name="download" size={22} /></a>
     </div>
     <div class="grid grid--2 lists">
       <section>
-        <h2><Icon name="siren" size={22} /> Playbooks · qué hacer cuando pasa</h2>
+        <h2><Icon name="siren" size={22} /> Playbook · cosa fare quando succede</h2>
         <ul class="dl">{pbs.map((p) => <li><a href={`/pdf/playbook-${p.id}.pdf`} download><Icon name={p.data.icon} size={18} /> {p.data.nombre}<span>PDF</span></a></li>)}</ul>
       </section>
       <section>
-        <h2><Icon name="shield-check" size={22} /> Checklists · prepárate (básico, avanzado y Prepper)</h2>
+        <h2><Icon name="shield-check" size={22} /> Checklist · preparati (base, avanzato e Prepper)</h2>
         <ul class="dl">{CATEGORIAS.map((c) => <li><a href={`/pdf/checklist-${c.id}.pdf`} download><Icon name={c.icon} size={18} /> {c.nombre}<span>PDF</span></a></li>)}</ul>
       </section>
     </div>

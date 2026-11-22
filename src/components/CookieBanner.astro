@@ -4,18 +4,18 @@ import { ADS, ANALYTICS } from '../data/site';
 <div class="cookie" id="cookie" hidden role="dialog" aria-labelledby="cookie-title" aria-live="polite">
   <div class="cookie__in">
     <div>
-      <p id="cookie-title" class="cookie__t">Tu privacidad, tus reglas</p>
-      <p class="cookie__d">Usamos cookies técnicas imprescindibles. Con tu permiso, también usaremos cookies de medición y de publicidad. Puedes cambiar de opinión cuando quieras. <a href="/cookie/">Política de cookies</a></p>
+      <p id="cookie-title" class="cookie__t">La tua privacy, le tue regole</p>
+      <p class="cookie__d">Usiamo cookie tecnici indispensabili. Con il tuo consenso useremo anche cookie di misurazione e pubblicitari. Puoi cambiare idea quando vuoi. <a href="/cookie/">Cookie policy</a></p>
       <form class="cookie__opts" id="cookie-opts" hidden>
-        <label><input type="checkbox" checked disabled /> Técnicas (siempre activas)</label>
-        <label><input type="checkbox" name="analytics" /> Medición (analítica)</label>
-        <label><input type="checkbox" name="ads" /> Publicidad personalizada</label>
+        <label><input type="checkbox" checked disabled /> Tecnici (sempre attivi)</label>
+        <label><input type="checkbox" name="analytics" /> Misurazione (statistiche)</label>
+        <label><input type="checkbox" name="ads" /> Pubblicità personalizzata</label>
       </form>
     </div>
     <div class="cookie__btns">
-      <button type="button" class="btn btn--ghost btn--sm" data-c="config">Configurar</button>
-      <button type="button" class="btn btn--ghost btn--sm" data-c="reject">Rechazar</button>
-      <button type="button" class="btn btn--primary btn--sm" data-c="accept">Aceptar todo</button>
+      <button type="button" class="btn btn--ghost btn--sm" data-c="config">Personalizza</button>
+      <button type="button" class="btn btn--ghost btn--sm" data-c="reject">Rifiuta</button>
+      <button type="button" class="btn btn--primary btn--sm" data-c="accept">Accetta tutto</button>
     </div>
   </div>
 </div>
@@ -56,7 +56,7 @@ import { ADS, ANALYTICS } from '../data/site';
   box.addEventListener('click',function(e){var b=e.target.closest('[data-c]');if(!b)return;var a=b.dataset.c;
     if(a==='accept')save({analytics:true,ads:true});
     else if(a==='reject')save({analytics:false,ads:false});
-    else if(a==='config'){ if(opts.hidden){opts.hidden=false;b.textContent='Guardar selección'} else save({analytics:opts.analytics.checked,ads:opts.ads.checked}) }
+    else if(a==='config'){ if(opts.hidden){opts.hidden=false;b.textContent='Salva la scelta'} else save({analytics:opts.analytics.checked,ads:opts.ads.checked}) }
   });
   document.addEventListener('click',function(e){if(e.target.closest('[data-cookie-open]')){var c=read()||{};opts.analytics.checked=!!c.analytics;opts.ads.checked=!!c.ads;opts.hidden=false;box.hidden=false}});
 })();

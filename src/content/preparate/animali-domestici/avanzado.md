@@ -1,22 +1,22 @@
 ---
-title: "Mascotas en emergencias, nivel avanzado"
-description: "Plan avanzado para animales de compañía en emergencias largas: reservas, botiquín veterinario, alojamientos alternativos y animales grandes."
+title: "Animali domestici nelle emergenze, livello avanzato"
+description: "Piano avanzato per gli animali da compagnia nelle emergenze lunghe: scorte, kit veterinario, sistemazioni alternative e animali di grossa taglia."
 categoria: animali-domestici
 nivel: avanzado
-resumen: "Reserva de 2 semanas, botiquín veterinario, contactos de veterinario de urgencias y de alojamientos que aceptan animales, y un cuidador de confianza acordado."
+resumen: "Scorta per 2 settimane, kit di primo soccorso veterinario, contatti del veterinario di urgenza e delle strutture che accettano animali e una persona di fiducia già d'accordo."
 checklist:
-  - { item: "Reserva de comida y agua para 14 días" }
-  - { item: "Botiquín veterinario básico (vendas, suero, pinzas para garrapatas)", nota: "Consulta con tu veterinario qué incluir." }
-  - { item: "Lista de alojamientos y familiares que aceptan animales fuera de tu zona" }
-  - { item: "Cuidador de confianza con llave de casa" }
-  - { item: "Pegatina en la puerta indicando qué animales hay dentro" }
+  - { item: "Scorta di cibo e acqua per 14 giorni" }
+  - { item: "Kit di primo soccorso veterinario di base (bende, soluzione fisiologica, pinzette per zecche)", nota: "Chiedi al tuo veterinario cosa includere." }
+  - { item: "Elenco di strutture e parenti che accettano animali fuori dalla tua zona" }
+  - { item: "Persona di fiducia con le chiavi di casa" }
+  - { item: "Adesivo sulla porta che indichi quali animali ci sono in casa" }
 comparativas: []
 playbooks: [evacuazione, ondata-di-calore, incendio-boschivo]
 fuentes:
-  - { nombre: "Protección Civil", url: "https://www.proteccioncivil.es/" }
+  - { nombre: "Dipartimento della Protezione Civile", url: "https://www.protezionecivile.gov.it/" }
 actualizado: 2026-11-22
 ---
 
-## Calor y animales
+## Caldo e animali
 
-En una ola de calor o un apagón en verano, los animales también sufren golpes de calor. Sombra, agua abundante, paseos a primera hora o por la noche y nunca dentro de un coche aparcado.
+In un'ondata di calore o in un blackout estivo anche gli animali soffrono i colpi di calore. Ombra, tanta acqua, passeggiate al mattino presto o la sera e mai chiusi in un'auto parcheggiata.

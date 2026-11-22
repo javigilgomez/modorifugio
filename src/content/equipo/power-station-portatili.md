@@ -1,39 +1,39 @@
 ---
-title: "Estación de energía portátil"
-description: "Qué estación de energía portátil tener para un apagón: EcoFlow RIVER 2, BLUETTI EB3A, Jackery Explorer 300 Plus, RIVER 2 Pro y Anker SOLIX C1000 Gen 2. Capacidad, potencia y para quién es cada una."
+title: "Power station portatile"
+description: "Quale power station portatile tenere per un blackout: EcoFlow RIVER 2, BLUETTI EB3A, Jackery Explorer 300 Plus, RIVER 2 Pro e Anker SOLIX C1000 Gen 2. Capacità, potenza e per chi è ciascuna."
 photo: energia
 nivel: avanzado
 categoria: energia-e-luce
-intro: "Una estación de energía es una batería grande con enchufes. No la necesitas para empezar, pero si teletrabajas, tienes un equipo médico o quieres mantener la nevera, es la mejora que más cambia un apagón."
+intro: "Una power station è una grande batteria con le prese. Non ti serve per cominciare, ma se lavori da casa, hai un apparecchio medico o vuoi tenere acceso il frigo, è il miglioramento che cambia di più un blackout."
 productos: [ecoflow-river-2, bluetti-eb3a, jackery-explorer-300-plus, ecoflow-river-2-pro, anker-solix-c1000]
 criterios:
-  - { nombre: "Capacidad (Wh)", detalle: "Cuánta energía guarda. 250–300 Wh dan para comunicaciones y luz un día; 1.000 Wh, para nevera a ratos o un CPAP varias noches." }
-  - { nombre: "Potencia de salida (W)", detalle: "Qué aparatos puede mover a la vez. Un hervidor o un microondas necesitan más de 1.000 W." }
-  - { nombre: "Química de batería", detalle: "LiFePO4 (litio-ferrofosfato) soporta miles de ciclos y es más estable. Todas las de esta lista lo son." }
-  - { nombre: "Entrada solar", detalle: "Cuantos más vatios admita, más rápido recargará con paneles." }
-  - { nombre: "Peso", detalle: "Si tienes que moverla entre habitaciones o al coche, cada kilo cuenta." }
+  - { nombre: "Capacità (Wh)", detalle: "Quanta energia immagazzina. 250–300 Wh bastano per comunicazioni e luce per un giorno; 1.000 Wh per il frigo a intervalli o un CPAP per diverse notti." }
+  - { nombre: "Potenza in uscita (W)", detalle: "Quali apparecchi può alimentare insieme. Un bollitore o un microonde richiedono più di 1.000 W." }
+  - { nombre: "Chimica della batteria", detalle: "Il LiFePO4 (litio-ferro-fosfato) regge migliaia di cicli ed è più stabile. Tutte quelle in questa lista lo sono." }
+  - { nombre: "Ingresso solare", detalle: "Più watt accetta, più velocemente si ricarica con i pannelli." }
+  - { nombre: "Peso", detalle: "Se devi spostarla tra le stanze o in auto, ogni chilo conta." }
 faq:
-  - q: "¿Cuánto tiempo aguanta una estación de energía?"
-    a: "Divide la capacidad (Wh) entre el consumo del aparato (W) y multiplica por 0,85 por las pérdidas. Ejemplo: 256 Wh × 0,85 ÷ 15 W (router) ≈ 14 horas."
-  - q: "¿Puedo cargar la estación con el coche?"
-    a: "La mayoría admite carga por la toma de mechero de 12 V, aunque es lenta. Úsalo con el motor en marcha y el coche en el exterior."
+  - q: "Quanto dura una power station?"
+    a: "Dividi la capacità (Wh) per il consumo dell'apparecchio (W) e moltiplica per 0,85 per le perdite. Esempio: 256 Wh × 0,85 ÷ 15 W (router) ≈ 14 ore."
+  - q: "Posso ricaricarla con l'auto?"
+    a: "Quasi tutte accettano la ricarica dalla presa accendisigari a 12 V, anche se è lenta. Fallo con il motore acceso e l'auto all'aperto."
 fuentes:
-  - { nombre: "EcoFlow: serie RIVER 2", url: "https://www.ecoflow.com/es/river-2-portable-power-station" }
-  - { nombre: "WattLong: fichas técnicas de 30 modelos", url: "https://wattlong.com/models/" }
-  - { nombre: "Versus: Bluetti EB3A vs EcoFlow River 2", url: "https://versus.com/es/bluetti-eb3a-vs-ecoflow-river-2" }
+  - { nombre: "EcoFlow: serie RIVER 2", url: "https://www.ecoflow.com/it/river-2-portable-power-station" }
+  - { nombre: "WattLong: schede tecniche di 30 modelli", url: "https://wattlong.com/models/" }
+  - { nombre: "Versus: Bluetti EB3A vs EcoFlow River 2", url: "https://versus.com/it/bluetti-eb3a-vs-ecoflow-river-2" }
 actualizado: 2026-11-22
 ---
 
-## Nuestra recomendación rápida
+## La nostra scelta rapida
 
-- **Para empezar:** EcoFlow RIVER 2. Ligera, se recarga en una hora y mantiene router, móviles y luces durante un apagón de un día.
-- **Si quieres algo de potencia:** BLUETTI EB3A, con 600 W continuos.
-- **Para apagones largos o equipos médicos:** Anker SOLIX C1000 Gen 2, en la clase de 1 kWh.
+- **Per cominciare:** EcoFlow RIVER 2. Leggera, si ricarica in un'ora e tiene accesi router, telefoni e luci durante un blackout di un giorno.
+- **Se vuoi un po' di potenza:** BLUETTI EB3A, con 600 W continui.
+- **Per blackout lunghi o apparecchi medici:** Anker SOLIX C1000 Gen 2, nella classe da 1 kWh.
 
-## Cómo leer las especificaciones
+## Come leggere le specifiche
 
-Las cifras que ves aquí son las que publica cada fabricante. La autonomía real depende del aparato, de la temperatura y de las pérdidas del inversor (calcula un 15 % menos). Usa nuestra [calculadora de batería](/strumenti/calcolatore-batteria/) con tus aparatos.
+I valori che vedi qui sono quelli dichiarati dai produttori. L'autonomia reale dipende dall'apparecchio, dalla temperatura e dalle perdite dell'inverter (calcola un 15 % in meno). Usa il nostro [calcolatore batteria](/strumenti/calcolatore-batteria/) con i tuoi apparecchi.
 
-## ¿Y un generador de gasolina?
+## E un generatore a benzina?
 
-Da más energía por menos dinero, pero solo puede funcionar en el exterior, hace ruido, necesita combustible (que no se puede almacenar libremente en casa) y no se puede conectar a la instalación sin un conmutador profesional. Para un piso, una estación portátil es casi siempre la mejor opción.
+Dà più energia per meno soldi, ma può funzionare solo all'aperto, è rumoroso, richiede carburante (che in casa non si può stoccare liberamente) e non si può collegare all'impianto senza un commutatore installato da un professionista. Per un appartamento, una power station è quasi sempre la scelta migliore.

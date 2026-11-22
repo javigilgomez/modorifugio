@@ -18,41 +18,41 @@ const { pb } = Astro.props;
 const d = pb.data;
 const equipo = (await getCollection('equipo')).filter((e) => d.comparativas.includes(e.id));
 const n = d.nombre.toLowerCase();
-const title = `Cómo prepararse para ${PARA[pb.id] ?? n}: lista básica y avanzada`;
-const crumbs = [{ name: 'Prepárate', href: '/preparati/' }, { name: `Por riesgo: ${d.nombre}`, href: `/preparati/rischio/${pb.id}/` }];
+const title = `Come prepararsi a ${PARA[pb.id] ?? n}: lista base e avanzata`;
+const crumbs = [{ name: 'Preparati', href: '/preparati/' }, { name: `Per rischio: ${d.nombre}`, href: `/preparati/rischio/${pb.id}/` }];
 ---
-<Base title={title} description={`Qué tener preparado antes: lista básica para todos y nivel avanzado para ${n}. Con enlaces al playbook de qué hacer cuando pasa.`} crumbs={crumbs} image={`/og/playbook-${pb.id}.png`}
-  schema={[{ '@context': 'https://schema.org', '@type': 'Article', headline: title, inLanguage: 'es', dateModified: d.actualizado.toISOString(), mainEntityOfPage: `${SITE.url}/preparati/rischio/${pb.id}/`, author: { '@type': 'Organization', name: SITE.name } }]}>
+<Base title={title} description={`Cosa tenere pronto prima: lista base per tutti e livello avanzato per ${PARA[pb.id] ?? n}. Con link al playbook su cosa fare quando succede.`} crumbs={crumbs} image={`/og/playbook-${pb.id}.png`}
+  schema={[{ '@context': 'https://schema.org', '@type': 'Article', headline: title, inLanguage: 'it', dateModified: d.actualizado.toISOString(), mainEntityOfPage: `${SITE.url}/preparati/rischio/${pb.id}/`, author: { '@type': 'Organization', name: SITE.name } }]}>
   <section class="phero">
     <div class="phero__img"><Photo k={d.photo} eager sizes="100vw" /></div>
     <div class="container phero__inner">
       <Breadcrumbs items={crumbs} />
-      <p class="eyebrow"><Icon name={d.icon} size={16} /> Prepárate por riesgo</p>
+      <p class="eyebrow"><Icon name={d.icon} size={16} /> Preparati per rischio</p>
       <h1>{title}</h1>
-      <p class="lead">Esto es lo que conviene tener <strong>antes</strong>. Si ya está pasando, ve directo al <a href={`/playbook/${pb.id}/`} style="color:var(--amber-300)">playbook de {n}</a>.</p>
+      <p class="lead">Ecco cosa conviene avere <strong>prima</strong>. Se sta già succedendo, vai dritto al <a href={`/playbook/${pb.id}/`} style="color:var(--amber-300)">playbook: {d.nombre}</a>.</p>
     </div>
   </section>
   <div class="container section--tight">
     <div class="two">
       <section class="lvl lvl--b">
-        <span class="badge badge--basic"><Icon name="circle-dot" size={12} /> Básico · para todos</span>
-        <h2>Lo imprescindible</h2>
+        <span class="badge badge--basic"><Icon name="circle-dot" size={12} /> Base · per tutti</span>
+        <h2>L’indispensabile</h2>
         <Checklist id={`riesgo-${pb.id}-b`} items={d.prepara.basico} recommend />
       </section>
       <section class="lvl lvl--a">
-        <span class="badge badge--advanced"><Icon name="layers" size={12} /> Avanzado · si quieres ir más allá</span>
-        <h2>Para más autonomía</h2>
+        <span class="badge badge--advanced"><Icon name="layers" size={12} /> Avanzato · se vuoi andare oltre</span>
+        <h2>Per più autonomia</h2>
         <Checklist id={`riesgo-${pb.id}-a`} items={d.prepara.avanzado} recommend />
       </section>
     </div>
     <div class="pbcta">
-      <div><p class="eyebrow" style="color:var(--color-playbook)"><Icon name="siren" size={16} /> The Playbook</p><h2>¿Y cuando pase? Ten el plan impreso</h2><p class="muted">Paso a paso para los primeros minutos, horas y días. Descárgalo y guárdalo con tu kit.</p></div>
-      <div class="pbcta__b"><a href={`/playbook/${pb.id}/`} class="btn btn--playbook btn--lg">Abrir playbook</a><a href={`/pdf/playbook-${pb.id}.pdf`} class="btn btn--ghost btn--lg" download><Icon name="file-down" size={18} /> PDF</a></div>
+      <div><p class="eyebrow" style="color:var(--color-playbook)"><Icon name="siren" size={16} /> The Playbook</p><h2>E quando succede? Tieni il piano stampato</h2><p class="muted">Passo passo per i primi minuti, le prime ore e i primi giorni. Scaricalo e conservalo con il tuo kit.</p></div>
+      <div class="pbcta__b"><a href={`/playbook/${pb.id}/`} class="btn btn--playbook btn--lg">Apri il playbook</a><a href={`/pdf/playbook-${pb.id}.pdf`} class="btn btn--ghost btn--lg" download><Icon name="file-down" size={18} /> PDF</a></div>
     </div>
-    <h2>Prepárate por categoría</h2>
-    <p class="muted">Cada categoría tiene su lista básica y su nivel avanzado.</p>
+    <h2>Preparati per categoria</h2>
+    <p class="muted">Ogni categoria ha la sua lista base e il suo livello avanzato.</p>
     <div class="grid grid--4">{d.categorias.map((c) => <CategoryCard c={catById(c)} />)}</div>
-    {equipo.length > 0 && (<><h2 style="margin-top:3rem">Imprescindibles</h2><div class="chips">{equipo.map((e) => <a class="chip" href={`/indispensabili/${e.id}/`}><Icon name="star" size={16} /> {e.data.title}</a>)}</div></>)}
+    {equipo.length > 0 && (<><h2 style="margin-top:3rem">Indispensabili</h2><div class="chips">{equipo.map((e) => <a class="chip" href={`/indispensabili/${e.id}/`}><Icon name="star" size={16} /> {e.data.title}</a>)}</div></>)}
   </div>
   <div class="container container--narrow"><AffiliateNote /></div>
   <Newsletter />

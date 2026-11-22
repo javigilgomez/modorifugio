@@ -4,50 +4,50 @@ import PrintHeader from '../../../../components/PrintHeader.astro';
 import { SITE } from '../../../../data/site';
 import { findRecs } from '../../../../data/recomendados';
 const kit = [
-  ['Linterna LED por persona (mejor frontal)', 'y pilas de repuesto'],
-  ['Radio a pilas o de dinamo', 'para oír a las autoridades'],
-  ['Powerbank cargado', 'y cables de todos los móviles'],
-  ['Agua: 3 L por persona y día', '× 3 días'],
-  ['Comida sin nevera ni fuego', 'para 3 días + abrelatas'],
-  ['Efectivo en billetes pequeños', 'sin red no hay datáfono'],
-  ['Medicación para 1 semana', '+ botiquín básico'],
-  ['Mantas y ropa de abrigo', 'o ropa fresca en verano'],
-  ['Teléfonos importantes en papel', 'y esta hoja en la nevera'],
-  ['Depósito del coche por encima de la mitad', 'por si hay que moverse'],
+  ['Una torcia LED a persona (meglio frontale)', 'e pile di ricambio'],
+  ['Radio a pile o a dinamo', 'per ascoltare le autorità'],
+  ['Power bank carico', 'e cavi per tutti i cellulari'],
+  ['Acqua: 3 L a persona al giorno', '× 3 giorni'],
+  ['Cibo che non richiede frigo né fuoco', 'per 3 giorni + apriscatole'],
+  ['Contanti in banconote di piccolo taglio', 'senza rete il POS non funziona'],
+  ['Farmaci per 1 settimana', '+ kit di pronto soccorso'],
+  ['Coperte e vestiti caldi', 'o abiti leggeri d’estate'],
+  ['Numeri importanti su carta', 'e questo foglio sul frigo'],
+  ['Serbatoio dell’auto sopra la metà', 'nel caso serva spostarsi'],
 ];
 const pasos = [
-  'Comprueba si es solo tu casa (cuadro eléctrico) o todo el barrio.',
-  'Desenchufa aparatos sensibles. Deja una luz encendida para saber cuándo vuelve.',
-  'Enciende la radio. Usa el móvil solo para lo imprescindible.',
-  'No abras la nevera ni el congelador: la nevera aguanta unas 4 h; un congelador lleno, hasta unas 48 h.',
-  'Nada de velas ni generadores o barbacoas dentro de casa (incendio y CO).',
-  'Llama a quien dependa de ti: mayores, personas con aparatos médicos.',
-  'Si hay riesgo para alguien: 112.',
+  'Controlla se è solo casa tua (quadro elettrico) o tutto il quartiere.',
+  'Stacca gli apparecchi delicati. Lascia una luce accesa per capire quando torna la corrente.',
+  'Accendi la radio. Usa il cellulare solo per lo stretto necessario.',
+  'Non aprire frigo e congelatore: il frigo regge circa 4 ore; un congelatore pieno, fino a circa 48 ore.',
+  'Niente candele, generatori o barbecue in casa (incendio e monossido di carbonio).',
+  'Chiama chi dipende da te: anziani, persone con apparecchi medici.',
+  'Se qualcuno è in pericolo: 112.',
 ];
 ---
-<Print title="Kit básico para un apagón">
-  <PrintHeader kicker="Checklist gratis" title="Kit básico para un apagón" subtitle="Ponla en la puerta de la nevera. Marca lo que ya tienes y revisa cada 6 meses." url={`${SITE.url}/playbook/blackout/`} color="#E3A008" />
+<Print title="Kit base per un blackout">
+  <PrintHeader kicker="Checklist gratuita" title="Kit base per un blackout" subtitle="Attaccala al frigo. Spunta quello che hai già e ricontrolla ogni 6 mesi." url={`${SITE.url}/playbook/blackout/`} color="#E3A008" />
   <div class="cols">
     <section class="kit">
-      <h2>Ten en casa</h2>
-      <ul>{kit.map(([a, b]) => <li><span class="box" /><span><strong>{a}</strong>{findRecs(a + " " + b).length > 0 && <em class="rec"> Recomendado</em>}<br /><small>{b}</small></span></li>)}</ul>
+      <h2>Da avere in casa</h2>
+      <ul>{kit.map(([a, b]) => <li><span class="box" /><span><strong>{a}</strong>{findRecs(a + " " + b).length > 0 && <em class="rec"> Consigliato</em>}<br /><small>{b}</small></span></li>)}</ul>
     </section>
     <section class="now">
-      <h2>Cuando se va la luz</h2>
+      <h2>Quando salta la luce</h2>
       <ol>{pasos.map((p) => <li>{p}</li>)}</ol>
       <div class="tel">
-        <strong>112</strong><span>Emergencias · España y UE</span>
+        <strong>112</strong><span>Emergenze · Italia e UE</span>
       </div>
       <div class="mine">
-        <h3>Mis teléfonos</h3>
-        <p>Familia: ___________________________</p>
-        <p>Contacto fuera de la ciudad: ________</p>
-        <p>Centro de salud: ___________________</p>
-        <p>Punto de encuentro: ________________</p>
+        <h3>I miei numeri</h3>
+        <p>Famiglia: __________________________</p>
+        <p>Contatto fuori città: _______________</p>
+        <p>Medico di base: ____________________</p>
+        <p>Punto di ritrovo: __________________</p>
       </div>
     </section>
   </div>
-  <footer class="pf"><span>Playbook completo: modorefugio.com/playbook/blackout/</span><span>Información divulgativa. Sigue siempre las indicaciones oficiales.</span></footer>
+  <footer class="pf"><span>Playbook completo: modorifugio.it/playbook/blackout/</span><span>Informazioni divulgative. Segui sempre le indicazioni ufficiali.</span></footer>
 </Print>
 <style>
   .cols{display:grid;grid-template-columns:1.05fr 1fr;gap:6mm}

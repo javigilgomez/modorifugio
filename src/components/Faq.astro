@@ -1,6 +1,6 @@
 ---
 interface Props { items: { q: string; a: string }[]; title?: string }
-const { items, title = 'Preguntas frecuentes' } = Astro.props;
+const { items, title = 'Domande frequenti' } = Astro.props;
 ---
 {items.length > 0 && (
   <section class="faq">

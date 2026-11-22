@@ -7,16 +7,16 @@ const { variant = 'band' } = Astro.props;
 <section class:list={['newsletter', `newsletter--${variant}`]} id="newsletter">
   <div class="nl__in">
     <div class="nl__copy">
-      <p class="eyebrow"><Icon name="gift" size={16} /> Gratis · PDF imprimible</p>
-      <h2>Tu kit básico para un apagón, en una hoja</h2>
-      <p>Descarga la checklist que cabe en la puerta de la nevera y recibe un recordatorio cada 6 meses para revisar tu kit (lo que recomienda Protección Civil). Nada de spam.</p>
+      <p class="eyebrow"><Icon name="gift" size={16} /> Gratis · PDF stampabile</p>
+      <h2>Il tuo kit base per un blackout, in un foglio</h2>
+      <p>Scarica la checklist da attaccare al frigo e ricevi un promemoria ogni 6 mesi per controllare il tuo kit (come consiglia la Protezione Civile). Niente spam.</p>
     </div>
     <form class="nl__form" action={NEWSLETTER.action} method="post" data-enabled={String(NEWSLETTER.enabled)}>
-      <label class="sr-only" for={`nl-email-${variant}`}>Tu email</label>
-      <input id={`nl-email-${variant}`} type="email" name="email" placeholder="tu@email.com" required autocomplete="email" />
-      <button class="btn btn--accent" type="submit"><Icon name="download" size={18} /> Quiero la checklist</button>
-      <p class="nl__legal">Al suscribirte aceptas la <a href="/privacy/">política de privacidad</a>. Puedes darte de baja en cualquier momento.</p>
-      <p class="nl__direct"><a href={NEWSLETTER.leadMagnet} download>O descárgala directamente sin suscribirte →</a></p>
+      <label class="sr-only" for={`nl-email-${variant}`}>La tua email</label>
+      <input id={`nl-email-${variant}`} type="email" name="email" placeholder="tu@email.it" required autocomplete="email" />
+      <button class="btn btn--accent" type="submit"><Icon name="download" size={18} /> Voglio la checklist</button>
+      <p class="nl__legal">Iscrivendoti accetti l’<a href="/privacy/">informativa sulla privacy</a>. Puoi cancellarti in qualsiasi momento.</p>
+      <p class="nl__direct"><a href={NEWSLETTER.leadMagnet} download>Oppure scaricala subito senza iscriverti →</a></p>
     </form>
   </div>
 </section>
@@ -25,8 +25,8 @@ const { variant = 'band' } = Astro.props;
     f.addEventListener('submit', (e) => {
       e.preventDefault();
       const a = f.querySelector<HTMLAnchorElement>('.nl__direct a');
-      f.innerHTML = '<p class="nl__ok">¡Gracias! La newsletter abre muy pronto. Mientras tanto, aquí tienes tu PDF.</p>';
-      if (a) { f.appendChild(a); a.className = 'btn btn--accent'; a.textContent = 'Descargar Kit básico apagón (PDF)'; }
+      f.innerHTML = '<p class="nl__ok">Grazie! La newsletter parte a breve. Intanto ecco il tuo PDF.</p>';
+      if (a) { f.appendChild(a); a.className = 'btn btn--accent'; a.textContent = 'Scarica il kit base blackout (PDF)'; }
     });
   });
 </script>

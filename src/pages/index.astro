@@ -12,25 +12,25 @@ const pbs = (await getCollection('playbooks')).sort((a, b) => a.data.orden - b.d
 const top = pbs.slice(0, 9);
 const eq = await getCollection('equipo');
 const schema = [
-  { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.url + '/', inLanguage: 'es', description: SITE.description },
+  { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.url + '/', inLanguage: 'it', description: SITE.description },
   { '@context': 'https://schema.org', '@type': 'Organization', name: SITE.name, url: SITE.url + '/', logo: SITE.url + '/brand/logo-stacked.png', sameAs: Object.values(SITE.social) },
 ];
 ---
-<Base title="Modo Refugio · Prepárate para apagones, DANAs y emergencias" description={SITE.description} schema={schema}>
+<Base title="Modo Rifugio · Preparati a blackout, alluvioni, terremoti ed emergenze" description={SITE.description} schema={schema}>
   <section class="hero">
     <div class="hero__img"><Photo k="hero" eager sizes="100vw" /></div>
     <div class="container hero__in">
-      <p class="eyebrow"><Icon name="shield-check" size={16} /> La guía de preparación en español</p>
-      <h1>Prepárate sin miedo.<br /><span>Actúa con un plan.</span></h1>
-      <p class="lead">Apagones, DANAs, olas de calor, ciberataques. Te contamos qué tener en casa <strong>antes</strong> —en versión básica y avanzada— y qué hacer, paso a paso, <strong>cuando pasa</strong>.</p>
+      <p class="eyebrow"><Icon name="shield-check" size={16} /> La guida alla preparazione in italiano</p>
+      <h1>Preparati senza paura.<br /><span>Agisci con un piano.</span></h1>
+      <p class="lead">Blackout, alluvioni, terremoti, ondate di calore, attacchi informatici. Ti diciamo cosa tenere in casa <strong>prima</strong>, in versione base e avanzata, e cosa fare, passo dopo passo, <strong>quando succede</strong>.</p>
       <div class="hero__cta">
-        <a href="/inizia-qui/" class="btn btn--accent btn--lg"><Icon name="flag" size={20} /> Empieza aquí</a>
-        <a href="/playbook/" class="btn btn--playbook btn--lg"><Icon name="siren" size={20} /> ¿Está pasando ahora?</a>
+        <a href="/inizia-qui/" class="btn btn--accent btn--lg"><Icon name="flag" size={20} /> Inizia qui</a>
+        <a href="/playbook/" class="btn btn--playbook btn--lg"><Icon name="siren" size={20} /> Sta succedendo ora?</a>
       </div>
       <div class="hero__now">
-        <span>Abrir playbook:</span>
+        <span>Apri il playbook:</span>
         {pbs.slice(0, 6).map((p) => <a href={`/playbook/${p.id}/`}><Icon name={p.data.icon} size={16} /> {p.data.nombre}</a>)}
-        <a href="/playbook/" class="more">Ver los {pbs.length} →</a>
+        <a href="/playbook/" class="more">Vedi tutti i {pbs.length} →</a>
       </div>
     </div>
   </section>
@@ -39,18 +39,18 @@ const schema = [
     <div class="container">
       <div class="grid grid--2">
         <a class="path path--prep" href="/preparati/">
-          <span class="path__k"><Icon name="calendar-check" size={18} /> Antes</span>
-          <h2>Prepárate</h2>
-          <p>12 categorías —agua, comida, energía, botiquín, mochila…— cada una con nivel <strong>Básico</strong> para todos, <strong>Avanzado</strong> para ir más allá y <strong>Prepper</strong> para quien va en serio.</p>
-          <ul><li><span class="badge badge--basic">Básico</span> Lo que pide Protección Civil: 72 h de autonomía</li><li><span class="badge badge--advanced">Avanzado</span> 2 semanas, energía solar, potabilizar, radio</li><li><span class="badge badge--prepper">Prepper</span> 1 año de reservas, off-grid, radio HF, bug-out</li></ul>
-          <span class="path__go">Ver las categorías <Icon name="arrow-right" size={18} /></span>
+          <span class="path__k"><Icon name="calendar-check" size={18} /> Prima</span>
+          <h2>Preparati</h2>
+          <p>12 categorie (acqua, cibo, energia, primo soccorso, zaino…), ognuna con un livello <strong>Base</strong> per tutti, uno <strong>Avanzato</strong> per andare oltre e uno <strong>Prepper</strong> per chi fa sul serio.</p>
+          <ul><li><span class="badge badge--basic">Base</span> Quello che chiedono UE e Protezione Civile: 72 ore di autonomia</li><li><span class="badge badge--advanced">Avanzato</span> 2 settimane, energia solare, potabilizzazione, radio</li><li><span class="badge badge--prepper">Prepper</span> 1 anno di scorte, off-grid, radio HF, bug-out</li></ul>
+          <span class="path__go">Vedi le categorie <Icon name="arrow-right" size={18} /></span>
         </a>
         <a class="path path--pb" href="/playbook/">
-          <span class="path__k"><Icon name="zap" size={18} /> Cuando pasa</span>
+          <span class="path__k"><Icon name="zap" size={18} /> Quando succede</span>
           <h2>The Playbook</h2>
-          <p>{pbs.length} planes de acción para el momento: qué hacer en los primeros minutos, horas y días. Checklists que se imprimen en PDF y funcionan sin internet.</p>
-          <ul><li><Icon name="timer" size={16} /> Ordenados por fases y prioridades</li><li><Icon name="file-down" size={16} /> Descargables en A4 para tu kit</li></ul>
-          <span class="path__go">Abrir The Playbook <Icon name="arrow-right" size={18} /></span>
+          <p>{pbs.length} piani d’azione per il momento critico: cosa fare nei primi minuti, nelle prime ore e nei primi giorni. Checklist da stampare in PDF che funzionano anche senza internet.</p>
+          <ul><li><Icon name="timer" size={16} /> Ordinati per fasi e priorità</li><li><Icon name="file-down" size={16} /> Scaricabili in A4 per il tuo kit</li></ul>
+          <span class="path__go">Apri The Playbook <Icon name="arrow-right" size={18} /></span>
         </a>
       </div>
     </div>
@@ -59,8 +59,8 @@ const schema = [
   <section class="section section--dark">
     <div class="container">
       <div class="section-head">
-        <div><p class="eyebrow" style="color:var(--signal-300)"><Icon name="siren" size={16} /> The Playbook</p><h2>Qué hacer cuando pasa</h2></div>
-        <a href="/playbook/" class="btn btn--ghost-light">Todos los playbooks <Icon name="arrow-right" size={16} /></a>
+        <div><p class="eyebrow" style="color:var(--signal-300)"><Icon name="siren" size={16} /> The Playbook</p><h2>Cosa fare quando succede</h2></div>
+        <a href="/playbook/" class="btn btn--ghost-light">Tutti i playbook <Icon name="arrow-right" size={16} /></a>
       </div>
       <div class="pbgrid">
         <PlaybookCard pb={top[0]} size="lg" />
@@ -72,8 +72,8 @@ const schema = [
   <section class="section">
     <div class="container">
       <div class="section-head">
-        <div><p class="eyebrow"><Icon name="shield-check" size={16} /> Prepárate</p><h2>Doce áreas. Dos niveles.</h2></div>
-        <a href="/preparati/" class="btn btn--ghost">Ver todo <Icon name="arrow-right" size={16} /></a>
+        <div><p class="eyebrow"><Icon name="shield-check" size={16} /> Preparati</p><h2>Dodici aree. Tre livelli.</h2></div>
+        <a href="/preparati/" class="btn btn--ghost">Vedi tutto <Icon name="arrow-right" size={16} /></a>
       </div>
       <div class="grid grid--4">{CATEGORIAS.map((c) => <CategoryCard c={c} />)}</div>
     </div>
@@ -82,16 +82,16 @@ const schema = [
   <section class="section section--subtle">
     <div class="container why">
       <div>
-        <p class="eyebrow"><Icon name="info" size={16} /> Por qué ahora</p>
-        <h2>No es alarmismo. Es lo que ya ha pasado.</h2>
-        <p class="muted">Prepararse no va de búnkeres. Va de que un corte de luz de un día sea una anécdota y no un problema, y de saber qué hacer cuando suena la alerta en el móvil.</p>
-        <a class="btn btn--primary" href="/inizia-qui/kit-72-ore/">El kit de 72 horas de la UE</a>
+        <p class="eyebrow"><Icon name="info" size={16} /> Perché adesso</p>
+        <h2>Non è allarmismo. È quello che è già successo.</h2>
+        <p class="muted">Prepararsi non vuol dire costruire bunker. Vuol dire fare in modo che un giorno senza corrente sia un aneddoto e non un problema, e sapere cosa fare quando suona l’avviso IT-alert sul cellulare.</p>
+        <a class="btn btn--primary" href="/inizia-qui/kit-72-ore/">Il kit 72 ore dell’UE</a>
       </div>
       <ul class="facts">
-        <li><strong>28 abr 2025</strong><span>Apagón general en la Península Ibérica: millones de personas sin luz, metro, datos ni pago con tarjeta durante horas.</span></li>
-        <li><strong>29 oct 2024</strong><span>La DANA de Valencia deja más de 220 fallecidos. Muchos, en garajes, bajos y coches.</span></li>
-        <li><strong>Mar 2025</strong><span>La Comisión Europea pide a cada hogar estar preparado para ser autosuficiente al menos 72 horas.</span></li>
-        <li><strong>Cada verano</strong><span>Las olas de calor son el riesgo natural que más muertes causa en España.</span></li>
+        <li><strong>28 set 2003</strong><span>Blackout in quasi tutta Italia: circa 56 milioni di persone senza corrente, in alcune zone per molte ore.</span></li>
+        <li><strong>Maggio 2023</strong><span>Alluvione in Emilia-Romagna: 17 vittime, decine di migliaia di sfollati e centinaia di frane.</span></li>
+        <li><strong>Dal 2024</strong><span>Campi Flegrei: sciami sismici e scosse fino a magnitudo 4.6 in un’area dove vivono centinaia di migliaia di persone.</span></li><li><strong>Mar 2025</strong><span>La Commissione Europea chiede a ogni famiglia di essere pronta a cavarsela da sola per almeno 72 ore.</span></li>
+        <li><strong>Ogni estate</strong><span>Le ondate di calore sono il rischio naturale che causa più morti in Italia.</span></li>
       </ul>
     </div>
   </section>
@@ -100,14 +100,14 @@ const schema = [
     <div class="container levels">
       <div class="levels__img"><Photo k="energia2" widths={[500, 900]} sizes="(min-width:900px) 45vw, 100vw" ratio="4/3" /></div>
       <div>
-        <p class="eyebrow"><Icon name="sparkles" size={16} /> Test de 2 minutos</p>
-        <h2>¿Qué nivel de preparación tienes?</h2>
-        <p class="muted">10 preguntas rápidas sobre agua, luz, comida y plan familiar. Te decimos tu nivel y por dónde seguir, sin vendernos nada.</p>
-        <a class="btn btn--accent btn--lg" href="/inizia-qui/che-livello-sei/">Hacer el test</a>
+        <p class="eyebrow"><Icon name="sparkles" size={16} /> Test di 2 minuti</p>
+        <h2>Quanto sei preparato?</h2>
+        <p class="muted">10 domande veloci su acqua, luce, cibo e piano familiare. Ti diciamo il tuo livello e da dove continuare, senza venderti nulla.</p>
+        <a class="btn btn--accent btn--lg" href="/inizia-qui/che-livello-sei/">Fai il test</a>
         <div class="starts">
-          <a href="/inizia-qui/kit-base-in-un-pomeriggio/"><Icon name="clock" size={18} /> Tu kit básico en 1 tarde</a>
-          <a href="/strumenti/calcolatore-acqua-cibo/"><Icon name="calculator" size={18} /> Calculadora de agua y comida</a>
-          <a href="/numeri-di-emergenza/"><Icon name="phone" size={18} /> Teléfonos de emergencia</a>
+          <a href="/inizia-qui/kit-base-in-un-pomeriggio/"><Icon name="clock" size={18} /> Il tuo kit base in un pomeriggio</a>
+          <a href="/strumenti/calcolatore-acqua-cibo/"><Icon name="calculator" size={18} /> Calcolatore di acqua e cibo</a>
+          <a href="/numeri-di-emergenza/"><Icon name="phone" size={18} /> Numeri di emergenza</a>
         </div>
       </div>
     </div>
@@ -116,14 +116,14 @@ const schema = [
   <section class="section section--subtle">
     <div class="container">
       <div class="section-head">
-        <div><p class="eyebrow"><Icon name="star" size={16} /> Imprescindibles</p><h2>Qué necesitas (y cuál)</h2></div>
-        <a href="/indispensabili/" class="btn btn--ghost">Todas <Icon name="arrow-right" size={16} /></a>
+        <div><p class="eyebrow"><Icon name="star" size={16} /> Indispensabili</p><h2>Cosa ti serve (e quale scegliere)</h2></div>
+        <a href="/indispensabili/" class="btn btn--ghost">Tutti <Icon name="arrow-right" size={16} /></a>
       </div>
       <div class="grid grid--4 eq">
         {eq.slice(0, 4).map((e) => (
           <a class="card" href={`/indispensabili/${e.id}/`}>
             <Photo k={e.data.photo} widths={[400, 600]} sizes="(min-width:1000px) 25vw, 100vw" ratio="16/10" />
-            <div class="card__body"><h3>{e.data.title}</h3><p class="small muted">{e.data.productos.length} opciones</p></div>
+            <div class="card__body"><h3>{e.data.title}</h3><p class="small muted">{e.data.productos.length} opzioni</p></div>
           </a>
         ))}
       </div>

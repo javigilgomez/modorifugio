@@ -2,26 +2,26 @@
 import Base from '../../../layouts/Base.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import Icon from '../../../components/Icon.astro';
-const crumbs = [{ name: 'Empieza aquí', href: '/inizia-qui/' }, { name: '¿Qué nivel eres?', href: '/inizia-qui/che-livello-sei/' }];
+const crumbs = [{ name: 'Inizia qui', href: '/inizia-qui/' }, { name: 'Che livello sei?', href: '/inizia-qui/che-livello-sei/' }];
 const Q = [
-  { q: '¿Cuánta agua embotellada tienes ahora mismo en casa?', link: '/preparati/acqua/', o: ['Casi nada', 'Para 1–2 días', 'Para 3 días o más (3 L por persona y día)', 'Para una semana o más y sé potabilizar'] },
-  { q: 'Si mañana se va la luz 24 horas, ¿cómo te alumbras?', link: '/preparati/energia-e-luce/', o: ['Con la linterna del móvil', 'Tengo alguna linterna, no sé si con pilas', 'Linternas LED con pilas de repuesto', 'Frontales, lámparas y una estación de energía o placa solar'] },
-  { q: '¿Cómo te informarías sin internet ni cobertura?', link: '/preparati/comunicazioni/', o: ['No lo sé', 'Con la radio del coche', 'Tengo radio a pilas o de dinamo', 'Radio + plan de contacto familiar escrito + walkies'] },
-  { q: '¿Cuántos días podrías comer sin ir a la compra ni usar la nevera?', link: '/preparati/cibo/', o: ['Ninguno', '1–2 días', '3 días o más', 'Dos semanas o más, con despensa rotada'] },
-  { q: '¿Y para cocinar o calentar comida sin luz?', link: '/preparati/cibo/avanzato/', o: ['No podría', 'Solo comida fría', 'Tengo un hornillo de camping (y lo usaría con ventilación)', 'Hornillo + combustible para días + sé hacerlo con seguridad'] },
-  { q: '¿Tu botiquín y tu medicación?', link: '/preparati/salute-e-primo-soccorso/', o: ['No tengo botiquín', 'Algo hay, sin revisar', 'Botiquín completo y medicación para una semana', 'Lo anterior + curso de primeros auxilios'] },
-  { q: '¿Tienes efectivo y copias de documentos?', link: '/preparati/documenti-e-denaro/', o: ['No', 'Algo de efectivo', 'Efectivo en billetes pequeños + copias en bolsa estanca', 'Lo anterior + copia cifrada fuera de casa'] },
-  { q: 'Si tuvieras que salir de casa en 10 minutos…', link: '/preparati/zaino-72h/', o: ['No sabría qué coger', 'Tengo una idea', 'Tengo una mochila preparada', 'Mochila por persona + ruta de evacuación pensada'] },
-  { q: '¿Tenéis un plan familiar (punto de encuentro, quién recoge a quién)?', link: '/preparati/famiglia/', o: ['No', 'Lo hemos hablado por encima', 'Sí, y los teléfonos están en papel', 'Sí, y lo hemos practicado'] },
-  { q: '¿Sabes qué hacer en los primeros minutos de un apagón, una DANA o un terremoto?', link: '/playbook/', o: ['No', 'Más o menos', 'Sí, he leído los playbooks', 'Sí, y los tengo impresos con el kit'] },
+  { q: 'Quanta acqua in bottiglia hai adesso in casa?', link: '/preparati/acqua/', o: ['Quasi niente', 'Per 1–2 giorni', 'Per 3 giorni o più (3 L a persona al giorno)', 'Per una settimana o più, e so renderla potabile'] },
+  { q: 'Se domani manca la luce per 24 ore, come ti fai luce?', link: '/preparati/energia-e-luce/', o: ['Con la torcia del cellulare', 'Ho qualche torcia, non so se con le pile', 'Torce LED con pile di ricambio', 'Frontali, lampade e una power station o un pannello solare'] },
+  { q: 'Come ti informeresti senza internet né campo?', link: '/preparati/comunicazioni/', o: ['Non lo so', 'Con l’autoradio', 'Ho una radio a pile o a dinamo', 'Radio + piano di contatto familiare scritto + walkie-talkie'] },
+  { q: 'Per quanti giorni potresti mangiare senza fare la spesa né usare il frigo?', link: '/preparati/cibo/', o: ['Nessuno', '1–2 giorni', '3 giorni o più', 'Due settimane o più, con dispensa a rotazione'] },
+  { q: 'E per cucinare o scaldare il cibo senza corrente?', link: '/preparati/cibo/avanzato/', o: ['Non potrei', 'Solo cibo freddo', 'Ho un fornelletto da campeggio (e lo userei con aerazione)', 'Fornelletto + combustibile per giorni + so usarlo in sicurezza'] },
+  { q: 'Il tuo kit di pronto soccorso e i tuoi farmaci?', link: '/preparati/salute-e-primo-soccorso/', o: ['Non ho un kit', 'Qualcosa c’è, mai controllato', 'Kit completo e farmaci per una settimana', 'Tutto questo + un corso di primo soccorso'] },
+  { q: 'Hai contanti e copie dei documenti?', link: '/preparati/documenti-e-denaro/', o: ['No', 'Un po’ di contanti', 'Contanti in banconote di piccolo taglio + copie in busta impermeabile', 'Tutto questo + una copia cifrata fuori casa'] },
+  { q: 'Se dovessi uscire di casa in 10 minuti…', link: '/preparati/zaino-72h/', o: ['Non saprei cosa prendere', 'Ho un’idea', 'Ho uno zaino pronto', 'Uno zaino a persona + percorso di evacuazione già pensato'] },
+  { q: 'Avete un piano familiare (punto di ritrovo, chi va a prendere chi)?', link: '/preparati/famiglia/', o: ['No', 'Ne abbiamo parlato a grandi linee', 'Sì, e i numeri sono su carta', 'Sì, e lo abbiamo provato'] },
+  { q: 'Sai cosa fare nei primi minuti di un blackout, un’alluvione o un terremoto?', link: '/playbook/', o: ['No', 'Più o meno', 'Sì, ho letto i playbook', 'Sì, e li ho stampati insieme al kit'] },
 ];
 ---
-<Base title="Test: ¿qué nivel de preparación tienes?" description="10 preguntas para saber cómo de preparado está tu hogar ante un apagón, una DANA o cualquier emergencia, y qué hacer después." crumbs={crumbs}>
+<Base title="Test: quanto sei preparato?" description="10 domande per capire quanto è preparata la tua casa a un blackout, un’alluvione, un terremoto o qualsiasi emergenza, e cosa fare dopo." crumbs={crumbs}>
   <section class="container container--narrow section--tight">
     <Breadcrumbs items={crumbs} />
-    <p class="eyebrow"><Icon name="sparkles" size={16} /> Test · 2 minutos</p>
-    <h1>¿Qué nivel eres?</h1>
-    <p class="lead">Responde con sinceridad. Nadie más verá tus respuestas: el test funciona solo en tu navegador.</p>
+    <p class="eyebrow"><Icon name="sparkles" size={16} /> Test · 2 minuti</p>
+    <h1>Che livello sei?</h1>
+    <p class="lead">Rispondi con sincerità. Nessun altro vedrà le tue risposte: il test funziona solo nel tuo browser.</p>
     <form id="quiz" class="quiz">
       {Q.map((x, i) => (
         <fieldset class="q" data-link={x.link}>
@@ -31,25 +31,25 @@ const Q = [
           ))}
         </fieldset>
       ))}
-      <button class="btn btn--accent btn--lg" type="submit">Ver mi resultado</button>
+      <button class="btn btn--accent btn--lg" type="submit">Vedi il mio risultato</button>
     </form>
     <div id="result" class="result" hidden aria-live="polite">
-      <p class="eyebrow">Tu resultado</p>
+      <p class="eyebrow">Il tuo risultato</p>
       <h2 id="r-title"></h2>
       <div class="meter"><span id="r-bar"></span></div>
       <p id="r-text" class="lead"></p>
-      <h3>Por dónde seguir</h3>
+      <h3>Da dove continuare</h3>
       <ul id="r-links" class="rlinks"></ul>
-      <p><button class="btn btn--ghost" type="button" id="again">Repetir el test</button></p>
+      <p><button class="btn btn--ghost" type="button" id="again">Ripeti il test</button></p>
     </div>
   </section>
 </Base>
 <script>
   const levels = [
-    { max: 0.25, t: 'Nivel 0 · Sin red', x: 'Ahora mismo, un apagón de un día te pondría en apuros. La buena noticia: con una tarde y poco dinero subes de nivel.' },
-    { max: 0.5, t: 'Nivel 1 · En marcha', x: 'Tienes cosas sueltas, pero te faltan piezas clave. Completa el kit básico y tendrás 72 horas cubiertas.' },
-    { max: 0.75, t: 'Nivel 2 · Básico completo', x: 'Estás mejor que la mayoría: aguantarías 72 horas. El siguiente paso es el nivel avanzado en las categorías más flojas.' },
-    { max: 1.01, t: 'Nivel 3 · Avanzado', x: 'Tu casa está preparada de verdad. Revisa cada 6 meses y ayuda a tu familia o vecinos a llegar al básico. Si quieres más: el nivel Prepper (1 año de reservas, energía off-grid, radio HF) está en Prepárate.' },
+    { max: 0.25, t: 'Livello 0 · Senza rete', x: 'In questo momento un blackout di un giorno ti metterebbe in difficoltà. La buona notizia: con un pomeriggio e poca spesa sali di livello.' },
+    { max: 0.5, t: 'Livello 1 · Ci stai lavorando', x: 'Hai qualcosa qua e là, ma ti mancano pezzi chiave. Completa il kit base e avrai coperto 72 ore.' },
+    { max: 0.75, t: 'Livello 2 · Base completo', x: 'Sei messo meglio della maggior parte delle persone: reggeresti 72 ore. Il passo successivo è il livello avanzato nelle categorie più deboli.' },
+    { max: 1.01, t: 'Livello 3 · Avanzato', x: 'Casa tua è preparata davvero. Ricontrolla ogni 6 mesi e aiuta famiglia e vicini ad arrivare al livello base. Se vuoi di più: il livello Prepper (1 anno di scorte, energia off-grid, radio HF) è in Preparati.' },
   ];
   const form = document.getElementById('quiz') as HTMLFormElement;
   const res = document.getElementById('result')!;
@@ -69,9 +69,9 @@ const Q = [
     (document.getElementById('r-bar') as HTMLElement).style.width = Math.round(score * 100) + '%';
     const ul = document.getElementById('r-links')!; ul.innerHTML = '';
     const items = weak.sort((a, b) => a.v - b.v).slice(0, 4);
-    if (!items.length) items.push({ q: 'Explora el nivel avanzado de cada categoría', link: '/preparati/', v: 3 });
+    if (!items.length) items.push({ q: 'Esplora il livello avanzato di ogni categoria', link: '/preparati/', v: 3 });
     items.forEach((w) => { const li = document.createElement('li'); const a = document.createElement('a'); a.href = w.link; a.textContent = w.q; li.append(a); ul.append(li); });
-    const li = document.createElement('li'); const a = document.createElement('a'); a.href = '/inizia-qui/kit-base-in-un-pomeriggio/'; a.textContent = 'Plan: tu kit básico en una tarde'; li.append(a); ul.append(li);
+    const li = document.createElement('li'); const a = document.createElement('a'); a.href = '/inizia-qui/kit-base-in-un-pomeriggio/'; a.textContent = 'Piano: il tuo kit base in un pomeriggio'; li.append(a); ul.append(li);
     form.hidden = true; res.hidden = false; res.scrollIntoView({ behavior: 'smooth' });
   });
   document.getElementById('again')!.addEventListener('click', () => { form.reset(); form.hidden = false; res.hidden = true; form.scrollIntoView(); });

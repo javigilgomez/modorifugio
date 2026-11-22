@@ -1,58 +1,58 @@
 ---
-title: "Higiene nivel Prepper: seis meses sin agua corriente"
-description: "Cómo mantener la higiene a largo plazo sin red: inodoro seco, gestión de residuos, desinfección, lavado a mano y reservas de higiene personal para meses."
+title: "Igiene livello Prepper: sei mesi senza acqua corrente"
+description: "Come mantenere l'igiene a lungo termine senza rete: WC a secco, gestione dei rifiuti, disinfezione, bucato a mano e scorte di igiene personale per mesi."
 categoria: igiene-e-servizi
 nivel: prepper
-resumen: "A las dos semanas la higiene importa más que la comida: es lo que evita las enfermedades. El nivel Prepper es tener un sistema para seis meses, no unos rollos de papel."
+resumen: "Dopo due settimane l'igiene conta più del cibo: è ciò che evita le malattie. Il livello Prepper è avere un sistema per sei mesi, non qualche rotolo di carta."
 checklist:
-  - { item: "Inodoro seco o compostero para emergencias", nota: "Cubo + serrín o cal. Mucho más cómodo de lo que parece." }
-  - { item: "Bolsas de WC con gel absorbente para 6 meses" }
-  - { item: "Serrín o cal para cubrir residuos", nota: "En cubo con tapa. Sin olor, sin moscas." }
-  - { item: "Papel higiénico para 6 meses", nota: "Una persona gasta un rollo cada 4-5 días." }
-  - { item: "Productos menstruales y pañales de tela reutilizables" }
-  - { item: "Lavadora manual o cubo con desatascador para lavar ropa" }
-  - { item: "Tendedero plegable de interior" }
-  - { item: "Jabón en pastilla para 6 meses" }
-  - { item: "Lejía y pulverizador para desinfectar superficies" }
-  - { item: "Guantes resistentes y mascarilla para limpieza" }
-  - { item: "Ducha solar para lavarte con poca agua" }
+  - { item: "WC a secco o compostante per le emergenze", nota: "Secchio + segatura o calce. Molto più comodo di quanto sembri." }
+  - { item: "Sacchetti WC con gel assorbente per 6 mesi" }
+  - { item: "Segatura o calce per coprire i rifiuti", nota: "In un secchio con coperchio. Niente odori, niente mosche." }
+  - { item: "Carta igienica per 6 mesi", nota: "Una persona consuma un rotolo ogni 4-5 giorni." }
+  - { item: "Assorbenti e pannolini lavabili riutilizzabili" }
+  - { item: "Lavatrice manuale o secchio con sturalavandini per fare il bucato" }
+  - { item: "Stendibiancheria pieghevole da interno" }
+  - { item: "Saponette per 6 mesi" }
+  - { item: "Candeggina e nebulizzatore per disinfettare le superfici" }
+  - { item: "Guanti da lavoro resistenti e mascherina per le pulizie" }
+  - { item: "Doccia solare per lavarsi con poca acqua" }
 productos: []
 comparativas: []
 playbooks: [interruzione-idrica, pandemia, scaffali-vuoti, ondata-di-calore]
 faq:
-  - q: "¿Cuánta agua hace falta para higiene?"
-    a: "Las guías humanitarias fijan un mínimo de 15 litros por persona y día entre beber, cocinar e higiene, pero en una emergencia se puede reducir a la mitad con lavado a mano, toallitas y reutilización."
-  - q: "¿Se puede usar cal en el inodoro seco?"
-    a: "Sí, cal apagada o serrín seco para cubrir cada uso. Evita la cal viva sin protección: es cáustica."
+  - q: "Quanta acqua serve per l'igiene?"
+    a: "Le linee guida umanitarie fissano un minimo di 15 litri a persona al giorno tra bere, cucinare e igiene, ma in un'emergenza si può dimezzare con lavaggi a mano, salviette e riutilizzo."
+  - q: "Si può usare la calce nel WC a secco?"
+    a: "Sì, calce idrata (spenta) o segatura asciutta per coprire ogni uso. Evita la calce viva senza protezioni: è caustica."
 fuentes:
-  - { nombre: "OMS: agua, saneamiento e higiene (WASH)", url: "https://www.who.int/health-topics/water-sanitation-and-hygiene-wash" }
+  - { nombre: "OMS: acqua, servizi igienico-sanitari e igiene (WASH)", url: "https://www.who.int/health-topics/water-sanitation-and-hygiene-wash" }
 actualizado: 2026-11-22
 ---
 
-## Lo aburrido que salva vidas
+## La parte noiosa che salva vite
 
-En las catástrofes largas, la mayor parte de las muertes no vienen del hambre sino de **diarreas y enfermedades infecciosas** por falta de saneamiento. Por eso este nivel no es glamuroso, pero es esencial.
+Nelle catastrofi lunghe la maggior parte delle morti non viene dalla fame ma da **diarree e malattie infettive** dovute alla mancanza di servizi igienici. Per questo questo livello non è affascinante, ma è essenziale.
 
-## Excrementos: el problema que nadie quiere hablar
+## Escrementi: il problema di cui nessuno vuole parlare
 
-Si el agua deja de llegar, la cisterna del baño es un lujo. La solución es un **sistema seco**: un cubo con tapa y asiento, una bolsa con gel absorbente y, encima de cada uso, **un puñado de serrín o cal apagada**. Cuando está lleno, la bolsa se cierra y se guarda en un cubo exterior con tapa hasta que haya recogida. Si no hay recogida y tienes jardín, se compostea **solo si es para zonas no comestibles** y con asesoramiento; no entierres residuos cerca de pozos.
+Se l'acqua smette di arrivare, lo sciacquone è un lusso. La soluzione è un **sistema a secco**: un secchio con coperchio e sedile, un sacchetto con gel assorbente e, sopra ogni uso, **una manciata di segatura o calce spenta**. Quando è pieno, il sacchetto si chiude e si conserva in un bidone esterno con coperchio fino alla raccolta. Se la raccolta non c'è e hai un giardino, si composta **solo per zone non coltivate a ortaggi** e con consiglio esperto; non seppellire rifiuti vicino ai pozzi.
 
-## Lavar: reducir, reutilizar, reciclar agua
+## Lavarsi: ridurre, riutilizzare, riciclare l'acqua
 
-Con 15 litros diarios por persona (la guía humanitaria de referencia) el lavado se vuelve un arte: lavar solo cara, manos y axilas; reutilizar el agua del aclarado para la ropa y la limpieza; y reservar el agua potable para beber. Una **lavadora manual** o un cubo con desatascador lava ropa con poca agua.
+Con 15 litri al giorno a persona (la linea guida umanitaria di riferimento) lavarsi diventa un'arte: lavare solo viso, mani e ascelle; riutilizzare l'acqua di risciacquo per i panni e le pulizie; e tenere l'acqua potabile per bere. Una **lavatrice manuale** o un secchio con sturalavandini lava i vestiti con poca acqua.
 
-## Desinfectar sin envenenarte
+## Disinfettare senza avvelenarsi
 
-Lejía diluida en un **pulverizador** (según la etiqueta) para superficies de cocina y baño, guantes resistentes y ventilación. No mezcles productos: la lejía con otros limpiadores libera gases peligrosos.
+Candeggina diluita in un **nebulizzatore** (secondo l'etichetta) per le superfici di cucina e bagno, guanti resistenti e ventilazione. Non mescolare prodotti: la candeggina con altri detersivi libera gas pericolosi.
 
-## Menstruación, bebés y mayores
+## Ciclo mestruale, neonati e anziani
 
-Aquí las reservas importan: productos menstruales para 6 meses (o copa menstrual y compresas de tela), pañales de tela reutilizables si hay bebé y productos de incontinencia si hay mayores. Es lo primero que se agota en el supermercado.
+Qui le scorte contano: assorbenti per 6 mesi (o coppetta mestruale e assorbenti lavabili), pannolini lavabili se c'è un neonato e prodotti per l'incontinenza se ci sono anziani. Sono le prime cose a sparire dal supermercato.
 
-## Un cubo de cal por familia
+## Un sacco di calce per famiglia
 
-No es una broma: una bolsa de cal apagada en el trastero es una de las cosas más baratas y útiles de este nivel.
+Non è uno scherzo: un sacco di calce idrata in cantina è una delle cose più economiche e utili di questo livello.
 
-## Ducha solar
+## Doccia solare
 
-Un depósito negro al sol te da una ducha templada con 5 litros. Mejor para la moral que para la higiene profunda, pero se nota.
+Un serbatoio nero al sole ti dà una doccia tiepida con 5 litri. Più utile per il morale che per l'igiene profonda, ma si sente.

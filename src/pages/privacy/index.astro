@@ -2,22 +2,20 @@
 import LegalPage from '../../components/LegalPage.astro';
 import { OWNER, NEWSLETTER } from '../../data/site';
 ---
-<LegalPage title="Política de privacidad" description="Cómo trata Modo Refugio tus datos personales conforme al RGPD y la LOPDGDD." href="/privacy/">
-  <h2>Responsable del tratamiento</h2>
-  {/* TODO: completar con titular, NIF y domicilio cuando estén disponibles. */}
-  <p>Contacto: <a href={`mailto:${OWNER.email}`}>{OWNER.email}</a></p>
-  {/* TODO: indicar el proveedor de email marketing cuando el newsletter esté activo. */}
-  <h2>Qué datos tratamos y para qué</h2>
+<LegalPage title="Informativa sulla privacy" description="Come Modo Rifugio tratta i tuoi dati personali ai sensi del GDPR (Regolamento UE 2016/679)." href="/privacy/">
+  <h2>Titolare del trattamento</h2>
+  <p>Titolare: {OWNER.nombre}. Contatto: <a href={`mailto:${OWNER.email}`}>{OWNER.email}</a></p>
+  <h2>Quali dati trattiamo e perché</h2>
   <ul>
-    <li><strong>Newsletter y descargas:</strong> si te suscribes, tratamos tu email para enviarte la checklist y comunicaciones sobre preparación (como el recordatorio semestral de revisión del kit). Base jurídica: tu consentimiento (art. 6.1.a RGPD). Puedes darte de baja en cualquier momento desde cada email.{NEWSLETTER.provider === 'PENDIENTE' ? ' Todavía no hay un servicio de newsletter activo; cuando lo haya, indicaremos aquí el proveedor.' : ` Proveedor de envío: ${NEWSLETTER.provider}.`}</li>
-    <li><strong>Contacto:</strong> si nos escribes, usamos tus datos solo para responderte. Base jurídica: tu consentimiento e interés legítimo en atender la consulta.</li>
-    <li><strong>Estadísticas y publicidad:</strong> solo si lo aceptas en el aviso de cookies. Ver la <a href="/cookie/">política de cookies</a>.</li>
+    <li><strong>Newsletter e download:</strong> se ti iscrivi, trattiamo la tua email per inviarti la checklist e comunicazioni sulla preparazione (come il promemoria semestrale per controllare il kit). Base giuridica: il tuo consenso (art. 6.1.a GDPR). Puoi cancellarti in qualsiasi momento da ogni email.{NEWSLETTER.provider === 'DA DEFINIRE' ? ' Al momento non è attivo alcun servizio di newsletter; quando lo sarà, indicheremo qui il fornitore.' : ` Fornitore di invio: ${NEWSLETTER.provider}.`}</li>
+    <li><strong>Contatti:</strong> se ci scrivi, usiamo i tuoi dati solo per risponderti. Base giuridica: il tuo consenso e il legittimo interesse a rispondere alla richiesta.</li>
+    <li><strong>Statistiche e pubblicità:</strong> solo se le accetti nel banner dei cookie. Vedi la <a href="/cookie/">cookie policy</a>.</li>
   </ul>
-  <p>Las herramientas del sitio (test de nivel, calculadoras, checklists) funcionan en tu navegador: lo que marcas se guarda solo en tu dispositivo (almacenamiento local) y no se envía a ningún servidor.</p>
-  <h2>Conservación</h2>
-  <p>Conservamos los datos mientras mantengas la suscripción o sea necesario para atender tu consulta, y después durante los plazos legales.</p>
-  <h2>Destinatarios y transferencias</h2>
-  <p>No cedemos datos a terceros salvo obligación legal. Algunos proveedores (alojamiento, envío de email, analítica) pueden tratar datos como encargados del tratamiento, con las garantías del RGPD; si alguno está fuera del EEE, se ampara en decisiones de adecuación o cláusulas contractuales tipo.</p>
-  <h2>Tus derechos</h2>
-  <p>Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo a <a href={`mailto:${OWNER.email}`}>{OWNER.email}</a>. Si consideras que no se han atendido, puedes reclamar ante la <a href="https://www.aepd.es" rel="noopener" target="_blank">Agencia Española de Protección de Datos</a>.</p>
+  <p>Gli strumenti del sito (test di livello, calcolatori, checklist) funzionano nel tuo browser: ciò che spunti viene salvato solo sul tuo dispositivo (archiviazione locale) e non viene inviato a nessun server.</p>
+  <h2>Conservazione</h2>
+  <p>Conserviamo i dati finché mantieni l’iscrizione o per il tempo necessario a rispondere alla tua richiesta, e successivamente per i termini previsti dalla legge.</p>
+  <h2>Destinatari e trasferimenti</h2>
+  <p>Non cediamo dati a terzi salvo obblighi di legge. Alcuni fornitori (hosting, invio email, statistiche) possono trattare dati come responsabili del trattamento, con le garanzie del GDPR; se qualcuno si trova fuori dallo SEE, il trasferimento si basa su decisioni di adeguatezza o clausole contrattuali tipo.</p>
+  <h2>I tuoi diritti</h2>
+  <p>Puoi esercitare i diritti di accesso, rettifica, cancellazione, opposizione, limitazione e portabilità scrivendo a <a href={`mailto:${OWNER.email}`}>{OWNER.email}</a>. Se ritieni che non siano stati rispettati, puoi presentare reclamo al <a href="https://www.garanteprivacy.it" rel="noopener" target="_blank">Garante per la protezione dei dati personali</a>.</p>
 </LegalPage>

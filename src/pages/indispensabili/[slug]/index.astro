@@ -21,9 +21,9 @@ const d = e.data;
 const { Content } = await render(e);
 const prods = d.productos.map(prodById);
 const cat = catById(d.categoria);
-const crumbs = [{ name: 'Imprescindibles', href: '/indispensabili/' }, { name: d.title, href: `/indispensabili/${e.id}/` }];
+const crumbs = [{ name: 'Indispensabili', href: '/indispensabili/' }, { name: d.title, href: `/indispensabili/${e.id}/` }];
 const schema = [
-  { '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.description, inLanguage: 'es', dateModified: d.actualizado.toISOString(), mainEntityOfPage: `${SITE.url}/indispensabili/${e.id}/`, author: { '@type': 'Organization', name: SITE.name, url: SITE.url } },
+  { '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.description, inLanguage: 'it', dateModified: d.actualizado.toISOString(), mainEntityOfPage: `${SITE.url}/indispensabili/${e.id}/`, author: { '@type': 'Organization', name: SITE.name, url: SITE.url } },
   { '@context': 'https://schema.org', '@type': 'ItemList', name: d.title, itemListElement: prods.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.nombre, url: `${SITE.url}/indispensabili/${e.id}/#p-${p.id}` })) },
   ...(d.faq.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: d.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : []),
 ];
@@ -34,19 +34,19 @@ const href = (p: ReturnType<typeof prodById>) => (p.asin ? amazonAsinUrl(p.asin)
     <div class="phero__img"><Photo k={d.photo} eager sizes="100vw" /></div>
     <div class="container phero__inner">
       <Breadcrumbs items={crumbs} />
-      <p class="eyebrow"><Icon name="star" size={16} /> Imprescindibles · {cat.nombre} · <span class={`badge ${d.nivel === 'basico' ? 'badge--basic' : 'badge--advanced'}`}>{d.nivel === 'basico' ? 'Básico' : 'Avanzado'}</span></p>
+      <p class="eyebrow"><Icon name="star" size={16} /> Indispensabili · {cat.nombre} · <span class={`badge ${d.nivel === 'basico' ? 'badge--basic' : 'badge--advanced'}`}>{d.nivel === 'basico' ? 'Base' : 'Avanzato'}</span></p>
       <h1>{d.title}</h1>
       <p class="lead">{d.intro}</p>
     </div>
   </section>
   <div class="container container--narrow section--tight">
-    <h2>De un vistazo</h2>
+    <h2>A colpo d’occhio</h2>
     <div class="cmp-wrap">
       <table class="cmp">
         <thead>
           <tr>
-            <th>Producto</th>
-            <th>Para quién / punto clave</th>
+            <th>Prodotto</th>
+            <th>Per chi / punto chiave</th>
             <th></th>
           </tr>
         </thead>
@@ -55,30 +55,30 @@ const href = (p: ReturnType<typeof prodById>) => (p.asin ? amazonAsinUrl(p.asin)
             <tr>
               <th scope="row"><a href={`#p-${p.id}`}>{p.nombre}</a>{p.destacado && <span class="tag">{p.destacado}</span>}</th>
               <td>{p.idealPara}</td>
-              <td class="cmp__buy">{AFFILIATE.enabled && <a class="btn btn--accent btn--sm" href={href(p)} rel={AFFILIATE.rel} target="_blank">Ver en Amazon</a>}</td>
+              <td class="cmp__buy">{AFFILIATE.enabled && <a class="btn btn--accent btn--sm" href={href(p)} rel={AFFILIATE.rel} target="_blank">Vedi su Amazon</a>}</td>
             </tr>
           ))}
         </tbody>
       </table>
     </div>
-    <p class="xs muted">El detalle de cada modelo (especificaciones del fabricante) está más abajo, en las fichas.</p>
+    <p class="xs muted">I dettagli di ogni modello (specifiche del produttore) sono più in basso, nelle schede.</p>
 
     <article class="prose"><Content /></article>
 
-    <h2>Qué mirar antes de comprar</h2>
+    <h2>Cosa guardare prima di comprare</h2>
     <dl class="crit">{d.criterios.map((c) => <div><dt>{c.nombre}</dt><dd>{c.detalle}</dd></div>)}</dl>
 
-    <h2>Los modelos, uno a uno</h2>
+    <h2>I modelli, uno per uno</h2>
     {prods.map((p) => <ProductBox id={p.id} />)}
     <AdSlot slot="inArticle" />
     <div class="method">
       <Icon name="microscope" size={22} />
-      <p><strong>Cómo elegimos este equipo.</strong> Seleccionamos modelos disponibles en España con buena reputación y especificaciones publicadas. Aún no hemos hecho pruebas de laboratorio propias: cuando las hagamos, lo indicaremos claramente con los resultados medidos. Las comisiones de afiliado no influyen en qué modelos mostramos ni en el orden. <a href="/informativa-affiliazione/">Más sobre nuestro método</a>.</p>
+      <p><strong>Come scegliamo questa attrezzatura.</strong> Selezioniamo modelli disponibili in Italia, con buona reputazione e specifiche pubblicate. Non abbiamo ancora fatto test di laboratorio nostri: quando li faremo, lo indicheremo chiaramente con i risultati misurati. Le commissioni di affiliazione non influiscono su quali modelli mostriamo né sull’ordine. <a href="/informativa-affiliazione/">Di più sul nostro metodo</a>.</p>
     </div>
     <Faq items={d.faq} />
     <Sources items={d.fuentes} updated={d.actualizado} />
     <AffiliateNote />
-    <p><a class="btn btn--ghost" href={`/preparati/${cat.id}/`}><Icon name="arrow-left" size={16} /> Volver a Prepárate: {cat.nombre}</a></p>
+    <p><a class="btn btn--ghost" href={`/preparati/${cat.id}/`}><Icon name="arrow-left" size={16} /> Torna a Preparati: {cat.nombre}</a></p>
   </div>
   <Newsletter />
 </Base>

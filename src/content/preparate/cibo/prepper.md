@@ -1,63 +1,63 @@
 ---
-title: "Alimentos nivel Prepper: un año de reservas, Mylar y liofilizado"
-description: "Cómo montar un año de comida: calorías, almacenamiento en cubos y bolsas Mylar, conservas caseras con seguridad, liofilizado doméstico, huerto con semillas tradicionales y rotación FIFO."
+title: "Cibo livello Prepper: un anno di scorte, Mylar e liofilizzazione"
+description: "Come mettere insieme un anno di cibo: calorie, conservazione in secchi e sacchetti Mylar, conserve fatte in casa in sicurezza, liofilizzazione domestica, orto con semi tradizionali e rotazione FIFO."
 categoria: cibo
 nivel: prepper
-resumen: "Un año de comida para una persona son unas 730.000 kcal. No es una locura si empiezas por la base seca barata (arroz, legumbres, aceite), la guardas bien y la rotas. Lo caro y lo exótico, al final."
+resumen: "Un anno di cibo per una persona sono circa 730.000 kcal. Non è una follia se parti dalla base secca economica (riso, legumi, olio), la conservi bene e la fai ruotare. Il costoso e l'esotico, alla fine."
 checklist:
-  - { item: "Base de larga duración para 12 meses: arroz blanco, legumbres secas, pasta, avena y harina", cantidad: "≈ 200 kg por persona", nota: "Mezcla orientativa; ajusta a lo que ya comes." }
-  - { item: "Aceite de oliva, sal, azúcar y miel para 12 meses" }
-  - { item: "Cubos de 20 L con tapa hermética (apto alimentario)" }
-  - { item: "Bolsas Mylar con absorbedores de oxígeno" }
-  - { item: "Selladora al vacío y bolsas" }
-  - { item: "Olla a presión grande o conservera para esterilizar tarros", nota: "Las conservas de baja acidez (carne, verduras) solo con presión y recetas probadas." }
-  - { item: "Tarros de cristal con tapa nueva para conservas caseras" }
-  - { item: "Molinillo manual de grano", nota: "El grano entero dura años; la harina, meses." }
-  - { item: "Semillas de variedades tradicionales de polinización abierta", nota: "Se pueden guardar y volver a sembrar. Los híbridos F1 no sirven para eso." }
-  - { item: "Kit de huerto: macetas grandes, sustrato y regadera" }
-  - { item: "Comida liofilizada para mochila y coche" }
-  - { item: "Liofilizadora doméstica tipo Harvest Right", nota: "Opcional y cara (miles de euros). Solo si vas a usarla de verdad." }
-  - { item: "Inventario con fechas (hoja de cálculo o cuaderno)", nota: "FIFO: primero en entrar, primero en salir." }
+  - { item: "Base a lunga conservazione per 12 mesi: riso bianco, legumi secchi, pasta, avena e farina", cantidad: "≈ 200 kg a persona", nota: "Mix indicativo; adattalo a ciò che mangi già." }
+  - { item: "Olio extravergine d'oliva, sale, zucchero e miele per 12 mesi" }
+  - { item: "Secchi da 20 L con coperchio ermetico (per alimenti)" }
+  - { item: "Sacchetti Mylar con assorbitori di ossigeno" }
+  - { item: "Macchina sottovuoto e sacchetti" }
+  - { item: "Pentola a pressione grande o sterilizzatore per vasetti", nota: "Le conserve a bassa acidità (carne, verdure) solo con la pressione e ricette collaudate." }
+  - { item: "Vasetti di vetro con capsula nuova per le conserve fatte in casa" }
+  - { item: "Macinacereali manuale", nota: "Il chicco intero dura anni; la farina mesi." }
+  - { item: "Semi di varietà tradizionali a impollinazione libera", nota: "Si possono conservare e riseminare. Gli ibridi F1 non servono a questo." }
+  - { item: "Kit per l'orto: vasi grandi, terriccio e annaffiatoio" }
+  - { item: "Cibo liofilizzato per zaino e auto" }
+  - { item: "Liofilizzatore domestico tipo Harvest Right", nota: "Facoltativo e costoso (migliaia di euro). Solo se lo userai davvero." }
+  - { item: "Inventario con le date (foglio di calcolo o quaderno)", nota: "FIFO: il primo che entra è il primo che esce." }
 productos: []
 comparativas: [cibo-a-lunga-conservazione]
 playbooks: [scaffali-vuoti, blackout, pandemia, interruzione-idrica]
 faq:
-  - q: "¿Cuánto dura el arroz blanco guardado?"
-    a: "Con poca humedad, poco oxígeno y temperatura fresca puede durar muchos años. El arroz integral se enrancia antes por su aceite. No fíes la seguridad a un número: huele, mira y rota."
-  - q: "¿Puedo hacer conservas caseras sin riesgo?"
-    a: "Sí, si respetas las recetas probadas. La bacteria del botulismo vive en alimentos de baja acidez mal esterilizados. Usa olla a presión para carne y verduras y sigue guías serias como las del NCHFP."
+  - q: "Quanto dura il riso bianco conservato?"
+    a: "Con poca umidità, poco ossigeno e temperatura fresca può durare molti anni. Il riso integrale irrancidisce prima per via dei grassi. Non affidare la sicurezza a un numero: annusa, guarda e fai ruotare."
+  - q: "Posso fare conserve in casa senza rischi?"
+    a: "Sì, se rispetti ricette collaudate. Il batterio del botulino vive negli alimenti a bassa acidità sterilizzati male. Usa la pentola a pressione per carne e verdure e segui le Linee guida del Ministero della Salute sulle conserve domestiche o guide serie come quelle del NCHFP."
 fuentes:
-  - { nombre: "National Center for Home Food Preservation (NCHFP): conservas caseras", url: "https://nchfp.uga.edu/how/can_home.html" }
-  - { nombre: "AESAN: seguridad alimentaria en el hogar", url: "https://www.aesan.gob.es/" }
-  - { nombre: "Comisión Europea: preparación de la población (72 horas)", url: "https://spain.representation.ec.europa.eu/noticias-eventos/noticias-0/estrategia-de-preparacion-de-la-union-para-prevenir-amenazas-y-crisis-emergentes-y-reaccionar-frente-2025-03-26_es" }
+  - { nombre: "National Center for Home Food Preservation (NCHFP): conserve domestiche", url: "https://nchfp.uga.edu/how/can_home.html" }
+  - { nombre: "Ministero della Salute", url: "https://www.salute.gov.it/" }
+  - { nombre: "Commissione europea: preparazione della popolazione (72 ore)", url: "https://ec.europa.eu/commission/presscorner/detail/it/ip_25_856" }
 actualizado: 2026-11-22
 ---
 
-## La matemática de un año
+## La matematica di un anno
 
-Una persona adulta necesita unas **2.000 kcal al día**: 730.000 al año. Un reparto orientativo que cuadra con el presupuesto de cualquiera: unos 80 kg de arroz (≈ 290.000 kcal), 50 kg de legumbres secas (≈ 170.000 kcal) y unos 25–30 litros de aceite de oliva (≈ 220.000 kcal). Con eso ya cubres cerca del 90 % de las calorías; el resto es avena, pasta, frutos secos, sal, azúcar y variedad. Tú decide la proporción según lo que te guste comer: **un año de comida que odias no se come**.
+Un adulto ha bisogno di circa **2.000 kcal al giorno**: 730.000 l'anno. Una ripartizione indicativa alla portata di qualsiasi budget: circa 80 kg di riso (≈ 290.000 kcal), 50 kg di legumi secchi (≈ 170.000 kcal) e 25–30 litri di olio d'oliva (≈ 220.000 kcal). Con questo copri già circa il 90 % delle calorie; il resto è avena, pasta, frutta secca, sale, zucchero e varietà. In Italia molti preferiranno più pasta e meno riso: decidi le proporzioni in base a ciò che ti piace, perché **un anno di cibo che odi non si mangia**.
 
-## El almacén: enemigos y soluciones
+## Il magazzino: nemici e soluzioni
 
-Los enemigos de la comida son cuatro: humedad, oxígeno, calor y bichos.
+I nemici del cibo sono quattro: umidità, ossigeno, calore e insetti.
 
-- **Cubos de 20 L** con tapa hermética y, dentro, **bolsas Mylar** con **absorbedores de oxígeno**. Sella la bolsa con una plancha de pelo o con una selladora.
-- Congela unos días la harina y la pasta antes de guardarlas: mata huevos de polilla.
-- Guarda en sitio **fresco, oscuro y seco**; mejor 15 °C que 30. Evita garajes sin aislar en verano.
-- **Grano entero** mejor que harina: dura más. Con un molinillo manual lo conviertes en harina cuando la necesites.
+- **Secchi da 20 L** con coperchio ermetico e, dentro, **sacchetti Mylar** con **assorbitori di ossigeno**. Sigilla il sacchetto con una piastra per capelli o una termosaldatrice.
+- Congela per qualche giorno farina e pasta prima di conservarle: uccide le uova delle tarme.
+- Conserva in un luogo **fresco, buio e asciutto**; meglio 15 °C che 30. Evita garage non isolati d'estate.
+- **Chicco intero** meglio della farina: dura di più. Con un macinacereali manuale lo trasformi in farina quando serve.
 
-## Conservas caseras: sí, pero con presión
+## Conserve fatte in casa: sì, ma con la pressione
 
-Hacer tus conservas es una de las habilidades más Prepper (y más ricas). Pero con un asterisco serio: **los alimentos de baja acidez (carne, legumbres cocidas, verduras) solo se esterilizan con olla a presión** y tiempos probados, o corres riesgo de botulismo. La fruta y los encurtidos ácidos admiten baño maría. Tapa nueva en cada uso.
+Fare le proprie conserve è una delle abilità più Prepper (e più gustose), e in Italia è una tradizione: pomodori, sottoli, marmellate. Ma con un asterisco serio: **gli alimenti a bassa acidità (carne, legumi cotti, verdure, sottoli) si sterilizzano in sicurezza solo con la pentola a pressione** o con acidificazione e tempi collaudati, altrimenti c'è il rischio di botulino. Frutta e sottaceti acidi ammettono il bagnomaria. Capsula nuova a ogni uso.
 
-## Liofilizado: el lujo del largo plazo
+## Liofilizzati: il lusso del lungo periodo
 
-La comida liofilizada comercial aguanta décadas según los fabricantes y pesa poco: ideal para mochila y coche. Las liofilizadoras domésticas (tipo Harvest Right) cuestan varios miles de euros y consumen bastante, pero te permiten liofilizar tus sobras y tus platos. Es una afición cara: compra primero la base seca y solo después el juguete.
+Il cibo liofilizzato commerciale dura decenni secondo i produttori e pesa poco: ideale per zaino e auto. I liofilizzatori domestici (tipo Harvest Right) costano diverse migliaia di euro e consumano parecchio, ma ti permettono di liofilizzare i tuoi avanzi e i tuoi piatti. È un hobby costoso: compra prima la base secca e solo dopo il giocattolo.
 
-## Huerto y semillas
+## Orto e semi
 
-Las semillas son comida que se reproduce. Elige **variedades tradicionales de polinización abierta** (las de los bancos de semillas locales): puedes guardar la semilla y volver a sembrarla. Los híbridos F1 dan buena cosecha un año, pero su semilla sale distinta. Un huerto en terraza no te alimenta, pero sí te da vitaminas y práctica; prueba **antes** de que lo necesites.
+I semi sono cibo che si riproduce. Scegli **varietà tradizionali a impollinazione libera** (quelle delle banche dei semi e delle associazioni locali): puoi conservare il seme e riseminarlo. Gli ibridi F1 danno un buon raccolto un anno, ma il loro seme viene diverso. Un orto sul balcone non ti sfama, ma ti dà vitamine e pratica; prova **prima** di averne bisogno.
 
-## FIFO y control
+## FIFO e controllo
 
-Apunta lo que compras, cuándo caduca y dónde está. **FIFO**: lo más antiguo, delante. Come de tu despensa cada semana y reponla. Un almacén que no se rota es un museo de latas.
+Annota cosa compri, quando scade e dove si trova. **FIFO**: il più vecchio davanti. Mangia dalla dispensa ogni settimana e reintegra. Un magazzino che non ruota è un museo di scatolette.

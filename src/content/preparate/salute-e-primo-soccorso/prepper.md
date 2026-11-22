@@ -1,67 +1,67 @@
 ---
-title: "Salud nivel Prepper: botiquín de trauma, NBQ y límites legales"
-description: "Botiquín de trauma con torniquete, máscaras antigás y filtros NBC, medidor Geiger, trajes de protección química tipo Tyvek, yoduro potásico (y por qué no debes automedicarte) y qué puedes tener legalmente en España."
+title: "Salute livello Prepper: kit traumatologico, NBC e limiti di legge"
+description: "Kit per traumi con laccio emostatico, maschere antigas e filtri NBC, contatore Geiger, tute di protezione chimica tipo Tyvek, ioduro di potassio (e perché non devi prenderlo da solo) e cosa puoi tenere legalmente in Italia."
 categoria: salute-e-primo-soccorso
 nivel: prepper
-resumen: "Entre un botiquín avanzado y uno Prepper hay formación, no solo material. Un torniquete sin saber usarlo es un adorno peligroso. Con las máscaras antigás, el Geiger y el yodo, mucho cuidado: aquí manda la ley y el sentido común."
+resumen: "Tra un kit avanzato e uno Prepper c'è la formazione, non solo il materiale. Un laccio emostatico che non sai usare è un soprammobile pericoloso. Con maschere antigas, Geiger e iodio, massima attenzione: qui comandano la legge e il buon senso."
 checklist:
-  - { item: "Botiquín de trauma con torniquete homologado", nota: "Aprende a usarlo en un curso. Sin formación, es mejor presión directa." }
-  - { item: "Gasa hemostática y vendas de compresión" }
-  - { item: "Manta térmica y férula maleable" }
-  - { item: "Mascarillas FFP3 para humo, ceniza y partículas" }
-  - { item: "Gafas de protección estancas" }
-  - { item: "Máscara antigás con filtros NBC de 40 mm", nota: "Para NBQ, con cuidado: los filtros caducan y la máscara requiere ajuste y práctica. La máscara y los filtros se compran por separado." }
-  - { item: "Medidor Geiger o dosímetro", nota: "Mide radiación, no gases. Los modelos domésticos detectan sobre todo gamma y beta; no sustituyen las instrucciones de Protección Civil." }
-  - { item: "Traje de protección química tipo Tyvek, guantes de nitrilo, cubrebotas y cinta americana para las costuras", nota: "Categoría III, tipo 5/6: barre partículas y salpicaduras, no gases. No es un traje militar NBQ." }
-  - { item: "Purificador de aire HEPA para la habitación refugio" }
-  - { item: "Kit dental de emergencia" }
-  - { item: "Pulsioxímetro y tensiómetro de brazo" }
-  - { item: "Medicación crónica para 3 meses acordada con tu médico", nota: "No es una compra de Amazon: es una conversación con tu médico y tu farmacia." }
-  - { item: "Curso de primeros auxilios y de hemorragias (Cruz Roja)", nota: "La mejor inversión de este nivel." }
+  - { item: "Kit traumatologico con laccio emostatico certificato", nota: "Impara a usarlo in un corso. Senza formazione, meglio la compressione diretta." }
+  - { item: "Garza emostatica e bende compressive" }
+  - { item: "Coperta isotermica e stecca modellabile" }
+  - { item: "Mascherine FFP3 per fumo, cenere e particolato" }
+  - { item: "Occhiali protettivi a tenuta" }
+  - { item: "Maschera antigas con filtri NBC da 40 mm", nota: "Per NBC, con cautela: i filtri scadono e la maschera richiede prova di tenuta e pratica. Maschera e filtri si comprano separatamente." }
+  - { item: "Contatore Geiger o dosimetro", nota: "Misura le radiazioni, non i gas. I modelli domestici rilevano soprattutto gamma e beta; non sostituiscono le istruzioni della Protezione Civile." }
+  - { item: "Tuta di protezione chimica tipo Tyvek, guanti in nitrile, copriscarpe e nastro americano per le cuciture", nota: "Categoria III, tipo 5/6: ferma particelle e schizzi, non i gas. Non è una tuta militare NBC." }
+  - { item: "Purificatore d'aria HEPA per la stanza rifugio" }
+  - { item: "Kit dentale di emergenza" }
+  - { item: "Saturimetro e misuratore di pressione da braccio" }
+  - { item: "Farmaci cronici per 3 mesi concordati con il medico", nota: "Non è un acquisto su Amazon: è una conversazione con medico e farmacia." }
+  - { item: "Corso di primo soccorso e di controllo delle emorragie (Croce Rossa)", nota: "Il miglior investimento di questo livello." }
 productos: []
 comparativas: []
-playbooks: [pandemia, emergenza-nucleare, attacco-chimico, incendio-boschivo, terremoto]
+playbooks: [pandemia, emergenza-nucleare, attacco-chimico, incendio-boschivo, terremoto, eruzione-vulcanica]
 faq:
-  - q: "¿Debo comprar pastillas de yodo para una emergencia nuclear?"
-    a: "No te automediques. El yoduro potásico protege la tiroides frente al yodo radiactivo solo si se toma en el momento y la dosis indicados por las autoridades. En España, Protección Civil mantiene reservas para las zonas de las centrales y su administración la decide el director del plan de emergencia. Tomarlo sin indicación puede hacer daño."
-  - q: "¿Es legal tener una máscara antigás?"
-    a: "Las máscaras antigás civiles y sus filtros son material de protección y se venden libremente. Lo que no es lo mismo: un traje o un equipo militar con elementos restringidos. Compra a distribuidores serios y comprueba la normativa de los filtros."
-  - q: "¿Para qué sirve un medidor Geiger en casa?"
-    a: "Un contador Geiger (o un dosímetro) mide radiación ionizante. Suele mostrar la tasa en CPM (cuentas por minuto, lo que detecta el tubo) y en µSv/h (dosis equivalente, lo que se usa para comparar con límites sanitarios). Los modelos domésticos baratos detectan sobre todo rayos gamma y beta; apenas sirven para alfa si no están diseñados para ello. Sirve para contrastar una lectura con la información oficial, no para decidir por tu cuenta si evacuas o te confinas: en una emergencia nuclear, sigue a Protección Civil y al CSN. Tienes el plan en el playbook de emergencia nuclear."
-  - q: "¿Un traje tipo Tyvek me protege de un ataque químico o de una nube tóxica?"
-    a: "A medias, y conviene ser honesto. Un buzo desechable de categoría III tipo 5/6 (como el Tyvek 500 Xpert) barre partículas finas y salpicaduras de líquidos, y está certificado también frente a cierta contaminación radiactiva por partículas. No es estanco a gases ni es un traje militar NBQ. Sin máscara adecuada, sin guantes de nitrilo, sin cubrebotas y sin cinta en las uniones, el traje solo no basta. Lo esencial en una nube tóxica sigue siendo confinarte o alejarte según indiquen las autoridades. Lo explicamos en el playbook de ataque químico."
+  - q: "Devo comprare pastiglie di iodio per un'emergenza nucleare?"
+    a: "Non prenderle di tua iniziativa. Lo ioduro di potassio protegge la tiroide dallo iodio radioattivo solo se assunto al momento e alla dose indicati dalle autorità. In Italia la iodoprofilassi è prevista dal Piano nazionale per le emergenze radiologiche e nucleari e viene disposta dalle autorità sanitarie. Prenderlo senza indicazione può fare danni."
+  - q: "È legale possedere una maschera antigas?"
+    a: "Le maschere antigas civili e i loro filtri sono dispositivi di protezione individuale e si vendono liberamente. Diverso è il materiale militare con componenti soggetti a restrizioni. Compra da rivenditori seri e controlla la normativa dei filtri (EN 14387, EN 148-1)."
+  - q: "A cosa serve un contatore Geiger in casa?"
+    a: "Un contatore Geiger (o un dosimetro) misura le radiazioni ionizzanti. Di solito mostra il valore in CPM (conteggi al minuto, ciò che rileva il tubo) e in µSv/h (dose equivalente, quella da confrontare con i limiti sanitari). I modelli domestici economici rilevano soprattutto raggi gamma e beta; servono poco per gli alfa se non sono progettati per quello. Serve a confrontare una lettura con le informazioni ufficiali, non a decidere da solo se evacuare o restare al chiuso: in un'emergenza nucleare segui Protezione Civile e ISIN. Il piano è nel playbook sull'emergenza nucleare."
+  - q: "Una tuta tipo Tyvek mi protegge da un attacco chimico o da una nube tossica?"
+    a: "In parte, ed è giusto essere onesti. Una tuta monouso di categoria III tipo 5/6 (come la Tyvek 500 Xpert) ferma particelle fini e schizzi di liquidi, ed è certificata anche contro una certa contaminazione radioattiva da particelle. Non è a tenuta di gas né è una tuta militare NBC. Senza maschera adeguata, guanti in nitrile, copriscarpe e nastro sulle giunture, la tuta da sola non basta. In una nube tossica l'essenziale resta ripararsi al chiuso o allontanarsi secondo le indicazioni delle autorità. Lo spieghiamo nel playbook sull'attacco chimico."
 fuentes:
-  - { nombre: "Protección Civil: guía técnica de utilización de yoduro potásico en emergencias nucleares", url: "https://www.proteccioncivil.es/documents/20121/84954/Guia-Tecnica-sobre-utilizacion-yoduro-potasico.pdf/7f5f78dd-37fd-1fda-2de7-4d879f7ccb68" }
-  - { nombre: "RTVE: desinformaciones sobre la compra de pastillas de yodo en España", url: "https://www.rtve.es/noticias/20221026/desinformaciones-compra-pastillas-yodo-espana/2407122.shtml" }
-  - { nombre: "Cruz Roja Española: formación en primeros auxilios", url: "https://www.cruzroja.es/" }
-  - { nombre: "Ready.gov: incidentes con productos químicos y materiales peligrosos", url: "https://www.ready.gov/hazmat" }
+  - { nombre: "Protezione Civile: rischio nucleare", url: "https://rischi.protezionecivile.gov.it/it/nucleare/" }
+  - { nombre: "ISIN: Ispettorato nazionale per la sicurezza nucleare e la radioprotezione", url: "https://www.isinucleare.it/" }
+  - { nombre: "Croce Rossa Italiana: corsi di primo soccorso", url: "https://cri.it/" }
+  - { nombre: "Ready.gov: incidenti con sostanze chimiche e materiali pericolosi", url: "https://www.ready.gov/hazmat" }
 actualizado: 2026-11-22
 ---
 
-## El botiquín Prepper es un botiquín de trauma
+## Il kit Prepper è un kit traumatologico
 
-Los problemas que matan a un adulto sano en minutos son pocos: **hemorragia grave**, vía aérea obstruida y shock. Un botiquín Prepper de verdad tiene lo necesario para frenar una hemorragia: **torniquete** de tipo militar (CAT), gasa hemostática y vendas de compresión. Pero lo que cuenta es lo que sabes hacer. Apúntate a un curso de Cruz Roja o a uno de hemorragias antes de comprar nada. Si no sabes usar un torniquete, una compresión directa y un buen vendaje hacen más que un trozo de plástico en la mochila.
+I problemi che uccidono un adulto sano in pochi minuti sono pochi: **emorragia grave**, vie aeree ostruite e shock. Un vero kit Prepper ha il necessario per fermare un'emorragia: **laccio emostatico** di tipo militare (CAT), garza emostatica e bende compressive. Ma conta ciò che sai fare. Iscriviti a un corso della Croce Rossa o a uno sul controllo delle emorragie prima di comprare qualsiasi cosa. Se non sai usare un laccio, una compressione diretta e una buona fasciatura fanno più di un pezzo di plastica nello zaino.
 
-## Medicamentos y la ley
+## Farmaci e legge
 
-En España los antibióticos y gran parte de los fármacos **requieren receta**. No compres «de estraperlo» ni te automediques con reservas ajenas. Lo sensato: habla con tu médico para acordar un **margen de medicación crónica** (3 meses si es posible), guárdala bien y rótala.
+In Italia gli antibiotici e gran parte dei farmaci **richiedono la ricetta**. Non comprare «sottobanco» e non curarti con le scorte altrui. La cosa sensata: parla con il tuo medico per concordare un **margine di farmaci cronici** (3 mesi se possibile), conservali bene e falli ruotare.
 
-## NBQ: lo útil y lo exagerado
+## NBC: l'utile e l'esagerato
 
-Una **máscara antigás** con filtros NBC de rosca estándar de 40 mm protege contra ciertos agentes químicos y partículas, pero solo si te la pones bien (hace falta práctica y un buen sellado). Los filtros **caducan**, y una vez abiertos se agotan. Para humo de incendio o ceniza volcánica, una mascarilla **FFP3** y gafas de protección son un 90 % del beneficio con un 10 % del coste.
+Una **maschera antigas** con filtri NBC a vite standard da 40 mm protegge da certi agenti chimici e dal particolato, ma solo se la indossi bene (serve pratica e una buona tenuta). I filtri **scadono** e, una volta aperti, si esauriscono. Per il fumo degli incendi o la cenere vulcanica, una mascherina **FFP3** e occhiali protettivi danno il 90 % del beneficio con il 10 % del costo.
 
-Un **traje de protección química desechable** tipo Tyvek (categoría III, tipo 5/6) sirve para partículas y salpicaduras: polvo, fibras, líquidos que chapotean. **No te cierra el paso a los gases**. No es un traje militar NBQ. Si lo usas, complétalo con **guantes de nitrilo**, cubrebotas o calzas y cinta americana en las uniones; y recuérdalo: lo que más protege en una nube tóxica es **confinarte o alejarte**, no el disfraz. El plan está en el [playbook de ataque químico](/playbook/attacco-chimico/).
+Una **tuta di protezione chimica monouso** tipo Tyvek (categoria III, tipo 5/6) serve per particelle e schizzi: polvere, fibre, liquidi. **Non ferma i gas**. Non è una tuta militare NBC. Se la usi, completala con **guanti in nitrile**, copriscarpe e nastro americano sulle giunture; e ricorda: ciò che protegge di più in una nube tossica è **ripararsi al chiuso o allontanarsi**, non il travestimento. Il piano è nel [playbook sull'attacco chimico](/playbook/attacco-chimico/).
 
-Para el aire dentro de casa, un **purificador HEPA** en la habitación refugio reduce partículas. No elimina gases como el monóxido de carbono: para eso, el detector.
+Per l'aria in casa, un **purificatore HEPA** nella stanza rifugio riduce il particolato. Non elimina gas come il monossido di carbonio: per quello serve il rilevatore.
 
-## El medidor Geiger, con los pies en el suelo
+## Il contatore Geiger, con i piedi per terra
 
-Un **contador Geiger** (o un dosímetro personal) mide radiación ionizante. La pantalla suele ofrecer dos lecturas: **CPM** (cuentas por minuto: lo que «oye» el tubo) y **µSv/h** (microsieverts por hora: una estimación de dosis que puedes comparar con la radiación de fondo, que en España suele estar en el entorno de 0,05–0,20 µSv/h). Los modelos domésticos detectan sobre todo **gamma y beta**; no esperes que midan bien la radiación alfa ni que te den una cifra de laboratorio. Úsalo para contrastar con la información del CSN y de Protección Civil, nunca para improvisar una evacuación por tu cuenta. El plan, paso a paso, está en el [playbook de emergencia nuclear](/playbook/emergenza-nucleare/).
+Un **contatore Geiger** (o un dosimetro personale) misura le radiazioni ionizzanti. Il display di solito mostra due letture: **CPM** (conteggi al minuto: ciò che «sente» il tubo) e **µSv/h** (microsievert l'ora: una stima di dose da confrontare con il fondo naturale, che in Italia sta di solito intorno a 0,05–0,20 µSv/h, un po' di più nelle zone vulcaniche del Lazio e della Campania). I modelli domestici rilevano soprattutto **gamma e beta**; non aspettarti che misurino bene gli alfa o che diano un valore da laboratorio. Usalo per confrontarti con le informazioni di ISIN e Protezione Civile, mai per improvvisare un'evacuazione. Il piano passo per passo è nel [playbook sull'emergenza nucleare](/playbook/emergenza-nucleare/).
 
-## El yodo: el gran malentendido
+## Lo iodio: il grande equivoco
 
-Cuando salta una noticia nuclear, se agotan las pastillas de yodo. Es un error: el yoduro potásico solo protege la **tiroides** y solo frente al **yodo radiactivo**, con una dosis a tiempo. No protege de otras radiaciones y **tomarlo sin motivo no es inocuo**. En España, Protección Civil gestiona reservas para las zonas de las centrales nucleares y su uso lo decide la autoridad. Si vives cerca de una central, entérate del plan de tu zona en lugar de comprar nada por tu cuenta.
+Quando esce una notizia sul nucleare, le pastiglie di iodio vanno a ruba. È un errore: lo ioduro di potassio protegge solo la **tiroide** e solo dallo **iodio radioattivo**, con una dose presa al momento giusto. Non protegge da altre radiazioni e **prenderlo senza motivo non è innocuo**. In Italia la iodoprofilassi è prevista dal Piano nazionale e viene disposta dalle autorità sanitarie. Informati sul piano invece di comprare qualcosa per conto tuo.
 
-## Equipo con cabeza
+## Attrezzatura con la testa
 
-Pulsioxímetro y tensiómetro son útiles si hay enfermos crónicos. Un kit dental de emergencia te saca de un apuro hasta llegar al dentista. Y la formación: un curso, una vez al año, repetido.
+Saturimetro e misuratore di pressione sono utili se ci sono malati cronici. Un kit dentale di emergenza ti toglie dai guai finché non arrivi dal dentista. E la formazione: un corso, una volta l'anno, ripetuto.

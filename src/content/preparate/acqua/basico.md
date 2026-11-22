@@ -1,44 +1,44 @@
 ---
-title: "Agua de emergencia: cuánta guardar y cómo (nivel básico)"
-description: "Cuánta agua guardar en casa para una emergencia, dónde almacenarla y cada cuánto renovarla. La lista básica en 5 minutos."
+title: "Acqua di emergenza: quanta tenerne e come (livello base)"
+description: "Quanta acqua tenere in casa per un'emergenza, dove conservarla e ogni quanto rinnovarla. La lista base in 5 minuti."
 categoria: acqua
 nivel: basico
-resumen: "Guarda al menos 3 litros por persona y día para 3 días. Agua embotellada sellada, en un sitio fresco y oscuro, y renuévala antes de su fecha."
+resumen: "Tieni almeno 3 litri a persona al giorno per 3 giorni. Acqua in bottiglia sigillata, in un luogo fresco e buio, e rinnovala prima della scadenza."
 checklist:
-  - { item: "Agua embotellada para beber y cocinar", cantidad: "3 L × persona × 3 días", nota: "Una familia de 4: unos 36 litros (6 packs de 6 botellas de 1 L o 4 garrafas de 8 L)." }
-  - { item: "Agua extra para mascotas", cantidad: "≈ 50–60 ml por kg y día", nota: "Un perro de 20 kg: algo más de 1 litro al día. Más con calor." }
-  - { item: "Agua extra para bebés que toman leche de fórmula", nota: "Usa agua embotellada adecuada para preparar biberones." }
-  - { item: "Botellas en el congelador", nota: "Mantienen frío el congelador si se va la luz y luego son agua de beber." }
-  - { item: "Toallitas húmedas y gel hidroalcohólico", nota: "Para no gastar agua potable en higiene." }
-  - { item: "Calendario de revisión", nota: "Mira las fechas cada 6 meses (por ejemplo, con el cambio de hora)." }
+  - { item: "Acqua in bottiglia per bere e cucinare", cantidad: "3 L × persona × 3 giorni", nota: "Una famiglia di 4: circa 36 litri (6 confezioni da 6 bottiglie da 1 L o 4 bottiglioni da 8–9 L)." }
+  - { item: "Acqua extra per gli animali", cantidad: "≈ 50–60 ml per kg al giorno", nota: "Un cane di 20 kg: poco più di 1 litro al giorno. Di più con il caldo." }
+  - { item: "Acqua extra per i neonati che prendono latte artificiale", nota: "Usa un'acqua in bottiglia adatta alla preparazione dei biberon." }
+  - { item: "Bottiglie nel congelatore", nota: "Tengono freddo il congelatore se salta la luce e poi diventano acqua da bere." }
+  - { item: "Salviette umidificate e gel igienizzante", nota: "Per non sprecare acqua potabile per l'igiene." }
+  - { item: "Calendario di controllo", nota: "Controlla le date ogni 6 mesi (per esempio al cambio dell'ora)." }
 productos: [helguefer-bg20, lifestraw-personal]
 comparativas: [conservare-acqua, filtri-acqua]
 playbooks: [interruzione-idrica, blackout, alluvione, terremoto]
 faq:
-  - q: "¿Cuánta agua necesito por persona en una emergencia?"
-    a: "Calcula unos 3 litros por persona y día: alrededor de 2 para beber y 1 para cocinar y una higiene mínima. Con calor, si haces esfuerzo o en el caso de embarazadas y lactantes, más."
-  - q: "¿Caduca el agua embotellada?"
-    a: "El agua envasada lleva fecha de consumo preferente. Pasada esa fecha no suele ser peligrosa si el envase está intacto, pero puede coger sabor a plástico. Lo práctico es consumirla y reponerla antes."
-  - q: "¿Puedo guardar agua del grifo?"
-    a: "Sí, en recipientes de uso alimentario limpios y bien cerrados, en un sitio oscuro y fresco. Renuévala cada 6 meses."
+  - q: "Quanta acqua serve a persona in un'emergenza?"
+    a: "Calcola circa 3 litri a persona al giorno: circa 2 per bere e 1 per cucinare e un'igiene minima. Con il caldo, con lo sforzo fisico o per donne in gravidanza e che allattano, di più."
+  - q: "L'acqua in bottiglia scade?"
+    a: "L'acqua confezionata riporta un termine minimo di conservazione. Dopo quella data di solito non è pericolosa se la confezione è integra, ma può prendere sapore di plastica. La cosa pratica è consumarla e sostituirla prima."
+  - q: "Posso conservare l'acqua del rubinetto?"
+    a: "Sì, in contenitori per alimenti puliti e ben chiusi, in un luogo buio e fresco. Rinnovala ogni 6 mesi."
 fuentes:
-  - { nombre: "Comisión Europea: Estrategia de Preparación (72 horas)", url: "https://spain.representation.ec.europa.eu/noticias-eventos/noticias-0/estrategia-de-preparacion-de-la-union-para-prevenir-amenazas-y-crisis-emergentes-y-reaccionar-frente-2025-03-26_es" }
-  - { nombre: "OMS: agua para consumo humano", url: "https://www.who.int/es/news-room/fact-sheets/detail/drinking-water" }
+  - { nombre: "Commissione europea: Strategia dell'Unione sulla preparazione (72 ore)", url: "https://ec.europa.eu/commission/presscorner/detail/it/ip_25_856" }
+  - { nombre: "OMS: acqua potabile", url: "https://www.who.int/news-room/fact-sheets/detail/drinking-water" }
 actualizado: 2026-11-22
 ---
 
-## Por qué el agua va primero
+## Perché l'acqua viene prima
 
-Puedes pasar días sin comer, pero no sin beber. Y el agua es lo primero que se acaba en las tiendas cuando hay un aviso. En un apagón, además, muchos edificios dejan de recibir agua en los pisos altos porque las bombas son eléctricas.
+Puoi stare giorni senza mangiare, ma non senza bere. E l'acqua è la prima cosa che sparisce dai negozi quando c'è un'allerta. In un blackout, poi, in molti condomini l'acqua smette di arrivare ai piani alti perché le pompe sono elettriche.
 
-## Dónde guardarla
+## Dove conservarla
 
-- En un lugar **fresco, oscuro y lejos de productos químicos** (lejía, gasolina, pinturas): el plástico puede absorber olores.
-- Mejor repartida en dos sitios (por ejemplo, despensa y trastero) que toda junta.
-- Las garrafas de 5–8 litros son el término medio: se transportan bien y ocupan poco.
+- In un luogo **fresco, buio e lontano da prodotti chimici** (candeggina, benzina, vernici): la plastica può assorbire gli odori.
+- Meglio divisa in due posti (per esempio dispensa e cantina) che tutta insieme.
+- I bottiglioni da 5–9 litri sono la via di mezzo: si trasportano bene e occupano poco.
 
-## El truco de la rotación
+## Il trucco della rotazione
 
-No hace falta comprar agua «de emergencia». Compra la que bebes normalmente, guarda el stock para 3 días y **consume siempre la más antigua** cuando abras una nueva. Así nunca caduca.
+Non serve comprare acqua «d'emergenza». Compra quella che bevi di solito, tieni la scorta per 3 giorni e **consuma sempre la più vecchia** quando ne apri una nuova. Così non scade mai.
 
-> **Siguiente paso:** cuando tengas los 3 días cubiertos, mira el [nivel avanzado](/preparati/acqua/avanzato/): reserva de 2 semanas, filtros y cómo potabilizar.
+> **Passo successivo:** quando hai coperto i 3 giorni, guarda il [livello avanzato](/preparati/acqua/avanzato/): scorta per 2 settimane, filtri e come potabilizzare.

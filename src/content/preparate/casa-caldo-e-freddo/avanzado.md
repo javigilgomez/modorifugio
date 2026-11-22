@@ -1,30 +1,31 @@
 ---
-title: "Refugio y temperatura, nivel avanzado: calefacción alternativa segura y casa resiliente"
-description: "Calefacción de emergencia segura, aislamiento, protección solar y cómo convertir tu casa en un refugio eficiente para frío y calor extremos."
+title: "Casa, caldo e freddo, livello avanzato: riscaldamento alternativo sicuro e casa resiliente"
+description: "Riscaldamento di emergenza sicuro, isolamento, protezione solare e come trasformare la casa in un rifugio efficiente contro freddo e caldo estremi."
 categoria: casa-caldo-e-freddo
 nivel: avanzado
-resumen: "Mejora el aislamiento y la protección solar de tu casa, ten un plan de calefacción alternativa segura (con detector de CO y ventilación) y energía para ventiladores o mantas eléctricas."
+resumen: "Migliora l'isolamento e la protezione solare della casa, tieni un piano di riscaldamento alternativo sicuro (con rilevatore di CO e ventilazione) ed energia per ventilatori o coperte elettriche."
 checklist:
-  - { item: "Detector de monóxido de carbono (CO) homologado", nota: "Imprescindible con cualquier aparato de combustión." }
-  - { item: "Estufa apta para interior con sensor de oxígeno, si la usas", nota: "Ventila periódicamente y nunca la uses al dormir." }
-  - { item: "Saco de dormir con confort por debajo de 0 °C" }
-  - { item: "Láminas o toldos exteriores para fachadas al sol" }
-  - { item: "Burletes, cortinas térmicas y alfombras" }
-  - { item: "Estación de energía para ventiladores o mantas eléctricas de bajo consumo" }
+  - { item: "Rilevatore di monossido di carbonio (CO) certificato EN 50291", nota: "Indispensabile con qualsiasi apparecchio a combustione." }
+  - { item: "Stufa adatta agli interni con sensore di ossigeno, se la usi", nota: "Arieggia periodicamente e non usarla mai mentre dormi." }
+  - { item: "Sacco a pelo con comfort sotto 0 °C" }
+  - { item: "Pellicole riflettenti o tende da sole esterne per le facciate al sole" }
+  - { item: "Paraspifferi, tende termiche e tappeti" }
+  - { item: "Power station per ventilatori o coperte elettriche a basso consumo" }
 productos: [ecoflow-river-2-pro, anker-solix-c1000]
 comparativas: [power-station-portatili]
 playbooks: [ondata-di-freddo, ondata-di-calore, blackout, emergenza-nucleare]
 faq:
-  - q: "¿Puedo usar una estufa de butano en un apagón?"
-    a: "Las estufas de butano están pensadas para interiores, pero consumen oxígeno y generan CO si hay mala combustión. Úsalas con ventilación, revisadas, con detector de CO y nunca en dormitorios mientras duermes."
+  - q: "Posso usare una stufa a gas o a combustibile liquido durante un blackout?"
+    a: "Le stufe portatili a GPL o a combustibile liquido sono pensate per gli interni, ma consumano ossigeno e producono CO se la combustione è cattiva. Usale con ventilazione, revisionate, con rilevatore di CO e mai in camera mentre dormi."
 fuentes:
-  - { nombre: "OMS: directrices sobre vivienda y salud", url: "https://www.who.int/publications/i/item/9789241550376" }
+  - { nombre: "OMS: linee guida su abitazione e salute", url: "https://www.who.int/publications/i/item/9789241550376" }
+  - { nombre: "Vigili del Fuoco", url: "https://www.vigilfuoco.it/" }
 actualizado: 2026-11-22
 ---
 
-## Lo que más rinde
+## Quello che rende di più
 
-1. **Aislar antes que calentar.** Burletes y cortinas térmicas rinden más que cualquier estufa.
-2. **Protección solar exterior.** Un toldo exterior bloquea mucho más calor que una cortina interior.
-3. **Calor de bajo consumo.** Una manta eléctrica de unas decenas de vatios puede funcionar horas con una estación de energía mediana, a diferencia de un radiador de 2.000 W.
-4. **Seguridad.** Cualquier combustión dentro de casa exige ventilación y detector de CO.
+1. **Isolare prima di scaldare.** Paraspifferi e tende termiche rendono più di qualsiasi stufa.
+2. **Protezione solare esterna.** Una tenda da sole esterna blocca molto più calore di una tenda interna.
+3. **Calore a basso consumo.** Una coperta elettrica da qualche decina di watt può funzionare per ore con una power station media, a differenza di un radiatore da 2.000 W.
+4. **Sicurezza.** Qualsiasi combustione in casa richiede ventilazione e rilevatore di CO.

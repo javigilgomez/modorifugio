@@ -1,58 +1,58 @@
 ---
-title: "Documentos y dinero nivel Prepper: efectivo, oro, cifrado y copias"
-description: "Cómo proteger tus documentos con copias cifradas y físicas, reservas de efectivo dentro de los límites legales en España, y qué papel real tienen el oro y la plata en una crisis."
+title: "Documenti e soldi livello Prepper: contanti, oro, cifratura e copie"
+description: "Come proteggere i documenti con copie cifrate e fisiche, scorte di contanti nel rispetto dei limiti di legge in Italia e qual è il ruolo reale di oro e argento in una crisi."
 categoria: documenti-e-denaro
 nivel: prepper
-resumen: "Tus papeles y tu dinero son las dos cosas que no se reponen con una visita al supermercado. El nivel Prepper es redundancia: copias en tres sitios, efectivo en billetes pequeños y poco romanticismo con los metales."
+resumen: "I tuoi documenti e i tuoi soldi sono le due cose che non si rimpiazzano con un giro al supermercato. Il livello Prepper è ridondanza: copie in tre posti, contanti in banconote piccole e poco romanticismo con i metalli."
 checklist:
-  - { item: "Memoria USB cifrada con copias de todos los documentos", nota: "Cifrada con una contraseña que sepa otra persona de confianza." }
-  - { item: "Disco duro externo cifrado para copia completa" }
-  - { item: "Caja ignífuga e impermeable para documentos originales" }
-  - { item: "Gestor de contraseñas con copia de emergencia en papel", nota: "La copia en papel, en la caja fuerte, no en la nevera." }
-  - { item: "Llave física de seguridad (YubiKey) para tus cuentas clave" }
-  - { item: "Efectivo en billetes pequeños para 1 mes de gastos básicos", nota: "Billetes de 5, 10 y 20 euros. Fuera de casa si puedes." }
-  - { item: "Monedas de plata de inversión (opcional)", nota: "Sirven para conservar valor, no para pagar el pan. Compra a distribuidores serios." }
-  - { item: "Copias de pólizas de seguro y escrituras en el caché" }
-  - { item: "Una libreta con teléfonos de familia y banco" }
-  - { item: "Fotos de tu inventario de bienes y fotos de las estancias" }
+  - { item: "Chiavetta USB cifrata con le copie di tutti i documenti", nota: "Cifrata con una password che conosca anche una persona di fiducia." }
+  - { item: "Disco esterno cifrato per una copia completa" }
+  - { item: "Cassetta ignifuga e impermeabile per i documenti originali" }
+  - { item: "Password manager con copia di emergenza su carta", nota: "La copia su carta va in cassaforte, non nel frigorifero." }
+  - { item: "Chiave di sicurezza fisica (YubiKey) per gli account principali" }
+  - { item: "Contanti in banconote piccole per 1 mese di spese essenziali", nota: "Banconote da 5, 10 e 20 euro. Anche fuori casa, se puoi." }
+  - { item: "Monete d'argento da investimento (facoltativo)", nota: "Servono a conservare valore, non a comprare il pane. Compra da operatori seri." }
+  - { item: "Copie di polizze assicurative e atti di proprietà nel deposito di scorta" }
+  - { item: "Un taccuino con i numeri di famiglia e banca" }
+  - { item: "Foto dell'inventario dei beni e delle stanze" }
 productos: []
 comparativas: []
 playbooks: [attacco-informatico, internet-down-globale, scaffali-vuoti, evacuazione]
 faq:
-  - q: "¿Cuánto efectivo puedo guardar en casa?"
-    a: "No hay un límite para guardar dinero en casa. Lo que sí está limitado es **pagar** en efectivo: en España el máximo para operaciones en que intervenga un profesional es de 1.000 euros (Ley 11/2021)."
-  - q: "¿Oro o plata?"
-    a: "Son seguros de valor a largo plazo, no medios de pago cotidianos. En una crisis corta, lo útil es el efectivo en billetes pequeños. Compra siempre con factura y a distribuidores reconocidos."
+  - q: "Quanti contanti posso tenere in casa?"
+    a: "Non c'è un limite per tenere denaro in casa. Quello che è limitato è il **trasferimento** in contanti tra soggetti diversi: in Italia la soglia è di 5.000 euro (art. 49 del D.Lgs. 231/2007, come modificato nel 2023)."
+  - q: "Oro o argento?"
+    a: "Sono riserve di valore a lungo termine, non mezzi di pagamento quotidiani. In una crisi breve servono i contanti in banconote piccole. Compra sempre con fattura e da operatori professionali autorizzati."
 fuentes:
-  - { nombre: "Ley 11/2021 de medidas de prevención y lucha contra el fraude fiscal", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2021-11473" }
-  - { nombre: "INCIBE: copias de seguridad", url: "https://www.incibe.es/ciudadania/tematicas/copias-de-seguridad" }
+  - { nombre: "D.Lgs. 231/2007 (antiriciclaggio), art. 49", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2007-11-21;231" }
+  - { nombre: "Agenzia per la Cybersicurezza Nazionale (ACN)", url: "https://www.acn.gov.it/portale/" }
 actualizado: 2026-11-22
 ---
 
-## Redundancia en tres capas
+## Ridondanza su tre livelli
 
-La regla de las copias **3-2-1** es sencilla: **tres** copias de lo importante, en **dos** soportes distintos, **una** fuera de casa. Para tus papeles eso es: documentos originales en una caja ignífuga; una memoria USB cifrada en tu mochila; una copia cifrada en casa de un familiar o en la nube con doble verificación.
+La regola dei backup **3-2-1** è semplice: **tre** copie di ciò che conta, su **due** supporti diversi, **una** fuori casa. Per i tuoi documenti significa: originali in una cassetta ignifuga; una chiavetta USB cifrata nello zaino; una copia cifrata a casa di un familiare o nel cloud con autenticazione a due fattori.
 
-Cifra todo lo que contenga DNI, escrituras y contratos. Y que **una persona de confianza** sepa cómo acceder si a ti te pasa algo.
+Cifra tutto ciò che contiene carta d'identità, codice fiscale, atti e contratti. E fai in modo che **una persona di fiducia** sappia come accedere se a te succede qualcosa.
 
-## Contraseñas y llaves
+## Password e chiavi
 
-Un gestor de contraseñas con copia maestra en papel en la caja fuerte te evita un desastre. Activa verificación en dos pasos con una llave física tipo YubiKey en tu correo y banca: es lo mejor que puedes hacer contra la suplantación de identidad.
+Un password manager con la copia master su carta in cassaforte ti evita un disastro. Attiva l'autenticazione a due fattori con una chiave fisica tipo YubiKey su email e home banking: è la cosa migliore che puoi fare contro il furto d'identità. E proteggi bene anche le credenziali SPID e CIE.
 
-## Efectivo: pequeño y repartido
+## Contanti: piccoli e distribuiti
 
-Si caen los datáfonos y los cajeros, el dinero en efectivo manda. Billetes pequeños para un mes de gastos básicos; mejor repartido entre tu casa, tu mochila y tu caché que todo en una caja.
+Se cadono POS e bancomat, comandano i contanti. Banconote piccole per un mese di spese essenziali; meglio distribuite tra casa, zaino e deposito di scorta che tutte in una scatola.
 
-> **En España:** guardar efectivo en casa no tiene límite. Lo que la ley limita es **pagar**: 1.000 euros para operaciones con profesionales (Ley 11/2021). Además, ten en cuenta que un seguro de hogar suele cubrir el efectivo solo hasta una cantidad modesta.
+> **In Italia:** tenere contanti in casa non ha limiti. La legge limita i **trasferimenti** tra soggetti diversi: 5.000 euro (D.Lgs. 231/2007). Considera anche che una polizza casa di solito copre i contanti solo fino a una cifra modesta.
 
-## Oro y plata: sin romanticismo
+## Oro e argento: senza romanticismo
 
-El metal es un depósito de valor a largo plazo, no la moneda de tu barrio en una crisis de una semana. Si decides tenerlo, hazlo con **plata o monedas de inversión de peso reconocido**, a distribuidores serios y con factura, y no más de lo que no te importe guardar durante años. Una moneda de plata de una onza no compra el pan en una crisis corta; el efectivo sí.
+Il metallo è una riserva di valore a lungo termine, non la moneta del quartiere in una crisi di una settimana. Se decidi di averne, scegli **argento o monete da investimento di peso riconosciuto**, da operatori seri e con fattura, e non più di quanto ti vada di tenere fermo per anni. Un'oncia d'argento non compra il pane in una crisi breve; i contanti sì.
 
-## El inventario
+## L'inventario
 
-Haz fotos de cada habitación y de tus objetos de valor y guárdalas cifradas. Si hay siniestro o robo, el seguro te lo agradecerá.
+Fotografa ogni stanza e gli oggetti di valore e conserva le foto cifrate. In caso di sinistro o furto, l'assicurazione te ne sarà grata.
 
-## Lo humano
+## Il lato umano
 
-Ten una libreta con teléfonos importantes, en papel. Cuando el móvil muere, los números se pierden con él.
+Tieni un taccuino con i numeri importanti, su carta. Quando il telefono muore, i numeri muoiono con lui.

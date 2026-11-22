@@ -6,7 +6,7 @@ const qr = await QRCode.toString(url, { type: 'svg', margin: 0, color: { dark: '
 ---
 <header class="ph" style={`--k:${color}`}>
   <div class="ph__top">
-    <img src="/brand/logo-horizontal-simple.svg" alt="Modo Refugio" width="164" height="34" />
+    <img src="/brand/logo-horizontal-simple.svg" alt="Modo Rifugio" width="164" height="34" />
     <span class="ph__k">{kicker}</span>
   </div>
   <div class="ph__main">
@@ -14,7 +14,7 @@ const qr = await QRCode.toString(url, { type: 'svg', margin: 0, color: { dark: '
       <h1>{title}</h1>
       {subtitle && <p class="ph__sub">{subtitle}</p>}
     </div>
-    <div class="ph__qr"><Fragment set:html={qr} /><span>Versión online y actualizada</span></div>
+    <div class="ph__qr"><Fragment set:html={qr} /><span>Versione online aggiornata</span></div>
   </div>
 </header>
 <style>

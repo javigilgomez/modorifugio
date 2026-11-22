@@ -36,8 +36,8 @@ export const ADS = {
 
 /** Google Analytics 4. Lo script gtag si carica solo dopo il consenso. Inserire l'ID (G-XXXXXXXXXX) e mettere enabled: true. */
 export const ANALYTICS = {
-  enabled: false,
-  measurementId: '',
+  enabled: true,
+  measurementId: 'G-MBHBMKDZ5S',
 };
 
 /** Newsletter: fornitore da definire (MailerLite o Brevo). */

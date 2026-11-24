@@ -24,7 +24,7 @@ const schema = [
       <h1>Preparati senza paura.<br /><span>Agisci con un piano.</span></h1>
       <p class="lead">Blackout, alluvioni, terremoti, ondate di calore, attacchi informatici. Ti diciamo cosa tenere in casa <strong>prima</strong>, in versione base e avanzata, e cosa fare, passo dopo passo, <strong>quando succede</strong>.</p>
       <div class="hero__cta">
-        <a href="/inizia-qui/" class="btn btn--accent btn--lg"><Icon name="flag" size={20} /> Inizia qui</a>
+        <a href="/calcolatore/" class="btn btn--accent btn--lg"><Icon name="calculator" size={20} /> Calcola le tue scorte</a>
         <a href="/playbook/" class="btn btn--playbook btn--lg"><Icon name="siren" size={20} /> Sta succedendo ora?</a>
       </div>
       <div class="hero__now">
@@ -37,21 +37,53 @@ const schema = [
 
   <section class="section paths">
     <div class="container">
-      <div class="grid grid--2">
+      <div class="pillars">
         <a class="path path--prep" href="/preparati/">
           <span class="path__k"><Icon name="calendar-check" size={18} /> Prima</span>
           <h2>Preparati</h2>
-          <p>12 categorie (acqua, cibo, energia, primo soccorso, zaino…), ognuna con un livello <strong>Base</strong> per tutti, uno <strong>Avanzato</strong> per andare oltre e uno <strong>Prepper</strong> per chi fa sul serio.</p>
-          <ul><li><span class="badge badge--basic">Base</span> Quello che chiedono UE e Protezione Civile: 72 ore di autonomia</li><li><span class="badge badge--advanced">Avanzato</span> 2 settimane, energia solare, potabilizzazione, radio</li><li><span class="badge badge--prepper">Prepper</span> 1 anno di scorte, off-grid, radio HF, bug-out</li></ul>
+          <p>12 aree (acqua, cibo, energia, pronto soccorso, zaino…), ognuna in tre livelli: <strong>Base</strong>, <strong>Avanzato</strong> e <strong>Prepper</strong>.</p>
+          <ul>
+            <li><span class="badge badge--basic">Base</span><span>72 ore di autonomia</span></li>
+            <li><span class="badge badge--advanced">Avanzato</span><span>2 settimane, solare e radio</span></li>
+            <li><span class="badge badge--prepper">Prepper</span><span>Lunga durata e off-grid</span></li>
+          </ul>
           <span class="path__go">Vedi le categorie <Icon name="arrow-right" size={18} /></span>
         </a>
         <a class="path path--pb" href="/playbook/">
           <span class="path__k"><Icon name="zap" size={18} /> Quando succede</span>
           <h2>The Playbook</h2>
-          <p>{pbs.length} piani d’azione per il momento critico: cosa fare nei primi minuti, nelle prime ore e nei primi giorni. Checklist da stampare in PDF che funzionano anche senza internet.</p>
+          <p>{pbs.length} piani d’azione per il momento critico: cosa fare nei primi minuti, ore e giorni. Anche in PDF.</p>
           <ul><li><Icon name="timer" size={16} /> Ordinati per fasi e priorità</li><li><Icon name="file-down" size={16} /> Scaricabili in A4 per il tuo kit</li></ul>
           <span class="path__go">Apri The Playbook <Icon name="arrow-right" size={18} /></span>
         </a>
+        <a class="path path--calc" href="/calcolatore/">
+          <span class="path__k"><Icon name="calculator" size={18} /> Lo strumento</span>
+          <h2>Calcolatore</h2>
+          <p>La tua lista della spesa in 30 secondi: acqua, cibo, igiene, pronto soccorso, luce ed energia, in base al tuo nucleo e al tuo livello.</p>
+          <ul><li><Icon name="check" size={16} /> 72 ore, Avanzato o Prepper</li><li><Icon name="check" size={16} /> Spuntala, stampala o salvala in PDF</li></ul>
+          <span class="path__go">Calcola la mia lista <Icon name="arrow-right" size={18} /></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight calcteaser">
+    <div class="container">
+      <div class="ct">
+        <div class="ct__txt">
+          <p class="eyebrow"><Icon name="calculator" size={16} /> La scorciatoia più veloce</p>
+          <h2>Quanta scorta serve al tuo nucleo?</h2>
+          <p class="muted">Indica chi vive in casa. Ottieni una lista della spesa con tutte le quantità, pronta da spuntare e stampare.</p>
+        </div>
+        <form class="ct__form" action="/calcolatore/" method="get">
+          <label>Adulti <input type="number" name="a" min="0" max="20" value="2" inputmode="numeric" /></label>
+          <label>Bambini <input type="number" name="k" min="0" max="20" value="0" inputmode="numeric" /></label>
+          <label>Giorni <input type="number" name="d" min="1" max="90" value="14" inputmode="numeric" /></label>
+          <label>Livello
+            <select name="l"><option value="1">72 ore</option><option value="2" selected>Avanzato</option><option value="3">Prepper</option></select>
+          </label>
+          <button class="btn btn--primary btn--lg" type="submit"><Icon name="list-checks" size={18} /> Crea la lista</button>
+        </form>
       </div>
     </div>
   </section>
@@ -106,7 +138,7 @@ const schema = [
         <a class="btn btn--accent btn--lg" href="/inizia-qui/che-livello-sei/">Fai il test</a>
         <div class="starts">
           <a href="/inizia-qui/kit-base-in-un-pomeriggio/"><Icon name="clock" size={18} /> Il tuo kit base in un pomeriggio</a>
-          <a href="/strumenti/calcolatore-acqua-cibo/"><Icon name="calculator" size={18} /> Calcolatore di acqua e cibo</a>
+          <a href="/calcolatore/"><Icon name="calculator" size={18} /> Calcolatore di scorte</a>
           <a href="/numeri-di-emergenza/"><Icon name="phone" size={18} /> Numeri di emergenza</a>
         </div>
       </div>
@@ -148,13 +180,25 @@ const schema = [
   .hero__now a:hover{background:var(--color-playbook);border-color:var(--color-playbook)}
   .hero__now .more{background:none;border:none;color:var(--amber-300)}
   .paths{margin-top:calc(-1*var(--space-12));position:relative;padding-top:0}
-  .path{display:flex;flex-direction:column;gap:var(--space-3);padding:var(--space-8);border-radius:var(--radius-xl,24px);text-decoration:none;color:var(--color-text);background:var(--color-surface);box-shadow:var(--shadow-lg);border-top:6px solid var(--color-primary);transition:transform var(--motion-base)}
+  .path{display:flex;flex-direction:column;gap:var(--space-3);padding:var(--space-8);border-radius:var(--radius-xl,24px);text-decoration:none;color:var(--color-text);background:var(--color-surface);box-shadow:var(--shadow-lg);border-top:6px solid var(--color-primary);transition:transform var(--motion-base);min-width:0;height:100%;box-sizing:border-box;overflow:hidden}
   .path:hover{transform:translateY(-3px)}
   .path--pb{border-top-color:var(--color-playbook);background:linear-gradient(180deg,var(--color-playbook-bg),var(--color-surface) 70%)}
-  .path h2{margin:0;font-size:var(--size-3xl)}
-  .path p{margin:0;color:var(--color-text-muted)}
+  .pillars{display:grid;gap:var(--space-5);grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+  .path--calc{border-top-color:var(--color-accent);background:linear-gradient(180deg,var(--color-secondary-soft),var(--color-surface) 70%)}
+  @media (max-width:1000px){.pillars{grid-template-columns:1fr}}
+  .calcteaser .ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:var(--space-8);align-items:center;padding:var(--space-8);border-radius:var(--radius-xl,24px);background:var(--color-surface);border:1px solid var(--color-border);min-width:0;box-sizing:border-box}
+  .ct__txt,.ct__form{min-width:0}
+  .ct__form{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--space-3);align-items:end}
+  .ct__form label{display:flex;flex-direction:column;gap:.3em;font-weight:600;font-size:var(--size-sm);min-width:0}
+  .ct__form input,.ct__form select{font:inherit;padding:.65em .7em;border:1.5px solid var(--color-border-strong);border-radius:var(--radius-sm);background:var(--color-bg);color:var(--color-text);min-height:44px;width:100%;max-width:100%;box-sizing:border-box}
+  .ct__form button{grid-column:1/-1}
+  @media (max-width:900px){.calcteaser .ct{grid-template-columns:1fr;padding:var(--space-5)}.ct__form{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+  .path h2{margin:0;font-size:var(--size-3xl);overflow-wrap:anywhere}
+  .path p{margin:0;color:var(--color-text-muted);overflow-wrap:anywhere}
   .path ul{list-style:none;padding:0;margin:var(--space-2) 0;display:grid;gap:var(--space-2);font-size:var(--size-sm)}
-  .path li{display:flex;gap:.6em;align-items:center}
+  .path li{display:flex;gap:.6em;align-items:center;min-width:0}
+  .path li > span:not(.badge){min-width:0;flex:1;overflow-wrap:anywhere}
+  .path .badge{flex-shrink:0;white-space:nowrap;overflow-wrap:normal}
   .path__k{font:700 var(--size-xs)/1 var(--font-body);text-transform:uppercase;letter-spacing:.1em;color:var(--color-secondary);display:flex;gap:.4em;align-items:center}
   .path--pb .path__k{color:var(--color-playbook)}
   .path__go{margin-top:auto;font-weight:700;color:var(--color-primary);display:flex;gap:.4em;align-items:center}

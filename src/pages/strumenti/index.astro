@@ -4,14 +4,15 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import Icon from '../../components/Icon.astro';
 const crumbs = [{ name: 'Strumenti', href: '/strumenti/' }];
 const tools = [
-  { href: '/strumenti/calcolatore-acqua-cibo/', icon: 'calculator', t: 'Calcolatore di acqua e cibo', d: 'Litri e razioni per la tua famiglia in base a persone, animali e giorni.' },
+  { href: '/calcolatore/', icon: 'calculator', t: 'Calcolatore di scorte di emergenza', d: 'La tua lista della spesa con le quantità: acqua, cibo, igiene, pronto soccorso, luce ed energia, in 72 ore, Avanzato o Prepper.' },
+  { href: '/strumenti/calcolatore-acqua-cibo/', icon: 'droplets', t: 'Calcolatore di acqua e cibo', d: 'Solo litri e razioni, se vuoi un calcolo rapido e semplice.' },
   { href: '/strumenti/calcolatore-batteria/', icon: 'battery-charging', t: 'Calcolatore della batteria', d: 'Quante ore ti dura una power station o un power bank con i tuoi apparecchi.' },
   { href: '/inizia-qui/che-livello-sei/', icon: 'sparkles', t: 'Test: che livello sei?', d: '10 domande per capire quanto è preparata la tua casa.' },
   { href: '/numeri-di-emergenza/', icon: 'phone', t: 'Numeri di emergenza', d: 'Italia, UE, Svizzera e San Marino, pronti da stampare.' },
   { href: '/download/', icon: 'file-down', t: 'PDF da stampare', d: 'Tutti i playbook e le checklist in A4.' },
 ];
 ---
-<Base title="Strumenti per prepararsi: calcolatori e test" description="Calcolatore di acqua e cibo di emergenza, calcolatore dell’autonomia delle batterie, test sul livello di preparazione e numeri di emergenza." crumbs={crumbs}>
+<Base title="Strumenti di preparazione: calcolatore di scorte, batteria e test" description="Calcolatore di scorte di emergenza con lista della spesa, calcolatore della batteria, test di livello e numeri di emergenza." crumbs={crumbs}>
   <section class="container section--tight">
     <Breadcrumbs items={crumbs} />
     <p class="eyebrow"><Icon name="wrench" size={16} /> Strumenti</p>

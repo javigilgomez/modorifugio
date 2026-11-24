@@ -11,6 +11,11 @@ const crumbs = [{ name: 'Strumenti', href: '/strumenti/' }, { name: 'Calcolatore
     <p class="eyebrow"><Icon name="calculator" size={16} /> Strumento</p>
     <h1>Quanta acqua e quanto cibo mi servono?</h1>
     <p class="lead">Calcola la tua scorta di emergenza. Usiamo 3 litri a persona al giorno (bere, cucinare e igiene minima) e circa 2.000 kcal per adulto al giorno.</p>
+
+    <aside class="callout" style="margin:var(--space-6) 0;padding:var(--space-4) var(--space-5);border-radius:var(--radius-md);background:var(--color-secondary-soft);min-width:0;max-width:100%;box-sizing:border-box">
+      <p style="margin:0"><strong>Nuovo:</strong> il <a href="/calcolatore/">calcolatore di scorte</a> ti prepara la lista della spesa completa (acqua, cibo, igiene, pronto soccorso, luce, energia) con link Amazon, in 72 ore, Avanzato o Prepper. Questa pagina resta il calcolo rapido di litri e razioni.</p>
+    </aside>
+
     <form class="calc" id="calc">
       <label>Adulti <input type="number" name="adultos" min="0" max="20" value="2" /></label>
       <label>Bambini (sotto i 12 anni) <input type="number" name="ninos" min="0" max="20" value="1" /></label>

@@ -8,6 +8,7 @@ export async function getStaticPaths() {
   const pbs = await getCollection('playbooks');
   return [
     { params: { id: 'default' }, props: { kicker: 'La guida alla preparazione in italiano', title: 'Preparati senza paura. Agisci con un piano.', ph: 'hero', pb: false } },
+    { params: { id: 'calcolatore' }, props: { kicker: 'Calcolatore', title: 'Calcolatore di scorte di emergenza', sub: 'La tua lista della spesa con le quantità, in base al tuo nucleo e al tuo livello (72 ore, Avanzato o Prepper).', ph: 'alimentos', pb: false } },
     { params: { id: 'playbook' }, props: { kicker: 'The Playbook', title: 'Cosa fare quando succede', ph: 'incendio', pb: true } },
     ...pbs.map((p) => ({ params: { id: `playbook-${p.id}` }, props: { kicker: 'The Playbook', title: p.data.nombre, sub: p.data.subtitle ?? p.data.resumen, ph: p.data.photo, pb: true } })),
     { params: { id: 'preparati-prepper' }, props: { kicker: 'Preparati · Livello Prepper', title: 'Livello Prepper', sub: 'Un anno di scorte, energia off-grid, radio e altro. Nel rispetto delle leggi italiane.', ph: 'mochila', pb: false } },

@@ -227,6 +227,70 @@ export const PRODUCTOS: Producto[] = [
     idealPara: 'La riserva di fondo del prepper avanzato.',
     amazonQuery: 'Katadyn NRG-5 razione emergenza', fuente: 'https://www.katadyngroup.com/',
   },
+  // ---------- Regali (guida Natale e Befana 2026) ----------
+  {
+    id: 'esvyit-calendario-sopravvivenza', nombre: 'Calendario dell’Avvento di sopravvivenza e outdoor, 24 sorprese (Esvyit)', marca: 'Esvyit', tipo: 'Calendario dell’Avvento', nivel: 'basico',
+    resumen: 'Il più “da sopravvivenza” tra i calendari che abbiamo controllato. Secondo la scheda contiene tra l’altro fischietto, coperta termica, paracord da 4 m, pinze pieghevoli, sega a corda, carta multifunzione, bussola e torcia frontale, più accessori per trekking e ciclismo (bastoncini pieghevoli, guanti, borraccia pieghevole).',
+    specs: [['Contenuto', '24 articoli (dati della scheda del venditore)'], ['Pensato per', 'Escursionismo, ciclismo, campeggio'], ['Valutazione su Amazon', '4,3 su 5 con circa 50 recensioni (5/12/2026)']],
+    pros: ['Contiene davvero attrezzatura da emergenza: fischietto, coperta termica, paracord, sega a corda', 'Una sorpresa al giorno, anche come regalo per la Befana', 'Disponibile su Amazon.it quando l’abbiamo controllato'],
+    contras: ['Gli accessori sono di qualità base, senza marchi noti', 'Poche recensioni (circa 50): ancora poca esperienza d’uso', 'Il contenuto reale può variare un po’ da lotto a lotto'],
+    idealPara: 'Chi ama stare all’aria aperta e apprezza un regalo con 24 sorprese.',
+    amazonQuery: 'calendario avvento sopravvivenza uomo 2026', asin: 'B0HJ26287J', fuente: 'https://www.amazon.it/dp/B0HJ26287J', destacado: 'Il calendario di sopravvivenza',
+  },
+  {
+    id: 'jadelink-calendario-attrezzi', nombre: 'Calendario dell’Avvento con attrezzi, 24 sorprese (JadeLink)', marca: 'JadeLink', tipo: 'Calendario dell’Avvento', nivel: 'basico',
+    resumen: 'Più fai-da-te che sopravvivenza: secondo la scheda contiene attrezzi manuali veri e una borsa portattrezzi riutilizzabile. Utile per riparazioni di casa, montaggio mobili e piccoli lavori in garage.',
+    specs: [['Contenuto', '24 sorprese: attrezzi pratici, con borsa portattrezzi (scheda del venditore)'], ['Valutazione su Amazon', '4,5 su 5 con circa 95 recensioni (5/12/2026)']],
+    pros: ['Include una borsa per tenere tutto in ordine', 'Più recensioni della maggior parte dei calendari di questo tipo', 'Attrezzi che servono a casa e in garage'],
+    contras: ['Non è un kit di sopravvivenza', 'Gli attrezzi sono di livello base: non sostituiscono quelli di marca'],
+    idealPara: 'Chi ama il fai da te, l’auto e le piccole riparazioni.',
+    amazonQuery: 'calendario avvento attrezzi 2026 uomo', asin: 'B0H6LXV1L5', fuente: 'https://www.amazon.it/dp/B0H6LXV1L5',
+  },
+  {
+    id: 'light-my-fire-scout-it', nombre: 'Light My Fire Scout, acciarino per fuoco', marca: 'Light My Fire', tipo: 'Acciarino', nivel: 'basico',
+    resumen: 'Acciarino svedese con fischietto d’emergenza nell’impugnatura. Secondo il produttore funziona anche con umidità, vento e ad alta quota e dura fino a 3.000 accensioni.',
+    specs: [['Accensioni', 'Fino a 3.000 (produttore)'], ['Extra', 'Fischietto d’emergenza integrato'], ['Funziona', 'Anche con umidità e vento (produttore)']],
+    pros: ['Piccolo, leggero e insensibile all’umidità', 'Fischietto già incluso', 'Molto ben valutato e economico'],
+    contras: ['Accendere il fuoco richiede pratica: provalo prima, magari in giardino', 'Ha senso solo se si va all’aperto'],
+    idealPara: 'Un regalino economico per chi fa campeggio, trekking o pesca.',
+    amazonQuery: 'Light My Fire acciarino Scout', asin: 'B07NQDFWTW', fuente: 'https://www.amazon.it/dp/B07NQDFWTW',
+  },
+  {
+    id: 'victorinox-huntsman-it', nombre: 'Victorinox Huntsman', marca: 'Victorinox', tipo: 'Coltellino multiuso', nivel: 'basico',
+    resumen: 'Il classico coltellino svizzero con 15 funzioni: lama grande, seghetto per legno, forbici, apriscatole e cacciaviti. Un regalo che quasi tutti usano ogni giorno.',
+    specs: [['Funzioni', '15'], ['Misure', '91 × 26 × 21 mm'], ['Peso', '97 g'], ['Origine', 'Prodotto in Svizzera (produttore)']],
+    pros: ['Marchio di fiducia, con oltre 29.000 recensioni a 4,8 stelle', 'Seghetto e forbici oltre alla lama', 'Sta in qualsiasi tasca'],
+    contras: ['Lama senza blocco: usalo con attenzione', 'In Italia il porto di coltelli fuori casa è regolato e in aereo vanno nel bagaglio da stiva (vedi FAQ)'],
+    idealPara: 'Quasi chiunque ami escursioni, campeggio o bricolage.',
+    amazonQuery: 'Victorinox Huntsman coltellino svizzero', asin: 'B001U53OZ2', fuente: 'https://www.amazon.it/dp/B001U53OZ2',
+  },
+  {
+    id: 'lifestraw-solo-it', nombre: 'LifeStraw Peak Series Solo', marca: 'LifeStraw', tipo: 'Filtro per l’acqua portatile', nivel: 'basico',
+    resumen: 'Filtro con filettatura PCO da 28 mm che si avvita su molte borracce standard. Secondo il produttore il microfiltro a membrana filtra fino a 2.000 litri e pesa solo 48 g.',
+    specs: [['Capacità filtrante', 'Fino a 2.000 litri (produttore)'], ['Peso', '48 g'], ['Filettatura', 'PCO 28 mm, per borracce standard'], ['Filtra', 'Batteri, parassiti, microplastiche (produttore)']],
+    pros: ['Leggerissimo, entra in qualsiasi tasca', 'Si avvita su borracce standard', 'Ben valutato (circa 690 recensioni, 4,6 stelle)'],
+    contras: ['Il produttore non indica che elimini virus o sostanze chimiche', 'Va risciacquato (controlavaggio) e asciugato dopo l’uso'],
+    idealPara: 'Escursionisti, campeggiatori e chiunque voglia un filtro nello zaino di emergenza.',
+    amazonQuery: 'LifeStraw Peak Series Solo filtro acqua', asin: 'B0C62WZ2WY', fuente: 'https://www.amazon.it/dp/B0C62WZ2WY',
+  },
+  {
+    id: 'rocam-radio-manovella', nombre: 'ROCAM CR1030, radio a manovella e solare', marca: 'ROCAM', tipo: 'Radio di emergenza', nivel: 'basico',
+    resumen: 'Radio di emergenza con pannello solare da 8.500 mm², manovella da 650 mA e batteria da 12.000 mAh che funziona anche da power bank. Secondo la scheda ricarica anche il telefono.',
+    specs: [['Batteria', '12.000 mAh'], ['Ricarica', 'Pannello solare da 8.500 mm² e manovella da 650 mA'], ['Valutazione su Amazon', '4,7 su 5 con circa 570 recensioni (5/12/2026)']],
+    pros: ['Tre modi per ricaricarla: presa, sole e manovella', 'Può dare una mano a ricaricare il telefono', 'Molto ben valutata'],
+    contras: ['È di un marchio meno noto di Midland o Sangean', 'La manovella è una riserva: conta soprattutto sulla batteria carica'],
+    idealPara: 'Chi vuole una radio per i blackout e le allerte della Protezione Civile.',
+    amazonQuery: 'ROCAM radio a manovella 12000 mAh', asin: 'B0F9NKQ779', fuente: 'https://www.amazon.it/dp/B0F9NKQ779',
+  },
+  {
+    id: 'xsense-xc0c-sr', nombre: 'X-Sense XC0C-SR, rilevatore di monossido di carbonio', marca: 'X-Sense', tipo: 'Rilevatore di monossido di carbonio', nivel: 'basico',
+    resumen: 'Rilevatore autonomo con sensore da 10 anni e pile AA sostituibili (secondo la scheda durano 3 anni). Si appoggia su una superficie piana oppure si fissa al muro con le viti incluse.',
+    specs: [['Durata del sensore', '10 anni (produttore)'], ['Alimentazione', 'Pile AA sostituibili'], ['Misure', '75 × 142 × 32 mm'], ['Valutazione su Amazon', '4,6 su 5 con oltre 8.000 recensioni (5/12/2026)']],
+    pros: ['Può salvare la vita con stufe, caldaie o bracieri', 'Sensore di lunga durata e pile sostituibili', 'Molto ben valutato'],
+    contras: ['Non è un regalo “divertente”, ma è il più utile della lista', 'Va installato rispettando le istruzioni del produttore'],
+    idealPara: 'Chi ha in casa stufa, caldaia a gas o camino.',
+    amazonQuery: 'X-Sense rilevatore monossido di carbonio XC0C-SR', asin: 'B0D66LK5NP', fuente: 'https://www.amazon.it/dp/B0D66LK5NP',
+  },
 ];
 
 export const prodById = (id: string) => {
@@ -248,6 +312,7 @@ export const TIPO_PHOTO: Record<string, { key: string; alt: string }> = {
   'Acqua confezionata a lunga conservazione': { key: 'prod-agua', alt: 'Acqua confezionata di emergenza, confezioni generiche' },
   'Filtro per l’acqua portatile': { key: 'prod-filtro', alt: 'Filtro per l’acqua portatile generico, senza marchio' },
   'Power bank': { key: 'prod-powerbank', alt: 'Power bank generico, senza marchio' },
+  'Calendario dell’Avvento': { key: 'mochila', alt: 'Zaino con attrezzatura outdoor, immagine generica' },
   'Cibo di emergenza': { key: 'prod-comida', alt: 'Razioni di cibo di emergenza in confezione generica' },
 };
 export function tipoPhoto(tipo: string) {

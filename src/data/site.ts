@@ -66,3 +66,13 @@ export function amazonSearchUrl(query: string) {
 export function amazonAsinUrl(asin: string) {
   return `https://${AFFILIATE.amazonDomain}/dp/${asin}?tag=${AFFILIATE.amazonTag}`;
 }
+
+/** Campagna Natale e Befana 2026-27. Si nasconde da sola nel browser dopo `hastaMs` (fine del 6 gennaio, ora italiana UTC+1),
+ *  senza bisogno di una nuova build. Per toglierla prima, metti `activa: false`. */
+export const PROMO = {
+  activa: true,
+  clave: 'mri-promo-natale-2026',
+  hastaMs: Date.parse('2027-01-07T00:00:00+01:00'),
+  guia: '/indispensabili/regali-prepper-sopravvivenza-natale/',
+  asin: 'B0HJ26287J',
+};

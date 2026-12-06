@@ -3,10 +3,21 @@ import Base from '../../layouts/Base.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import Icon from '../../components/Icon.astro';
 import Sources from '../../components/Sources.astro';
+import Faq from '../../components/Faq.astro';
 import { TELEFONOS } from '../../data/emergencias';
 const crumbs = [{ name: 'Numeri di emergenza', href: '/numeri-di-emergenza/' }];
+const faq = [
+  { q: 'Qual è il numero dei pompieri in Italia?', a: 'Il numero dei Vigili del Fuoco è il <strong>115</strong>. In tutta Italia puoi chiamare anche il <strong>112</strong>: la Centrale Unica di Risposta ti localizza e passa la chiamata ai Vigili del Fuoco. Se sei in una zona dove il NUE 112 non è ancora attivo (oggi il Veneto), il 115 resta il canale diretto.' },
+  { q: 'Il 118 funziona ancora?', a: 'Sì. Il 118 (emergenza sanitaria) è ancora attivo in tutta Italia. Dove è attivo il NUE 112, la chiamata al 118 confluisce comunque nella Centrale Unica di Risposta, che raccoglie i dati essenziali e la passa alla centrale sanitaria competente. Se hai un’emergenza medica puoi chiamare indifferentemente il 112 o il 118.' },
+  { q: 'Qual è la differenza tra 112 e 113?', a: 'Il 112 è il numero unico per tutte le emergenze (polizia, ambulanza, vigili del fuoco, carabinieri) e funziona in tutta l’UE. Il 113 è il numero storico della Polizia di Stato. Dove è attivo il NUE 112 risponde prima la Centrale Unica di Risposta anche se chiami il 113, e poi la chiamata passa alla Polizia.' },
+  { q: 'Se chiamo il 113, chi risponde?', a: 'Dipende dalla zona. Nelle regioni dove il NUE 112 è operativo, chiamando il 113 risponde la Centrale Unica di Risposta: un operatore ti localizza, ti chiede cosa succede e inoltra la richiesta alla sala operativa della Polizia di Stato. Dove il NUE non è ancora attivo risponde direttamente la sala operativa della Polizia.' },
+  { q: 'In quali regioni funziona il 112 NUE?', a: 'Il 112 è il numero unico operativo in 18 regioni su 20. In Campania l’attivazione si completa con Napoli il 9 dicembre 2026. In Veneto resta attivo il sistema transitorio, con presa in carico iniziale dei Carabinieri, in attesa delle nuove centrali regionali previste per il 2028. Nelle zone dove il NUE non è attivo il 112 risponde comunque (Carabinieri) e 113, 115 e 118 funzionano normalmente.' },
+  { q: 'Posso chiamare il 112 senza SIM o senza credito?', a: 'Sì. Il 112 è gratuito e di solito funziona anche con il telefono bloccato, senza credito e, nella maggior parte dei casi, senza SIM. Se non c’è la rete del tuo operatore, il telefono può appoggiarsi a un’altra rete disponibile.' },
+  { q: 'Cosa devo dire all’operatore del 112?', a: 'Dove ti trovi (indirizzo, chilometro o punti di riferimento), cosa è successo, quante persone sono coinvolte e se ci sono feriti. Rispondi con calma e non riattaccare finché l’operatore non te lo dice.' },
+];
+const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a.replace(/<[^>]+>/g, '') } })) }];
 ---
-<Base title="Numeri di emergenza in Italia: 112, 113, 115, 118 e IT-alert" description="Il 112 (Numero Unico Europeo) e gli altri numeri di emergenza in Italia, Svizzera e San Marino. Cosa dire quando chiami e come funzionano gli avvisi IT-alert sul cellulare." crumbs={crumbs}>
+<Base title="Numeri di emergenza Italia: 112, 113, 115, 118" description="Numero dei pompieri (115), 118 che funziona ancora, 113 e 112: cosa cambia con il NUE 112, dove è attivo regione per regione e cosa dire quando chiami. Con IT-alert." crumbs={crumbs} schema={schema}>
   <section class="container container--narrow section--tight">
     <Breadcrumbs items={crumbs} />
     <p class="eyebrow"><Icon name="phone" size={16} /> Numeri utili</p>
@@ -20,7 +31,45 @@ const crumbs = [{ name: 'Numeri di emergenza', href: '/numeri-di-emergenza/' }];
     </div>
     <div class="prose">
       <h2>112, 113, 115 e 118: quale chiamare</h2>
-      <p>Nella maggior parte d’Italia il <strong>112 NUE</strong> è attivo: una centrale unica risponde, ti localizza e passa la chiamata a Carabinieri, Polizia, Vigili del Fuoco o 118. Dove il NUE non è ancora attivo, il 112 risponde comunque (Carabinieri) e i numeri storici 113, 115 e 118 funzionano ovunque. Nel dubbio, chiama il 112.</p>
+      <p>Nel dubbio, chiama il <strong>112</strong>: è gratuito, funziona in tutta l’Unione Europea e in tutta Italia. Nelle regioni dove è attivo il NUE 112, una Centrale Unica di Risposta (CUR) risponde, ti localizza e passa la chiamata a Carabinieri, Polizia, Vigili del Fuoco o 118. I numeri storici <strong>113, 115 e 118 restano in vigore</strong> e puoi usarli ancora: dove il NUE è operativo la chiamata confluisce comunque nella CUR del 112.</p>
+      <div class="cmp-wrap"><table>
+        <thead><tr><th>Numero</th><th>Servizio</th><th>Cosa succede se lo chiami</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">112</th><td>Numero Unico di Emergenza</td><td>Risponde la CUR (o i Carabinieri dove il NUE non è attivo) e smista a chi serve.</td></tr>
+          <tr><th scope="row">113</th><td>Polizia di Stato</td><td>Dove c’è il NUE risponde prima la CUR, poi passa alla Polizia. Altrove risponde la sala operativa della Polizia.</td></tr>
+          <tr><th scope="row">115</th><td>Vigili del Fuoco</td><td>Il numero dei pompieri. Con il NUE la CUR raccoglie i dati e inoltra al Comando dei Vigili del Fuoco.</td></tr>
+          <tr><th scope="row">118</th><td>Emergenza sanitaria</td><td>Ancora attivo. Con il NUE la CUR raccoglie i dati e li passa alla centrale operativa 118 competente.</td></tr>
+          <tr><th scope="row">1530</th><td>Guardia Costiera</td><td>Emergenza in mare.</td></tr>
+        </tbody>
+      </table></div>
+
+      <h2 id="numero-pompieri">Numero dei pompieri in Italia: il 115</h2>
+      <p>Il numero dei <strong>Vigili del Fuoco è il 115</strong>. Serve per incendi, crolli, allagamenti, fughe di gas, persone intrappolate e soccorso tecnico urgente. Puoi chiamare anche il 112: l’operatore della CUR ti localizza (anche da cellulare), ti chiede che cosa succede e passa la chiamata ai Vigili del Fuoco. Chiamare uno o l’altro è corretto; l’importante è dire subito <em>dove</em> sei e <em>che cosa</em> sta bruciando o crollando.</p>
+      <p>Gli incendi in boschi e campagne hanno un numero dedicato, l’<strong>1515</strong> (Carabinieri Forestali), ma in caso di pericolo immediato per le persone chiama il 115 o il 112.</p>
+
+      <h2 id="118-funziona-ancora">Il 118 funziona ancora?</h2>
+      <p><strong>Sì, il 118 funziona ancora</strong> in tutta Italia. Con l’arrivo del NUE 112 non è stato cancellato: è la centrale sanitaria a cui la CUR passa le chiamate mediche. Se componi il 118 in una regione dove il NUE è attivo, la chiamata arriva comunque alla CUR del 112, che raccoglie i dati essenziali e la inoltra alla centrale 118 competente. Per un malore o un incidente puoi chiamare il 118 o il 112: in tutti e due i casi arriva l’ambulanza.</p>
+
+      <h2 id="112-o-113">112 e 113: che differenza c’è</h2>
+      <p>Il <strong>112</strong> è il numero unico per qualsiasi emergenza. Il <strong>113</strong> è il numero storico della Polizia di Stato e serve per reati in corso, minacce, aggressioni e pericolo per l’ordine pubblico. La differenza pratica è che il 112 ti mette in contatto con chi ti serve senza dover scegliere, mentre il 113 presuppone di sapere che serve la Polizia.</p>
+
+      <h2 id="chiamo-il-113-chi-risponde">Se chiamo il 113, chi risponde?</h2>
+      <p>Dipende da dove ti trovi:</p>
+      <ul>
+        <li><strong>Regioni con NUE 112 attivo:</strong> risponde la Centrale Unica di Risposta. L’operatore ti localizza, ti fa poche domande e inoltra la richiesta alla sala operativa della Polizia di Stato (o a chi è più adatto a intervenire).</li>
+        <li><strong>Zone senza NUE 112 (oggi il Veneto, con il sistema transitorio):</strong> il 113 arriva alla sala operativa della Polizia di Stato.</li>
+      </ul>
+      <p>In ogni caso resta in linea e rispondi alle domande: l’operatore sta già inviando la richiesta mentre parli.</p>
+
+      <h2 id="nue-112-regioni">Dove funziona il NUE 112: regione per regione</h2>
+      <p>Il 112 NUE è stato esteso gradualmente dalla Lombardia (la prima Centrale Unica di Risposta è nata a Varese nel 2010) al resto del Paese. Situazione a dicembre 2026:</p>
+      <ul>
+        <li><strong>Attivo in 18 regioni:</strong> Abruzzo, Basilicata, Calabria, Emilia-Romagna, Friuli-Venezia Giulia, Lazio, Liguria, Lombardia, Marche, Molise (dal 3 marzo 2026), Piemonte, Puglia, Sardegna, Sicilia, Toscana, Trentino-Alto Adige, Umbria e Valle d’Aosta.</li>
+        <li><strong>Campania, attivazione in corso:</strong> è partita il 27 ottobre 2026 dalla provincia di Salerno, ha raggiunto Avellino e poi Caserta e Benevento, e si completa con Napoli il 9 dicembre 2026.</li>
+        <li><strong>Veneto:</strong> resta il sistema transitorio, con presa in carico iniziale dei Carabinieri. La Regione prevede le nuove Centrali Uniche di Risposta a regime nel 2028.</li>
+      </ul>
+      <p>Dove il NUE non è ancora attivo il 112 risponde comunque, ma sono i Carabinieri a prendere la chiamata, e i numeri 113, 115 e 118 funzionano normalmente.</p>
+
       <h2>Cosa dire quando chiami il 112</h2>
       <ol>
         <li><strong>Dove sei:</strong> indirizzo, chilometro o punti di riferimento visibili.</li>
@@ -29,11 +78,19 @@ const crumbs = [{ name: 'Numeri di emergenza', href: '/numeri-di-emergenza/' }];
         <li><strong>Non riattaccare</strong> finché non te lo dicono.</li>
       </ol>
       <h2>Avvisi sul cellulare (IT-alert)</h2>
-      <p>IT-alert è il sistema pubblico di allarme della Protezione Civile: invia un messaggio a tutti i cellulari presenti in una zona, senza bisogno di app né di registrazione. Il messaggio compare sullo schermo con un suono forte anche se il telefono è in silenzioso. Oggi viene usato per maremoti, collasso di grandi dighe, attività vulcanica (Vesuvio, Campi Flegrei, Vulcano, Stromboli), incidenti nucleari o emergenze radiologiche, incidenti rilevanti negli impianti industriali e precipitazioni intense. Se ne ricevi uno, <strong>leggilo e segui le istruzioni</strong>. Controlla nelle impostazioni del telefono che gli avvisi di emergenza siano attivi.</p>
+      <p>IT-alert è il sistema pubblico di allarme della Protezione Civile: invia un messaggio a tutti i cellulari presenti in una zona, senza bisogno di app né di registrazione. Il messaggio compare sullo schermo con un suono forte anche se il telefono è in silenzioso. Oggi viene usato per maremoti, collasso di grandi dighe, attività vulcanica (Vesuvio, Campi Flegrei, Vulcano, Stromboli), incidenti nucleari o emergenze radiologiche, incidenti rilevanti negli impianti industriali e precipitazioni intense. Se ne ricevi uno, <strong>leggilo e segui le istruzioni</strong>. Controlla nelle impostazioni del telefono che gli avvisi di emergenza siano attivi. Se non c’è campo, una <a href="/indispensabili/radio-di-emergenza/">radio di emergenza</a> a pile o a manovella ti tiene comunque informato, e nel <a href="/preparati/comunicazioni/">kit comunicazioni</a> trovi cosa fare quando la rete non funziona.</p>
       <p>Per le persone sorde o con difficoltà di parola esiste l’app ufficiale <strong>Where ARE U</strong>, che permette di contattare il 112 via chat e invia la tua posizione.</p>
+      <h2>Altri numeri utili</h2>
+      <ul>
+        <li><strong>1530</strong>: Guardia Costiera, emergenze in mare.</li>
+        <li><strong>1515</strong>: Carabinieri Forestali, incendi boschivi e emergenze ambientali.</li>
+        <li><strong>1522</strong>: antiviolenza e stalking, gratuito e attivo 24 ore su 24.</li>
+        <li><strong>114</strong>: Emergenza Infanzia.</li>
+      </ul>
       <p class="muted small">I numeri possono cambiare. Verifica sempre con le autorità. Se trovi un errore, <a href="/chi-siamo/#contatti">avvisaci</a>.</p>
     </div>
-    <Sources items={[{ nombre: 'Commissione Europea: il numero di emergenza europeo 112', url: 'https://digital-strategy.ec.europa.eu/it/policies/112' }, { nombre: 'IT-alert: il sistema di allarme pubblico', url: 'https://www.it-alert.gov.it/it/' }, { nombre: 'Ministero dell’Interno: Numero Unico Europeo 112', url: 'https://www.interno.gov.it/it/temi/sicurezza/112-numero-unico-europeo-emergenza' }]} updated={new Date('2026-11-22')} />
+    <Faq items={faq} />
+    <Sources items={[{ nombre: 'Commissione Europea: il numero di emergenza europeo 112', url: 'https://digital-strategy.ec.europa.eu/it/policies/112' }, { nombre: 'IT-alert: il sistema di allarme pubblico', url: 'https://www.it-alert.gov.it/it/' }, { nombre: 'Ministero dell’Interno: Numero Unico Europeo 112', url: 'https://www.interno.gov.it/it/temi/sicurezza/112-numero-unico-europeo-emergenza' }, { nombre: 'Regione Sardegna: come funziona il 112 NUE (113, 115 e 118 restano in vigore)', url: 'https://www.regione.sardegna.it/argomenti/argomenti-speciali/112-nue-numero-di-emergenza-unico-europeo/come-funziona' }, { nombre: 'Regione Molise: il NUE 112 entra in funzione il 3 marzo 2026', url: 'https://prefettura.interno.gov.it/it/prefetture/isernia/notizie/molise-attiva-numero-unico-emergenza-112' }, { nombre: 'Regione Campania: il 112 attivo in tutta la regione dal 9 dicembre', url: 'https://protezionecivile-geniocivile.regione.campania.it/numero-unico-di-emergenza-112-dal-9-dicembre-attivo-in-tutta-la-campania' }, { nombre: 'Regione Veneto: NUE 112, centrali a regime nel 2028', url: 'https://www.regione.veneto.it/article-detail?articleId=14413879' }]} updated={new Date('2026-12-06')} />
   </section>
 </Base>
 <style>
@@ -45,4 +102,5 @@ const crumbs = [{ name: 'Numeri di emergenza', href: '/numeri-di-emergenza/' }];
   .tel h2{font-size:var(--size-lg);margin:0}
   .num{font:700 var(--size-2xl)/1.2 var(--font-heading);color:var(--color-playbook-text);margin:.1em 0}
   .tel p{margin:0}
+  .cmp-wrap{overflow-x:auto}
 </style>

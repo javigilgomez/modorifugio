@@ -11,7 +11,7 @@ checklist:
   - { item: "UPS per router e ONT" }
   - { item: "Frequenze e canali concordati annotati su carta" }
   - { item: "Facoltativo: patente di radioamatore o nodo LoRa (Meshtastic)" }
-productos: [kaito-ka500, midland-er300]
+productos: [kaito-ka500, prunus-j366]
 comparativas: [radio-di-emergenza]
 playbooks: [internet-down-globale, blackout, terremoto, ia-fuori-controllo]
 faq:

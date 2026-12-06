@@ -82,6 +82,7 @@ a.card:hover{box-shadow:var(--shadow-lg);transform:translateY(-3px);color:inheri
 .prose table{width:100%;border-collapse:collapse;margin:1.5em 0;font-size:var(--size-sm);background:var(--color-surface);border-radius:var(--radius-md);overflow:hidden}
 .prose th,.prose td{padding:.65em .85em;border-bottom:1px solid var(--color-border);text-align:left;vertical-align:top}
 .prose th{background:var(--color-bg-subtle);font-weight:600}
+@media (max-width:640px){.prose table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}}
 .prose blockquote{margin:1.5em 0;padding:1em 1.25em;border-left:4px solid var(--color-accent);background:var(--color-accent-soft);border-radius:0 var(--radius-md) var(--radius-md) 0}
 .prose blockquote p:last-child{margin:0}
 .prose strong{color:var(--color-heading)}

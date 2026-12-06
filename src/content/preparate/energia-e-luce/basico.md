@@ -13,7 +13,7 @@ checklist:
   - { item: "Radio a pile o a manovella" }
   - { item: "Cavi di ricarica e caricatore USB da auto" }
   - { item: "Promemoria per ricaricare il power bank ogni 3 mesi" }
-productos: [petzl-actik-core, bd-spot-400, anker-zolo-20000, midland-er300]
+productos: [petzl-actik-core, bd-spot-400, anker-zolo-20000, philips-tar1609]
 comparativas: [torce-frontali, power-bank, radio-di-emergenza]
 playbooks: [blackout, internet-down-globale, ondata-di-freddo, terremoto]
 faq:

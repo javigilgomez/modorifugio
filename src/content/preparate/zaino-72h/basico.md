@@ -1,6 +1,6 @@
 ---
-title: "Zaino di emergenza 72 ore: la lista base"
-description: "Cosa mettere in uno zaino di emergenza da 72 ore (il kit dell'UE): lista per persona, peso consigliato e dove tenerlo. Checklist stampabile."
+title: "Zaino di emergenza: lista completa da 72 ore (cosa mettere)"
+description: "Lista dello zaino di emergenza da 72 ore: cosa mettere, quantità per persona, peso massimo e dove tenerlo. Con checklist stampabile gratuita."
 categoria: zaino-72h
 nivel: basico
 resumen: "Uno zaino a persona con acqua, cibo, torcia, radio, kit di primo soccorso, documenti, contanti, vestiti e caricatore, pronto da prendere in 2 minuti."
@@ -18,7 +18,7 @@ checklist:
   - { item: "Mascherine FFP2 e gel igienizzante" }
   - { item: "Coltellino multiuso, nastro americano e sacchetti" }
   - { item: "Piano familiare e mappa cartacea" }
-productos: [petzl-actik-core, sangean-mmr-88, anker-zolo-20000, lifestraw-personal, datrex-3600]
+productos: [petzl-actik-core, prunus-j366, anker-zolo-20000, lifestraw-personal, datrex-3600]
 comparativas: [torce-frontali, radio-di-emergenza, power-bank, filtri-acqua]
 playbooks: [evacuazione, incendio-boschivo, alluvione, terremoto, eruzione-vulcanica]
 faq:
@@ -26,10 +26,16 @@ faq:
     a: "Nel marzo 2025 la Commissione europea, con la Strategia dell'Unione sulla preparazione, ha invitato la popolazione ad avere scorte essenziali per almeno 72 ore. Ogni Paese ne precisa il contenuto; la base comune è acqua, cibo, luce, radio, kit di primo soccorso, farmaci, documenti e contanti."
   - q: "Quanto deve pesare lo zaino?"
     a: "Abbastanza poco da poterlo portare a piedi per un bel pezzo. Come riferimento, un adulto deve riuscire a portarlo comodamente per un'ora; per la maggior parte delle persone significa non superare gli 8–10 kg."
+  - q: "Cosa mettere nello zaino di emergenza?"
+    a: "Acqua (2-3 litri), cibo che non richiede cottura per 3 giorni, torcia frontale con pile, una radio a pile o a manovella, power bank, mini kit di primo soccorso con i farmaci personali, copie dei documenti, contanti, vestiti di ricambio, coperta isotermica e fischietto. La lista completa per categoria è qui sopra."
+  - q: "Quanto deve pesare uno zaino di emergenza?"
+    a: "Per un adulto non più di 8-10 kg, o comunque un peso che riesci a portare a piedi per almeno un’ora. Per i bambini molto meno: uno zainetto leggero con il cambio, qualcosa da mangiare e un biglietto con i numeri dei genitori."
+  - q: "Ogni quanto devo controllare lo zaino?"
+    a: "Ogni sei mesi, per esempio al cambio dell’ora. Controlla le scadenze di acqua, cibo e farmaci, cambia le pile, ricarica il power bank e aggiorna i vestiti per la stagione."
 fuentes:
   - { nombre: "Commissione europea: Strategia dell'Unione sulla preparazione", url: "https://ec.europa.eu/commission/presscorner/detail/it/ip_25_856" }
   - { nombre: "Io non rischio: buone pratiche", url: "https://www.iononrischio.gov.it/it/" }
-actualizado: 2026-11-22
+actualizado: 2026-12-06
 ---
 
 ## Casa o zaino: non sono la stessa cosa
@@ -44,3 +50,36 @@ Vicino all'uscita, in un armadio dell'ingresso o della camera. Tutti in casa dev
 ## Per i bambini
 
 Uno zainetto con il cambio, un peluche o un gioco, un biglietto con i numeri dei genitori e qualcosa da mangiare che gli piaccia.
+
+## Zaino di emergenza: la lista completa, categoria per categoria
+
+La lista qui sopra è il minimo. Per un adulto, in pratica, lo zaino si organizza così:
+
+| Categoria | Cosa mettere | Quantità |
+|---|---|---|
+| Acqua e cibo | Acqua in bottiglia o borraccia; barrette, frutta secca, scatolette con apertura a strappo | 2-3 L e cibo per 3 giorni |
+| Luce e informazione | Torcia frontale, pile di riserva, [radio a pile o a manovella](/indispensabili/radio-di-emergenza/) | 1 per persona (radio: 1 per famiglia) |
+| Energia e comunicazioni | [Power bank](/indispensabili/power-bank/) carico, cavi, lista dei [numeri di emergenza](/numeri-di-emergenza/) su carta | 1 power bank da 10.000-20.000 mAh |
+| Salute | Mini kit di primo soccorso, farmaci personali per 3 giorni, mascherine FFP2, gel igienizzante | Per tutta la famiglia |
+| Documenti e denaro | Copie di documenti, tessera sanitaria, elenco farmaci, contanti in banconote piccole | In busta stagna |
+| Vestiti e riparo | Cambio completo, K-way, calze, coperta isotermica, fischietto | 1 per persona |
+| Altro | Coltellino multiuso, nastro americano, sacchetti, mappa cartacea, piano familiare | 1 set |
+
+Per scegliere i singoli prodotti guarda la [torcia frontale](/indispensabili/torce-frontali/) e il [filtro per l’acqua](/indispensabili/filtri-acqua/) più adatti.
+
+## Cosa non mettere nello zaino
+
+- **Troppa acqua**: 2-3 litri bastano nello zaino, l’acqua extra si prende dalla scorta di casa o con un [filtro](/indispensabili/filtri-acqua/).
+- **Oggetti pesanti e doppioni**: ogni chilo in più si sente dopo mezz’ora di cammino.
+- **Cibo che richiede cucina**: per 72 ore scegli cibo già pronto.
+- **Documenti originali** insostituibili: porta copie, e tieni gli originali a parte.
+
+## Come preparare lo zaino in un pomeriggio
+
+1. Prendi uno zaino che hai già e svuotalo.
+2. Metti prima le cose pesanti vicino alla schiena, poi le leggere.
+3. Pesalo: se supera 8-10 kg, togli qualcosa.
+4. Scrivi sul coperchio la data dell’ultimo controllo e cosa va rinnovato (acqua, cibo, pile, farmaci).
+5. Appendi la lista accanto alla porta, per ricordarti di prendere telefono, chiavi e farmaci.
+
+Scarica la [checklist dello zaino da stampare](/pdf/checklist-zaino-72h.pdf) oppure apri la [versione stampabile](/preparati/zaino-72h/stampa/). Se vuoi andare oltre, c’è il [livello avanzato](/preparati/zaino-72h/avanzato/) e il [playbook di evacuazione](/playbook/evacuazione/).

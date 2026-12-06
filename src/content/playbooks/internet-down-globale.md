@@ -1,8 +1,8 @@
 ---
-title: "Internet down globale: lo schermo si spegne"
+title: "Internet non funziona in emergenza: cosa fare (blackout di internet)"
 nombre: Internet down globale
 subtitle: "Lo schermo si spegne"
-description: "Cosa fare se internet cade su larga scala (o il tuo operatore e la rete mobile): come informarti, contattare la famiglia, pagare e spostarti quando la rete sparisce."
+description: "Internet non funziona o c'è un blackout di internet? Come capire se è un guasto grande, cosa continua a funzionare (chiamate, SMS, radio, 112, IT-alert) e cosa fare nelle prime ore."
 icon: globe-lock
 photo: internet
 grupo: suministros
@@ -69,11 +69,17 @@ faq:
     a: "Sì. IT-alert usa la tecnologia cell broadcast, che non richiede dati né app. Basta che il telefono sia acceso e abbia un minimo di campo."
   - q: "Cos'è il PMR446?"
     a: "Una banda radio a uso libero in Europa per walkie-talkie a bassa potenza. In Italia non serve licenza individuale e permette di parlare a brevi distanze, di solito da qualche centinaio di metri a pochi chilometri a seconda del terreno."
+  - q: "Cosa fare se internet non funziona in un’emergenza?"
+    a: "Controlla prima se è un guasto tuo (riavvia router e telefono) o generale (chiedi a un vicino). Poi accendi la radio per informarti, prova chiamate e SMS, che usano un’altra rete, e attiva il piano familiare su carta: punto d’incontro e numeri scritti. Usa il 112 solo per vere emergenze."
+  - q: "Se non c’è internet posso chiamare il 112?"
+    a: "Sì, nella maggior parte dei casi. Il 112 usa la rete telefonica, non internet, ed è gratuito. Se il tuo operatore non ha campo, il telefono può appoggiarsi a un’altra rete disponibile. Usalo solo per emergenze vere, per non saturare le linee."
+  - q: "Quanto dura un blackout di internet?"
+    a: "Dipende dalla causa. Un guasto locale dura di solito qualche ora; un guasto di un operatore o di un grande servizio può durare di più. Non esistono tempi garantiti: per questo conviene avere radio, contanti e un piano su carta."
 fuentes:
   - { nombre: "Microsoft: l'incidente CrowdStrike del 19 luglio 2024 (8,5 milioni di dispositivi)", url: "https://blogs.microsoft.com/blog/2024/07/20/helping-our-customers-through-the-crowdstrike-outage/" }
   - { nombre: "IT-alert: il sistema di allarme pubblico", url: "https://www.it-alert.gov.it/it/" }
   - { nombre: "Commissione europea: preparazione della popolazione (72 ore)", url: "https://ec.europa.eu/commission/presscorner/detail/it/ip_25_856" }
-actualizado: 2026-11-22
+actualizado: 2026-12-06
 ---
 
 ## Il giorno in cui si spegne lo schermo
@@ -91,3 +97,23 @@ Pagamenti, app della banca, biglietto del treno, cancello del garage, termostato
 Una buona notizia: **internet e la rete telefonica non sono la stessa cosa**. Anche se cadono app e siti, chiamate, SMS, radio e TV via antenna possono continuare a funzionare.
 
 La soluzione non è tecnologica: è **avere un piano su carta**. Numeri annotati, un punto e un orario d'incontro concordati (per esempio «se non riusciamo a sentirci, ci vediamo a casa della nonna alle 20:00»), contanti e mappe scaricate.
+
+## Internet non funziona: prima di tutto, controlla dove è il problema
+
+| Cosa succede | Probabile causa | Cosa fare |
+|---|---|---|
+| Non funziona solo un sito o un’app | Guasto di quel servizio | Aspetta, prova più tardi o un’alternativa |
+| Non funziona nulla solo a casa tua | Router, fibra o linea di casa | Riavvia il router; prova con i dati del telefono |
+| Non funziona nulla nemmeno con i dati mobili | Problema dell’operatore o della zona | Prova SMS e chiamate; chiedi ai vicini |
+| Non funziona nulla e i vicini hanno lo stesso problema | Guasto grande (operatore, energia, cavi) | Accendi la radio e attiva il piano familiare |
+
+## Cosa continua a funzionare quando internet cade
+
+- **Le chiamate e gli SMS**, che usano la rete telefonica e non internet, anche se possono essere lenti o congestionati.
+- **La radio** e la TV via antenna: sono il canale più affidabile per sapere cosa succede. Leggi come sceglierla nella [guida alle radio di emergenza](/indispensabili/radio-di-emergenza/).
+- **Il 112**, gratuito e disponibile anche con un altro operatore se il tuo non ha campo. I [numeri di emergenza](/numeri-di-emergenza/) vanno scritti anche su carta.
+- **IT-alert**, che usa il cell broadcast e non richiede né dati né app.
+
+## Blackout di internet e blackout elettrico: come si collegano
+
+Spesso internet cade perché manca la corrente: i ripetitori hanno batterie che durano solo alcune ore. Se la causa è un blackout elettrico, segui il [playbook blackout](/playbook/blackout/) e tieni carico un [power bank](/indispensabili/power-bank/) per il telefono.

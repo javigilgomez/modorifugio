@@ -1,6 +1,6 @@
 ---
-title: "Acqua di emergenza: quanta tenerne e come (livello base)"
-description: "Quanta acqua tenere in casa per un'emergenza, dove conservarla e ogni quanto rinnovarla. La lista base in 5 minuti."
+title: "Acqua potabile in emergenza: quanta tenerne e come conservarla"
+description: "Acqua potabile in emergenza: quanta ne serve a persona, come conservarla, come renderla sicura se il rubinetto non funziona e ogni quanto ruotarla."
 categoria: acqua
 nivel: basico
 resumen: "Tieni almeno 3 litri a persona al giorno per 3 giorni. Acqua in bottiglia sigillata, in un luogo fresco e buio, e rinnovala prima della scadenza."
@@ -21,10 +21,15 @@ faq:
     a: "L'acqua confezionata riporta un termine minimo di conservazione. Dopo quella data di solito non è pericolosa se la confezione è integra, ma può prendere sapore di plastica. La cosa pratica è consumarla e sostituirla prima."
   - q: "Posso conservare l'acqua del rubinetto?"
     a: "Sì, in contenitori per alimenti puliti e ben chiusi, in un luogo buio e fresco. Rinnovala ogni 6 mesi."
+  - q: "Come si ottiene acqua potabile in un’emergenza?"
+    a: "Prima di tutto con la scorta in casa (3 litri a persona al giorno), poi con l’acqua distribuita dal Comune e con quella dello scaldabagno. L’acqua di fonti dubbie va filtrata e poi bollita o disinfettata. Se il Comune dichiara l’acqua non potabile, segui le sue istruzioni."
+  - q: "Quanto bisogna far bollire l’acqua per renderla potabile?"
+    a: "Porta l’acqua a ebollizione vigorosa. L’OMS indica che basta raggiungere il bollore; molte autorità consigliano di lasciarla bollire circa un minuto, per sicurezza. Poi falla raffreddare da sola e conservala in un contenitore pulito e chiuso. Il bollore non elimina le sostanze chimiche."
 fuentes:
   - { nombre: "Commissione europea: Strategia dell'Unione sulla preparazione (72 ore)", url: "https://ec.europa.eu/commission/presscorner/detail/it/ip_25_856" }
   - { nombre: "OMS: acqua potabile", url: "https://www.who.int/news-room/fact-sheets/detail/drinking-water" }
-actualizado: 2026-11-22
+  - { nombre: "OMS: Boil water (nota tecnica)", url: "https://www.who.int/publications/i/item/WHO-FWC-WSH-15.02" }
+actualizado: 2026-12-06
 ---
 
 ## Perché l'acqua viene prima
@@ -42,3 +47,24 @@ Puoi stare giorni senza mangiare, ma non senza bere. E l'acqua è la prima cosa 
 Non serve comprare acqua «d'emergenza». Compra quella che bevi di solito, tieni la scorta per 3 giorni e **consuma sempre la più vecchia** quando ne apri una nuova. Così non scade mai.
 
 > **Passo successivo:** quando hai coperto i 3 giorni, guarda il [livello avanzato](/preparati/acqua/avanzato/): scorta per 2 settimane, filtri e come potabilizzare.
+
+## Acqua potabile in emergenza: come ottenerla
+
+Se il rubinetto smette di funzionare o l’acqua non è sicura, hai quattro possibilità, in quest’ordine:
+
+1. **La scorta in casa.** Acqua in bottiglia sigillata o in contenitori per alimenti: è la più sicura perché non richiede nessun trattamento.
+2. **Quella delle autobotti o dei punti di distribuzione** attivati dal Comune. Tieni a portata di mano taniche pieghevoli vuote per riempirle.
+3. **Acqua che già hai in casa:** quella nel serbatoio dello scaldabagno (dopo aver chiuso l’ingresso dell’acqua e staccato la corrente) e i cubetti di ghiaccio. Usala bollita o filtrata.
+4. **Acqua da fonti dubbie** (pioggia, fiume, lago): solo come ultima risorsa, filtrata e poi bollita o disinfettata.
+
+### Come renderla sicura
+
+- **Bollire** è il metodo più semplice: porta l’acqua a ebollizione vigorosa e lascia bollire circa un minuto (l’OMS indica che basta il bollore, molte autorità consigliano un minuto), poi lasciala raffreddare da sola e conservala in un contenitore pulito e chiuso. Se l’acqua è torbida, filtrala prima con un panno pulito.
+- **Filtro portatile da 0,1 micron** (come Sawyer o Katadyn): elimina batteri e protozoi, ma non virus né sostanze chimiche. Vedi la [guida ai filtri](/indispensabili/filtri-acqua/).
+- **Disinfettanti** con l’indicazione «per acqua potabile»: segui le istruzioni dell’etichetta e rispetta il tempo di contatto.
+
+Se il Comune emette un’ordinanza di **non potabilità** (per esempio dopo un’alluvione), segui le istruzioni delle autorità: non basta sempre bollire, perché non si eliminano le sostanze chimiche.
+
+## Come conservare l’acqua
+
+Per i contenitori, le taniche e le date di sostituzione c’è la [guida a come conservare l’acqua](/indispensabili/conservare-acqua/). Se l’acqua manca per più di 2 giorni, il [playbook interruzione idrica](/playbook/interruzione-idrica/) ti dice cosa fare ora.

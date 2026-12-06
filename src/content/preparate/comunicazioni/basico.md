@@ -11,7 +11,7 @@ checklist:
   - { item: "Contatto ICE («in caso di emergenza») impostato sul telefono", nota: "Visibile dalla schermata di blocco." }
   - { item: "Power bank carico" }
   - { item: "Frequenze annotate: RAI Radio1, Isoradio e l'emittente locale della tua zona" }
-productos: [midland-er300, sangean-mmr-88, anker-zolo-20000]
+productos: [philips-tar1609, rocam-cr1030dab, anker-zolo-20000]
 comparativas: [radio-di-emergenza, power-bank]
 playbooks: [internet-down-globale, blackout, attacco-informatico, alluvione, ia-fuori-controllo]
 faq:

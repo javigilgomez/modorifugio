@@ -34,7 +34,7 @@ export const ADS = {
   slots: { inArticle: '0000000000', sidebar: '0000000000', footer: '0000000000' },
 };
 
-/** Google Analytics 4. Lo script gtag si carica solo dopo il consenso. Inserire l'ID (G-XXXXXXXXXX) e mettere enabled: true. */
+/** Google Analytics 4. Lo script gtag si carica in ogni pagina con Consent Mode (impostazione predefinita: denied). I cookie si usano solo dopo il consenso alla misurazione. */
 export const ANALYTICS = {
   enabled: true,
   measurementId: 'G-MBHBMKDZ5S',

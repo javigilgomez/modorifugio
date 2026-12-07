@@ -322,5 +322,41 @@
     "licencia": "CC BY-SA 4.0",
     "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it",
     "alt": "Eruzione dell'Etna di notte, 2021"
-  }
+  },
+ "prod-co": {
+  "autor": "Immagine generata per Modo Rifugio",
+  "fuente": "Modo Rifugio",
+  "licencia": "Uso proprio del sito (tipo di prodotto generico, senza marca)",
+  "alt": "Rilevatore di monossido di carbonio con display, immagine generica senza marchio"
+ },
+ "prod-generico": {
+  "autor": "Immagine generata per Modo Rifugio",
+  "fuente": "Modo Rifugio",
+  "licencia": "Uso proprio del sito (tipo di prodotto generico, senza marca)",
+  "alt": "Scatola di prodotto generica, senza marchio"
+ },
+ "prod-feuerstahl": {
+  "autor": "Immagine generata per Modo Rifugio",
+  "fuente": "Modo Rifugio",
+  "licencia": "Uso proprio del sito (tipo di prodotto generico, senza marca)",
+  "alt": "Acciarino con raschietto, immagine generica senza marchio"
+ },
+ "prod-navaja": {
+  "autor": "Immagine generata per Modo Rifugio",
+  "fuente": "Modo Rifugio",
+  "licencia": "Uso proprio del sito (tipo di prodotto generico, senza marca)",
+  "alt": "Coltellino multiuso, immagine generica senza marchio"
+ },
+ "prod-multitool": {
+  "autor": "Immagine generata per Modo Rifugio",
+  "fuente": "Modo Rifugio",
+  "licencia": "Uso proprio del sito (tipo di prodotto generico, senza marca)",
+  "alt": "Multitool, immagine generica senza marchio"
+ },
+ "prod-kalender": {
+  "autor": "Immagine generata per Modo Rifugio",
+  "fuente": "Modo Rifugio",
+  "licencia": "Uso proprio del sito (tipo di prodotto generico, senza marca)",
+  "alt": "Calendario dell’Avvento, immagine generica senza marchio"
+ }
 }

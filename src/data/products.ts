@@ -338,6 +338,10 @@ export const prodById = (id: string) => {
 
 
 /** Foto generica del TIPO di prodotto (non di un modello specifico).
+ *  Ogni nuovo `tipo` richiede una voce qui e, se manca, un'illustrazione
+ *  `src/assets/photos/prod-*.jpg`. Un tipo senza voce usa `prod-generico`
+ *  (scatola neutra), mai la foto di un altro prodotto.
+ *  Guida: /workspace/README-ilustraciones.md
  *  TODO: quando l'account Amazon Affiliazione avrà 3 vendite e accesso a PA-API o SiteStripe,
  *  sostituire queste immagini con quelle ufficiali del produttore/Amazon.
  *  Non copiare né fare hotlink delle foto di Amazon fino ad allora (policy di Amazon). */
@@ -349,9 +353,20 @@ export const TIPO_PHOTO: Record<string, { key: string; alt: string }> = {
   'Acqua confezionata a lunga conservazione': { key: 'prod-agua', alt: 'Acqua confezionata di emergenza, confezioni generiche' },
   'Filtro per l’acqua portatile': { key: 'prod-filtro', alt: 'Filtro per l’acqua portatile generico, senza marchio' },
   'Power bank': { key: 'prod-powerbank', alt: 'Power bank generico, senza marchio' },
-  'Calendario dell’Avvento': { key: 'mochila', alt: 'Zaino con attrezzatura outdoor, immagine generica' },
+  'Calendario dell’Avvento': { key: 'prod-kalender', alt: 'Calendario dell’Avvento, immagine generica senza marchio' },
   'Cibo di emergenza': { key: 'prod-comida', alt: 'Razioni di cibo di emergenza in confezione generica' },
+  'Acciarino': { key: 'prod-feuerstahl', alt: 'Acciarino con raschietto, immagine generica senza marchio' },
+  'Coltellino multiuso': { key: 'prod-navaja', alt: 'Coltellino multiuso, immagine generica senza marchio' },
+  'Rilevatore di monossido di carbonio': { key: 'prod-co', alt: 'Rilevatore di monossido di carbonio con display, immagine generica senza marchio' },
 };
+const GENERIC_PHOTO = { key: 'prod-generico', alt: 'Prodotto generico, immagine senza marca' };
+const tipiSenzaFoto = [...new Set(PRODUCTOS.map((p) => p.tipo))].filter((t) => !TIPO_PHOTO[t]);
+if (tipiSenzaFoto.length) {
+  console.warn(`[tipoPhoto] tipi senza illustrazione propria (fallback prod-generico): ${tipiSenzaFoto.join(', ')}. Vedi /workspace/README-ilustraciones.md`);
+}
 export function tipoPhoto(tipo: string) {
-  return TIPO_PHOTO[tipo] ?? { key: 'energia2', alt: tipo };
+  const mapped = TIPO_PHOTO[tipo];
+  if (mapped) return mapped;
+  console.warn(`[tipoPhoto] manca l'illustrazione per tipo="${tipo}" — si usa la scatola generica. Aggiungi una voce in TIPO_PHOTO (vedi /workspace/README-ilustraciones.md).`);
+  return GENERIC_PHOTO;
 }

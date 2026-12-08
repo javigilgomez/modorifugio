@@ -1,5 +1,5 @@
 ---
-title: "Alluvione e frane: l'acqua entra in casa"
+title: "Alluvione: cosa fare quando l'acqua entra in casa (e frane)"
 nombre: Alluvione e frane
 subtitle: "L'acqua entra in casa"
 description: "Allerta rossa, IT-alert o acqua in strada: cosa fare nei primi minuti di un'alluvione o di una frana, come proteggerti in casa e in auto, e cosa non fare mai."

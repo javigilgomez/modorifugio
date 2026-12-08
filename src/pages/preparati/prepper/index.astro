@@ -12,14 +12,14 @@ const by = Object.fromEntries(entries.map((e) => [e.data.categoria, e]));
 const crumbs = [{ name: 'Preparati', href: '/preparati/' }, { name: 'Prepper', href: '/preparati/prepper/' }];
 const total = entries.reduce((n, e) => n + e.data.checklist.length, 0);
 ---
-<Base title="Livello Prepper: un anno di scorte, energia off-grid, radio e altro" description="Il terzo livello di Modo Rifugio: un articolo e una checklist Prepper per ogni area. Acqua in grande scala, 1 anno di cibo, solare con LiFePO4, radio HF, zaino di evacuazione e sicurezza, sempre nel rispetto delle leggi italiane." crumbs={crumbs} image="/og/preparati-prepper.png">
+<Base title="Prepping: cosa significa e come iniziare · Livello Prepper" description="Il terzo livello di Modo Rifugio: un articolo e una checklist Prepper per ogni area. Acqua in grande scala, 1 anno di cibo, solare con LiFePO4, radio HF, zaino di evacuazione e sicurezza, sempre nel rispetto delle leggi italiane." crumbs={crumbs} image="/og/preparati-prepper.png">
   <section class="phero">
     <div class="phero__img"><Photo k="mochila" eager sizes="100vw" /></div>
     <div class="container phero__inner">
       <Breadcrumbs items={crumbs} />
       <p class="eyebrow"><Icon name="flame" size={16} /> Livello Prepper</p>
       <h1>Livello Prepper: per chi fa sul serio</h1>
-      <p class="lead">Dopo il <a href="/preparati/">Base</a> (72 ore) e l’<a href="/preparati/">Avanzato</a> (1–2 settimane) arriva il livello nato negli Stati Uniti: un anno di scorte, energia off-grid, radio HF e piano di evacuazione. Con ironia, con i piedi per terra e indicando cosa è legale in Italia.</p>
+      <p class="lead">Un prepper è chi si prepara in anticipo a emergenze e interruzioni delle forniture, senza drammi. Dopo il <a href="/preparati/">Base</a> (72 ore) e l’<a href="/preparati/">Avanzato</a> (1–2 settimane) arriva il livello nato negli Stati Uniti: un anno di scorte, energia off-grid, radio HF e piano di evacuazione. Con ironia, con i piedi per terra e indicando cosa è legale in Italia.</p>
     </div>
   </section>
   <section class="container section--tight">

@@ -1,5 +1,5 @@
 ---
-title: "Power station portatile"
+title: "Power station per il blackout: quale scegliere (modelli e capacità)"
 description: "Quale power station portatile tenere per un blackout: EcoFlow RIVER 2, BLUETTI EB3A, Jackery Explorer 300 Plus, RIVER 2 Pro e Anker SOLIX C1000 Gen 2. Capacità, potenza e per chi è ciascuna."
 photo: energia
 nivel: avanzado

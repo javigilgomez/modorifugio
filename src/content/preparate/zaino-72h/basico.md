@@ -1,6 +1,6 @@
 ---
-title: "Zaino di emergenza: lista completa da 72 ore (cosa mettere)"
-description: "Lista dello zaino di emergenza da 72 ore: cosa mettere, quantità per persona, peso massimo e dove tenerlo. Con checklist stampabile gratuita."
+title: "Zaino di emergenza: lista completa da 72 ore e PDF da stampare"
+description: "Lista dello zaino di emergenza da 72 ore: cosa mettere, quantità per persona, peso massimo e dove tenerlo. Scarica gratis la lista in PDF da stampare."
 categoria: zaino-72h
 nivel: basico
 resumen: "Uno zaino a persona con acqua, cibo, torcia, radio, kit di primo soccorso, documenti, contanti, vestiti e caricatore, pronto da prendere in 2 minuti."
@@ -32,6 +32,8 @@ faq:
     a: "Per un adulto non più di 8-10 kg, o comunque un peso che riesci a portare a piedi per almeno un’ora. Per i bambini molto meno: uno zainetto leggero con il cambio, qualcosa da mangiare e un biglietto con i numeri dei genitori."
   - q: "Ogni quanto devo controllare lo zaino?"
     a: "Ogni sei mesi, per esempio al cambio dell’ora. Controlla le scadenze di acqua, cibo e farmaci, cambia le pile, ricarica il power bank e aggiorna i vestiti per la stagione."
+  - q: "Dove scarico la lista dello zaino di emergenza in PDF?"
+    a: "Qui: la <a href=\"/pdf/checklist-zaino-72h.pdf\">checklist dello zaino da 72 ore in PDF</a>, gratuita e pronta da stampare. Altre liste nella pagina <a href=\"/download/\">Download</a>."
 fuentes:
   - { nombre: "Commissione europea: Strategia dell'Unione sulla preparazione", url: "https://ec.europa.eu/commission/presscorner/detail/it/ip_25_856" }
   - { nombre: "Io non rischio: buone pratiche", url: "https://www.iononrischio.gov.it/it/" }

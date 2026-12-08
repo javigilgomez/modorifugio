@@ -1,5 +1,5 @@
 ---
-title: "Emergenza nucleare: resta al chiuso, adesso"
+title: "Emergenza nucleare: cosa fare (resta al chiuso, adesso)"
 nombre: Emergenza nucleare
 subtitle: "Resta al chiuso, adesso"
 description: "Incidente a una centrale oltreconfine, evento radiologico o allarme nucleare: entra, resta dentro e sintonizzati. Come ripararti al chiuso, quando prendere lo iodio stabile (solo se indicato) e cosa fare se eri all'aperto."

@@ -17,7 +17,7 @@ const faq = [
 ];
 const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a.replace(/<[^>]+>/g, '') } })) }];
 ---
-<Base title="Numeri di emergenza Italia: 112, 113, 115, 118" description="Numero dei pompieri (115), 118 che funziona ancora, 113 e 112: cosa cambia con il NUE 112, dove è attivo regione per regione e cosa dire quando chiami. Con IT-alert." crumbs={crumbs} schema={schema}>
+<Base title="Numeri di emergenza in Italia: 112, polizia 113, pompieri 115, 118" description="Numero dei pompieri (115), 118 che funziona ancora, 113 e 112: cosa cambia con il NUE 112, dove è attivo regione per regione e cosa dire quando chiami. Con IT-alert." crumbs={crumbs} schema={schema}>
   <section class="container container--narrow section--tight">
     <Breadcrumbs items={crumbs} />
     <p class="eyebrow"><Icon name="phone" size={16} /> Numeri utili</p>

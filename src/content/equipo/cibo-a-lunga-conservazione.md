@@ -1,5 +1,5 @@
 ---
-title: "Cibo a lunga conservazione"
+title: "Cibo a lunga conservazione per le emergenze: razioni e alternative"
 description: "Quale cibo a lunga conservazione ha senso: razioni compatte tipo Datrex, NRG-5 e alternative da supermercato, con pro e contro."
 photo: alimentos
 nivel: avanzado
@@ -14,6 +14,8 @@ criterios:
 faq:
   - q: "Le razioni di emergenza sostituiscono una dispensa normale?"
     a: "No. Sono un complemento per zaino e auto. Per casa una dispensa a rotazione con il cibo di tutti i giorni è più economica, più sana e più piacevole."
+  - q: "Quali cibi a lunga conservazione tenere in casa per le emergenze?"
+    a: "Per la casa bastano cibi normali con scadenza lunga: legumi cotti in barattolo, scatolame di pesce, frutta secca confezionata, barrette, latte UHT e cioccolato, da far ruotare. La lista per iniziare è nel <a href=\"/preparati/cibo/\">livello base del cibo</a>; le razioni speciali servono soprattutto per zaino e auto."
 fuentes:
   - { nombre: "Datrex: razione da 3.600 kcal", url: "https://www.datrex.com/product/datrex-emergency-food-ration-20-pack-case/" }
 actualizado: 2026-11-22

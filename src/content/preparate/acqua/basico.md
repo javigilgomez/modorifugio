@@ -25,6 +25,8 @@ faq:
     a: "Prima di tutto con la scorta in casa (3 litri a persona al giorno), poi con l’acqua distribuita dal Comune e con quella dello scaldabagno. L’acqua di fonti dubbie va filtrata e poi bollita o disinfettata. Se il Comune dichiara l’acqua non potabile, segui le sue istruzioni."
   - q: "Quanto bisogna far bollire l’acqua per renderla potabile?"
     a: "Porta l’acqua a ebollizione vigorosa. L’OMS indica che basta raggiungere il bollore; molte autorità consigliano di lasciarla bollire circa un minuto, per sicurezza. Poi falla raffreddare da sola e conservala in un contenitore pulito e chiuso. Il bollore non elimina le sostanze chimiche."
+  - q: "Come conservare l'acqua in bottiglia a lungo?"
+    a: "Nella confezione originale chiusa, in un luogo fresco, buio e lontano da fonti di calore e da detersivi o solventi. Segna il termine minimo di conservazione e consuma per prime le bottiglie più vecchie. Se preferisci le taniche, guarda i <a href=\"/indispensabili/conservare-acqua/\">contenitori alimentari con rubinetto</a>."
 fuentes:
   - { nombre: "Commissione europea: Strategia dell'Unione sulla preparazione (72 ore)", url: "https://ec.europa.eu/commission/presscorner/detail/it/ip_25_856" }
   - { nombre: "OMS: acqua potabile", url: "https://www.who.int/news-room/fact-sheets/detail/drinking-water" }

@@ -67,7 +67,7 @@ prepara:
     - "Sacco a pelo con temperatura di comfort sotto 0 °C"
     - "Legna o combustibile per 1 settimana se il tuo riscaldamento ne dipende"
 categorias: [casa-caldo-e-freddo, sicurezza-in-casa, energia-e-luce, famiglia]
-comparativas: [power-station-portatili]
+comparativas: [power-station-portatili, rilevatore-monossido-carbonio]
 faq:
   - q: "Come riconosco l'ipotermia?"
     a: "Brividi intensi, movimenti goffi, parola lenta, confusione e sonnolenza. Nei neonati, pelle fredda e arrossata e pochissima energia. Chiama il 112, porta la persona in un luogo caldo, togli i vestiti bagnati e coprila gradualmente."
@@ -84,4 +84,4 @@ actualizado: 2026-11-22
 
 Ogni inverno in Italia si ripetono le intossicazioni da monossido di carbonio (CO), con decine di morti l'anno. Il CO non ha odore, non si vede e provoca mal di testa, capogiri e sonnolenza prima di far perdere i sensi. Lo producono bracieri, stufe, caldaie non revisionate, barbecue e generatori.
 
-**Un rilevatore di CO costa poco e salva la vita.** Se suona o qualcuno ha quei sintomi, apri le finestre, esci di casa e chiama il 112.
+**Un rilevatore di CO costa poco e salva la vita** (come sceglierlo: [guida ai rilevatori di monossido di carbonio](/indispensabili/rilevatore-monossido-carbonio/)). Se suona o qualcuno ha quei sintomi, apri le finestre, esci di casa e chiama il 112.

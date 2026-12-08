@@ -328,6 +328,34 @@ export const PRODUCTOS: Producto[] = [
     idealPara: 'Chi ha in casa stufa, caldaia a gas o camino.',
     amazonQuery: 'X-Sense rilevatore monossido di carbonio XC0C-SR', asin: 'B0D66LK5NP', fuente: 'https://www.amazon.it/dp/B0D66LK5NP',
   },
+  // ---------- Rilevatore di monossido di carbonio: modelli verificati su Amazon.it (8/12/2026) ----------
+  {
+    id: 'smartwares-fga-13041', nombre: 'Smartwares FGA-13041, rilevatore di monossido di carbonio', marca: 'Smartwares', tipo: 'Rilevatore di monossido di carbonio', nivel: 'basico',
+    resumen: 'Rilevatore autonomo con display in ppm, sensore elettrochimico da 10 anni e 3 pile AA sostituibili. Il produttore indica la conformità alla EN 50291-1:2018 e un avviso per le concentrazioni basse che durano a lungo.',
+    specs: [['Norma', 'EN 50291-1:2018 (dichiarazione di conformità del produttore)'], ['Durata del sensore', '10 anni (produttore)'], ['Alimentazione', '3 pile AA sostituibili (durata 3 anni secondo la scheda)'], ['Display', 'Sì, concentrazione in ppm'], ['Allarme', '85 dB'], ['Valutazione su Amazon', '4,5 su 5 con circa 5.900 recensioni (8/12/2026)']],
+    pros: ['Display in ppm e avviso per basse concentrazioni persistenti', 'Conformità EN 50291-1:2018 documentata dal produttore', 'Pile AA comuni'],
+    contras: ['Le pile vanno cambiate più volte nella vita del sensore', 'Non rileva fumo né fughe di gas metano o GPL'],
+    idealPara: 'Chi vuole vedere sul display quanto CO c’è, anche sotto la soglia di allarme.',
+    amazonQuery: 'Smartwares FGA-13041 rilevatore monossido di carbonio', asin: 'B09GKDQD8Y', fuente: 'https://www.smartwares.eu/it-it/smartwares-fga-13041-sensore-monossido-di-carbonio-fga--13041',
+  },
+  {
+    id: 'heiman-hm-722esy', nombre: 'Heiman HM-722ESY, rilevatore di monossido di carbonio con display LCD', marca: 'Heiman', tipo: 'Rilevatore di monossido di carbonio', nivel: 'basico',
+    resumen: 'Rilevatore con sensore elettrochimico da 10 anni, display LCD che mostra il livello di CO e LED per stato, allarme e batteria. Funziona con 2 pile AA sostituibili che, secondo la scheda, durano fino a 5 anni.',
+    specs: [['Norma', 'EN 50291 (dichiarata nella scheda)'], ['Durata del sensore', '10 anni (produttore)'], ['Alimentazione', '2 pile AA sostituibili, fino a 5 anni (scheda)'], ['Display', 'LCD, livello di CO in tempo reale'], ['Montaggio', 'A parete o appoggiato'], ['Valutazione su Amazon', '4,5 su 5 con circa 3.200 recensioni (8/12/2026)']],
+    pros: ['Pile che durano di più: meno cambi nella vita del sensore', 'Display LCD e pulsante Test/Silenzioso', 'Si può appoggiare, senza forare'],
+    contras: ['Marchio meno conosciuto in Italia', 'Non rileva fumo né fughe di gas combustibile'],
+    idealPara: 'Chi è in affitto e vuole un rilevatore da appoggiare, con pile di lunga durata.',
+    amazonQuery: 'Heiman rilevatore monossido di carbonio display LCD', asin: 'B089SHHZ89', fuente: 'https://www.amazon.it/dp/B089SHHZ89',
+  },
+  {
+    id: 'fireangel-fa6813', nombre: 'FireAngel FA6813, rilevatore di monossido di carbonio', marca: 'FireAngel', tipo: 'Rilevatore di monossido di carbonio', nivel: 'basico',
+    resumen: 'Rilevatore compatto di un marchio specializzato, conforme alle EN 50291-1 e EN 50291-2 (anche camper e barca) e certificato BSI Kitemark. Sensore da 10 anni, 2 pile AA sostituibili incluse e memoria dell’allarme.',
+    specs: [['Norma', 'EN 50291-1:2008 ed EN 50291-2:2019 (scheda), BSI Kitemark'], ['Durata del sensore', '10 anni (produttore)'], ['Alimentazione', '2 pile AA sostituibili (incluse)'], ['Memoria allarme', 'LED rosso se l’allarme è scattato negli ultimi 30 giorni'], ['Misure', '120 × 73 × 35,5 mm'], ['Valutazione su Amazon', '4,7 su 5 con circa 8.900 recensioni (8/12/2026)']],
+    pros: ['Valutazione molto alta e molte recensioni su Amazon.it', 'Conforme anche alla EN 50291-2 per camper e barche', 'Memoria dell’allarme e modalità per silenziare l’avviso di batteria scarica per 8 ore'],
+    contras: ['Niente display numerico in ppm: avvisa con suono e LED', 'Piccolo, facile da spostare e dimenticare'],
+    idealPara: 'Chi vuole un modello di un marchio specializzato, anche per camper o barca.',
+    amazonQuery: 'FireAngel FA6813 rilevatore monossido di carbonio', asin: 'B0CKWGSX22', fuente: 'https://www.amazon.it/dp/B0CKWGSX22',
+  },
 ];
 
 export const prodById = (id: string) => {

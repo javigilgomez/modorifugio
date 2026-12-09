@@ -1,6 +1,6 @@
 ---
-title: "Radio di emergenza: quale scegliere (manovella, solare, DAB+)"
-description: "Radio di emergenza a confronto: DAB+, FM, AM e onde corte, manovella, solare e pile. Quale scegliere per il blackout e per le emergenze in Italia, con modelli disponibili su Amazon.it."
+title: "Radio di emergenza: quale comprare? 5 modelli a manovella, solari e DAB+"
+description: "Quale radio di emergenza comprare? Radio d'emergenza a confronto: DAB+, FM, AM e onde corte, manovella, solare e pile. Quale scegliere per il blackout e per le emergenze in Italia, con modelli disponibili su Amazon.it."
 photo: radio
 nivel: basico
 categoria: comunicazioni

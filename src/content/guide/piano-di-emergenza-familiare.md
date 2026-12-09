@@ -37,6 +37,7 @@ fuentes:
   - { nombre: "Io non rischio: buone pratiche di protezione civile", url: "https://www.iononrischio.gov.it/it/" }
   - { nombre: "IT-alert: il sistema di allarme pubblico", url: "https://www.it-alert.gov.it/it/" }
   - { nombre: "Ministero dell'Interno: Numero Unico Europeo 112", url: "https://www.interno.gov.it/it/temi/sicurezza/112-numero-unico-europeo-emergenza" }
+productos: [philips-tar1609, amazon-basics-cassetta-ignifuga]
 actualizado: 2026-12-10
 ---
 

@@ -85,6 +85,7 @@ const guide = defineCollection({
     playbooks: z.array(z.string()).default([]),
     faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
     fuentes: z.array(fuente).default([]),
+    productos: z.array(z.string()).default([]),
     actualizado: z.coerce.date(),
   }),
 });

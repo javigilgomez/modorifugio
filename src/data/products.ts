@@ -356,6 +356,34 @@ export const PRODUCTOS: Producto[] = [
     idealPara: 'Chi vuole un modello di un marchio specializzato, anche per camper o barca.',
     amazonQuery: 'FireAngel FA6813 rilevatore monossido di carbonio', asin: 'B0CKWGSX22', fuente: 'https://www.amazon.it/dp/B0CKWGSX22',
   },
+  // ---------- Guide: acqua, frigo, piano familiare (verificati su Amazon.it il 9/12/2026) ----------
+  {
+    id: 'katadyn-micropur-forte', nombre: 'Katadyn Micropur Forte MF 1T (100 compresse)', marca: 'Katadyn', tipo: 'Disinfettante per l’acqua', nivel: 'basico',
+    resumen: 'Compresse al cloro-argento per disinfettare l’acqua da bere: una compressa per litro. Leggere, durano anni e affiancano bollitura e filtro come seconda protezione.',
+    specs: [['Confezione', '4 blister da 25 compresse (100 totali)'], ['Dose', '1 compressa per 1 litro'], ['Tempo di azione', '30 minuti (secondo la scheda)'], ['Durata', '5 anni (secondo la scheda)'], ['Peso', '10 g']],
+    pros: ['Leggere e compatte: stanno nello zaino 72 ore', 'Agiscono su batteri e virus se si rispetta il tempo di attesa', 'Conservano l’acqua limpida fino a 6 mesi secondo la scheda'],
+    contras: ['Non eliminano le sostanze chimiche né rendono limpida l’acqua torbida: prima va filtrata', 'Lasciano un leggero sapore di cloro'],
+    idealPara: 'Chi vuole un secondo metodo di potabilizzazione leggero, oltre al fornellino per bollire.',
+    amazonQuery: 'Katadyn Micropur Forte MF 1T', asin: 'B006QJN2OA', fuente: 'https://www.amazon.it/dp/B006QJN2OA', destacado: 'Seconda protezione',
+  },
+  {
+    id: 'arceli-termometro-frigo', nombre: 'ARCELI termometro digitale con sonda esterna', marca: 'ARCELI', tipo: 'Termometro per frigorifero', nivel: 'basico',
+    resumen: 'Un termometro economico con sonda da 1 metro: lasci il sensore nel frigo o nel congelatore e leggi la temperatura senza aprire la porta. Serve a sapere se sei sopra i 4 °C.',
+    specs: [['Intervallo di misura', 'da −50 a +110 °C'], ['Precisione', '±1 °C (secondo la scheda)'], ['Cavo', '100 cm'], ['Alimentazione', '2 pile LR44 incluse'], ['Valutazione su Amazon', '4,2 su 5 (oltre 1.000 recensioni)']],
+    pros: ['Leggi la temperatura senza aprire il frigo', 'Costa pochi euro', 'Il cavo passa nella guarnizione della porta'],
+    contras: ['Non registra minimi e massimi: guardalo di tanto in tanto', 'Il display è piccolo e non ha allarme'],
+    idealPara: 'Chi vuole decidere cosa buttare dopo un blackout in base ai gradi e non a occhio.',
+    amazonQuery: 'ARCELI termometro digitale sonda frigorifero', asin: 'B07CDCR2QX', fuente: 'https://www.amazon.it/dp/B07CDCR2QX',
+  },
+  {
+    id: 'amazon-basics-cassetta-ignifuga', nombre: 'Amazon Basics cassetta ignifuga e impermeabile 6,2 L', marca: 'Amazon Basics', tipo: 'Cassetta per documenti', nivel: 'basico',
+    resumen: 'Una cassetta con chiave per tenere in casa gli originali dei documenti: resiste al fuoco e all’immersione. Pesa troppo per lo zaino: in zaino vanno le copie.',
+    specs: [['Capacità', '6,2 litri'], ['Resistenza al fuoco', 'classe UL 72 Class 350, 30 minuti (secondo la scheda)'], ['Impermeabilità', 'protegge anche dall’immersione (secondo la scheda)'], ['Interno', '21,6 × 30,0 × 9,5 cm'], ['Peso', '8,25 kg']],
+    pros: ['Protegge gli originali da incendio e allagamento', 'Doppia chiave inclusa', 'Dimensioni adatte ai fogli A4 piegati'],
+    contras: ['Pesante: non si porta via in un’evacuazione', 'La chiusura a chiave non regge a un’effrazione seria'],
+    idealPara: 'Chi vive in zone a rischio alluvione o incendio e vuole salvare gli originali.',
+    amazonQuery: 'Amazon Basics cassetta ignifuga impermeabile 6,2 L', asin: 'B0DPHT6M99', fuente: 'https://www.amazon.it/dp/B0DPHT6M99',
+  },
 ];
 
 export const prodById = (id: string) => {

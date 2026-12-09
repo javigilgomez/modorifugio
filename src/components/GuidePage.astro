@@ -6,6 +6,8 @@ import Photo from './Photo.astro';
 import Icon from './Icon.astro';
 import Faq from './Faq.astro';
 import Sources from './Sources.astro';
+import ProductBox from './ProductBox.astro';
+import AffiliateNote from './AffiliateNote.astro';
 import CalcCta from './CalcCta.astro';
 import Newsletter from './Newsletter.astro';
 import { catById, CATEGORIAS } from '../data/categorias';
@@ -54,6 +56,13 @@ const schema = [
           </nav>
         )}
         <article class="prose"><Content /></article>
+        {d.productos.length > 0 && (
+          <section class="guideprods">
+            <h2>Cosa conviene avere</h2>
+            {d.productos.map((id) => <ProductBox id={id} />)}
+            <AffiliateNote />
+          </section>
+        )}
         <Faq items={d.faq} />
         <Sources items={d.fuentes} updated={d.actualizado} />
       </div>
@@ -98,6 +107,7 @@ const schema = [
   .listbox h2{margin:0 0 .4em}
   .inbreve{margin:0;padding-left:1.2em}
   .inbreve li{margin:.35em 0}
+  .guideprods{margin-top:var(--space-10)}
   .toc{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-md);padding:var(--space-4) var(--space-5);margin-bottom:var(--space-8)}
   .toc ol{margin:.3em 0 0;padding-left:1.3em}
   .toc li{margin:.2em 0}

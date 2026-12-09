@@ -37,6 +37,7 @@ fuentes:
   - { nombre: "Organizzazione Mondiale della Sanità: Boil water (technical brief)", url: "https://www.who.int/publications/i/item/WHO-FWC-WSH-15.02" }
   - { nombre: "CDC: How to Make Water Safe in an Emergency", url: "https://www.cdc.gov/water-emergency/about/index.html" }
   - { nombre: "Dipartimento della Protezione Civile: Protezione civile in famiglia (vademecum, PDF)", url: "https://www.protezionecivile.gov.it/static/40f6aa132a339e223934865d7a37341d/vademecum_pc_ita.pdf" }
+productos: [katadyn-micropur-forte]
 actualizado: 2026-12-10
 ---
 

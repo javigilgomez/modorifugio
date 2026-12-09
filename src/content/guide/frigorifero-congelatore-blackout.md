@@ -36,6 +36,7 @@ fuentes:
   - { nombre: "ISS, EpiCentro: sicurezza dell'acqua e degli alimenti dopo un'inondazione", url: "https://www.epicentro.iss.it/focus/alluvioni/cibo-acqua" }
   - { nombre: "USDA FSIS: Keep Your Food Safe During Emergencies (blackout, alluvioni, incendi)", url: "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/emergencies/keep-your-food-safe-during-emergencies" }
   - { nombre: "Dipartimento della Protezione Civile: Protezione civile in famiglia (vademecum, PDF)", url: "https://www.protezionecivile.gov.it/static/40f6aa132a339e223934865d7a37341d/vademecum_pc_ita.pdf" }
+productos: [arceli-termometro-frigo]
 actualizado: 2026-12-10
 ---
 

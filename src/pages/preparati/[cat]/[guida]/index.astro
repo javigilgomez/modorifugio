@@ -1,0 +1,8 @@
+---
+import { getCollection } from 'astro:content';
+import GuidePage from '../../../../components/GuidePage.astro';
+export async function getStaticPaths() {
+  return (await getCollection('guide')).map((entry) => ({ params: { cat: entry.data.categoria, guida: entry.id }, props: { entry } }));
+}
+---
+<GuidePage entry={Astro.props.entry} />

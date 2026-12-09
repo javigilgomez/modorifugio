@@ -25,3 +25,5 @@ actualizado: 2026-11-22
 2. Riempila con acqua del rubinetto dell'acquedotto pubblico (è già trattata).
 3. Chiudi, etichetta con la data e conservala in un luogo buio e fresco.
 4. Rinnovala ogni sei mesi.
+
+Se la scorta finisce o hai dubbi sulla sua qualità, vedi [come rendere potabile l'acqua in emergenza](/preparati/acqua/come-rendere-potabile-acqua/). Per sapere quanti litri ti servono usa il [calcolatore di acqua e cibo](/strumenti/calcolatore-acqua-cibo/).

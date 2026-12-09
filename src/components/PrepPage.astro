@@ -28,6 +28,7 @@ const pbs = (await getCollection('playbooks')).filter((p) => d.playbooks.include
 const allPbs = await getCollection('playbooks');
 const backlinks = allPbs.filter((p) => p.data.categorias.includes(cat.id) && !d.playbooks.includes(p.id));
 const equipo = (await getCollection('equipo')).filter((e) => d.comparativas.includes(e.id));
+const guide = (await getCollection('guide')).filter((g) => g.data.categoria === d.categoria);
 const base = `/preparati/${cat.id}/`;
 const url = isBasic ? base : isPrep ? `${base}prepper/` : `${base}avanzato/`;
 const hasRecs = d.checklist.some((it) => findRecs(typeof it === 'string' ? it : it.item).length > 0);
@@ -77,6 +78,13 @@ const schema = [
 
         <article class="prose"><Content /></article>
 
+        {guide.length > 0 && (
+          <section class="guidebox">
+            <h2>Guide di approfondimento</h2>
+            <ul>{guide.map((g) => <li><a href={`/preparati/${g.data.categoria}/${g.id}/`}><strong>{g.data.h1}</strong></a><br /><span class="small muted">{g.data.resumen}</span></li>)}</ul>
+          </section>
+        )}
+
         {d.productos.length > 0 && (
           <section class="prods">
             <h2>Indispensabili</h2>
@@ -104,6 +112,17 @@ const schema = [
             </div>
           )}
           <div class="aside-box">
+            <h3>Strumenti utili</h3>
+            <ul>
+              {(cat.id === 'acqua' || cat.id === 'cibo') && <li><a href="/strumenti/calcolatore-acqua-cibo/"><Icon name="droplets" size={18} /> Calcolatore di acqua e cibo</a></li>}
+              {cat.id === 'energia-e-luce' && <li><a href="/strumenti/calcolatore-batteria/"><Icon name="battery-charging" size={18} /> Calcolatore della batteria</a></li>}
+              {isBasic && <li><a href="/inizia-qui/kit-base-in-un-pomeriggio/"><Icon name="clock" size={18} /> Il kit base in un pomeriggio</a></li>}
+              {isPrep && <li><a href="/preparati/prepper/#lista-prepper"><Icon name="list-checks" size={18} /> Lista prepper completa</a></li>}
+              <li><a href="/download/"><Icon name="file-down" size={18} /> Tutte le checklist in PDF</a></li>
+              <li><a href="/strumenti/"><Icon name="wrench" size={18} /> Tutti gli strumenti</a></li>
+            </ul>
+          </div>
+          <div class="aside-box">
             <h3>Altre categorie</h3>
             <ul>{CATEGORIAS.filter((c) => c.id !== cat.id).slice(0, 6).map((c) => <li><a href={`/preparati/${c.id}/`}><Icon name={c.icon} size={18} /> {c.nombre}</a></li>)}<li><a href="/preparati/">Vedi tutte e 12 →</a></li></ul>
           </div>
@@ -130,6 +149,10 @@ const schema = [
   .listbox header{margin-bottom:var(--space-4)}
   .listbox__cta{display:flex;flex-wrap:wrap;gap:var(--space-3);margin-top:var(--space-5)}
   .prods{margin-top:var(--space-12)}
+  .guidebox{margin-top:var(--space-10);background:var(--color-surface);border:1px solid var(--color-border);border-left:6px solid var(--color-advanced);border-radius:var(--radius-md);padding:var(--space-5) var(--space-6)}
+  .guidebox h2{margin-top:0}
+  .guidebox ul{margin:0;padding-left:1.1em}
+  .guidebox li{margin:.6em 0}
   .pbx{background:var(--color-playbook-bg);border-color:var(--signal-200)}
   .pbx h3{color:var(--color-playbook-text);display:flex;gap:.4em;align-items:center}
   .aside-box :global(.icon){color:var(--color-secondary)}

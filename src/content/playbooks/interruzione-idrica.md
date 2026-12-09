@@ -81,3 +81,5 @@ Quando manca l'acqua corrente, l'errore più comune è sprecare l'acqua buona pe
 1. **Bere e cucinare**: acqua in bottiglia o potabilizzata. Intoccabile per altro.
 2. **Igiene personale**: il minimo di acqua potabile o acqua riutilizzata dal lavaggio delle verdure.
 3. **WC e pulizie**: acqua non potabile (quella della vasca, piovana) o il sistema del sacco.
+
+Se hai solo acqua di dubbia qualità, bollitura, filtri e disinfezione al cloro (con dosi e tempi) sono spiegati nella guida [come rendere potabile l'acqua in emergenza](/preparati/acqua/come-rendere-potabile-acqua/).

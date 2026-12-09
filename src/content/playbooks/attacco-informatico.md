@@ -70,6 +70,8 @@ prepara:
     - "Copia su carta dei codici di recupero"
 categorias: [documenti-e-denaro, comunicazioni]
 faq:
+  - q: "È corretto affermare che i dati possono essere presi in ostaggio per chiedere un riscatto?"
+    a: "Sì. È quello che fa il <strong>ransomware</strong>: un programma malevolo cifra i file di un computer o di un'intera rete aziendale e chi lo ha diffuso chiede un riscatto, spesso in criptovalute, per restituire la chiave. A volte i criminali minacciano anche di pubblicare i dati rubati (doppia estorsione). Pagare non garantisce di riavere i file: la difesa migliore sono backup regolari scollegati dalla rete, aggiornamenti e attenzione a email e allegati sospetti. In caso di attacco scollega il dispositivo dalla rete e denuncia alla Polizia Postale."
   - q: "A chi mi rivolgo in Italia?"
     a: "Per truffe, furti di account ed estorsioni online alla Polizia Postale e delle Comunicazioni, tramite il portale del Commissariato di PS Online o un qualsiasi ufficio di polizia. L'Agenzia per la Cybersicurezza Nazionale (ACN) pubblica avvisi e consigli sugli attacchi in corso."
   - q: "Devo spegnere il computer se ha un ransomware?"
@@ -78,7 +80,7 @@ fuentes:
   - { nombre: "Polizia Postale: Commissariato di PS Online", url: "https://www.commissariatodips.it/" }
   - { nombre: "Agenzia per la Cybersicurezza Nazionale (ACN)", url: "https://www.acn.gov.it/portale/" }
   - { nombre: "Commissione europea: Strategia dell'Unione sulla preparazione", url: "https://ec.europa.eu/commission/presscorner/detail/it/ip_25_856" }
-actualizado: 2026-11-22
+actualizado: 2026-12-10
 ---
 
 ## Due tipi di attacco, due risposte

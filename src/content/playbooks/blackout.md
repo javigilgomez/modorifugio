@@ -125,3 +125,5 @@ La lezione è semplice: **un blackout non è pericoloso di per sé, è pericolos
 > **Consiglio Modo Rifugio:** stampa questo playbook e attaccalo dentro la scatola del tuo kit o sull'anta di un armadio. Quando salta la luce, il PDF sul telefono non serve se la batteria è scarica.
 
 > **E se la causa fosse il Sole?** Una grande tempesta solare può provocare blackout regionali e disturbare GPS e radio. Ha il suo piano: [Tempesta solare](/playbook/tempesta-solare/).
+
+> **Frigo e congelatore:** cosa tenere, cosa buttare e come allungare la catena del freddo, alimento per alimento, nella guida [frigorifero e congelatore durante un blackout](/preparati/cibo/frigorifero-congelatore-blackout/).

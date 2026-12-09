@@ -9,6 +9,8 @@ import Newsletter from '../../components/Newsletter.astro';
 import { CATEGORIAS } from '../../data/categorias';
 const pbs = (await getCollection('playbooks')).sort((a, b) => a.data.orden - b.data.orden);
 const crumbs = [{ name: 'Preparati', href: '/preparati/' }];
+const guide = await getCollection('guide');
+const catName = (id: string) => CATEGORIAS.find((c) => c.id === id)?.nombre ?? id;
 ---
 <Base title="Preparati: liste base, avanzate e Prepper per qualsiasi emergenza" description="Come prepararti passo passo in 12 categorie (acqua, cibo, energia, primo soccorso, zaino 72 ore…) con un livello base per tutti, uno avanzato per più autonomia e uno Prepper per chi vuole andare fino in fondo." crumbs={crumbs}>
   <section class="phero">
@@ -28,6 +30,15 @@ const crumbs = [{ name: 'Preparati', href: '/preparati/' }];
     </div>
     <h2 class="t">Per categoria</h2>
     <div class="grid grid--4">{CATEGORIAS.map((c) => <CategoryCard c={c} />)}</div>
+    <p class="lp">Cerchi una <strong>lista prepper</strong> completa? <a href="/preparati/prepper/#lista-prepper">Ecco la lista prepper per tutte e 12 le aree</a>, con le checklist in PDF.</p>
+    {guide.length > 0 && (
+      <>
+        <h2 class="t" id="guide">Guide di approfondimento</h2>
+        <div class="guides">{guide.map((g) => (
+          <a class="guide" href={`/preparati/${g.data.categoria}/${g.id}/`}><small>{catName(g.data.categoria)}</small><strong>{g.data.h1}</strong><span>{g.data.resumen}</span></a>
+        ))}</div>
+      </>
+    )}
   </section>
   <section class="section section--subtle" id="per-rischio">
     <div class="container">
@@ -58,6 +69,13 @@ const crumbs = [{ name: 'Preparati', href: '/preparati/' }];
   <Newsletter />
 </Base>
 <style>
+  .lp{margin-top:var(--space-6)}
+  .guides{display:grid;gap:var(--space-4);grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+  .guide{display:block;background:var(--color-surface);border:1px solid var(--color-border);border-left:5px solid var(--color-advanced);border-radius:var(--radius-md);padding:var(--space-4) var(--space-5);text-decoration:none;color:var(--color-text)}
+  .guide:hover{border-color:var(--color-advanced)}
+  .guide small{display:block;color:var(--color-text-muted);text-transform:uppercase;letter-spacing:.04em;font-size:var(--size-xs,.75rem)}
+  .guide strong{display:block;color:var(--color-heading);margin:.2em 0}
+  .guide span{display:block;font-size:var(--size-sm);color:var(--color-text-muted)}
   .legend{display:grid;gap:var(--space-4);grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));margin:var(--space-2) 0 var(--space-10)}
   .legend > div{background:var(--color-surface);border-radius:var(--radius-md);padding:var(--space-5);border:1px solid var(--color-border)}
   .legend__b{border-left:5px solid var(--color-basic)!important}

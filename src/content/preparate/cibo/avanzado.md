@@ -1,6 +1,6 @@
 ---
-title: "Dispensa di emergenza avanzata: da 2 settimane a 3 mesi"
-description: "Come creare una dispensa di emergenza a lunga durata: calcolo delle calorie, alimenti che durano anni, conservazione, rotazione FIFO e come cucinare senza corrente in sicurezza."
+title: "Scorte alimentari per 3 mesi: la dispensa di emergenza avanzata"
+description: "Scorte alimentari da 2 settimane a 3 mesi: quante calorie e quanti chili servono a persona, un esempio di dispensa per 90 giorni, alimenti che durano anni, rotazione FIFO e cucinare senza corrente."
 categoria: cibo
 nivel: avanzado
 resumen: "Allarga a 2 settimane di cibo normale a rotazione e aggiungi uno strato a lunga conservazione (riso, legumi secchi, liofilizzati) con un sistema per cucinare senza elettricità e in sicurezza."
@@ -17,6 +17,8 @@ productos: [datrex-3600, convar-7]
 comparativas: [cibo-a-lunga-conservazione]
 playbooks: [scaffali-vuoti, blackout, pandemia, ondata-di-freddo]
 faq:
+  - q: "Quante scorte alimentari servono per 3 mesi?"
+    a: "Con un riferimento di circa 2.000 kcal al giorno, un adulto ha bisogno di circa 180.000 kcal per 90 giorni. In pratica, una dispensa di base per un adulto può essere fatta da circa 25 kg tra pasta e riso, 8 kg di legumi secchi, 5 litri di olio d'oliva, 3 kg di frutta secca, 2 kg di zucchero o miele, più scatolame, conserve e latte a lunga conservazione per varietà e proteine. È un esempio indicativo: adatta le quantità a età, attività e gusti, e controlla le etichette nutrizionali."
   - q: "Quanto dura il riso conservato?"
     a: "Il riso bianco, ben chiuso in contenitori ermetici e in un luogo fresco e asciutto, si conserva a lungo. Quello integrale dura molto meno perché i suoi grassi irrancidiscono. Rispetta sempre la data sulla confezione e controllane lo stato."
   - q: "Posso cucinare in casa con un fornellino da campeggio?"
@@ -24,7 +26,7 @@ faq:
 fuentes:
   - { nombre: "EFSA: sicurezza alimentare", url: "https://www.efsa.europa.eu/it" }
   - { nombre: "Ministero della Salute", url: "https://www.salute.gov.it/" }
-actualizado: 2026-11-22
+actualizado: 2026-12-10
 ---
 
 ## Calcola in calorie, non in scatolette
@@ -41,6 +43,27 @@ Un adulto ha bisogno di circa 2.000–2.500 kcal al giorno (di più se fa sforzi
 
 *Valori indicativi; controlla l'etichetta nutrizionale di ogni prodotto.*
 
+## Scorte alimentari per 3 mesi: un esempio per un adulto
+
+Tre mesi di cibo sembrano tanti, ma in calorie il conto è semplice: **2.000 kcal × 90 giorni = circa 180.000 kcal** per un adulto. Ecco un esempio di dispensa di base che ci arriva, con alimenti che si trovano in qualsiasi supermercato e durano da mesi ad anni:
+
+| Alimento | Quantità per 1 adulto, 90 giorni | Energia approssimativa |
+|---|---|---|
+| Pasta e riso | 25 kg | ≈ 89.000 kcal |
+| Legumi secchi (lenticchie, ceci, fagioli) | 8 kg | ≈ 27.000 kcal |
+| Olio d'oliva | 5 L | ≈ 45.000 kcal |
+| Frutta secca | 3 kg | ≈ 18.000 kcal |
+| Zucchero o miele | 2 kg | ≈ 8.000 kcal |
+| Scatolame (tonno, carne, verdure, pomodoro) | 30-40 scatole | varietà e proteine |
+| Latte UHT o in polvere, caffè, tè, sale, spezie | a piacere | gusto e routine |
+
+*Calcolo nostro su valori nutrizionali indicativi: controlla le etichette dei prodotti che compri.* Per una famiglia moltiplica per il numero di adulti; per i bambini le quantità sono minori. Il [calcolatore di scorte](/calcolatore/?l=2) fa i conti per te.
+
+Due cose da non dimenticare:
+
+- **Acqua e combustibile.** Pasta, riso e legumi secchi vanno cotti: servono acqua e un fornello. Per tre mesi conviene affiancare una parte di alimenti già pronti (legumi in scatola, scatolame) e la [scorta d'acqua per 2 settimane](/preparati/acqua/avanzato/).
+- **Varietà.** Una dispensa che non ti piace finisce per scadere. Compra quello che mangi già e ruotalo.
+
 ## I tre strati di una dispensa avanzata
 
 1. **Strato quotidiano (2 settimane):** quello che mangi di solito, a rotazione.
@@ -52,3 +75,5 @@ Un adulto ha bisogno di circa 2.000–2.500 kcal al giorno (di più se fa sforzi
 - Fornellino a cartuccia o a bombola **all'aperto** o su un balcone aperto.
 - Pentole con coperchio e tecniche di **cottura passiva**: porti a ebollizione per qualche minuto e finisci la cottura avvolgendo la pentola in coperte o in una cassetta isolata. Si risparmia moltissimo combustibile.
 - Legumi in ammollo dalla sera prima per ridurre i tempi di cottura.
+
+E se il blackout colpisce frigo e congelatore, la guida [frigo e congelatore durante un blackout](/preparati/cibo/frigorifero-congelatore-blackout/) ti dice quanto tempo hai e cosa buttare.

@@ -25,4 +25,4 @@ actualizado: 2026-11-22
 
 ## Filtrare non è potabilizzare del tutto
 
-Questi filtri sono ottimi contro batteri (come l'*E. coli*) e protozoi (come *Giardia* o *Cryptosporidium*), che sono la maggior parte dei problemi nelle acque naturali. Ma non eliminano virus né contaminanti chimici. Per questo nella scorta di casa il filtro integra, non sostituisce, il [bollire o disinfettare](/preparati/acqua/avanzato/).
+Questi filtri sono ottimi contro batteri (come l'*E. coli*) e protozoi (come *Giardia* o *Cryptosporidium*), che sono la maggior parte dei problemi nelle acque naturali. Ma non eliminano virus né contaminanti chimici. Per questo nella scorta di casa il filtro integra, non sostituisce, il [bollire o disinfettare](/preparati/acqua/avanzato/). Dosi, tempi e ordine giusto (prima filtrare, poi disinfettare) sono nella guida [come rendere potabile l'acqua in emergenza](/preparati/acqua/come-rendere-potabile-acqua/).

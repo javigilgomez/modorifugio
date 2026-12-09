@@ -1,0 +1,109 @@
+---
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from './Breadcrumbs.astro';
+import Photo from './Photo.astro';
+import Icon from './Icon.astro';
+import Faq from './Faq.astro';
+import Sources from './Sources.astro';
+import CalcCta from './CalcCta.astro';
+import Newsletter from './Newsletter.astro';
+import { catById, CATEGORIAS } from '../data/categorias';
+import { SITE } from '../data/site';
+
+interface Props { entry: CollectionEntry<'guide'> }
+const { entry } = Astro.props;
+const d = entry.data;
+const cat = catById(d.categoria);
+const { Content, headings } = await render(entry);
+const base = `/preparati/${cat.id}/`;
+const url = `${base}${entry.id}/`;
+const pbs = (await getCollection('playbooks')).filter((p) => d.playbooks.includes(p.id));
+const altre = (await getCollection('guide')).filter((g) => g.id !== entry.id);
+const toc = headings.filter((h) => h.depth === 2);
+const crumbs = [{ name: 'Preparati', href: '/preparati/' }, { name: cat.nombre, href: base }, { name: d.h1, href: url }];
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'Article', headline: d.h1, description: d.description, inLanguage: 'it', dateModified: d.actualizado.toISOString(), mainEntityOfPage: SITE.url + url, image: `${SITE.url}/og/preparati-${cat.id}.png`, author: { '@type': 'Organization', name: SITE.name, url: SITE.url }, publisher: { '@type': 'Organization', name: SITE.name, logo: { '@type': 'ImageObject', url: `${SITE.url}/icon-512.png` } } },
+  ...(d.faq.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: d.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a.replace(/<[^>]+>/g, '') } })) }] : []),
+];
+---
+<Base title={d.title} description={d.description} type="article" image={`/og/preparati-${cat.id}.png`} crumbs={crumbs} schema={schema}>
+  <section class="phero">
+    <div class="phero__img"><Photo k={cat.photo} eager sizes="100vw" /></div>
+    <div class="container phero__inner">
+      <Breadcrumbs items={crumbs} />
+      <p class="eyebrow"><Icon name={cat.icon} size={16} /> Preparati · {cat.nombre} · Guida</p>
+      <h1>{d.h1}</h1>
+      <p class="lead">{d.resumen}</p>
+    </div>
+  </section>
+
+  <div class="container section--tight">
+    <div class="with-aside">
+      <div>
+        {d.enBreve.length > 0 && (
+          <section class="listbox listbox--adv">
+            <h2>In breve</h2>
+            <ul class="inbreve">{d.enBreve.map((t) => <li set:html={t} />)}</ul>
+          </section>
+        )}
+        {toc.length > 2 && (
+          <nav class="toc" aria-label="Indice">
+            <p class="small"><strong>In questa guida</strong></p>
+            <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+          </nav>
+        )}
+        <article class="prose"><Content /></article>
+        <Faq items={d.faq} />
+        <Sources items={d.fuentes} updated={d.actualizado} />
+      </div>
+      <aside>
+        <div class="aside-sticky">
+          <CalcCta variant="box" level={2} />
+          {d.correlati.length > 0 && (
+            <div class="aside-box">
+              <h3>Leggi anche</h3>
+              <ul>{d.correlati.map((c) => <li><a href={c.href}>{c.t}</a></li>)}</ul>
+            </div>
+          )}
+          {pbs.length > 0 && (
+            <div class="aside-box pbx">
+              <h3><Icon name="siren" size={18} /> Sta già succedendo?</h3>
+              <ul>{pbs.map((p) => <li><a href={`/playbook/${p.id}/`}><Icon name={p.data.icon} size={18} /> Playbook: {p.data.nombre}</a></li>)}</ul>
+            </div>
+          )}
+          <div class="aside-box">
+            <h3>{cat.nombre}</h3>
+            <ul>
+              <li><a href={base}>Livello base</a></li>
+              <li><a href={`${base}avanzato/`}>Livello avanzato</a></li>
+              <li><a href={`${base}prepper/`}>Livello Prepper</a></li>
+            </ul>
+          </div>
+          {altre.length > 0 && (
+            <div class="aside-box">
+              <h3>Altre guide</h3>
+              <ul>{altre.map((g) => <li><a href={`/preparati/${g.data.categoria}/${g.id}/`}>{g.data.h1}</a></li>)}</ul>
+            </div>
+          )}
+        </div>
+      </aside>
+    </div>
+  </div>
+  <Newsletter />
+</Base>
+<style>
+  .listbox{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:var(--space-6);box-shadow:var(--shadow-md);margin-top:calc(-1 * var(--space-16));position:relative;margin-bottom:var(--space-8);min-width:0;max-width:100%;box-sizing:border-box}
+  .listbox--adv{border-top:6px solid var(--color-advanced)}
+  .listbox h2{margin:0 0 .4em}
+  .inbreve{margin:0;padding-left:1.2em}
+  .inbreve li{margin:.35em 0}
+  .toc{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-md);padding:var(--space-4) var(--space-5);margin-bottom:var(--space-8)}
+  .toc ol{margin:.3em 0 0;padding-left:1.3em}
+  .toc li{margin:.2em 0}
+  .pbx{background:var(--color-playbook-bg);border-color:var(--signal-200)}
+  .pbx h3{color:var(--color-playbook-text);display:flex;gap:.4em;align-items:center}
+  .pbx :global(.icon){color:var(--color-playbook)}
+  .phero .phero__inner{padding-bottom:calc(var(--space-16) + var(--space-8))}
+  @media (max-width:520px){.listbox{padding:var(--space-4)}}
+</style>

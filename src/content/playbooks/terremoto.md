@@ -105,3 +105,4 @@ L'Italia lo sa bene: L'Aquila 2009, Emilia 2012, Amatrice e Norcia 2016. In molt
 - Non appendere quadri pesanti o specchi sopra il letto.
 - Impara dove sono e come si chiudono i rubinetti di gas e acqua e l'interruttore generale della corrente.
 - Cerca sul sito del tuo Comune il **piano di protezione civile**: indica le aree di attesa dove ritrovarsi dopo la scossa.
+- Decidi con la famiglia dove ritrovarvi e chi chiamare se le linee sono intasate: ti aiuta il [piano di emergenza familiare](/preparati/famiglia/piano-di-emergenza-familiare/).

@@ -31,7 +31,7 @@ fuentes:
   - { nombre: "Commissione europea: Strategia dell'Unione sulla preparazione (72 ore)", url: "https://ec.europa.eu/commission/presscorner/detail/it/ip_25_856" }
   - { nombre: "OMS: acqua potabile", url: "https://www.who.int/news-room/fact-sheets/detail/drinking-water" }
   - { nombre: "OMS: Boil water (nota tecnica)", url: "https://www.who.int/publications/i/item/WHO-FWC-WSH-15.02" }
-actualizado: 2026-12-06
+actualizado: 2026-12-10
 ---
 
 ## Perché l'acqua viene prima
@@ -65,7 +65,7 @@ Se il rubinetto smette di funzionare o l’acqua non è sicura, hai quattro poss
 - **Filtro portatile da 0,1 micron** (come Sawyer o Katadyn): elimina batteri e protozoi, ma non virus né sostanze chimiche. Vedi la [guida ai filtri](/indispensabili/filtri-acqua/).
 - **Disinfettanti** con l’indicazione «per acqua potabile»: segui le istruzioni dell’etichetta e rispetta il tempo di contatto.
 
-Se il Comune emette un’ordinanza di **non potabilità** (per esempio dopo un’alluvione), segui le istruzioni delle autorità: non basta sempre bollire, perché non si eliminano le sostanze chimiche.
+Se il Comune emette un’ordinanza di **non potabilità** (per esempio dopo un’alluvione), segui le istruzioni delle autorità: non basta sempre bollire, perché non si eliminano le sostanze chimiche. Per le dosi di candeggina e compresse, i tempi di attesa e gli errori più comuni leggi la guida [come rendere potabile l’acqua in emergenza](/preparati/acqua/come-rendere-potabile-acqua/).
 
 ## Come conservare l’acqua
 

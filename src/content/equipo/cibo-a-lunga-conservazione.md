@@ -23,4 +23,4 @@ actualizado: 2026-11-22
 
 ## L'alternativa del supermercato
 
-Prima di comprare razioni speciali, pensa a quello che c'è già in qualsiasi supermercato con scadenze lunghe: legumi cotti in barattolo, scatolame di pesce, frutta secca confezionata, barrette, latte UHT, cioccolato. Per il [livello base](/preparati/cibo/) è tutto ciò che ti serve.
+Prima di comprare razioni speciali, pensa a quello che c'è già in qualsiasi supermercato con scadenze lunghe: legumi cotti in barattolo, scatolame di pesce, frutta secca confezionata, barrette, latte UHT, cioccolato. Per il [livello base](/preparati/cibo/) è tutto ciò che ti serve. Sono anche i cibi che salvano la cena quando salta la corrente: cosa fare con frigo e congelatore lo spieghiamo nella guida [frigorifero e congelatore durante un blackout](/preparati/cibo/frigorifero-congelatore-blackout/).

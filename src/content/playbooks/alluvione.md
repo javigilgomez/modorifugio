@@ -119,3 +119,7 @@ Se li noti, **allontanati e avvisa il Comune o il 112**. Durante piogge intense 
 - Se piove forte e c'è allerta, **fermati in un punto alto e sicuro** e aspetta.
 - Non entrare mai in un sottopasso e non attraversare tratti allagati.
 - Se l'acqua sale intorno all'auto, **esci prima che copra le portiere**. Slaccia la cintura, abbassa il finestrino e sali sul tetto o su un'altura.
+
+## Dopo: acqua e cibo
+
+Dopo un'alluvione l'acqua del rubinetto può essere contaminata: bevi solo acqua in bottiglia finché il Comune o il gestore non dicono che è di nuovo potabile. Se non hai alternative, segui la guida [come rendere potabile l'acqua in emergenza](/preparati/acqua/come-rendere-potabile-acqua/). Butta i cibi che sono stati a contatto con l'acqua dell'alluvione e, se è mancata la corrente a lungo, controlla frigo e congelatore con la guida [frigorifero e congelatore durante un blackout](/preparati/cibo/frigorifero-congelatore-blackout/).

@@ -43,4 +43,6 @@ In un blackout o con il gas chiuso potresti non poter cucinare. Per questo la di
 
 Metti il nuovo **dietro** e consuma quello **davanti**. Controlla le date ogni sei mesi e annota sul telefono (o su carta) cosa va ricomprato.
 
+Il frigorifero non fa parte della scorta: in un blackout regge circa 4 ore. Cosa salvare e cosa buttare è spiegato nella guida [frigo e congelatore durante un blackout](/preparati/cibo/frigorifero-congelatore-blackout/).
+
 > **Passo successivo:** quando hai i 3 giorni, passa al [livello avanzato](/preparati/cibo/avanzato/): dispensa da 2 settimane a 3 mesi, cucinare senza corrente e conservazione a lungo termine.

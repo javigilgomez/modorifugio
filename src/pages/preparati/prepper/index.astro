@@ -6,13 +6,21 @@ import Icon from '../../../components/Icon.astro';
 import Photo from '../../../components/Photo.astro';
 import AffiliateNote from '../../../components/AffiliateNote.astro';
 import Newsletter from '../../../components/Newsletter.astro';
+import Faq from '../../../components/Faq.astro';
 import { CATEGORIAS } from '../../../data/categorias';
 const entries = (await getCollection('preparate')).filter((e) => e.data.nivel === 'prepper');
 const by = Object.fromEntries(entries.map((e) => [e.data.categoria, e]));
 const crumbs = [{ name: 'Preparati', href: '/preparati/' }, { name: 'Prepper', href: '/preparati/prepper/' }];
 const total = entries.reduce((n, e) => n + e.data.checklist.length, 0);
+const faq = [
+  { q: 'Cosa significa prepping?', a: 'Prepping viene dall’inglese <em>to prepare</em>, prepararsi. Indica l’abitudine di prepararsi in anticipo a emergenze e interruzioni dei servizi (blackout, alluvioni, terremoti, scaffali vuoti) con scorte, attrezzatura e un piano. Chi lo pratica si chiama <em>prepper</em>. Non c’entra il catastrofismo: la base è la stessa che raccomandano la Protezione Civile e l’UE, cioè essere autonomi almeno 72 ore.' },
+  { q: 'Cosa c’è in una lista prepper?', a: 'Una lista prepper copre le stesse aree della preparazione di base, ma per periodi più lunghi: acqua e un modo per potabilizzarla, cibo a lunga conservazione, energia (power station e pannelli solari), luce, comunicazioni (radio), primo soccorso e farmaci, riscaldamento, igiene, documenti e contanti, sicurezza della casa, zaino di evacuazione e animali. Qui sopra trovi i punti chiave per ogni area, e in ogni pagina la checklist completa in PDF.' },
+  { q: 'Da dove inizia un prepper principiante?', a: 'Dal livello Base: 3 giorni di acqua (3 litri a persona al giorno), cibo che non ha bisogno di frigo, torcia, radio a pile, power bank, kit di pronto soccorso, contanti e copie dei documenti. Poi si passa a 2 settimane (Avanzato) e solo dopo alle scorte lunghe. Il calcolatore di scorte ti prepara la lista della spesa per ogni livello.' },
+  { q: 'Fare il prepper è legale in Italia?', a: 'Sì. Tenere scorte di cibo, acqua, energia e attrezzatura è legale. Alcune pratiche hanno regole precise: i pozzi vanno autorizzati, le radio ricetrasmittenti richiedono in certi casi una licenza o un’autorizzazione, i contanti hanno limiti di utilizzo e i coltelli limiti di porto. Nelle pagine Prepper lo indichiamo caso per caso.' },
+];
+const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a.replace(/<[^>]+>/g, '') } })) }];
 ---
-<Base title="Prepping: cosa significa e come iniziare · Livello Prepper" description="Il terzo livello di Modo Rifugio: un articolo e una checklist Prepper per ogni area. Acqua in grande scala, 1 anno di cibo, solare con LiFePO4, radio HF, zaino di evacuazione e sicurezza, sempre nel rispetto delle leggi italiane." crumbs={crumbs} image="/og/preparati-prepper.png">
+<Base title="Lista prepper completa e prepping: cosa significa e come iniziare" description="Lista prepper per 12 aree (acqua, cibo, energia, radio, primo soccorso, zaino di evacuazione…) con checklist in PDF, cosa significa prepping e come iniziare, sempre nel rispetto delle leggi italiane." crumbs={crumbs} image="/og/preparati-prepper.png" schema={schema}>
   <section class="phero">
     <div class="phero__img"><Photo k="mochila" eager sizes="100vw" /></div>
     <div class="container phero__inner">
@@ -39,6 +47,19 @@ const total = entries.reduce((n, e) => n + e.data.checklist.length, 0);
         </a>
       ))}
     </div>
+    <h2 class="t" id="lista-prepper">La lista prepper: i punti chiave per ogni area</h2>
+    <p class="muted">Un riassunto della lista prepper completa: per ogni area i primi punti della checklist. Apri l’area per l’articolo, le note e il PDF da stampare.</p>
+    <div class="pp-lista">
+      {CATEGORIAS.filter((c) => by[c.id]).map((c) => (
+        <section class="pp-l">
+          <h3><Icon name={c.icon} size={18} /> <a href={`/preparati/${c.id}/prepper/`}>{c.nombre}</a></h3>
+          <ul>{by[c.id].data.checklist.slice(0, 4).map((it) => <li>{typeof it === 'string' ? it : it.item}</li>)}</ul>
+          <p class="small"><a href={`/pdf/checklist-${c.id}.pdf`}>Checklist {c.nombre} (PDF)</a> · <a href={`/preparati/${c.id}/prepper/`}>tutti i {by[c.id].data.checklist.length} punti</a></p>
+        </section>
+      ))}
+    </div>
+    <p>Prima di arrivare qui, assicurati di avere la base: lo <a href="/preparati/zaino-72h/">zaino di emergenza da 72 ore</a>, la <a href="/preparati/acqua/">scorta d’acqua</a> e un <a href="/preparati/famiglia/piano-di-emergenza-familiare/">piano di emergenza familiare</a>. Il <a href="/calcolatore/?l=3">calcolatore di scorte</a> ti prepara la lista della spesa anche per il livello Prepper.</p>
+    <Faq items={faq} title="Prepping: domande frequenti" />
     <div class="pp-aff"><AffiliateNote /></div>
   </section>
   <section class="section section--subtle">
@@ -69,5 +90,11 @@ const total = entries.reduce((n, e) => n + e.data.checklist.length, 0);
   .pp-item small{display:block;color:var(--color-text-muted);font-size:var(--size-sm);margin-top:.25em}
   .pp-item :global(.pp-go){margin-left:auto;color:var(--color-text-muted);flex:none}
   .pp-aff{margin-top:var(--space-8)}
+  #lista-prepper{margin-top:var(--space-12)}
+  .pp-lista{display:grid;gap:var(--space-4);grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));margin-bottom:var(--space-8)}
+  .pp-l{background:var(--color-surface);border:1px solid var(--color-border);border-top:4px solid var(--color-prepper);border-radius:var(--radius-md);padding:var(--space-4) var(--space-5)}
+  .pp-l h3{margin:0 0 .4em;font-size:var(--size-lg);display:flex;gap:.4em;align-items:center}
+  .pp-l ul{margin:0 0 .6em;padding-left:1.1em}
+  .pp-l li{margin:.25em 0;font-size:var(--size-sm)}
   .pp-row{display:flex;gap:var(--space-3);flex-wrap:wrap;margin-top:var(--space-6)}
 </style>

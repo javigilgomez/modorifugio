@@ -19,9 +19,13 @@ faq:
     a: "Con calma, sincerità e parole adatte alla loro età. Dai loro dei compiti (responsabile delle torce, della radio) e mantenete le routine. I bambini imitano il livello di stress degli adulti."
 fuentes:
   - { nombre: "Commissione europea: preparazione inclusiva (nov. 2026)", url: "https://ec.europa.eu/commission/presscorner/api/files/document/print/it/ip_26_2324/IP_26_2324_IT.pdf" }
-actualizado: 2026-11-22
+actualizado: 2026-12-10
 ---
 
 ## Chi dipende da una presa
 
 Se in casa qualcuno usa ossigeno, ventilatore polmonare, CPAP, aspiratore per secrezioni o una carrozzina elettrica, il blackout smette di essere un fastidio. Tieni un piano scritto: quale batteria o alimentazione di riserva c'è e quanto dura, chi chiamare e quando avvisare il 112. Segnala la situazione al tuo fornitore di energia (è previsto un elenco dei clienti con apparecchiature elettromedicali salvavita) e guarda il [livello avanzato di salute](/preparati/salute-e-primo-soccorso/avanzato/).
+
+## Un piano che tutti conoscono
+
+Il kit serve a poco se, quando succede, nessuno sa dove ritrovarsi o chi va a prendere i bambini. Il [piano di emergenza familiare](/preparati/famiglia/piano-di-emergenza-familiare/) si fa in un pomeriggio: un foglio con i contatti di tutti, due punti di ritrovo, un referente che vive fuori zona e il piano della scuola.

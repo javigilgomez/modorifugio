@@ -79,3 +79,5 @@ actualizado: 2026-11-22
 Gli ordini di evacuazione di solito lasciano pochissimo margine. Chi ha lo zaino pronto esce in cinque minuti; chi non ce l'ha perde tempo prezioso a cercare caricatori e documenti, o esce senza i suoi farmaci.
 
 La chiave è che il tuo [zaino 72 ore](/preparati/zaino-72h/) sia **pronto, a portata di mano e controllato ogni sei mesi**.
+
+Prima ancora dello zaino, conviene che tutta la famiglia sappia dove ritrovarsi e come comunicare se vi trovate separati: è il cuore del [piano di emergenza familiare](/preparati/famiglia/piano-di-emergenza-familiare/).

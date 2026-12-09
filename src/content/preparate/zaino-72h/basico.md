@@ -24,8 +24,6 @@ playbooks: [evacuazione, incendio-boschivo, alluvione, terremoto, eruzione-vulca
 faq:
   - q: "Cos'è il kit 72 ore dell'UE?"
     a: "Nel marzo 2025 la Commissione europea, con la Strategia dell'Unione sulla preparazione, ha invitato la popolazione ad avere scorte essenziali per almeno 72 ore. Ogni Paese ne precisa il contenuto; la base comune è acqua, cibo, luce, radio, kit di primo soccorso, farmaci, documenti e contanti."
-  - q: "Quanto deve pesare lo zaino?"
-    a: "Abbastanza poco da poterlo portare a piedi per un bel pezzo. Come riferimento, un adulto deve riuscire a portarlo comodamente per un'ora; per la maggior parte delle persone significa non superare gli 8–10 kg."
   - q: "Cosa mettere nello zaino di emergenza?"
     a: "Acqua (2-3 litri), cibo che non richiede cottura per 3 giorni, torcia frontale con pile, una radio a pile o a manovella, power bank, mini kit di primo soccorso con i farmaci personali, copie dei documenti, contanti, vestiti di ricambio, coperta isotermica e fischietto. La lista completa per categoria è qui sopra."
   - q: "Quanto deve pesare uno zaino di emergenza?"
@@ -37,7 +35,7 @@ faq:
 fuentes:
   - { nombre: "Commissione europea: Strategia dell'Unione sulla preparazione", url: "https://ec.europa.eu/commission/presscorner/detail/it/ip_25_856" }
   - { nombre: "Io non rischio: buone pratiche", url: "https://www.iononrischio.gov.it/it/" }
-actualizado: 2026-12-06
+actualizado: 2026-12-10
 ---
 
 ## Casa o zaino: non sono la stessa cosa
@@ -68,6 +66,8 @@ La lista qui sopra è il minimo. Per un adulto, in pratica, lo zaino si organizz
 | Altro | Coltellino multiuso, nastro americano, sacchetti, mappa cartacea, piano familiare | 1 set |
 
 Per scegliere i singoli prodotti guarda la [torcia frontale](/indispensabili/torce-frontali/) e il [filtro per l’acqua](/indispensabili/filtri-acqua/) più adatti.
+
+Nello zaino metti anche una copia del [piano di emergenza familiare](/preparati/famiglia/piano-di-emergenza-familiare/): contatti, punti di ritrovo e referente fuori zona, su carta.
 
 ## Cosa non mettere nello zaino
 

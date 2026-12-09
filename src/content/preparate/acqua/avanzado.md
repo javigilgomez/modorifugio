@@ -1,6 +1,6 @@
 ---
-title: "Acqua potabile in emergenza (livello avanzato): scorta per 2 settimane e filtri"
-description: "Acqua potabile in emergenza per più di 3 giorni: scorta per 14 giorni, come ruotarla, potabilizzarla con calore, cloro o filtri e quali fonti alternative usare."
+title: "Scorta d'acqua per 2 settimane: taniche, acqua a lunga conservazione e filtri"
+description: "Livello avanzato: quanta acqua tenere per 14 giorni, taniche e acqua a lunga conservazione, come ruotarla, due metodi per potabilizzarla e le fonti alternative in casa."
 categoria: acqua
 nivel: avanzado
 resumen: "Passa da 3 giorni a 2 settimane con taniche per alimenti a rotazione, tieni almeno due metodi per potabilizzare (bollire e filtro da 0,1 µm) e individua fonti d'acqua alternative."
@@ -25,7 +25,7 @@ faq:
 fuentes:
   - { nombre: "OMS: acqua potabile", url: "https://www.who.int/news-room/fact-sheets/detail/drinking-water" }
   - { nombre: "Ministero della Salute", url: "https://www.salute.gov.it/" }
-actualizado: 2026-12-06
+actualizado: 2026-12-10
 ---
 
 ## Dimensiona la tua scorta
@@ -44,14 +44,7 @@ Aggiungi l'acqua per gli animali e un margine del 20 % per l'estate. Se ti manca
 2. **Filtrare.** I filtri a membrana da 0,1 µm trattengono batteri e protozoi. Non trattengono virus né sostanze chimiche. Se l'acqua viene da una zona alluvionata, filtra e poi disinfetta.
 3. **Disinfettare con il cloro.** Solo prodotti che in etichetta indicano l'uso per l'acqua da bere, senza detergenti né profumi, seguendo la dose riportata e aspettando il tempo indicato (di solito 30 minuti).
 
-## Fonti alternative in un'emergenza lunga
-
-- Lo **scaldabagno**.
-- L'acqua rimasta nelle **tubature**: apri il rubinetto più basso della casa con la valvola generale chiusa.
-- La **pioggia** raccolta (per WC e pulizie; da bere solo se trattata).
-- I punti di **distribuzione** (autobotti) attivati dalle autorità: tieni taniche pieghevoli per raccoglierla.
-
-## Acqua potabile in emergenza: quale metodo scegliere
+## Potabilizzare: quale metodo scegliere
 
 | Metodo | Cosa elimina | Cosa non elimina | Quando usarlo |
 |---|---|---|---|
@@ -60,12 +53,15 @@ Aggiungi l'acqua per gli animali e un margine del 20 % per l'estate. Se ti manca
 | Disinfettante al cloro | Batteri e (con il tempo giusto) la maggior parte dei virus | Alcuni parassiti molto resistenti e le sostanze chimiche | Come riserva leggera |
 | Filtro + bollitura | Quasi tutto, tranne le sostanze chimiche | Sostanze chimiche | L’acqua di fonti dubbie |
 
-La regola: **due metodi diversi**. Se il primo si rompe o finisce il combustibile, hai il secondo. Per scegliere un filtro leggi la [guida ai filtri per l’acqua](/indispensabili/filtri-acqua/); per i contenitori e la rotazione, la [guida alla conservazione](/indispensabili/conservare-acqua/).
+La regola: **due metodi diversi**. Se il primo si rompe o finisce il combustibile, hai il secondo. Dosi, tempi ed errori da evitare sono spiegati passo per passo nella guida [come rendere potabile l’acqua in emergenza](/preparati/acqua/come-rendere-potabile-acqua/). Per scegliere un filtro leggi la [guida ai filtri per l’acqua](/indispensabili/filtri-acqua/); per i contenitori e la rotazione, la [guida alla conservazione](/indispensabili/conservare-acqua/).
 
 ## Fonti alternative in un’emergenza lunga
 
 - Scaldabagno (dopo aver chiuso l’ingresso dell’acqua e staccato la corrente).
 - Pioggia raccolta con teli puliti: va filtrata e poi bollita o disinfettata prima di berla.
 - Fiumi, laghi e pozzi: solo con filtro e bollitura, e mai se c’è sospetto di contaminazione chimica.
+- L'acqua rimasta nelle **tubature**: apri il rubinetto più basso della casa con la valvola generale chiusa.
+- I punti di **distribuzione** (autobotti) attivati dalle autorità: tieni taniche pieghevoli per raccoglierla.
+- Mai l'acqua dei **termosifoni** o del circuito della caldaia: contiene additivi e non è potabile.
 
 Se vuoi ripartire dalle basi, c’è il [livello base](/preparati/acqua/); se ti serve un piano per più persone, la [lista prepper](/preparati/acqua/prepper/).

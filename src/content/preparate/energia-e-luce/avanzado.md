@@ -1,5 +1,5 @@
 ---
-title: "Energia di emergenza avanzata: power station, pannelli solari e UPS"
+title: "Power station per blackout: come dimensionarla, pannelli solari e UPS"
 description: "Come scegliere e dimensionare una power station portatile e i pannelli solari per un blackout: calcolo dei Wh, quali apparecchi puoi tenere accesi e per quanto, e alternative come UPS o generatore."
 categoria: energia-e-luce
 nivel: avanzado
@@ -17,7 +17,7 @@ comparativas: [power-station-portatili, power-bank]
 playbooks: [blackout, ondata-di-calore, ondata-di-freddo, internet-down-globale]
 faq:
   - q: "Una power station può tenere acceso il frigo?"
-    a: "Sì, se ha capacità e potenza sufficienti. Guarda l'etichetta energetica del frigo (kWh/anno) e dividi per 365 per conoscere il consumo giornaliero approssimativo. Molti frigoriferi moderni consumano circa 0,5–1,5 kWh al giorno. Serve una power station da almeno 1 kWh per un giorno intero, oppure collegarlo a intervalli."
+    a: "Sì, se ha capacità e potenza sufficienti. Guarda l'etichetta energetica del frigo (kWh/anno) e dividi per 365 per conoscere il consumo giornaliero approssimativo. Molti frigoriferi moderni consumano circa 0,5–1,5 kWh al giorno. Serve una power station da almeno 1 kWh per un giorno intero, oppure collegarlo a intervalli. Se il frigo resta spento, la guida <a href=\"/preparati/cibo/frigorifero-congelatore-blackout/\">frigo e congelatore durante un blackout</a> ti dice cosa salvare."
   - q: "Power station o generatore a benzina?"
     a: "La power station si usa in casa, non fa rumore né fumi e si ricarica col sole. Il generatore dà più energia, ma si può usare solo all'aperto, lontano dalle finestre, per il rischio di monossido di carbonio, e non va mai collegato all'impianto di casa senza un commutatore installato da un elettricista."
   - q: "Perché LiFePO4?"
@@ -25,7 +25,7 @@ faq:
 fuentes:
   - { nombre: "EcoFlow: specifiche serie RIVER 2", url: "https://www.ecoflow.com/it/river-2-portable-power-station" }
   - { nombre: "WattLong: specifiche di 30 power station", url: "https://wattlong.com/models/" }
-actualizado: 2026-11-22
+actualizado: 2026-12-10
 ---
 
 ## Passo 1: calcola i consumi

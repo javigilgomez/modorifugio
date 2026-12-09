@@ -71,4 +71,22 @@ const equipo = defineCollection({
   }),
 });
 
-export const collections = { playbooks, preparate, equipo };
+// Guide di approfondimento: articoli lunghi sotto /preparati/<categoria>/<slug>/
+const guide = defineCollection({
+  loader: glob({ pattern: '*.md', base: './src/content/guide' }),
+  schema: z.object({
+    title: z.string(), // <title> SEO
+    h1: z.string(),
+    description: z.string(),
+    categoria: z.string(),
+    resumen: z.string(),
+    enBreve: z.array(z.string()).default([]),
+    correlati: z.array(z.object({ t: z.string(), href: z.string() })).default([]),
+    playbooks: z.array(z.string()).default([]),
+    faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
+    fuentes: z.array(fuente).default([]),
+    actualizado: z.coerce.date(),
+  }),
+});
+
+export const collections = { playbooks, preparate, equipo, guide };

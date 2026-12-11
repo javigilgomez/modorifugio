@@ -107,13 +107,13 @@ export const PRODUCTOS: Producto[] = [
   },
   // ---------- Frontali ----------
   {
-    id: 'petzl-actik-core', nombre: 'Petzl ACTIK CORE', marca: 'Petzl', tipo: 'Torcia frontale', nivel: 'basico',
-    resumen: 'Ricaricabile (batteria CORE inclusa) e compatibile con 3 pile AAA: non ti lascia a piedi se non c’è modo di ricaricare.',
-    specs: [['Potenza', '625 lm (450 lm con AAA)'], ['Batteria', 'CORE 1.250 mAh o 3 AAA'], ['Autonomia', '100 h a 7 lm · 2 h al massimo'], ['Tenuta', 'IPX4'], ['Peso', '88 g']],
-    pros: ['Sistema ibrido batteria/pile', 'Luce rossa per non abbagliare', 'Ottima autonomia in modalità bassa'],
-    contras: ['Cavo di ricarica non incluso', 'Prezzo superiore alle frontali a pile'],
+    id: 'petzl-actik-core', nombre: 'Petzl ACTIK', marca: 'Petzl', tipo: 'Torcia frontale', nivel: 'basico',
+    resumen: 'Frontale da 450 lumen che funziona con 3 pile AAA (incluse) ed è compatibile con la batteria ricaricabile Petzl CORE: se manca la corrente, la alimenti con le pile che hai in casa.',
+    specs: [['Potenza', '450 lm'], ['Alimentazione', '3 pile AAA incluse, oppure batteria ricaricabile CORE (non inclusa)'], ['Illuminazione', '3 livelli di luce bianca'], ['Peso', '98 g (produttore)'], ['Valutazione su Amazon', '4,5 su 5 con oltre 500 recensioni (11/12/2026)']],
+    pros: ['Sistema ibrido HYBRID CONCEPT: pile o batteria ricaricabile', 'Funzione LOCK contro le accensioni accidentali nello zaino', 'La custodia la trasforma in una piccola lanterna'],
+    contras: ['La batteria ricaricabile CORE si compra a parte', 'Prezzo superiore alle frontali a pile più semplici'],
     idealPara: 'La frontale di casa e dello zaino di evacuazione.',
-    amazonQuery: 'Petzl Actik Core', asin: 'B0FHJRVP3T', fuente: 'https://www.petzl.com/IT/it/Sport/Lampade-frontali/ACTIK-CORE', destacado: 'Va bene per quasi tutto',
+    amazonQuery: 'Petzl Actik lampada frontale 450 lumen', asin: 'B09X9H3XVV', fuente: 'https://www.amazon.it/dp/B09X9H3XVV', destacado: 'Va bene per quasi tutto',
   },
   {
     id: 'bd-spot-400', nombre: 'Black Diamond Spot 400', marca: 'Black Diamond', tipo: 'Torcia frontale', nivel: 'basico',
@@ -271,7 +271,7 @@ export const PRODUCTOS: Producto[] = [
     pros: ['Leggerissimo, entra in qualsiasi tasca', 'Si avvita su borracce standard', 'Ben valutato (circa 690 recensioni, 4,6 stelle)'],
     contras: ['Il produttore non indica che elimini virus o sostanze chimiche', 'Va risciacquato (controlavaggio) e asciugato dopo l’uso'],
     idealPara: 'Escursionisti, campeggiatori e chiunque voglia un filtro nello zaino di emergenza.',
-    amazonQuery: 'LifeStraw Peak Series Solo filtro acqua', asin: 'B0C62WZ2WY', fuente: 'https://www.amazon.it/dp/B0C62WZ2WY',
+    amazonQuery: 'LifeStraw Peak Series Solo filtro acqua', asin: 'B0CVJ1ZNCK', fuente: 'https://www.amazon.it/dp/B0CVJ1ZNCK',
   },
   {
     id: 'rocam-radio-manovella', nombre: 'ROCAM CR1030, radio a manovella e solare', marca: 'ROCAM', tipo: 'Radio di emergenza', nivel: 'basico',
@@ -293,13 +293,13 @@ export const PRODUCTOS: Producto[] = [
     amazonQuery: 'ROCAM CR1030DAB radio DAB+ manovella', asin: 'B0FLQ1B7GG', fuente: 'https://www.amazon.it/dp/B0FLQ1B7GG', destacado: 'La più completa',
   },
   {
-    id: 'philips-tar1609', nombre: 'Philips TAR1609, radio FM/AM con manovella e solare', marca: 'Philips', tipo: 'Radio di emergenza', nivel: 'basico',
-    resumen: 'Radio analogica FM/AM di un marchio noto: batteria interna ricaricabile, manovella, pannello solare e pile AAA, con uscita USB per dare una carica d’emergenza al telefono.',
-    specs: [['Bande', 'FM · AM, sintonia analogica'], ['Ricarica', 'Manovella, solare, 3 pile AAA (non incluse)'], ['Extra', 'Torcia LED, allarme SOS con luce stroboscopica, uscita USB-A'], ['Valutazione su Amazon', '4,7 su 5 con circa 330 recensioni (6/12/2026)']],
-    pros: ['Riceve anche l’AM, che nei kit si trova sempre meno', 'Marchio conosciuto e valutazione alta', 'Sintonia analogica con manopole semplici da usare anche al buio'],
-    contras: ['Niente DAB+', 'Capacità della batteria non indicata chiaramente nella scheda', 'Il telefono si carica poco: serve un power bank vero'],
+    id: 'philips-tar1609', nombre: 'Philips TAR1609E, radio FM/AM con manovella e solare', marca: 'Philips', tipo: 'Radio di emergenza', nivel: 'basico',
+    resumen: 'Radio analogica FM/AM di un marchio noto: batteria interna ricaricabile da 2.600 mAh, manovella, pannello solare e pile AAA, con uscita USB per dare una carica d’emergenza al telefono.',
+    specs: [['Bande', 'FM · AM, sintonia analogica'], ['Batteria', 'Li-ion 3,7 V / 2.600 mAh, fino a 32 h di ascolto (scheda)'], ['Ricarica', 'USB-C, manovella, solare, 3 pile AAA (non incluse)'], ['Extra', 'Torcia LED, sirena SOS con luce stroboscopica, uscita USB-A'], ['Peso', '390 g']],
+    pros: ['Riceve anche l’AM, che nei kit si trova sempre meno', 'Marchio conosciuto, con ricarica USB-C', 'Sintonia analogica con manopole semplici da usare anche al buio'],
+    contras: ['Niente DAB+', 'Scheda recente su Amazon.it, ancora con poche recensioni', 'Il telefono si carica poco: serve un power bank vero'],
     idealPara: 'Chi cerca una radio semplice da usare, di un marchio noto, per il kit base.',
-    amazonQuery: 'Philips TAR1609 radio emergenza', asin: 'B0DFVRT79C', fuente: 'https://www.amazon.it/dp/B0DFVRT79C', destacado: 'Semplice e di marca',
+    amazonQuery: 'Philips TAR1609E radio emergenza', asin: 'B0HJHVJF9G', fuente: 'https://www.amazon.it/dp/B0HJHVJF9G', destacado: 'Semplice e di marca',
   },
   {
     id: 'prunus-j366', nombre: 'PRUNUS J-366, radio FM/AM/onde corte a manovella', marca: 'PRUNUS', tipo: 'Radio di emergenza', nivel: 'avanzado',
@@ -439,6 +439,52 @@ export const PRODUCTOS: Producto[] = [
     idealPara: 'La stanza dove la famiglia passa un blackout invernale.',
     amazonQuery: 'Blukar lampada campeggio ricaricabile 60 LED', asin: 'B09XXQC2K3', fuente: 'https://www.amazon.it/dp/B09XXQC2K3',
   },
+  // ---------- Dispensa a lungo termine (conserve): verificati su Amazon.it (11/12/2026) ----------
+  {
+    id: 'westmark-apriscatole-professionale', nombre: 'Westmark apriscatole professionale', marca: 'Westmark', tipo: 'Apriscatole manuale', nivel: 'basico',
+    resumen: 'Un apriscatole manuale robusto, pensato anche per uso commerciale e per lattine grandi: niente corrente, niente pile, e regge centinaia di aperture.',
+    specs: [['Tipo', 'Manuale, a manopola'], ['Uso', 'Anche lattine di grandi dimensioni (produttore)'], ['Valutazione su Amazon', '4,5 su 5 con oltre 1.400 recensioni (11/12/2026)']],
+    pros: ['Funziona senza elettricità', 'Più solido dei modelli da pochi euro', 'Adatto anche alle latte grandi da ristorazione'],
+    contras: ['Più caro di un apriscatole base', 'Lavalo e asciugalo a mano perché la lama duri'],
+    idealPara: 'Una dispensa da 250 lattine: un apriscatole rotto è un problema serio. Tienine due.',
+    amazonQuery: 'Westmark apriscatole professionale', asin: 'B00154EEAW', fuente: 'https://www.amazon.it/dp/B00154EEAW',
+  },
+  {
+    id: 'garronda-secchio-30l', nombre: 'Garronda secchio con coperchio 30 L per alimenti', marca: 'Garronda', tipo: 'Secchio per alimenti', nivel: 'avanzado',
+    resumen: 'Secchio in plastica da 30 litri con coperchio, venduto per la conservazione di prodotti alimentari: per spostare riso, pasta, farina e avena dal sacchetto a un contenitore chiuso.',
+    specs: [['Capacità', '30 L'], ['Uso', 'Conservazione di prodotti alimentari (produttore)'], ['Valutazione su Amazon', '4,5 su 5 con oltre 500 recensioni (11/12/2026)']],
+    pros: ['Protegge da umidità, luce e insetti', 'Impilabile in cantina o ripostiglio', 'Ci stanno circa 20 kg di riso (indicativo)'],
+    contras: ['Pieno di riso supera i 20 kg: mettilo in basso', 'Per legumi e farina aggiungi una bustina assorbiumidità e aprilo poco'],
+    idealPara: 'La base secca della dispensa: riso, pasta e avena al riparo per anni.',
+    amazonQuery: 'Garronda secchio coperchio 30 L alimenti', asin: 'B0CXHTMFQ5', fuente: 'https://www.amazon.it/dp/B0CXHTMFQ5',
+  },
+  {
+    id: 'bingohive-organizer-lattine', nombre: 'BingoHive organizer lattine per dispensa a 3 livelli', marca: 'BingoHive', tipo: 'Organizer per lattine', nivel: 'avanzado',
+    resumen: 'Scaffale componibile a rampe inclinate: carichi le lattine da dietro ed escono davanti, così la più vecchia si consuma per prima (FIFO) senza spostare niente.',
+    specs: [['Formato', '3 livelli, componibile'], ['Funzione', 'Rotazione automatica FIFO'], ['Valutazione su Amazon', '4,3 su 5 con oltre 170 recensioni (11/12/2026)']],
+    pros: ['Rotazione FIFO automatica', 'Vedi a colpo d’occhio cosa manca', 'Componibile'],
+    contras: ['Non adatto a barattoli molto alti o vasetti di vetro grandi', 'Plastica: per centinaia di lattine servono anche scaffali robusti'],
+    idealPara: 'Lo strato di conserve che usi ogni settimana, in cucina o in dispensa.',
+    amazonQuery: 'organizer lattine dispensa 3 livelli componibile', asin: 'B0FJFQVYC1', fuente: 'https://www.amazon.it/dp/B0FJFQVYC1',
+  },
+  {
+    id: 'multicentrum-adulti-90', nombre: 'Multicentrum Adulti, multivitaminico (90 compresse)', marca: 'Multicentrum', tipo: 'Multivitaminico', nivel: 'avanzado',
+    resumen: 'Integratore multivitaminico e multiminerale con vitamine del gruppo B, C e D e minerali: un’assicurazione economica contro le carenze tipiche di una dieta di conserve.',
+    specs: [['Formato', '90 compresse (circa 3 mesi a 1 al giorno)'], ['Contiene', 'Vitamine B, C, D e minerali (produttore)'], ['Valutazione su Amazon', '4,6 su 5 con oltre 4.000 recensioni (11/12/2026)']],
+    pros: ['Copre vitamina C e D, i buchi più seri della dispensa', 'Compresse piccole e stabili all’asciutto'],
+    contras: ['Non sostituisce una dieta varia', 'Per 6 mesi servono due confezioni; controlla la scadenza e ruotale'],
+    idealPara: 'Chi tiene una dispensa di 6 mesi e vuole chiudere il buco di vitamina C e D.',
+    amazonQuery: 'Multicentrum Adulti 90 compresse', asin: 'B01MU4E73A', fuente: 'https://www.amazon.it/dp/B01MU4E73A',
+  },
+  {
+    id: 'disano-latte-polvere-1kg', nombre: 'Disano latte intero in polvere istantaneo (1 kg)', marca: 'Disano', tipo: 'Latte in polvere', nivel: 'avanzado',
+    resumen: 'Latte intero in polvere in confezione da 1 kg: calcio, proteine e calorie che durano mesi senza frigorifero, da bere, per cucinare o per il porridge.',
+    specs: [['Formato', '1 kg'], ['Tipo', 'Latte intero in polvere istantaneo'], ['Valutazione su Amazon', '4,6 su 5 con oltre 200 recensioni (11/12/2026)']],
+    pros: ['Calcio e proteine per mesi', 'Occupa poco spazio', 'Utile anche per caffè, cacao e dolci'],
+    contras: ['Una volta aperto prende umidità: travasalo in un barattolo ermetico', 'Serve acqua potabile per ricostituirlo'],
+    idealPara: 'Il latticino della dispensa lunga: circa 30–35 g al giorno a persona, 6 kg in sei mesi.',
+    amazonQuery: 'latte intero in polvere 1 kg', asin: 'B09RWZPGVK', fuente: 'https://www.amazon.it/dp/B09RWZPGVK',
+  },
 ];
 
 export const prodById = (id: string) => {
@@ -470,6 +516,14 @@ export const TIPO_PHOTO: Record<string, { key: string; alt: string }> = {
   'Coltellino multiuso': { key: 'prod-navaja', alt: 'Coltellino multiuso, immagine generica senza marchio' },
   'Rilevatore di monossido di carbonio': { key: 'prod-co', alt: 'Rilevatore di monossido di carbonio con display, immagine generica senza marchio' },
 };
+// Tipi della dispensa di conserve: senza illustrazione propria per ora; usano la scatola generica con un alt specifico.
+Object.assign(TIPO_PHOTO, {
+  'Apriscatole manuale': { key: 'prod-generico', alt: 'Apriscatole manuale generico, illustrazione senza marchio' },
+  'Secchio per alimenti': { key: 'prod-generico', alt: 'Secchio con coperchio per alimenti, illustrazione senza marchio' },
+  'Organizer per lattine': { key: 'prod-generico', alt: 'Organizer per lattine da dispensa, illustrazione senza marchio' },
+  'Multivitaminico': { key: 'prod-generico', alt: 'Multivitaminico in compresse, illustrazione senza marchio' },
+  'Latte in polvere': { key: 'prod-generico', alt: 'Latte in polvere in confezione, illustrazione senza marchio' },
+});
 const GENERIC_PHOTO = { key: 'prod-generico', alt: 'Prodotto generico, immagine senza marca' };
 const tipiSenzaFoto = [...new Set(PRODUCTOS.map((p) => p.tipo))].filter((t) => !TIPO_PHOTO[t]);
 if (tipiSenzaFoto.length) {

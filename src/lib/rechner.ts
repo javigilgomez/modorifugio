@@ -135,7 +135,7 @@ export const ITEMS: Item[] = [
   { id: 'g-nahtstr', cat: 'gesundheit', lv: 3, name: 'Strip per suture, forbici e materiale di medicazione (scorta)', u: ['set', 'set'], q: () => 1, query: 'strip suture forbici medicazione set' },
 
   // ───────── Luce
-  { id: 'l-stirn', cat: 'licht', lv: 1, name: 'Lampada frontale (LED)', u: ['pz', 'pz'], q: (x) => x.A + x.K, query: 'lampada frontale LED Petzl Black Diamond Ledlenser', asin: 'B0FHJRVP3T', note: 'Mani libere per cucinare, salire le scale e medicarsi.' },
+  { id: 'l-stirn', cat: 'licht', lv: 1, name: 'Lampada frontale (LED)', u: ['pz', 'pz'], q: (x) => x.A + x.K, query: 'lampada frontale LED Petzl Black Diamond Ledlenser', asin: 'B09X9H3XVV', note: 'Mani libere per cucinare, salire le scale e medicarsi.' },
   { id: 'l-laterne', cat: 'licht', lv: 1, name: 'Lanterna LED da campeggio (luce ambiente)', u: ['pz', 'pz'], q: (x) => Math.max(1, x.P / 3), query: 'lanterna campeggio LED a pile' },
   { id: 'l-aa', cat: 'licht', lv: 1, name: 'Pile AA, confezione da 24', u: ['confezione', 'confezioni'], q: (x) => x.P * x.D / 16, query: 'pile AA 24 pezzi alcaline' },
   { id: 'l-aaa', cat: 'licht', lv: 1, name: 'Pile AAA, confezione da 24', u: ['confezione', 'confezioni'], q: () => 1, query: 'pile AAA 24 pezzi alcaline' },

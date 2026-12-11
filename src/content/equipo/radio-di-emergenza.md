@@ -38,7 +38,7 @@ actualizado: 2026-12-06
 
 ## La nostra scelta rapida
 
-- **Per qualsiasi casa:** [Philips TAR1609](#p-philips-tar1609) o [ROCAM CR1030](#p-rocam-radio-manovella): FM e AM, manovella, solare e USB, con valutazioni alte su Amazon.it.
+- **Per qualsiasi casa:** [Philips TAR1609E](#p-philips-tar1609) o [ROCAM CR1030](#p-rocam-radio-manovella): FM e AM, manovella, solare e USB; la ROCAM con valutazioni alte su Amazon.it.
 - **Se hai il DAB+ e vuoi più batteria:** [ROCAM CR1030DAB](#p-rocam-cr1030dab), con 12.000 mAh e pile AAA di riserva.
 - **Per lo zaino:** [PRUNUS J-366](#p-prunus-j366), 242 g e con le onde corte, oppure la [Philips TAR1509](#p-philips-tar1509) a pile.
 

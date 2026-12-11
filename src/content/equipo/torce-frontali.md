@@ -1,6 +1,6 @@
 ---
 title: "Torcia frontale"
-description: "Quale torcia frontale tenere nel kit di emergenza: Petzl ACTIK CORE, Black Diamond Spot 400 e Ledlenser MH5. Lumen, autonomia, pile e resistenza all'acqua."
+description: "Quale torcia frontale tenere nel kit di emergenza: Petzl ACTIK, Black Diamond Spot 400 e Ledlenser MH5. Lumen, autonomia, pile e resistenza all'acqua."
 photo: energia2
 nivel: basico
 categoria: energia-e-luce
@@ -15,14 +15,14 @@ faq:
   - q: "Quanti lumen mi servono?"
     a: "Per muoverti in casa 100–200 lumen bastano e avanzano. Le modalità da 400–600 lumen servono per cercare qualcosa lontano o all'aperto, ma consumano molta batteria."
 fuentes:
-  - { nombre: "Petzl: ACTIK CORE", url: "https://www.petzl.com/IT/it/Sport/Lampade-frontali/ACTIK-CORE" }
+  - { nombre: "Petzl: ACTIK (scheda su Amazon.it)", url: "https://www.amazon.it/dp/B09X9H3XVV" }
   - { nombre: "Ledlenser: MH5", url: "https://ledlenser.co.uk/products/mh5" }
 actualizado: 2026-11-22
 ---
 
 ## La nostra scelta rapida
 
-- **Buona per quasi tutto:** Petzl ACTIK CORE, ricaricabile e compatibile con pile AAA.
+- **Buona per quasi tutto:** Petzl ACTIK, a pile AAA e compatibile con la batteria ricaricabile CORE.
 - **Ottimo rapporto qualità-prezzo e da tenere in un cassetto:** Black Diamond Spot 400 con pile al litio.
 - **Una per tutto:** Ledlenser MH5, frontale e torcia a mano.
 

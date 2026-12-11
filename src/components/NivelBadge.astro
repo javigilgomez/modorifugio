@@ -1,0 +1,21 @@
+---
+/**
+ * Badge di livello riutilizzabile (Base / Avanzato / Prepper) per guide e articoli.
+ * Usa le classi .badge--basic / --advanced / --prepper già presenti nel sito.
+ * Uso: <NivelBadge nivel="prepper" /> · <NivelBadge nivel="prepper" compact /> (schede/elenchi)
+ */
+import Icon from './Icon.astro';
+interface Props { nivel?: 'basico' | 'avanzado' | 'prepper'; compact?: boolean }
+const { nivel, compact = false } = Astro.props;
+const M = {
+  basico: { cls: 'badge--basic', icon: 'circle-dot', full: 'Livello base', short: 'Base' },
+  avanzado: { cls: 'badge--advanced', icon: 'layers', full: 'Livello avanzato', short: 'Avanzato' },
+  prepper: { cls: 'badge--prepper', icon: 'flame', full: 'Modalità prepper · Livello prepper', short: 'Livello prepper' },
+} as const;
+const m = nivel ? M[nivel] : undefined;
+---
+{m && <span class={`badge nivel-badge ${compact ? 'nivel-badge--c' : ''} ${m.cls}`}><Icon name={m.icon} size={compact ? 12 : 14} /> {compact ? m.short : m.full}</span>}
+<style>
+  .nivel-badge{font-weight:700;letter-spacing:.03em}
+  .nivel-badge--c{display:flex;width:fit-content;margin:0 0 .3em}
+</style>

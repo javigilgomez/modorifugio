@@ -4,6 +4,7 @@ import Base from '../layouts/Base.astro';
 import Breadcrumbs from './Breadcrumbs.astro';
 import Photo from './Photo.astro';
 import Icon from './Icon.astro';
+import NivelBadge from './NivelBadge.astro';
 import Faq from './Faq.astro';
 import Sources from './Sources.astro';
 import ProductBox from './ProductBox.astro';
@@ -35,6 +36,7 @@ const schema = [
     <div class="container phero__inner">
       <Breadcrumbs items={crumbs} />
       <p class="eyebrow"><Icon name={cat.icon} size={16} /> Preparati · {cat.nombre} · Guida</p>
+      {d.nivel && <p class="nivel-top"><NivelBadge nivel={d.nivel} /></p>}
       <h1>{d.h1}</h1>
       <p class="lead">{d.resumen}</p>
     </div>
@@ -43,6 +45,7 @@ const schema = [
   <div class="container section--tight">
     <div class="with-aside">
       <div>
+        {d.nivelNota && <p class="nivelnota" set:html={d.nivelNota} />}
         {d.enBreve.length > 0 && (
           <section class="listbox listbox--adv">
             <h2>In breve</h2>
@@ -107,6 +110,10 @@ const schema = [
   .listbox h2{margin:0 0 .4em}
   .inbreve{margin:0;padding-left:1.2em}
   .inbreve li{margin:.35em 0}
+  .nivel-top{margin:0 0 .5em}
+  .nivelnota{position:relative;margin:calc(-1 * var(--space-16)) 0 var(--space-6);background:var(--color-prepper-bg);color:var(--color-prepper-text);border-left:6px solid var(--color-prepper);border-radius:var(--radius-md);padding:var(--space-4) var(--space-5);box-shadow:var(--shadow-md)}
+  .nivelnota :global(a){color:inherit;font-weight:600}
+  .nivelnota + .listbox{margin-top:0}
   .guideprods{margin-top:var(--space-10)}
   .toc{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-md);padding:var(--space-4) var(--space-5);margin-bottom:var(--space-8)}
   .toc ol{margin:.3em 0 0;padding-left:1.3em}

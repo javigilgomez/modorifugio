@@ -79,6 +79,8 @@ const guide = defineCollection({
     h1: z.string(),
     description: z.string(),
     categoria: z.string(),
+    nivel: z.enum(['basico', 'avanzado', 'prepper']).optional(), // se indicato, la guida mostra il badge di livello accanto al titolo
+    nivelNota: z.string().optional(), // frase sotto l'attacco che spiega il livello (HTML ammesso)
     resumen: z.string(),
     enBreve: z.array(z.string()).default([]),
     correlati: z.array(z.object({ t: z.string(), href: z.string() })).default([]),

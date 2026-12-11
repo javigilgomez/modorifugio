@@ -1,12 +1,13 @@
 ---
-title: "Hard disk e SSD di sopravvivenza: l'archivio offline di famiglia (guida)"
-h1: "L'archivio offline di famiglia: come costruire un SSD o un disco che funziona senza internet"
-description: "Come costruire un archivio digitale per blackout lunghi e interruzioni di internet: tre livelli (microSD da 256 GB, SSD da 1 TB, archivio da 2–4 TB), dimensioni reali dei file Kiwix, mappe d'Italia e d'Europa con Organic Maps e OsmAnd, documenti cifrati, IA locale, SSD o HDD, energia e piano di manutenzione."
+title: "Se internet non torna: l'archivio offline di famiglia su SSD o hard disk (guida)"
+h1: "Se internet non torna più: l'archivio offline di famiglia per continuare a vivere, curare e ricostruire"
+description: "Come costruire un archivio digitale per il giorno in cui internet non torna: il sapere di una famiglia (cure, riparazioni, mappe, documenti) su un SSD o un hard disk: tre livelli (microSD da 256 GB, SSD da 1 TB, archivio da 2–4 TB), dimensioni reali dei file Kiwix, mappe d'Italia e d'Europa con Organic Maps e OsmAnd, documenti cifrati, IA locale, SSD o HDD, energia e piano di manutenzione."
 categoria: comunicazioni
 nivel: prepper
-nivelNota: "<strong>Questo non è il kit da 72 ore.</strong> È un contenuto di <strong>livello prepper</strong>: un archivio digitale di famiglia da costruire in un fine settimana e da verificare ogni sei mesi. Se non hai ancora le basi, comincia dal <a href=\"/inizia-qui/kit-72-ore/\">kit da 72 ore</a> e dalla <a href=\"/preparati/comunicazioni/\">lista base delle comunicazioni</a>."
-resumen: "Quando internet non c'è, il telefono diventa un soprammobile: niente mappe, niente ricerca, niente documenti nel cloud. Un archivio offline su una microSD, un SSD o un disco ti restituisce tre cose: sapere (enciclopedia, guide, manuali), orientarti (mappe) e dimostrare chi sei (documenti di famiglia cifrati). Qui trovi i tre livelli, le dimensioni reali e il piano di manutenzione."
+nivelNota: "<strong>Questo non è il kit da 72 ore.</strong> È un contenuto di <strong>livello prepper</strong> e parte da uno scenario grave: una crisi così estesa che internet non torna per mesi, forse mai più nella forma che conosciamo. Un archivio digitale di famiglia da costruire in un fine settimana e da verificare ogni sei mesi. Se non hai ancora le basi, comincia dal <a href=\"/inizia-qui/kit-72-ore/\">kit da 72 ore</a> e dalla <a href=\"/preparati/comunicazioni/\">lista base delle comunicazioni</a>."
+resumen: "Se la rete cade e non si rialza, tutto ciò che vive nel cloud sparisce con lei: le mappe, la ricerca, i referti, perfino la prova di chi sei. Quello che resta è ciò che hai già in mano. Un archivio offline su una microSD, un SSD o un disco ti lascia tre cose: sapere (cure, riparazioni, agricoltura, manuali), orientamento (mappe) e identità (documenti di famiglia cifrati). Qui trovi i tre livelli, le dimensioni reali e il piano per tenerlo vivo."
 enBreve:
+  - "<strong>Lo scenario:</strong> non un blackout di un giorno, ma la perdita prolungata o definitiva di internet dopo un evento grave. È improbabile, ma se accade il sapere che non hai già con te non lo recuperi più."
   - "<strong>Tre livelli:</strong> tascabile (microSD o chiavetta da 128–256 GB, circa 50–60 GB di contenuti), famiglia (SSD da 1 TB) e archivio completo (2–4 TB, con una seconda copia)."
   - "<strong>Le dimensioni cambiano molto da una versione all'altra:</strong> Wikipedia in italiano va da circa 3 GB (solo testo ridotto) a circa 25 GB (con immagini); in inglese da 13 GB a circa 119 GB. Scegli la versione, non l'enciclopedia."
   - "<strong>La parte più utile non è l'enciclopedia:</strong> sono i <strong>documenti di famiglia cifrati</strong> (identità, polizze, ricette, referti) e le <strong>mappe offline</strong> già scaricate, perché sono le cose che non puoi cercare dopo."
@@ -61,18 +62,20 @@ productos: [sandisk-extreme-ssd-2tb, lacie-rugged-hdd-2tb-usbc, sandisk-extreme-
 actualizado: 2026-12-11
 ---
 
-Quando internet cade, quello che scompare davvero non è Netflix: è la possibilità di **cercare** una cosa che non sai. Come si ripara un rubinetto che perde, qual è il dosaggio di un farmaco comune, che strada alternativa porta all'ospedale più vicino, dov'è la polizza dell'auto. Un **archivio offline** è una piccola biblioteca che porti con te, già scaricata, e che funziona con un telefono, un tablet o un portatile e un po' di corrente.
+Pensa a uno scenario che speriamo non arrivi mai: un evento così grave (una tempesta solare estrema, un attacco informatico globale, il collasso delle reti elettriche e dei cavi sottomarini) da spegnere internet non per un giorno, ma per mesi, o per sempre. Non sparirebbe solo la comodità. Sparirebbe la **memoria collettiva a cui ci siamo abituati ad appoggiarci**: come si cura una ferita infetta, come si ripara una pompa, come si purifica l'acqua, come si coltiva e si conserva il cibo, dove passa la strada che porta all'ospedale, quale numero di pratica ha la polizza di casa. Nessuna di queste risposte è nella testa di tutti. Quasi tutte sono in rete.
 
-Non è un'idea per esperti. È un lavoro di un fine settimana, con spese contenute, e si adatta a tre livelli diversi di impegno. In questa guida trovi cosa metterci, quanto spazio occupa davvero (con i numeri verificati a dicembre 2026), come proteggerlo e come tenerlo vivo nel tempo.
+Un **archivio offline** è la tua risposta pratica: una piccola biblioteca, già scaricata, che sta in una tasca e si legge con un telefono, un tablet o un portatile e un po' di corrente. Non salverà il mondo. Può fare la differenza, per una famiglia, tra improvvisare al buio e **avere un manuale in mano** quando serve.
 
-> **Cosa NON è.** Non è un sostituto del [kit da 72 ore](/inizia-qui/kit-72-ore/), né della radio a pile o dei contanti: se non hai acqua, cibo e luce, un disco pieno di enciclopedie non ti aiuta il primo giorno. È il livello che viene dopo, per interruzioni lunghe di internet o della corrente.
+È un lavoro di un fine settimana, con spese contenute, in tre livelli. Qui trovi cosa metterci, quanto spazio occupa davvero (numeri verificati a dicembre 2026), come proteggerlo e come tenerlo vivo negli anni, perché un archivio che nessuno controlla smette di funzionare proprio quando serve.
 
-## Prima di comprare: tre domande
+> **Cosa NON è.** Non sostituisce il [kit da 72 ore](/inizia-qui/kit-72-ore/), l'acqua, il cibo, la radio a pile, i contanti o la salute del tuo gruppo: nessun disco ti sfama o ti scalda. È la riserva di **conoscenza** che affianca tutto il resto, e viene dopo le basi. E non è una profezia: è un'assicurazione contro un evento raro, ma di conseguenze enormi.
 
-Prima di scegliere un disco, rispondi a tre domande. Ti dicono quanta capacità serve e cosa conviene scaricare per primo.
+## Prima di comprare: tre domande difficili
 
-1. **Quale emergenza voglio coprire?** Un blackout di una settimana, un'interruzione prolungata di internet (cavi sottomarini, attacco informatico, [tempesta solare](/playbook/tempesta-solare/)), o uno scenario di mesi? Più lungo è lo scenario, più pesano le guide pratiche e meno la cultura generale.
-2. **Chi lo userà?** Se in casa c'è un ragazzo che studia, servono materiali scolastici; se c'è una persona anziana con terapie, servono documenti sanitari e un elenco di farmaci. L'archivio è della famiglia, non solo tuo.
+Prima di scegliere un disco, rispondi onestamente a tre domande. Ti dicono quanta capacità serve e cosa scaricare per primo.
+
+1. **Per quanto tempo devo poter fare a meno della rete?** Una settimana, un inverno, o anni (dopo una [tempesta solare](/playbook/tempesta-solare/) estrema o un [attacco informatico](/playbook/attacco-informatico/) su larga scala)? Più lungo è lo scenario, più pesano le guide pratiche (cure, acqua, cibo, riparazioni) e meno la cultura generale.
+2. **Chi dipende da me?** Se in casa c'è un ragazzo che studia, servono materiali per continuare a imparare; se c'è una persona anziana con terapie, servono documenti sanitari, un elenco dei farmaci e i riferimenti per sostituirli. L'archivio è della famiglia, non solo tuo.
 3. **Con cosa lo leggerò?** Un archivio che non riesci ad aprire non serve. Verifica che esista almeno un dispositivo (portatile, tablet, telefono) che puoi **caricare senza rete** e che sappia leggere il disco.
 
 ## I tre livelli: da una microSD a un archivio da 4 TB
@@ -85,7 +88,7 @@ Prima di scegliere un disco, rispondi a tre domande. Ti dicono quanta capacità 
 
 Come regola, **costruisci il livello 1 per primo e duplicalo**: una microSD costa poco, si fa in un pomeriggio e ne puoi tenere una in zaino, una in auto e una da un parente. Poi, se vuoi, sali di livello.
 
-## Cosa metterci, cartella per cartella (con le dimensioni reali)
+## Cosa deve restare: il sapere, cartella per cartella (con le dimensioni reali)
 
 Le raccolte che seguono sono file **ZIM**, il formato che legge **Kiwix**, un programma gratuito per Windows, macOS, Linux, Android e iOS che apre interi siti web senza connessione. Le dimensioni sono quelle pubblicate nel catalogo di Kiwix a dicembre 2026 e cambiano a ogni nuova edizione: controlla sempre il file prima di scaricarlo.
 
@@ -133,9 +136,9 @@ Due considerazioni pratiche. Primo: la **Wikipedia in inglese** è molto più gr
 - **Audiolibri e libri per bambini** di Liber Liber e altre fonti libere: si contano in qualche GB, e fanno una grande differenza durante una notte senza luce.
 - **Corsi video a pagamento o protetti da diritti**: non copiarli; se vuoi tenerli, usa solo quelli con licenza libera (ad esempio Crash Course, circa 23 GB nel catalogo Kiwix).
 
-## La parte che non puoi scaricare dopo: i documenti di famiglia
+## Ciò che non si può scaricare dopo: chi sei e chi hai
 
-Una regola di questa guida: **se devi scegliere cosa mettere in un archivio piccolo, scegli i tuoi documenti prima dell'enciclopedia.** Wikipedia la trovi ovunque; il codice di una polizza o la scansione di una carta d'identità, no.
+Una regola di questa guida: **se devi scegliere cosa mettere in un archivio piccolo, scegli i tuoi documenti prima dell'enciclopedia.** Wikipedia ne esiste una copia in mille posti; la scansione della tua carta d'identità, il referto di tua madre o il numero di una polizza esistono solo nel tuo archivio. Se le istituzioni dovranno ripartire con carta e penna, chi può dimostrare chi è, di chi è una casa o quali cure segue parte avvantaggiato.
 
 Crea una cartella **famiglia-cifrata** con:
 
@@ -164,7 +167,7 @@ Le mappe sono la parte più utile per un telefono, perché non servono né rete 
 4. Per i **sentieri CAI** e di montagna, molti itinerari segnati sono mappati in OpenStreetMap, con numero e segnavia, ma la copertura varia da zona a zona: confronta sempre con la carta del **CAI** e con una **carta cartacea** della tua zona, che non si scarica e non si guasta.
 5. Segna sulla mappa (con segnalibri e file GPX) i **punti chiave**: ospedale, caserma, area di attesa del piano comunale, fontana, punto di ritrovo della famiglia.
 
-## IA locale: un assistente con la memoria imperfetta
+## IA locale: un assistente di fortuna, con la memoria imperfetta
 
 I modelli linguistici aperti oggi girano anche su un portatile normale, senza connessione, con programmi come **Ollama** o **LM Studio** (entrambi gratuiti per uso personale; controlla la licenza attuale). Per la voce si usano **Whisper** (riconoscimento: i modelli vanno da poche decine di MB a circa 3 GB) e **Piper** (sintesi vocale: le voci pesano alcune decine di MB l'una).
 
@@ -204,9 +207,9 @@ Per ogni installatore salva anche un file di testo con **numero di versione e da
 
 **Formattazione.** Usa **exFAT** se vuoi che il disco si apra su Windows, macOS, Linux, Android e iPad senza programmi in più (supporta file oltre 4 GB). Evita di lasciare il disco cifrato per intero: cifra **solo la cartella dei documenti**, così il resto si legge con qualunque dispositivo, anche quello di un vicino.
 
-## Energia: cosa serve per leggere
+## Energia: senza corrente, una biblioteca chiusa
 
-Un archivio senza corrente è un fermacarte. Pianifica l'energia **prima** dei contenuti:
+Un archivio senza corrente è un fermacarte, e se la rete elettrica non torna dovrai produrti l'energia. Pianifica **prima** i contenuti **e** l'energia:
 
 | Dispositivo | Consumo indicativo | Autonomia con 256 Wh di batteria |
 |---|---|---|
@@ -215,7 +218,7 @@ Un archivio senza corrente è un fermacarte. Pianifica l'energia **prima** dei c
 | Portatile leggero | ≈ 20–45 W | circa 5–10 ore |
 | SSD portatile collegato | ≈ 2–5 W (si somma al portatile) | trascurabile |
 
-Sono stime indicative: misura i tuoi dispositivi con un misuratore di consumo. Una [power station da 256–300 Wh](/preparati/energia-e-luce/powerstation-blackout-casa/) basta per tenere in vita telefono, portatile e disco per un paio di giorni; per più giorni serve un pannello solare o una batteria più grande. Per fare il conto esatto usa il [calcolatore batteria](/strumenti/calcolatore-batteria/). Se il blackout dura mesi, l'archivio fa parte del piano insieme alla [dispensa prepper di 6 mesi](/preparati/cibo/dispensa-prepper-6-mesi-conserve/): a un certo punto serve sapere anche come conservare, riparare e ricostruire.
+Sono stime indicative: misura i tuoi dispositivi con un misuratore di consumo. Una [power station da 256–300 Wh](/preparati/energia-e-luce/powerstation-blackout-casa/) basta per tenere in vita telefono, portatile e disco per un paio di giorni; per più giorni serve un pannello solare o una batteria più grande. Per fare il conto esatto usa il [calcolatore batteria](/strumenti/calcolatore-batteria/). Se la crisi dura mesi o anni, l'archivio fa parte di un piano più grande, insieme alla [dispensa prepper di 6 mesi](/preparati/cibo/dispensa-prepper-6-mesi-conserve/): il cibo ti tiene in vita, ma è il sapere (come conservarlo, coltivarlo, riparare gli attrezzi, curare chi si ammala) a permetterti di non esaurire le scorte. Per un uso prolungato, aggiungi un pannello solare pieghevole: è l'unica fonte che si rinnova.
 
 **Il trucco più utile:** se hai un vecchio tablet, caricalo, **mettilo in modalità aereo**, installa Kiwix e le mappe e tienilo spento in un cassetto. Consuma poco, è già pronto e non dipende dal portatile principale.
 
@@ -248,7 +251,7 @@ Sono stime indicative: misura i tuoi dispositivi con un misuratore di consumo. U
 | **Ogni anno** | Rinnova mappe, Wikipedia e i programmi; copia i file su un supporto nuovo; sostituisci un disco che ha più di 5–6 anni; aggiorna le password |
 | **Dopo ogni evento** | Dopo un blackout o un viaggio, ricontrolla integrità e capienza, e ricarica tutto |
 
-Un buon trucco è fare le verifiche **a date fisse** (il cambio d'ora di marzo e di ottobre, ad esempio) e segnarle sul calendario del telefono.
+Il tempo è il vero nemico di un archivio: se tra cinque anni il disco non si legge, tutto il lavoro è perso. Un buon trucco è fare le verifiche **a date fisse** (il cambio d'ora di marzo e di ottobre, ad esempio) e segnarle sul calendario del telefono.
 
 ## Gli errori più comuni
 
@@ -259,4 +262,8 @@ Un buon trucco è fare le verifiche **a date fisse** (il cambio d'ora di marzo e
 - **Fidarsi dell'IA per la salute:** vale solo come assistente, non come fonte.
 - **Niente energia:** senza una power station o un pannello, il disco da 2 TB non si legge.
 
-L'archivio non sostituisce le tue competenze, ma ti dà un vantaggio concreto: dopo un blackout lungo, chi ha una mappa, un manuale e un documento d'identità sul telefono si muove più in fretta di chi sta cercando una rete che non c'è.
+## Dopo: tramandare, non solo conservare
+
+Se un giorno la rete non tornasse, un archivio così non resterebbe solo tuo. Stampa le pagine più importanti (acqua, primo soccorso, riparazioni di base), insegna ai familiari più giovani dove sta il disco e come si apre, e fai una copia per un vicino di cui ti fidi. Una comunità che ricomincia ha bisogno di sapere, ancora prima che di strumenti.
+
+Non sappiamo se quel giorno arriverà. Sappiamo che la conoscenza, quando è scritta e a portata di mano, è il bene che si perde più in fretta e si ricostruisce più lentamente. Costruirne una copia, e tenerla viva, è tra le cose più utili e meno costose che una famiglia possa fare.

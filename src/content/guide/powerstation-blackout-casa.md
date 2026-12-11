@@ -17,6 +17,7 @@ correlati:
   - { t: "Calcolatore batteria: quanti Wh ti servono", href: "/strumenti/calcolatore-batteria/" }
   - { t: "Blackout in inverno: come scaldarsi senza corrente", href: "/preparati/casa-caldo-e-freddo/blackout-inverno-riscaldamento-senza-corrente/" }
   - { t: "Frigorifero e congelatore durante un blackout", href: "/preparati/cibo/frigorifero-congelatore-blackout/" }
+  - { t: "Archivio offline di famiglia: SSD e disco di sopravvivenza", href: "/preparati/comunicazioni/hard-disk-ssd-sopravvivenza-offline/" }
 playbooks: [blackout, ondata-di-freddo, internet-down-globale]
 faq:
   - q: "Quanti Wh servono per un blackout di 24 ore in casa?"

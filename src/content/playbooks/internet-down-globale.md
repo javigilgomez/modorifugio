@@ -117,3 +117,5 @@ La soluzione non è tecnologica: è **avere un piano su carta**. Numeri annotati
 ## Blackout di internet e blackout elettrico: come si collegano
 
 Spesso internet cade perché manca la corrente: i ripetitori hanno batterie che durano solo alcune ore. Se la causa è un blackout elettrico, segui il [playbook blackout](/playbook/blackout/) e tieni carico un [power bank](/indispensabili/power-bank/) per il telefono.
+
+Per avere mappe, guide e documenti anche senza rete, leggi la guida di livello prepper [hard disk e SSD di sopravvivenza: l'archivio offline di famiglia](/preparati/comunicazioni/hard-disk-ssd-sopravvivenza-offline/).

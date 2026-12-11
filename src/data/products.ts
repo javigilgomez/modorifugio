@@ -485,6 +485,52 @@ export const PRODUCTOS: Producto[] = [
     idealPara: 'Il latticino della dispensa lunga: circa 30–35 g al giorno a persona, 6 kg in sei mesi.',
     amazonQuery: 'latte intero in polvere 1 kg', asin: 'B09RWZPGVK', fuente: 'https://www.amazon.it/dp/B09RWZPGVK',
   },
+  // ---------- Archivio offline (SSD, disco, schede): verificati su Amazon.it (11/12/2026) ----------
+  {
+    id: 'sandisk-extreme-ssd-2tb', nombre: 'SanDisk Extreme SSD portatile 2 TB (IP65)', marca: 'SanDisk', tipo: 'SSD portatile robusto', nivel: 'avanzado',
+    resumen: 'SSD esterno NVMe in involucro di silicone, con protezione contro acqua e polvere dichiarata dal produttore: il disco principale dell’archivio, quello che porti via e usi ogni giorno.',
+    specs: [['Capacità', '2 TB'], ['Protezione', 'IP65 (acqua e polvere), resistente a cadute fino a 3 m (produttore)'], ['Velocità', 'lettura fino a 1.050 MB/s, scrittura fino a 1.000 MB/s'], ['Crittografia', 'hardware AES a 256 bit con password (Windows e macOS)'], ['Valutazione su Amazon', '4,7 su 5 con oltre 3.600 recensioni (11/12/2026)']],
+    pros: ['Nessuna parte meccanica da rovinare con un urto', 'Piccolo come un pacchetto di carte, entra in un marsupio', 'Con un cavo USB-C si collega anche a molti smartphone Android'],
+    contras: ['Da tenere spento non è un archivio eterno: va riacceso e controllato (vedi il piano di manutenzione)', 'Costa più di un disco meccanico di pari capacità'],
+    idealPara: 'Il livello “famiglia” e l’archivio completo: tutto l’archivio in un oggetto da zaino.',
+    amazonQuery: 'SanDisk Extreme SSD portatile 2TB IP65', asin: 'B0C59G53GS', fuente: 'https://www.amazon.it/dp/B0C59G53GS',
+  },
+  {
+    id: 'lacie-rugged-hdd-2tb-usbc', nombre: 'LaCie Rugged hard disk portatile 2 TB (USB-C)', marca: 'LaCie', tipo: 'Hard disk portatile robusto', nivel: 'avanzado',
+    resumen: 'Disco meccanico da 2,5 pollici con paraurti in gomma, per la seconda copia dell’archivio: costa meno al terabyte e non soffre il problema della carica che svanisce delle memorie flash.',
+    specs: [['Capacità', '2 TB'], ['Protezione', 'IP52, cadute fino a 1,2 m (MIL-STD-810F), resistenza allo schiacciamento di 1 t (produttore)'], ['Interfaccia', 'USB-C (USB 3.x)'], ['Crittografia', 'hardware AES a 256 bit con password'], ['Valutazione su Amazon', '4,6 su 5 con oltre 2.300 recensioni (11/12/2026)']],
+    pros: ['Ottimo per la copia “fredda” in un secondo luogo', 'Prezzo per TB più basso dell’SSD', 'Paraurti e struttura rinforzata'],
+    contras: ['Ha parti in movimento: mai urtarlo mentre gira', 'Più lento, più pesante e più assetato di un SSD (si alimenta dalla porta USB)'],
+    idealPara: 'La copia di riserva da tenere in un altro luogo (cassetta, casa di un parente), da accendere ogni 6 mesi.',
+    amazonQuery: 'LaCie Rugged 2TB USB-C hard disk portatile', asin: 'B01N99Q637', fuente: 'https://www.amazon.it/dp/B01N99Q637',
+  },
+  {
+    id: 'sandisk-extreme-microsd-256', nombre: 'SanDisk Extreme microSDXC 256 GB con adattatore SD', marca: 'SanDisk', tipo: 'Scheda microSD', nivel: 'basico',
+    resumen: 'La scheda per il livello “tascabile”: Wikipedia in italiano, mappe d’Italia, guide e documenti in un oggetto grande come un’unghia, da infilare nel portafoglio o nel kit 72 ore.',
+    specs: [['Capacità', '256 GB'], ['Classi', 'A2, U3, V30, UHS-I'], ['Velocità', 'lettura fino a 190 MB/s'], ['Resistenza', 'temperature estreme, acqua, urti e raggi X (produttore)'], ['Valutazione su Amazon', '4,7 su 5 con oltre 122.000 recensioni (11/12/2026)']],
+    pros: ['Costa pochissimo e si duplica facilmente (una copia in zaino, una in macchina)', 'Si legge con lettore USB-C, con molti telefoni Android e con tablet e portatili con slot', 'Include l’adattatore SD'],
+    contras: ['È un contenitore piccolo e facile da perdere: tienila in un astuccio', 'Memoria flash: anche le schede vanno riaccese e verificate'],
+    idealPara: 'Il “kit essenziale” da portare sempre e da duplicare più volte.',
+    amazonQuery: 'SanDisk Extreme microSD 256GB A2 U3', asin: 'B09X7CRKRZ', fuente: 'https://www.amazon.it/dp/B09X7CRKRZ',
+  },
+  {
+    id: 'ugreen-lettore-schede-usbc', nombre: 'UGREEN lettore di schede SD e microSD (USB-C e USB-A)', marca: 'UGREEN', tipo: 'Lettore di schede', nivel: 'basico',
+    resumen: 'Lettore di schede con doppio connettore, USB-C e USB-A: serve per leggere microSD e SD da portatili, tablet e telefoni con porta USB-C.',
+    specs: [['Schede', 'SD, microSD (TF)'], ['Connettori', 'USB-C e USB 3.0 (USB-A)'], ['Corpo', 'alluminio con cappuccio protettivo'], ['Valutazione su Amazon', '4,6 su 5 con oltre 25.000 recensioni (11/12/2026)']],
+    pros: ['Funziona con computer e smartphone senza adattatori in più', 'Compatto: sta nel portachiavi o nell’astuccio della scheda', 'Costa poco: ne puoi tenere due'],
+    contras: ['Il supporto sul telefono dipende dal modello (serve la modalità OTG): provalo prima del blackout', 'Con telefoni senza USB-C serve un adattatore'],
+    idealPara: 'Il ponte tra la scheda microSD e qualsiasi dispositivo che ti resta funzionante.',
+    amazonQuery: 'UGREEN lettore schede SD microSD USB-C USB 3.0', asin: 'B07D1J88CF', fuente: 'https://www.amazon.it/dp/B07D1J88CF',
+  },
+  {
+    id: 'ugreen-custodia-hdd-25', nombre: 'UGREEN custodia rigida per hard disk 2,5" (EVA)', marca: 'UGREEN', tipo: 'Custodia rigida per dischi', nivel: 'basico',
+    resumen: 'Custodia rigida in EVA con imbottitura, descritta dal produttore come impermeabile, con scomparti per disco, cavi e schede: protegge dagli urti e dagli spruzzi, ma non è un contenitore stagno certificato.',
+    specs: [['Misure interne', '16 × 8,5 × 3 cm (produttore)'], ['Materiale', 'EVA rigido con 3 strati di schiuma'], ['Chiusura', 'doppia cerniera'], ['Valutazione su Amazon', '4,6 su 5 con oltre 13.000 recensioni (11/12/2026)']],
+    pros: ['Tiene insieme disco, cavo e lettore di schede', 'Sta in uno zaino o nel kit 72 ore', 'Costa pochissimo'],
+    contras: ['Non è una scatola stagna: per l’acqua mettila dentro un sacchetto ermetico', 'Controlla che il tuo disco rientri nelle misure interne'],
+    idealPara: 'Tenere insieme disco, cavi e schede in un solo oggetto, pronto da prendere nella fuga.',
+    amazonQuery: 'UGREEN custodia rigida hard disk esterno 2.5', asin: 'B072HJ4FTX', fuente: 'https://www.amazon.it/dp/B072HJ4FTX',
+  },
 ];
 
 export const prodById = (id: string) => {
@@ -518,6 +564,11 @@ export const TIPO_PHOTO: Record<string, { key: string; alt: string }> = {
 };
 // Tipi della dispensa di conserve: senza illustrazione propria per ora; usano la scatola generica con un alt specifico.
 Object.assign(TIPO_PHOTO, {
+  'SSD portatile robusto': { key: 'prod-generico', alt: 'SSD portatile robusto, illustrazione senza marchio' },
+  'Hard disk portatile robusto': { key: 'prod-generico', alt: 'Hard disk portatile robusto, illustrazione senza marchio' },
+  'Scheda microSD': { key: 'prod-generico', alt: 'Scheda microSD, illustrazione senza marchio' },
+  'Lettore di schede': { key: 'prod-generico', alt: 'Lettore di schede SD, illustrazione senza marchio' },
+  'Custodia rigida per dischi': { key: 'prod-generico', alt: 'Custodia rigida per dischi, illustrazione senza marchio' },
   'Apriscatole manuale': { key: 'prod-generico', alt: 'Apriscatole manuale generico, illustrazione senza marchio' },
   'Secchio per alimenti': { key: 'prod-generico', alt: 'Secchio con coperchio per alimenti, illustrazione senza marchio' },
   'Organizer per lattine': { key: 'prod-generico', alt: 'Organizer per lattine da dispensa, illustrazione senza marchio' },

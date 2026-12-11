@@ -71,3 +71,5 @@ Un messaggero satellitare tipo inReach invia messaggi e un SOS da qualsiasi punt
 ## Esercitarsi prima
 
 Una radio che non hai mai usato non vale nulla. Riservate un pomeriggio all'anno a una simulazione di comunicazione in famiglia. I radioamatori locali di solito accolgono i principianti a braccia aperte.
+
+Per avere mappe, guide e documenti anche senza rete, leggi la guida di livello prepper [hard disk e SSD di sopravvivenza: l'archivio offline di famiglia](/preparati/comunicazioni/hard-disk-ssd-sopravvivenza-offline/).

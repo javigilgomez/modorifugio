@@ -56,3 +56,5 @@ Fotografa ogni stanza e gli oggetti di valore e conserva le foto cifrate. In cas
 ## Il lato umano
 
 Tieni un taccuino con i numeri importanti, su carta. Quando il telefono muore, i numeri muoiono con lui.
+
+Le scansioni dei documenti, cifrate e duplicate su un disco o una scheda, si organizzano come spiega la guida [archivio offline di famiglia con SSD o disco](/preparati/comunicazioni/hard-disk-ssd-sopravvivenza-offline/).

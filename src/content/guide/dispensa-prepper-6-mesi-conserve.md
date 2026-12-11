@@ -19,6 +19,7 @@ correlati:
   - { t: "Come rendere potabile l'acqua", href: "/preparati/acqua/come-rendere-potabile-acqua/" }
   - { t: "Calcolatore di acqua e cibo", href: "/strumenti/calcolatore-acqua-cibo/" }
   - { t: "Playbook scaffali vuoti", href: "/playbook/scaffali-vuoti/" }
+  - { t: "Archivio offline di famiglia: SSD e disco di sopravvivenza", href: "/preparati/comunicazioni/hard-disk-ssd-sopravvivenza-offline/" }
 playbooks: [scaffali-vuoti, pandemia, blackout, interruzione-idrica]
 faq:
   - q: "Quante calorie servono al giorno in una dispensa di 6 mesi?"

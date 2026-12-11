@@ -127,3 +127,5 @@ La lezione è semplice: **un blackout non è pericoloso di per sé, è pericolos
 > **E se la causa fosse il Sole?** Una grande tempesta solare può provocare blackout regionali e disturbare GPS e radio. Ha il suo piano: [Tempesta solare](/playbook/tempesta-solare/).
 
 > **Frigo e congelatore:** cosa tenere, cosa buttare e come allungare la catena del freddo, alimento per alimento, nella guida [frigorifero e congelatore durante un blackout](/preparati/cibo/frigorifero-congelatore-blackout/).
+
+> **D'inverno:** se il blackout arriva con il freddo e il riscaldamento si ferma, leggi la guida [come tenere calda la casa senza corrente](/preparati/casa-caldo-e-freddo/blackout-inverno-riscaldamento-senza-corrente/).

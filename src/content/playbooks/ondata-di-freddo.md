@@ -85,3 +85,9 @@ actualizado: 2026-11-22
 Ogni inverno in Italia si ripetono le intossicazioni da monossido di carbonio (CO), con decine di morti l'anno. Il CO non ha odore, non si vede e provoca mal di testa, capogiri e sonnolenza prima di far perdere i sensi. Lo producono bracieri, stufe, caldaie non revisionate, barbecue e generatori.
 
 **Un rilevatore di CO costa poco e salva la vita** (come sceglierlo: [guida ai rilevatori di monossido di carbonio](/indispensabili/rilevatore-monossido-carbonio/)). Se suona o qualcuno ha quei sintomi, apri le finestre, esci di casa e chiama il 112.
+
+## Approfondimenti
+
+- [Neve e gelo: come preparare casa e famiglia](/preparati/casa-caldo-e-freddo/neve-e-gelo-casa-famiglia/): checklist su scorte, tubi, caldaia e riscaldamento sicuro.
+- [Blackout in inverno: come tenere calda la casa senza corrente](/preparati/casa-caldo-e-freddo/blackout-inverno-riscaldamento-senza-corrente/): una sola stanza, abiti a strati e niente fiamme libere.
+- [Kit di emergenza in auto per l'inverno](/preparati/casa-caldo-e-freddo/kit-emergenza-auto-inverno/): catene o calze omologate, coperte, pala e cosa fare se resti bloccato.

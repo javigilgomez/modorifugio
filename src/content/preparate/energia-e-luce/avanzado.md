@@ -61,6 +61,8 @@ Un pannello pieghevole da 100–200 W permette di ricaricare durante il giorno. 
 
 Un piccolo UPS (gruppo di continuità) per router e ONT mantiene la connessione durante un'interruzione di corrente locale, purché la rete dell'operatore continui a funzionare. È il miglioramento più economico per chi lavora da casa.
 
+Per scegliere la capacità in base a router, CPAP, frigo e caldaia, con le autonomie realistiche per fascia, leggi anche la guida [power station per blackout in casa: quanti Wh servono](/preparati/energia-e-luce/powerstation-blackout-casa/).
+
 ## Sicurezza
 
 - Non collegare mai una power station o un generatore a una presa di casa per «alimentare l'impianto».

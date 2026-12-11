@@ -157,6 +157,8 @@ Il freddo e il buio insieme sono più duri del solo freddo. Tieni:
 
 Se vuoi ragionare in modo più ampio, la pagina [Casa, caldo e freddo](/preparati/casa-caldo-e-freddo/) ha le liste base, avanzate e per chi vuole arrivare a una settimana senza riscaldamento.
 
+Se stai pensando a una batteria per tenere accesi router, luci o caldaia, nella guida [power station per blackout in casa](/preparati/energia-e-luce/powerstation-blackout-casa/) trovi quanti Wh servono e per quanto tempo.
+
 ## I tre errori che si pagano più cari
 
 1. **Aspettare.** Chi inizia a organizzarsi quando la casa è già a 12 °C, con le mani fredde, lavora male. Muoviti nelle prime ore.

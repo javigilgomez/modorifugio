@@ -142,7 +142,7 @@ Se qualcosa si è guastato:
 Se in casa c'è chi conserva **farmaci da frigorifero** (insulina, alcuni colliri, vaccini) o se i blackout nella tua zona sono frequenti, ha senso pensare a una fonte di energia di riserva.
 
 - **Farmaci.** Chiedi al medico o al farmacista per quanto tempo il tuo farmaco resiste fuori dal frigo e tieni una piccola borsa termica con siberini dedicata.
-- **Power station.** Una power station può alimentare un frigorifero, ma deve reggere il picco di avvio del compressore e avere abbastanza capacità per le ore che ti servono. Il consumo dipende molto dal modello: misuralo o leggilo sull'etichetta energetica prima di comprare. Il [calcolatore della batteria](/strumenti/calcolatore-batteria/) ti aiuta a fare i conti, e la guida all'[energia di emergenza avanzata](/preparati/energia-e-luce/avanzato/) spiega come scegliere la taglia.
+- **Power station.** Una power station può alimentare un frigorifero, ma deve reggere il picco di avvio del compressore e avere abbastanza capacità per le ore che ti servono. Il consumo dipende molto dal modello: misuralo o leggilo sull'etichetta energetica prima di comprare. Il [calcolatore della batteria](/strumenti/calcolatore-batteria/) ti aiuta a fare i conti, e la guida all'[energia di emergenza avanzata](/preparati/energia-e-luce/avanzato/) spiega come scegliere la taglia. Nella guida [power station per blackout in casa](/preparati/energia-e-luce/powerstation-blackout-casa/) trovi le autonomie realistiche per ogni fascia di capacità.
 - **Generatore.** Solo all'aperto, lontano da porte e finestre. Mai in garage, cantina o sul balcone chiuso.
 
 Per il resto della casa, dal telefono alle luci, segui il [playbook blackout](/playbook/blackout/).

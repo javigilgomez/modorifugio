@@ -129,3 +129,5 @@ La lezione è semplice: **un blackout non è pericoloso di per sé, è pericolos
 > **Frigo e congelatore:** cosa tenere, cosa buttare e come allungare la catena del freddo, alimento per alimento, nella guida [frigorifero e congelatore durante un blackout](/preparati/cibo/frigorifero-congelatore-blackout/).
 
 > **D'inverno:** se il blackout arriva con il freddo e il riscaldamento si ferma, leggi la guida [come tenere calda la casa senza corrente](/preparati/casa-caldo-e-freddo/blackout-inverno-riscaldamento-senza-corrente/).
+
+Per capire quanta batteria serve a router, frigo, CPAP o caldaia, leggi la guida [power station per blackout in casa](/preparati/energia-e-luce/powerstation-blackout-casa/).

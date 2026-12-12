@@ -37,3 +37,8 @@ Tutto ciò che va cambiato quando si creano gli account è in `src/data/site.ts`
 Palette e token in `src/styles/tokens.css` (sincronizzabili con `../brand/` tramite `scripts/sync-brand.sh`).
 
 Link Amazon: scheda diretta `/dp/ASIN` con il tag di affiliazione solo se l’ASIN è stato verificato su amazon.it (pagina esistente, disponibile, buone recensioni); altrimenti si usa la ricerca.
+
+## Tarjetas Open Graph por pagina
+
+- Cada pagina indexable tiene su tarjeta 1200x630 en public/og/<ruta-con-guiones>.png (Base.astro la usa si existe; si no, la prop image o /og/default.png).
+- Tras anadir o retitular paginas: npm run build:site && python3 scripts/gen-og.py && npm run build:site (usa fuentes del sistema Bricolage Grotesque + Inter; registro en scripts/og-manifest.json). Playbooks, categorias y default.png los sigue generando scripts/postbuild.mjs.

@@ -40,3 +40,7 @@ In una scatola che si chiuda bene, in un luogo **fresco e asciutto** (il bagno, 
 ## Il kit dello zaino
 
 Oltre a quello di casa, il tuo [zaino 72 ore](/preparati/zaino-72h/) deve contenere una versione mini: cerotti, garze, disinfettante, guanti, coperta isotermica e i tuoi farmaci per 3 giorni.
+
+## Vuoi andare più a fondo?
+
+Nella guida [cassetta di primo soccorso per la casa: cosa deve contenere e quale comprare](/preparati/salute-e-primo-soccorso/cassetta-primo-soccorso-casa-cosa-contiene/) trovi la checklist completa per area, la differenza con l'Allegato 2 del DM 388/2003 e i kit che abbiamo verificato su Amazon.it.

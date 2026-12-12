@@ -531,6 +531,52 @@ export const PRODUCTOS: Producto[] = [
     idealPara: 'Tenere insieme disco, cavi e schede in un solo oggetto, pronto da prendere nella fuga.',
     amazonQuery: 'UGREEN custodia rigida hard disk esterno 2.5', asin: 'B072HJ4FTX', fuente: 'https://www.amazon.it/dp/B072HJ4FTX',
   },
+  // ---------- Primo soccorso in casa: prodotti verificati su Amazon.it (12/12/2026) ----------
+  {
+    id: 'aiesi-kit-termometro-disinfettante', nombre: 'AIESI kit di pronto soccorso con termometro e disinfettante', marca: 'AIESI', tipo: 'Kit di primo soccorso', nivel: 'basico',
+    resumen: 'Borsa di medicazione già assemblata, pensata per casa, auto e viaggio: un buon punto di partenza da completare con i tuoi farmaci e i tuoi dispositivi.',
+    specs: [['Formato', 'Borsa di emergenza con termometro e disinfettante (scheda del venditore)'], ['Produzione', 'Made in Italy (scheda del venditore)'], ['Valutazione su Amazon', '4,6 su 5 con oltre 14.000 recensioni (12/12/2026)']],
+    pros: ['Pronto all’uso: apri e hai già il necessario per piccole ferite', 'Compatto, sta in auto o in un cassetto', 'Molto ben valutato'],
+    contras: ['Non sostituisce i farmaci personali', 'Controlla le scadenze e integra con le voci della checklist'],
+    idealPara: 'Chi parte da zero e vuole una dotazione base per casa e auto.',
+    amazonQuery: 'AIESI kit pronto soccorso termometro disinfettante', asin: 'B07DHMVWNR', fuente: 'https://www.amazon.it/dp/B07DHMVWNR', destacado: 'Per iniziare',
+  },
+  {
+    id: 'aiesi-cassetta-allegato-2-borsa', nombre: 'AIESI cassetta di pronto soccorso (borsa) Allegato 2 completo', marca: 'AIESI', tipo: 'Kit di primo soccorso', nivel: 'basico',
+    resumen: 'Dotazione più ricca, costruita sull’elenco dell’Allegato 2 del DM 388/2003 (aziende con meno di 3 lavoratori): in casa non è obbligatoria, ma è un buon riferimento per avere tutto il materiale essenziale.',
+    specs: [['Riferimento', 'Allegato 2 del DM 388/2003 (scheda del venditore)'], ['Formato', 'Borsa'], ['Valutazione su Amazon', '4,6 su 5 con oltre 3.600 recensioni (12/12/2026)']],
+    pros: ['Più completa di un kit da viaggio', 'Contenuto organizzato e riconoscibile', 'Si può usare anche come reintegro dei materiali'],
+    contras: ['Contiene materiale pensato per un luogo di lavoro, non farmaci di uso familiare', 'Va conservata in un posto asciutto e controllata ogni sei mesi'],
+    idealPara: 'Famiglie che vogliono una dotazione completa e standardizzata.',
+    amazonQuery: 'AIESI cassetta pronto soccorso allegato 2 borsa', asin: 'B07BB62WHY', fuente: 'https://www.amazon.it/dp/B07BB62WHY',
+  },
+  {
+    id: 'bramble-coperte-termiche-10', nombre: 'Bramble 10 coperte termiche di emergenza 210 × 160 cm', marca: 'Bramble', tipo: 'Coperta isotermica', nivel: 'basico',
+    resumen: 'Dieci coperte isotermiche oro e argento per tenere al caldo chi ha freddo, è in shock o aspetta i soccorsi: pesano pochissimo e occupano quasi nulla.',
+    specs: [['Misure', '210 × 160 cm'], ['Confezione', '10 pezzi'], ['Valutazione su Amazon', '4,7 su 5 con oltre 5.000 recensioni (12/12/2026)']],
+    pros: ['Una per ogni persona, anche in auto e nello zaino', 'Ingombro e peso minimi', 'Prezzo molto basso per pezzo'],
+    contras: ['Monouso o poco più: si strappa facilmente', 'Non sostituisce coperte e sacchi a pelo'],
+    idealPara: 'Zaino 72 ore, auto, kit invernale e cassetta di casa.',
+    amazonQuery: 'Bramble coperte termiche emergenza 10 pezzi', asin: 'B01M19HAEB', fuente: 'https://www.amazon.it/dp/B01M19HAEB',
+  },
+  {
+    id: 'braun-termometro-stick', nombre: 'Braun High Speed termometro digitale a stick', marca: 'Braun', tipo: 'Termometro digitale', nivel: 'basico',
+    resumen: 'Termometro a stick multisito, semplice e con pochi componenti: lo trovi pronto anche quando è l’unico strumento utile per capire se una febbre sta salendo.',
+    specs: [['Tipo', 'Termometro digitale a stick, multisito (scheda del venditore)'], ['Alimentazione', 'Pila sostituibile'], ['Valutazione su Amazon', '4,2 su 5 con oltre 13.000 recensioni (12/12/2026)']],
+    pros: ['Costa poco e si trova ovunque', 'Pochi componenti, nessuna ricarica', 'Misura anche in condizioni di blackout'],
+    contras: ['Richiede qualche decina di secondi per misurare', 'Per i neonati chiedi indicazioni al pediatra'],
+    idealPara: 'Chi vuole un termometro semplice e affidabile da tenere sempre nella cassetta.',
+    amazonQuery: 'Braun termometro digitale stick', asin: 'B000FHC0QK', fuente: 'https://www.amazon.it/dp/B000FHC0QK',
+  },
+  {
+    id: 'healthcare-amazon-guanti-nitrile-blu', nombre: 'Healthcare by Amazon guanti monouso in nitrile blu (senza polvere, senza lattice)', marca: 'Healthcare by Amazon', tipo: 'Guanti monouso in nitrile', nivel: 'basico',
+    resumen: 'Guanti monouso in nitrile senza lattice e senza polvere: servono a proteggere te e chi aiuti quando c’è sangue o secrezioni.',
+    specs: [['Materiale', 'Nitrile, senza polvere e senza lattice'], ['Taglia', 'L (disponibili altre taglie)'], ['Valutazione su Amazon', '4,5 su 5 con oltre 10.000 recensioni (12/12/2026)']],
+    pros: ['Adatti a chi è allergico al lattice', 'Ne servono sempre più paia in un’emergenza', 'Costo bassissimo'],
+    contras: ['Scegli la taglia giusta, altrimenti si strappano', 'Una volta usati vanno buttati'],
+    idealPara: 'Qualsiasi cassetta di casa, auto o zaino.',
+    amazonQuery: 'guanti nitrile monouso senza polvere', asin: 'B07TG89CCW', fuente: 'https://www.amazon.it/dp/B07TG89CCW',
+  },
 ];
 
 export const prodById = (id: string) => {
@@ -560,6 +606,10 @@ export const TIPO_PHOTO: Record<string, { key: string; alt: string }> = {
   'Cibo di emergenza': { key: 'prod-comida', alt: 'Razioni di cibo di emergenza in confezione generica' },
   'Acciarino': { key: 'prod-feuerstahl', alt: 'Acciarino con raschietto, immagine generica senza marchio' },
   'Coltellino multiuso': { key: 'prod-navaja', alt: 'Coltellino multiuso, immagine generica senza marchio' },
+  'Kit di primo soccorso': { key: 'prod-kit-primo-soccorso', alt: 'Kit di primo soccorso, immagine generica senza marchio' },
+  'Coperta isotermica': { key: 'prod-coperta-isotermica', alt: 'Coperta isotermica oro e argento ripiegata, immagine generica senza marchio' },
+  'Termometro digitale': { key: 'prod-termometro', alt: 'Termometro digitale a stick, immagine generica senza marchio' },
+  'Guanti monouso in nitrile': { key: 'prod-guanti', alt: 'Scatola di guanti monouso in nitrile, immagine generica senza marchio' },
   'Rilevatore di monossido di carbonio': { key: 'prod-co', alt: 'Rilevatore di monossido di carbonio con display, immagine generica senza marchio' },
 };
 // Tipi della dispensa di conserve: senza illustrazione propria per ora; usano la scatola generica con un alt specifico.

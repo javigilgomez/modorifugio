@@ -61,7 +61,7 @@ L'obiettivo è poter **stare in casa senza uscire** per qualche giorno. Per ogni
 |---|---|---|
 | Acqua | 3 litri al giorno | Bere e igiene minima. Il [calcolatore](/calcolatore/) fa i conti per la famiglia |
 | Cibo | 3-5 giorni | Che si mangi freddo o con poca cottura: [la dispensa base](/preparati/cibo/) |
-| Farmaci | 1-2 settimane | Quelli abituali, e un kit di [primo soccorso](/preparati/salute-e-primo-soccorso/) |
+| Farmaci | 1-2 settimane | Quelli abituali, e un kit di [primo soccorso](/preparati/salute-e-primo-soccorso/) ([cosa deve contenere](/preparati/salute-e-primo-soccorso/cassetta-primo-soccorso-casa-cosa-contiene/)) |
 | Luce | 1 torcia o frontale + 1 lanterna a stanza | Pile di scorta, [torce frontali](/indispensabili/torce-frontali/) |
 | Energia | 1 power bank carico a persona | [Come sceglierlo](/indispensabili/power-bank/) |
 | Informazioni | 1 radio a pile o a manovella | [Radio di emergenza](/indispensabili/radio-di-emergenza/) |

@@ -1,328 +1,328 @@
 {
-  "hero": {
-    "autor": "Aneta Ivanova",
-    "autorUrl": "https://stocksnap.io/author/586",
-    "fuente": "StockSnap",
-    "url": "https://stocksnap.io/photo/hiking-hiker-21D9441BD3",
-    "licencia": "CC0 1.0 (pubblico dominio)",
-    "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
-    "alt": "Escursionista con zaino al tramonto"
-  },
-  "apagon": {
-    "autor": "Autore sconosciuto",
-    "fuente": "rawpixel",
-    "url": "https://www.rawpixel.com/image/3301947/free-photo-image-astronomy-cc0-countryside",
-    "licencia": "CC0 1.0 (pubblico dominio)",
-    "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
-    "alt": "Persona con una torcia nel buio sotto un cielo stellato"
-  },
-  "dana": {
-    "autor": "National Guard of the United States",
-    "fuente": "rawpixel",
-    "url": "https://www.rawpixel.com/image/4032000/photo-image-house-water-car",
-    "licencia": "CC0 1.0 (pubblico dominio)",
-    "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
-    "alt": "Auto danneggiata da un’alluvione"
-  },
-  "terremoto": {
-    "autor": "Autore sconosciuto",
-    "fuente": "rawpixel",
-    "url": "https://www.rawpixel.com/image/4023166/earthquake-damaged-cathedral-christchurch",
-    "licencia": "CC0 1.0 (pubblico dominio)",
-    "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
-    "alt": "Cattedrale di Christchurch danneggiata da un terremoto"
-  },
-  "incendio": {
-    "autor": "U.S. Forest Service (source)",
-    "fuente": "rawpixel",
-    "url": "https://www.rawpixel.com/image/4057774/photo-image-public-domain-tree-nature",
-    "licencia": "CC0 1.0 (pubblico dominio)",
-    "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
-    "alt": "Incendio boschivo nella foresta nazionale di Umpqua"
-  },
-  "calor": {
-    "autor": "Autore sconosciuto",
-    "fuente": "rawpixel",
-    "url": "https://www.rawpixel.com/image/5952955/free-public-domain-cc0-photo",
-    "licencia": "CC0 1.0 (pubblico dominio)",
-    "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
-    "alt": "Sole cocente sulla città"
-  },
-  "frio": {
-    "autor": "Alice Donovan Rouse",
-    "autorUrl": "https://stocksnap.io/author/22412",
-    "fuente": "StockSnap",
-    "url": "https://stocksnap.io/photo/guy-man-ZO1W5T3DXW",
-    "licencia": "CC0 1.0 (pubblico dominio)",
-    "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
-    "alt": "Strada innevata con auto coperte di neve"
-  },
-  "internet": {
-    "autor": "Adrianna Calvo",
-    "autorUrl": "https://stocksnap.io/author/16808",
-    "fuente": "StockSnap",
-    "url": "https://stocksnap.io/photo/iphone-smartphone-ODN23L0AC9",
-    "licencia": "CC0 1.0 (pubblico dominio)",
-    "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
-    "alt": "Smartphone in mano"
-  },
-  "ciber": {
-    "autor": "Émile Perron",
-    "autorUrl": "https://stocksnap.io/author/41229",
-    "fuente": "StockSnap",
-    "url": "https://stocksnap.io/photo/laptop-computer-W0RUS6FWBJ",
-    "licencia": "CC0 1.0 (pubblico dominio)",
-    "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
-    "alt": "Computer portatile su una scrivania"
-  },
-  "agua": {
-    "autor": "Autore sconosciuto",
-    "fuente": "rawpixel",
-    "url": "https://www.rawpixel.com/image/5913478/image-background-public-domain-food",
-    "licencia": "CC0 1.0 (pubblico dominio)",
-    "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
-    "alt": "Bottiglie d’acqua"
-  },
-  "agua2": {
-    "autor": "Autore sconosciuto",
-    "fuente": "rawpixel",
-    "url": "https://www.rawpixel.com/image/3297121/free-photo-image-water-pipe-dripping-tap",
-    "licencia": "CC0 1.0 (pubblico dominio)",
-    "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
-    "alt": "Rubinetto che gocciola"
-  },
-  "alimentos": {
-    "autor": "Autore sconosciuto",
-    "fuente": "rawpixel",
-    "url": "https://www.rawpixel.com/image/5925514/photo-image-background-public-domain-food",
-    "licencia": "CC0 1.0 (pubblico dominio)",
-    "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
-    "alt": "Scatolette di conserve viste dall’alto"
-  },
-  "energia": {
-    "autor": "Autore sconosciuto",
-    "fuente": "rawpixel",
-    "url": "https://www.rawpixel.com/image/6042752/photo-image-public-domain-blue-green",
-    "licencia": "CC0 1.0 (pubblico dominio)",
-    "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
-    "alt": "Pannelli solari sul tetto di una casa"
-  },
-  "energia2": {
-    "autor": "Kristin Hardwick",
-    "autorUrl": "https://www.kristinhardwick.com",
-    "fuente": "StockSnap",
-    "url": "https://stocksnap.io/photo/backpacking-hiking-40ZTQ6FVOF",
-    "licencia": "CC0 1.0 (pubblico dominio)",
-    "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
-    "alt": "Zaino, borraccia e lanterna da campeggio"
-  },
-  "radio": {
-    "autor": "Clem Onojeghuo",
-    "autorUrl": "https://stocksnap.io/author/11287",
-    "fuente": "StockSnap",
-    "url": "https://stocksnap.io/photo/still-items-ADZ6ZFYD6Z",
-    "licencia": "CC0 1.0 (pubblico dominio)",
-    "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
-    "alt": "Radio e oggetti su un tavolo"
-  },
-  "salud": {
-    "autor": "Autore sconosciuto",
-    "fuente": "rawpixel",
-    "url": "https://www.rawpixel.com/image/5942883/free-public-domain-cc0-photo",
-    "licencia": "CC0 1.0 (pubblico dominio)",
-    "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
-    "alt": "Materiale sanitario"
-  },
-  "refugio": {
-    "autor": "Beauty and Fashion",
-    "autorUrl": "https://stocksnap.io",
-    "fuente": "StockSnap",
-    "url": "https://stocksnap.io/photo/coffee-cozy-SC7APHV0JX",
-    "licencia": "CC0 1.0 (pubblico dominio)",
-    "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
-    "alt": "Tazza calda e coperta in casa"
-  },
-  "higiene": {
-    "autor": "Autore sconosciuto",
-    "fuente": "rawpixel",
-    "url": "https://www.rawpixel.com/image/5927984/photo-image-public-domain-hands-bubble",
-    "licencia": "CC0 1.0 (pubblico dominio)",
-    "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
-    "alt": "Mani insaponate"
-  },
-  "documentos": {
-    "autor": "Autore sconosciuto",
-    "fuente": "rawpixel",
-    "url": "https://www.rawpixel.com/image/3284103/free-photo-image-passport-identity-cc0",
-    "licencia": "CC0 1.0 (pubblico dominio)",
-    "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
-    "alt": "Passaporto e documenti su una scrivania"
-  },
-  "dinero": {
-    "autor": "Autore sconosciuto",
-    "fuente": "rawpixel",
-    "url": "https://www.rawpixel.com/image/6034808/photo-image-public-domain-money-free",
-    "licencia": "CC0 1.0 (pubblico dominio)",
-    "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
-    "alt": "Banconote in euro"
-  },
-  "seguridad": {
-    "autor": "Autore sconosciuto",
-    "fuente": "rawpixel",
-    "url": "https://www.rawpixel.com/image/5927178/fire-extinguisher-free-public-domain-cc0-image",
-    "licencia": "CC0 1.0 (pubblico dominio)",
-    "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
-    "alt": "Estintore"
-  },
-  "mochila": {
-    "autor": "Jake Melara",
-    "autorUrl": "https://stocksnap.io/author/665",
-    "fuente": "StockSnap",
-    "url": "https://stocksnap.io/photo/girl-woman-CWQCTSJK0D",
-    "licencia": "CC0 1.0 (pubblico dominio)",
-    "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
-    "alt": "Donna con zaino nel bosco"
-  },
-  "mascotas": {
-    "autor": "Pawel Kadysz",
-    "autorUrl": "https://stocksnap.io/author/63",
-    "fuente": "StockSnap",
-    "url": "https://stocksnap.io/photo/dog-pet-S2QPBLPTL5",
-    "licencia": "CC0 1.0 (pubblico dominio)",
-    "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
-    "alt": "Cane"
-  },
-  "familia": {
-    "autor": "Direct Media",
-    "autorUrl": "https://stocksnap.io/author/145556",
-    "fuente": "StockSnap",
-    "url": "https://stocksnap.io/photo/family-kitchen-CQWWN6LEJZ",
-    "licencia": "CC0 1.0 (pubblico dominio)",
-    "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
-    "alt": "Famiglia in cucina"
-  },
-  "pandemia": {
-    "autor": "Direct Media",
-    "autorUrl": "https://stocksnap.io/author/145556",
-    "fuente": "StockSnap",
-    "url": "https://stocksnap.io/photo/face-mask-NE9PWHADIN",
-    "licencia": "CC0 1.0 (pubblico dominio)",
-    "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
-    "alt": "Mascherina"
-  },
-  "abastecimiento": {
-    "autor": "Autore sconosciuto",
-    "fuente": "rawpixel",
-    "url": "https://www.rawpixel.com/image/6075192/photo-image-public-domain-wood-covid-19",
-    "licencia": "CC0 1.0 (pubblico dominio)",
-    "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
-    "alt": "Scaffali vuoti in un supermercato"
-  },
-  "disturbios": {
-    "autor": "Autore sconosciuto",
-    "fuente": "rawpixel",
-    "url": "https://www.rawpixel.com/image/5922826/photo-image-public-domain-people-free",
-    "licencia": "CC0 1.0 (pubblico dominio)",
-    "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
-    "alt": "Folla che cammina per strada"
-  },
-  "evacuacion": {
-    "autor": "Nabeel Syed",
-    "autorUrl": "https://stocksnap.io/author/4847",
-    "fuente": "StockSnap",
-    "url": "https://stocksnap.io/photo/cars-traffic-OEP6DXZE7T",
-    "licencia": "CC0 1.0 (pubblico dominio)",
-    "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
-    "alt": "Auto in coda nel traffico"
-  },
-  "nuclear": {
-    "autor": "Autore sconosciuto",
-    "fuente": "rawpixel",
-    "url": "https://www.rawpixel.com/image/5961244/free-public-domain-cc0-photo",
-    "licencia": "CC0 1.0 (pubblico dominio)",
-    "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
-    "alt": "Torri di raffreddamento di una centrale"
-  },
-  "ia": {
-    "autor": "Autore sconosciuto",
-    "fuente": "rawpixel",
-    "url": "https://www.rawpixel.com/image/5944502/free-public-domain-cc0-photo",
-    "licencia": "CC0 1.0 (pubblico dominio)",
-    "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
-    "alt": "Portatile con codice su uno schermo al buio"
-  },
-  "prod-estacion": {
-    "autor": "Immagine generata per Modo Rifugio",
-    "fuente": "Modo Rifugio",
-    "licencia": "Uso proprio del sito (tipo di prodotto generico, senza marca)",
-    "alt": "Power station portatile generica, senza marca"
-  },
-  "prod-radio": {
-    "autor": "Immagine generata per Modo Rifugio",
-    "fuente": "Modo Rifugio",
-    "licencia": "Uso proprio del sito (tipo di prodotto generico, senza marca)",
-    "alt": "Radio di emergenza a manovella generica, senza marca"
-  },
-  "prod-linterna": {
-    "autor": "Immagine generata per Modo Rifugio",
-    "fuente": "Modo Rifugio",
-    "licencia": "Uso proprio del sito (tipo di prodotto generico, senza marca)",
-    "alt": "Torcia frontale generica, senza marca"
-  },
-  "prod-bidon": {
-    "autor": "Immagine generata per Modo Rifugio",
-    "fuente": "Modo Rifugio",
-    "licencia": "Uso proprio del sito (tipo di prodotto generico, senza marca)",
-    "alt": "Tanica per acqua per uso alimentare con rubinetto, generica"
-  },
-  "prod-agua": {
-    "autor": "Immagine generata per Modo Rifugio",
-    "fuente": "Modo Rifugio",
-    "licencia": "Uso proprio del sito (tipo di prodotto generico, senza marca)",
-    "alt": "Acqua confezionata di emergenza, confezioni generiche"
-  },
-  "prod-filtro": {
-    "autor": "Immagine generata per Modo Rifugio",
-    "fuente": "Modo Rifugio",
-    "licencia": "Uso proprio del sito (tipo di prodotto generico, senza marca)",
-    "alt": "Filtro per acqua portatile generico, senza marca"
-  },
-  "prod-powerbank": {
-    "autor": "Immagine generata per Modo Rifugio",
-    "fuente": "Modo Rifugio",
-    "licencia": "Uso proprio del sito (tipo di prodotto generico, senza marca)",
-    "alt": "Batteria esterna o power bank generica, senza marca"
-  },
-  "prod-comida": {
-    "autor": "Immagine generata per Modo Rifugio",
-    "fuente": "Modo Rifugio",
-    "licencia": "Uso proprio del sito (tipo di prodotto generico, senza marca)",
-    "alt": "Razioni di cibo di emergenza in confezione generica"
-  },
-  "solar": {
-    "autor": "NASA",
-    "fuente": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:An_aurora_blankets_the_Earth_beneath_a_celestial_night_sky_as_the_International_Space_Station_orbited_261_miles_above_the_Atlantic_Ocean_off_the_coast_of_North_America.jpg",
-    "licencia": "Pubblico dominio (NASA)",
-    "alt": "Aurora sulla Terra vista dalla Stazione Spaziale Internazionale"
-  },
-  "quimico": {
-    "autor": "U.S. National Archives",
-    "fuente": "rawpixel",
-    "url": "https://www.rawpixel.com/image/8799532/photo-image-smoke-public-domain",
-    "licencia": "CC0 1.0 (pubblico dominio)",
-    "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
-    "alt": "Ciminiere di un impianto chimico"
-  },
-  "vulcano": {
-    "autor": "Giuseppe Amenta",
-    "autorUrl": "https://commons.wikimedia.org/wiki/User:Giuseppe.amenta",
-    "fuente": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:Amenta_Giuseppe-052586-Etna_Eruption_15-2021.jpg",
-    "licencia": "CC BY-SA 4.0",
-    "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it",
-    "alt": "Eruzione dell'Etna di notte, 2021"
-  },
+ "hero": {
+  "autor": "Aneta Ivanova",
+  "autorUrl": "https://stocksnap.io/author/586",
+  "fuente": "StockSnap",
+  "url": "https://stocksnap.io/photo/hiking-hiker-21D9441BD3",
+  "licencia": "CC0 1.0 (pubblico dominio)",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
+  "alt": "Escursionista con zaino al tramonto"
+ },
+ "apagon": {
+  "autor": "Autore sconosciuto",
+  "fuente": "rawpixel",
+  "url": "https://www.rawpixel.com/image/3301947/free-photo-image-astronomy-cc0-countryside",
+  "licencia": "CC0 1.0 (pubblico dominio)",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
+  "alt": "Persona con una torcia nel buio sotto un cielo stellato"
+ },
+ "dana": {
+  "autor": "National Guard of the United States",
+  "fuente": "rawpixel",
+  "url": "https://www.rawpixel.com/image/4032000/photo-image-house-water-car",
+  "licencia": "CC0 1.0 (pubblico dominio)",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
+  "alt": "Auto danneggiata da un’alluvione"
+ },
+ "terremoto": {
+  "autor": "Autore sconosciuto",
+  "fuente": "rawpixel",
+  "url": "https://www.rawpixel.com/image/4023166/earthquake-damaged-cathedral-christchurch",
+  "licencia": "CC0 1.0 (pubblico dominio)",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
+  "alt": "Cattedrale di Christchurch danneggiata da un terremoto"
+ },
+ "incendio": {
+  "autor": "U.S. Forest Service (source)",
+  "fuente": "rawpixel",
+  "url": "https://www.rawpixel.com/image/4057774/photo-image-public-domain-tree-nature",
+  "licencia": "CC0 1.0 (pubblico dominio)",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
+  "alt": "Incendio boschivo nella foresta nazionale di Umpqua"
+ },
+ "calor": {
+  "autor": "Autore sconosciuto",
+  "fuente": "rawpixel",
+  "url": "https://www.rawpixel.com/image/5952955/free-public-domain-cc0-photo",
+  "licencia": "CC0 1.0 (pubblico dominio)",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
+  "alt": "Sole cocente sulla città"
+ },
+ "frio": {
+  "autor": "Alice Donovan Rouse",
+  "autorUrl": "https://stocksnap.io/author/22412",
+  "fuente": "StockSnap",
+  "url": "https://stocksnap.io/photo/guy-man-ZO1W5T3DXW",
+  "licencia": "CC0 1.0 (pubblico dominio)",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
+  "alt": "Strada innevata con auto coperte di neve"
+ },
+ "internet": {
+  "autor": "Adrianna Calvo",
+  "autorUrl": "https://stocksnap.io/author/16808",
+  "fuente": "StockSnap",
+  "url": "https://stocksnap.io/photo/iphone-smartphone-ODN23L0AC9",
+  "licencia": "CC0 1.0 (pubblico dominio)",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
+  "alt": "Smartphone in mano"
+ },
+ "ciber": {
+  "autor": "Émile Perron",
+  "autorUrl": "https://stocksnap.io/author/41229",
+  "fuente": "StockSnap",
+  "url": "https://stocksnap.io/photo/laptop-computer-W0RUS6FWBJ",
+  "licencia": "CC0 1.0 (pubblico dominio)",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
+  "alt": "Computer portatile su una scrivania"
+ },
+ "agua": {
+  "autor": "Autore sconosciuto",
+  "fuente": "rawpixel",
+  "url": "https://www.rawpixel.com/image/5913478/image-background-public-domain-food",
+  "licencia": "CC0 1.0 (pubblico dominio)",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
+  "alt": "Bottiglie d’acqua"
+ },
+ "agua2": {
+  "autor": "Autore sconosciuto",
+  "fuente": "rawpixel",
+  "url": "https://www.rawpixel.com/image/3297121/free-photo-image-water-pipe-dripping-tap",
+  "licencia": "CC0 1.0 (pubblico dominio)",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
+  "alt": "Rubinetto che gocciola"
+ },
+ "alimentos": {
+  "autor": "Autore sconosciuto",
+  "fuente": "rawpixel",
+  "url": "https://www.rawpixel.com/image/5925514/photo-image-background-public-domain-food",
+  "licencia": "CC0 1.0 (pubblico dominio)",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
+  "alt": "Scatolette di conserve viste dall’alto"
+ },
+ "energia": {
+  "autor": "Autore sconosciuto",
+  "fuente": "rawpixel",
+  "url": "https://www.rawpixel.com/image/6042752/photo-image-public-domain-blue-green",
+  "licencia": "CC0 1.0 (pubblico dominio)",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
+  "alt": "Pannelli solari sul tetto di una casa"
+ },
+ "energia2": {
+  "autor": "Kristin Hardwick",
+  "autorUrl": "https://www.kristinhardwick.com",
+  "fuente": "StockSnap",
+  "url": "https://stocksnap.io/photo/backpacking-hiking-40ZTQ6FVOF",
+  "licencia": "CC0 1.0 (pubblico dominio)",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
+  "alt": "Zaino, borraccia e lanterna da campeggio"
+ },
+ "radio": {
+  "autor": "Clem Onojeghuo",
+  "autorUrl": "https://stocksnap.io/author/11287",
+  "fuente": "StockSnap",
+  "url": "https://stocksnap.io/photo/still-items-ADZ6ZFYD6Z",
+  "licencia": "CC0 1.0 (pubblico dominio)",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
+  "alt": "Radio e oggetti su un tavolo"
+ },
+ "salud": {
+  "autor": "Autore sconosciuto",
+  "fuente": "rawpixel",
+  "url": "https://www.rawpixel.com/image/5942883/free-public-domain-cc0-photo",
+  "licencia": "CC0 1.0 (pubblico dominio)",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
+  "alt": "Materiale sanitario"
+ },
+ "refugio": {
+  "autor": "Beauty and Fashion",
+  "autorUrl": "https://stocksnap.io",
+  "fuente": "StockSnap",
+  "url": "https://stocksnap.io/photo/coffee-cozy-SC7APHV0JX",
+  "licencia": "CC0 1.0 (pubblico dominio)",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
+  "alt": "Tazza calda e coperta in casa"
+ },
+ "higiene": {
+  "autor": "Autore sconosciuto",
+  "fuente": "rawpixel",
+  "url": "https://www.rawpixel.com/image/5927984/photo-image-public-domain-hands-bubble",
+  "licencia": "CC0 1.0 (pubblico dominio)",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
+  "alt": "Mani insaponate"
+ },
+ "documentos": {
+  "autor": "Autore sconosciuto",
+  "fuente": "rawpixel",
+  "url": "https://www.rawpixel.com/image/3284103/free-photo-image-passport-identity-cc0",
+  "licencia": "CC0 1.0 (pubblico dominio)",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
+  "alt": "Passaporto e documenti su una scrivania"
+ },
+ "dinero": {
+  "autor": "Autore sconosciuto",
+  "fuente": "rawpixel",
+  "url": "https://www.rawpixel.com/image/6034808/photo-image-public-domain-money-free",
+  "licencia": "CC0 1.0 (pubblico dominio)",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
+  "alt": "Banconote in euro"
+ },
+ "seguridad": {
+  "autor": "Autore sconosciuto",
+  "fuente": "rawpixel",
+  "url": "https://www.rawpixel.com/image/5927178/fire-extinguisher-free-public-domain-cc0-image",
+  "licencia": "CC0 1.0 (pubblico dominio)",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
+  "alt": "Estintore"
+ },
+ "mochila": {
+  "autor": "Jake Melara",
+  "autorUrl": "https://stocksnap.io/author/665",
+  "fuente": "StockSnap",
+  "url": "https://stocksnap.io/photo/girl-woman-CWQCTSJK0D",
+  "licencia": "CC0 1.0 (pubblico dominio)",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
+  "alt": "Donna con zaino nel bosco"
+ },
+ "mascotas": {
+  "autor": "Pawel Kadysz",
+  "autorUrl": "https://stocksnap.io/author/63",
+  "fuente": "StockSnap",
+  "url": "https://stocksnap.io/photo/dog-pet-S2QPBLPTL5",
+  "licencia": "CC0 1.0 (pubblico dominio)",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
+  "alt": "Cane"
+ },
+ "familia": {
+  "autor": "Direct Media",
+  "autorUrl": "https://stocksnap.io/author/145556",
+  "fuente": "StockSnap",
+  "url": "https://stocksnap.io/photo/family-kitchen-CQWWN6LEJZ",
+  "licencia": "CC0 1.0 (pubblico dominio)",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
+  "alt": "Famiglia in cucina"
+ },
+ "pandemia": {
+  "autor": "Direct Media",
+  "autorUrl": "https://stocksnap.io/author/145556",
+  "fuente": "StockSnap",
+  "url": "https://stocksnap.io/photo/face-mask-NE9PWHADIN",
+  "licencia": "CC0 1.0 (pubblico dominio)",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
+  "alt": "Mascherina"
+ },
+ "abastecimiento": {
+  "autor": "Autore sconosciuto",
+  "fuente": "rawpixel",
+  "url": "https://www.rawpixel.com/image/6075192/photo-image-public-domain-wood-covid-19",
+  "licencia": "CC0 1.0 (pubblico dominio)",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
+  "alt": "Scaffali vuoti in un supermercato"
+ },
+ "disturbios": {
+  "autor": "Autore sconosciuto",
+  "fuente": "rawpixel",
+  "url": "https://www.rawpixel.com/image/5922826/photo-image-public-domain-people-free",
+  "licencia": "CC0 1.0 (pubblico dominio)",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
+  "alt": "Folla che cammina per strada"
+ },
+ "evacuacion": {
+  "autor": "Nabeel Syed",
+  "autorUrl": "https://stocksnap.io/author/4847",
+  "fuente": "StockSnap",
+  "url": "https://stocksnap.io/photo/cars-traffic-OEP6DXZE7T",
+  "licencia": "CC0 1.0 (pubblico dominio)",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
+  "alt": "Auto in coda nel traffico"
+ },
+ "nuclear": {
+  "autor": "Autore sconosciuto",
+  "fuente": "rawpixel",
+  "url": "https://www.rawpixel.com/image/5961244/free-public-domain-cc0-photo",
+  "licencia": "CC0 1.0 (pubblico dominio)",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
+  "alt": "Torri di raffreddamento di una centrale"
+ },
+ "ia": {
+  "autor": "Autore sconosciuto",
+  "fuente": "rawpixel",
+  "url": "https://www.rawpixel.com/image/5944502/free-public-domain-cc0-photo",
+  "licencia": "CC0 1.0 (pubblico dominio)",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
+  "alt": "Portatile con codice su uno schermo al buio"
+ },
+ "prod-estacion": {
+  "autor": "Immagine generata per Modo Rifugio",
+  "fuente": "Modo Rifugio",
+  "licencia": "Uso proprio del sito (tipo di prodotto generico, senza marca)",
+  "alt": "Power station portatile generica, senza marca"
+ },
+ "prod-radio": {
+  "autor": "Immagine generata per Modo Rifugio",
+  "fuente": "Modo Rifugio",
+  "licencia": "Uso proprio del sito (tipo di prodotto generico, senza marca)",
+  "alt": "Radio di emergenza a manovella generica, senza marca"
+ },
+ "prod-linterna": {
+  "autor": "Immagine generata per Modo Rifugio",
+  "fuente": "Modo Rifugio",
+  "licencia": "Uso proprio del sito (tipo di prodotto generico, senza marca)",
+  "alt": "Torcia frontale generica, senza marca"
+ },
+ "prod-bidon": {
+  "autor": "Immagine generata per Modo Rifugio",
+  "fuente": "Modo Rifugio",
+  "licencia": "Uso proprio del sito (tipo di prodotto generico, senza marca)",
+  "alt": "Tanica per acqua per uso alimentare con rubinetto, generica"
+ },
+ "prod-agua": {
+  "autor": "Immagine generata per Modo Rifugio",
+  "fuente": "Modo Rifugio",
+  "licencia": "Uso proprio del sito (tipo di prodotto generico, senza marca)",
+  "alt": "Acqua confezionata di emergenza, confezioni generiche"
+ },
+ "prod-filtro": {
+  "autor": "Immagine generata per Modo Rifugio",
+  "fuente": "Modo Rifugio",
+  "licencia": "Uso proprio del sito (tipo di prodotto generico, senza marca)",
+  "alt": "Filtro per acqua portatile generico, senza marca"
+ },
+ "prod-powerbank": {
+  "autor": "Immagine generata per Modo Rifugio",
+  "fuente": "Modo Rifugio",
+  "licencia": "Uso proprio del sito (tipo di prodotto generico, senza marca)",
+  "alt": "Batteria esterna o power bank generica, senza marca"
+ },
+ "prod-comida": {
+  "autor": "Immagine generata per Modo Rifugio",
+  "fuente": "Modo Rifugio",
+  "licencia": "Uso proprio del sito (tipo di prodotto generico, senza marca)",
+  "alt": "Razioni di cibo di emergenza in confezione generica"
+ },
+ "solar": {
+  "autor": "NASA",
+  "fuente": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:An_aurora_blankets_the_Earth_beneath_a_celestial_night_sky_as_the_International_Space_Station_orbited_261_miles_above_the_Atlantic_Ocean_off_the_coast_of_North_America.jpg",
+  "licencia": "Pubblico dominio (NASA)",
+  "alt": "Aurora sulla Terra vista dalla Stazione Spaziale Internazionale"
+ },
+ "quimico": {
+  "autor": "U.S. National Archives",
+  "fuente": "rawpixel",
+  "url": "https://www.rawpixel.com/image/8799532/photo-image-smoke-public-domain",
+  "licencia": "CC0 1.0 (pubblico dominio)",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.it",
+  "alt": "Ciminiere di un impianto chimico"
+ },
+ "vulcano": {
+  "autor": "Giuseppe Amenta",
+  "autorUrl": "https://commons.wikimedia.org/wiki/User:Giuseppe.amenta",
+  "fuente": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Amenta_Giuseppe-052586-Etna_Eruption_15-2021.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.it",
+  "alt": "Eruzione dell'Etna di notte, 2021"
+ },
  "prod-co": {
   "autor": "Immagine generata per Modo Rifugio",
   "fuente": "Modo Rifugio",
@@ -358,5 +358,29 @@
   "fuente": "Modo Rifugio",
   "licencia": "Uso proprio del sito (tipo di prodotto generico, senza marca)",
   "alt": "Calendario dell’Avvento, immagine generica senza marchio"
+ },
+ "prod-kit-primo-soccorso": {
+  "autor": "Immagine generata per Modo Rifugio",
+  "fuente": "Modo Rifugio",
+  "licencia": "Uso proprio del sito (tipo di prodotto generico, senza marca)",
+  "alt": "Kit di primo soccorso, immagine generica senza marchio"
+ },
+ "prod-coperta-isotermica": {
+  "autor": "Immagine generata per Modo Rifugio",
+  "fuente": "Modo Rifugio",
+  "licencia": "Uso proprio del sito (tipo di prodotto generico, senza marca)",
+  "alt": "Coperta isotermica oro e argento ripiegata, immagine generica senza marchio"
+ },
+ "prod-termometro": {
+  "autor": "Immagine generata per Modo Rifugio",
+  "fuente": "Modo Rifugio",
+  "licencia": "Uso proprio del sito (tipo di prodotto generico, senza marca)",
+  "alt": "Termometro digitale a stick, immagine generica senza marchio"
+ },
+ "prod-guanti": {
+  "autor": "Immagine generata per Modo Rifugio",
+  "fuente": "Modo Rifugio",
+  "licencia": "Uso proprio del sito (tipo di prodotto generico, senza marca)",
+  "alt": "Scatola di guanti monouso in nitrile, immagine generica senza marchio"
  }
 }

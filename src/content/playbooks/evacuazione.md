@@ -63,7 +63,7 @@ prepara:
     - "Kit per l'auto con acqua, coperte e caricatore"
     - "Copie digitali cifrate dei documenti"
 categorias: [zaino-72h, documenti-e-denaro, animali-domestici, famiglia]
-comparativas: [torce-frontali, power-bank, filtri-acqua]
+comparativas: [torce-frontali, power-bank, filtri-acqua-emergenza]
 faq:
   - q: "Dove trovo le aree di attesa e di accoglienza?"
     a: "Nel piano di protezione civile del tuo Comune, che di solito è pubblicato sul sito comunale. Indica le aree di attesa (dove ritrovarsi subito), le aree di accoglienza e i percorsi di evacuazione. Guardalo prima, non durante l'emergenza."

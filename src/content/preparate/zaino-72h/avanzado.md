@@ -15,7 +15,7 @@ checklist:
   - { item: "Kit di primo soccorso ampliato" }
   - { item: "Kit per l'auto: acqua, coperte, caricatore, giubbotto retroriflettente e triangolo" }
 productos: [sawyer-mini, katadyn-befree, kaito-ka500, datrex-3600, petzl-actik-core]
-comparativas: [filtri-acqua, torce-frontali, cibo-a-lunga-conservazione]
+comparativas: [filtri-acqua-emergenza, torce-frontali, cibo-a-lunga-conservazione]
 playbooks: [evacuazione, incendio-boschivo, terremoto, eruzione-vulcanica]
 fuentes:
   - { nombre: "Commissione europea: Strategia dell'Unione sulla preparazione", url: "https://ec.europa.eu/commission/presscorner/detail/it/ip_25_856" }

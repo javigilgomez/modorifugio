@@ -13,7 +13,7 @@ checklist:
   - { item: "Taniche pieghevoli vuote", nota: "Per prendere l'acqua distribuita dalle autobotti o riempire se annunciano un'interruzione." }
   - { item: "Etichette con la data di riempimento su ogni tanica" }
 productos: [helguefer-bg20, reliance-aqua-tainer, sawyer-mini, katadyn-befree, datrex-agua]
-comparativas: [conservare-acqua, filtri-acqua]
+comparativas: [conservare-acqua, filtri-acqua-emergenza]
 playbooks: [interruzione-idrica, alluvione, terremoto, scaffali-vuoti]
 faq:
   - q: "Ogni quanto va cambiata l'acqua delle taniche?"
@@ -53,7 +53,7 @@ Aggiungi l'acqua per gli animali e un margine del 20 % per l'estate. Se ti manca
 | Disinfettante al cloro | Batteri e (con il tempo giusto) la maggior parte dei virus | Alcuni parassiti molto resistenti e le sostanze chimiche | Come riserva leggera |
 | Filtro + bollitura | Quasi tutto, tranne le sostanze chimiche | Sostanze chimiche | L’acqua di fonti dubbie |
 
-La regola: **due metodi diversi**. Se il primo si rompe o finisce il combustibile, hai il secondo. Dosi, tempi ed errori da evitare sono spiegati passo per passo nella guida [come rendere potabile l’acqua in emergenza](/preparati/acqua/come-rendere-potabile-acqua/). Per scegliere un filtro leggi la [guida ai filtri per l’acqua](/indispensabili/filtri-acqua/); per i contenitori e la rotazione, la [guida alla conservazione](/indispensabili/conservare-acqua/).
+La regola: **due metodi diversi**. Se il primo si rompe o finisce il combustibile, hai il secondo. Dosi, tempi ed errori da evitare sono spiegati passo per passo nella guida [come rendere potabile l’acqua in emergenza](/preparati/acqua/come-rendere-potabile-acqua/). Per scegliere un filtro leggi la [guida ai filtri per l’acqua](/indispensabili/filtri-acqua-emergenza/); per i contenitori e la rotazione, la [guida alla conservazione](/indispensabili/conservare-acqua/).
 
 ## Fonti alternative in un’emergenza lunga
 

@@ -15,7 +15,7 @@ checklist:
   - { item: "Acqua confezionata a lunga conservazione come riserva di ultima istanza" }
   - { item: "Verifica per il pozzo con Regione o Provincia (Genio Civile)", nota: "Non è un prodotto: sono le pratiche che evitano le sanzioni." }
 productos: []
-comparativas: [filtri-acqua, conservare-acqua]
+comparativas: [filtri-acqua-emergenza, conservare-acqua]
 playbooks: [interruzione-idrica, scaffali-vuoti, alluvione, emergenza-nucleare]
 faq:
   - q: "In Italia è legale raccogliere l'acqua piovana?"

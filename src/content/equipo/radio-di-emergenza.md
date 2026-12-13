@@ -1,11 +1,15 @@
 ---
-title: "Radio di emergenza: quale comprare? 5 modelli a manovella, solari e DAB+"
-description: "Quale radio di emergenza comprare? Radio d'emergenza a confronto: DAB+, FM, AM e onde corte, manovella, solare e pile. Quale scegliere per il blackout e per le emergenze in Italia, con modelli disponibili su Amazon.it."
+title: "Radio di emergenza 2026: quale comprare? ROCAM, Philips e PRUNUS a confronto"
+description: "Quale radio di emergenza comprare nel 2026? 5 modelli a confronto (ROCAM CR1030 e CR1030DAB, Philips TAR1609, PRUNUS J-366): scelta rapida per casa, DAB+ e zaino, a manovella, solari e a pile, su Amazon.it."
 photo: radio
 nivel: basico
 categoria: comunicazioni
 intro: "Quando saltano la corrente, internet e la rete mobile, la radio continua a funzionare. È uno dei pochi modi per sapere cosa sta succedendo durante un blackout o un’emergenza, ed è nell’elenco della Protezione Civile per il kit di casa. Qui trovi come scegliere e i modelli che abbiamo verificato su Amazon.it."
 productos: [rocam-cr1030dab, rocam-radio-manovella, philips-tar1609, prunus-j366, philips-tar1509]
+rapida:
+  - { perfil: "Per qualsiasi casa", prod: philips-tar1609, motivo: "FM e AM, manovella, pannello solare e 3 pile AAA di riserva: funziona anche quando tutto il resto è scarico." }
+  - { perfil: "Se hai il DAB+", prod: rocam-cr1030dab, motivo: "DAB+ e FM, batteria da 12.000 mAh, ricarica USB-C, solare e manovella, più pile AAA come riserva." }
+  - { perfil: "Per lo zaino", prod: prunus-j366, motivo: "242 g con FM, AM e onde corte, ricarica USB-C, solare e manovella: la più leggera della selezione." }
 criterios:
   - { nombre: "Bande: FM, DAB+, AM, onde corte", detalle: "L’FM è la base e ricevi quasi ovunque. Il DAB+ dà un audio pulito ma copre ancora solo una parte del Paese: Rai Way indica oltre il 70% a fine 2025 e un obiettivo di oltre l’85% a fine 2026. L’AM è un plus per i canali locali e le trasmissioni a lungo raggio. Le onde corte (SW) servono solo a chi vuole ascoltare emittenti internazionali. La banda WX/NOAA funziona solo in Nord America: in Italia non serve." }
   - { nombre: "Fonti di energia", detalle: "L’ideale è averne almeno tre: batteria ricaricabile (USB o USB-C), manovella o pannello solare, e pile AAA o AA come ultima riserva. Una radio che accetta pile comuni non ti lascia mai a piedi." }

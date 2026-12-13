@@ -141,7 +141,7 @@ export const PRODUCTOS: Producto[] = [
     pros: ['Impilabile', 'Rubinetto per versare senza rovesciare', 'Robusta'],
     contras: ['Piena pesa più di 20 kg: non è fatta per essere trasportata'],
     idealPara: 'Scorta d’acqua in casa (acqua del rubinetto ruotata ogni 6 mesi).',
-    amazonQuery: 'tanica 20 litri rubinetto per alimenti', fuente: 'https://www.amazon.es/dp/B01M22FS00', destacado: 'Per la scorta di casa',
+    amazonQuery: 'tanica 20 litri rubinetto per alimenti', asin: 'B01M22FS00', fuente: 'https://www.amazon.it/dp/B01M22FS00', destacado: 'Per la scorta di casa',
   },
   {
     id: 'reliance-aqua-tainer', nombre: 'Reliance Aqua-Tainer 26,5 L', marca: 'Reliance', tipo: 'Contenitore per l’acqua', nivel: 'basico',

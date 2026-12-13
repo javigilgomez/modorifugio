@@ -2,7 +2,8 @@
 title: "Attacco informatico: i tuoi file in ostaggio"
 nombre: Attacco informatico
 subtitle: "I tuoi file in ostaggio"
-description: "Attacco informatico di massa a banche o servizi, oppure un attacco contro di te (account rubato, ransomware, truffa): cosa fare nei primi minuti e come riprenderti. Con la Polizia Postale e l'ACN."
+seoTitle: "Attacco informatico e ransomware: cosa fare subito se i file sono in ostaggio"
+description: "Ransomware, account rubato o attacco di massa a banche e servizi: sì, i dati possono essere presi in ostaggio per chiedere un riscatto. Cosa fare nei primi minuti, perché non pagare e come salvare i file con un backup offline."
 icon: shield-alert
 photo: ciber
 grupo: sociedad
@@ -69,6 +70,7 @@ prepara:
     - "Router con firmware aggiornato e rete ospiti per gli apparecchi domestici"
     - "Copia su carta dei codici di recupero"
 categorias: [documenti-e-denaro, comunicazioni]
+comparativas: [radio-di-emergenza, power-bank]
 faq:
   - q: "È corretto affermare che i dati possono essere presi in ostaggio per chiedere un riscatto?"
     a: "Sì. È quello che fa il <strong>ransomware</strong>: un programma malevolo cifra i file di un computer o di un'intera rete aziendale e chi lo ha diffuso chiede un riscatto, spesso in criptovalute, per restituire la chiave. A volte i criminali minacciano anche di pubblicare i dati rubati (doppia estorsione). Pagare non garantisce di riavere i file: la difesa migliore sono backup regolari scollegati dalla rete, aggiornamenti e attenzione a email e allegati sospetti. In caso di attacco scollega il dispositivo dalla rete e denuncia alla Polizia Postale."
@@ -90,3 +92,9 @@ actualizado: 2026-12-10
 **L'attacco di massa** (banche, ospedali, un grande operatore) si vive come un blackout digitale: non dipende da te risolverlo, ma puoi essere pronto con contanti, informazioni su carta e diffidenza verso chiunque «ti aiuti» via SMS.
 
 La Commissione europea include gli attacchi informatici tra i rischi per cui raccomanda che ogni famiglia sia in grado di cavarsela da sola per 72 ore.
+
+## Preparati prima: backup offline, radio e batteria
+
+Il modo più sicuro per non dover mai pagare un riscatto è avere una **copia dei file scollegata dalla rete**. Nella guida all’[archivio offline di famiglia su SSD o hard disk](/preparati/comunicazioni/hard-disk-ssd-sopravvivenza-offline/) trovi cosa salvare, quale disco scegliere e come aggiornarlo senza esporlo agli attacchi.
+
+Se l’attacco è di massa e internet o i pagamenti si bloccano, le notizie ufficiali arrivano anche via etere: tieni in casa una [radio di emergenza](/indispensabili/radio-di-emergenza/) e un [power bank](/indispensabili/power-bank/) carico per il telefono.

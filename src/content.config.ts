@@ -12,6 +12,7 @@ const playbooks = defineCollection({
   loader: glob({ pattern: '*.md', base: './src/content/playbooks' }),
   schema: z.object({
     title: z.string(), // H1 / SEO title
+    seoTitle: z.string().optional(), // <title> si difiere del H1
     nombre: z.string(), // titolo breve (H1 / schede / nav): "Blackout"
     subtitle: z.string(), // gancho de 4–6 palabras bajo el H1
     description: z.string(),
@@ -65,6 +66,7 @@ const equipo = defineCollection({
     intro: z.string(),
     productos: z.array(z.string()),
     criterios: z.array(z.object({ nombre: z.string(), detalle: z.string() })),
+    rapida: z.array(z.object({ perfil: z.string(), prod: z.string(), motivo: z.string() })).default([]),
     faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
     fuentes: z.array(fuente).default([]),
     actualizado: z.coerce.date(),

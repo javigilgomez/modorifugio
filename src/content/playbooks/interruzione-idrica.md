@@ -59,7 +59,7 @@ prepara:
     - "Disinfettante a base di cloro adatto all'acqua da bere (con scadenza controllata)"
     - "WC portatile da campeggio o kit WC di emergenza"
 categorias: [acqua, igiene-e-servizi]
-comparativas: [conservare-acqua, filtri-acqua]
+comparativas: [conservare-acqua, filtri-acqua-emergenza]
 faq:
   - q: "Per quanto tempo bisogna bollire l'acqua?"
     a: "L'OMS raccomanda di portarla a ebollizione piena. In pratica, un minuto di bollore vivace basta per eliminare batteri, virus e parassiti alle quote normali. Non elimina sostanze chimiche né metalli."

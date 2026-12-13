@@ -12,7 +12,7 @@ checklist:
   - { item: "Salviette umidificate e gel igienizzante", nota: "Per non sprecare acqua potabile per l'igiene." }
   - { item: "Calendario di controllo", nota: "Controlla le date ogni 6 mesi (per esempio al cambio dell'ora)." }
 productos: [helguefer-bg20, lifestraw-personal]
-comparativas: [conservare-acqua, filtri-acqua]
+comparativas: [conservare-acqua, filtri-acqua-emergenza]
 playbooks: [interruzione-idrica, blackout, alluvione, terremoto]
 faq:
   - q: "Quanta acqua serve a persona in un'emergenza?"
@@ -62,7 +62,7 @@ Se il rubinetto smette di funzionare o l’acqua non è sicura, hai quattro poss
 ### Come renderla sicura
 
 - **Bollire** è il metodo più semplice: porta l’acqua a ebollizione vigorosa e lascia bollire circa un minuto (l’OMS indica che basta il bollore, molte autorità consigliano un minuto), poi lasciala raffreddare da sola e conservala in un contenitore pulito e chiuso. Se l’acqua è torbida, filtrala prima con un panno pulito.
-- **Filtro portatile da 0,1 micron** (come Sawyer o Katadyn): elimina batteri e protozoi, ma non virus né sostanze chimiche. Vedi la [guida ai filtri](/indispensabili/filtri-acqua/).
+- **Filtro portatile da 0,1 micron** (come Sawyer o Katadyn): elimina batteri e protozoi, ma non virus né sostanze chimiche. Vedi la [guida ai filtri](/indispensabili/filtri-acqua-emergenza/).
 - **Disinfettanti** con l’indicazione «per acqua potabile»: segui le istruzioni dell’etichetta e rispetta il tempo di contatto.
 
 Se il Comune emette un’ordinanza di **non potabilità** (per esempio dopo un’alluvione), segui le istruzioni delle autorità: non basta sempre bollire, perché non si eliminano le sostanze chimiche. Per le dosi di candeggina e compresse, i tempi di attesa e gli errori più comuni leggi la guida [come rendere potabile l’acqua in emergenza](/preparati/acqua/come-rendere-potabile-acqua/).

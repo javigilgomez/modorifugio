@@ -131,3 +131,5 @@ La lezione è semplice: **un blackout non è pericoloso di per sé, è pericolos
 > **D'inverno:** se il blackout arriva con il freddo e il riscaldamento si ferma, leggi la guida [come tenere calda la casa senza corrente](/preparati/casa-caldo-e-freddo/blackout-inverno-riscaldamento-senza-corrente/).
 
 Per capire quanta batteria serve a router, frigo, CPAP o caldaia, leggi la guida [power station per blackout in casa](/preparati/energia-e-luce/powerstation-blackout-casa/).
+
+> **Quanta batteria serve davvero?** Calcola i Wh per router, frigo e luci nella guida [power station per blackout in casa](/preparati/energia-e-luce/powerstation-blackout-casa/) e confronta i modelli nella pagina [power station per il blackout: quale scegliere](/indispensabili/power-station-portatili/).

@@ -164,3 +164,5 @@ Se stai pensando a una batteria per tenere accesi router, luci o caldaia, nella 
 1. **Aspettare.** Chi inizia a organizzarsi quando la casa è già a 12 °C, con le mani fredde, lavora male. Muoviti nelle prime ore.
 2. **Scaldare con una fiamma.** Se non sei sicuro che sia sicuro, non lo è.
 3. **Dimenticare chi è più fragile.** Bambini piccoli, anziani e malati si raffreddano più in fretta: scalda per primo chi ne ha più bisogno, e controlla chi vive vicino a te.
+
+> **Quanta batteria serve davvero?** Calcola i Wh per router, frigo e luci nella guida [power station per blackout in casa](/preparati/energia-e-luce/powerstation-blackout-casa/) e confronta i modelli nella pagina [power station per il blackout: quale scegliere](/indispensabili/power-station-portatili/).

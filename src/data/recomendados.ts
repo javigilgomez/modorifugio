@@ -15,7 +15,7 @@ export interface Rec {
 export const RECOMENDADOS: Rec[] = [
   // --- Schede Indispensabili ---
   { id: 'estacion', nombre: 'Power station', page: '/indispensabili/power-station-portatili/', query: 'power station portatile LiFePO4', asin: 'B0BFQC1CNQ' },
-  { id: 'filtro', nombre: 'Filtro per l’acqua', page: '/indispensabili/filtri-acqua/', query: 'filtro acqua portatile Sawyer', asin: 'B000FAGUKO' },
+  { id: 'filtro', nombre: 'Filtro per l’acqua', page: '/indispensabili/filtri-acqua-emergenza/', query: 'filtro acqua portatile Sawyer', asin: 'B000FAGUKO' },
   { id: 'linterna-frontal', nombre: 'Torcia frontale', page: '/indispensabili/torce-frontali/', query: 'torcia frontale LED emergenza', asin: 'B09X9H3XVV' },
   { id: 'powerbank', nombre: 'Power bank', page: '/indispensabili/power-bank/', query: 'power bank 20000 mAh' },
   { id: 'radio', nombre: 'Radio di emergenza', page: '/indispensabili/radio-di-emergenza/', query: 'radio emergenza manovella dinamo solare', asin: 'B0BMPNPTZR' },

@@ -184,3 +184,13 @@ a.card:hover{box-shadow:var(--shadow-lg);transform:translateY(-3px);color:inheri
 html{transition:none}
 
 @media (max-width:1100px){:root{--header-height:56px}}
+
+/* Scelta rapida (box prodotti in alto) */
+.qpick{margin:0 0 1.5rem;padding:1rem;border:2px solid var(--color-accent, #c2410c);border-radius:14px;background:var(--color-surface, transparent)}
+.qpick h2{margin-top:0}
+.qpick__grid{display:grid;gap:.75rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.qpick__card{display:flex;flex-direction:column;gap:.35rem;padding:.75rem;border:1px solid var(--color-border, #ddd);border-radius:10px}
+.qpick__card h3{margin:0;font-size:1.05rem}
+.qpick__who{margin:0;font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--color-text-muted, #666)}
+.qpick__why{margin:0;font-size:.92rem;flex:1}
+.qpick__card .btn{align-self:flex-start;margin-top:.25rem}

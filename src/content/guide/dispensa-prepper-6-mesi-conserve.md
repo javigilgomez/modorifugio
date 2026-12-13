@@ -213,7 +213,7 @@ Una piccola ammaccatura su una lattina sana o una ruggine superficiale che va vi
 
 ## Cucinare con la dispensa: acqua, sale e zucchero
 
-- **Acqua.** Pasta, riso, legumi e porridge consumano **1–1,5 L al giorno** a persona, oltre all'acqua da bere. Tieni una scorta (vedi [come conservare l'acqua](/indispensabili/conservare-acqua/)), un [filtro](/indispensabili/filtri-acqua/) e sai [come rendere potabile l'acqua](/preparati/acqua/come-rendere-potabile-acqua/). L'acqua di governo dei legumi e delle verdure si può usare per cucinare.
+- **Acqua.** Pasta, riso, legumi e porridge consumano **1–1,5 L al giorno** a persona, oltre all'acqua da bere. Tieni una scorta (vedi [come conservare l'acqua](/indispensabili/conservare-acqua/)), un [filtro](/indispensabili/filtri-acqua-emergenza/) e sai [come rendere potabile l'acqua](/preparati/acqua/come-rendere-potabile-acqua/). L'acqua di governo dei legumi e delle verdure si può usare per cucinare.
 - **Combustibile.** Un fornello da campeggio o un fornellino a gas: i legumi secchi richiedono molto più gas della pasta (mettili a bagno 12 ore e usa la pentola a pressione). Non cucinare mai con fiamme libere in un locale chiuso.
 - **Sale.** Le conserve ne contengono già molto. L'OMS raccomanda di non superare **5 g di sale al giorno**: sciacqua i legumi in scatola, preferisci il tonno al naturale per una parte e non salare l'acqua della pasta come in tempi normali.
 - **Zucchero.** La frutta sciroppata, il latte condensato e il miele sono utili per le calorie e il morale, ma l'OMS raccomanda di tenere gli zuccheri liberi **sotto il 10 % delle calorie**. Scegli la frutta "al naturale" o "in succo" quando puoi.

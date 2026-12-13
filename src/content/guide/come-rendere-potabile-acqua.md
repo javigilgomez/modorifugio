@@ -13,7 +13,7 @@ enBreve:
 correlati:
   - { t: "Acqua in emergenza: quanta tenerne (base)", href: "/preparati/acqua/" }
   - { t: "Scorta d'acqua per 2 settimane (avanzato)", href: "/preparati/acqua/avanzato/" }
-  - { t: "Filtri per l'acqua: quale scegliere", href: "/indispensabili/filtri-acqua/" }
+  - { t: "Filtri per l'acqua: quale scegliere", href: "/indispensabili/filtri-acqua-emergenza/" }
   - { t: "Come conservare l'acqua: taniche e rotazione", href: "/indispensabili/conservare-acqua/" }
   - { t: "Calcolatore di acqua e cibo", href: "/strumenti/calcolatore-acqua-cibo/" }
 playbooks: [interruzione-idrica, alluvione, terremoto]
@@ -131,7 +131,7 @@ I filtri a membrana da 0,1 µm, i più diffusi tra quelli per l'outdoor, rientra
 
 I **filtri con carbone attivo** migliorano odore e sapore e trattengono alcune sostanze, ma non trasformano in acqua sicura un'acqua contaminata da carburanti o prodotti chimici.
 
-Per scegliere un modello e capire quanti litri dura una cartuccia, c'è la guida ai [filtri per l'acqua](/indispensabili/filtri-acqua/).
+Per scegliere un modello e capire quanti litri dura una cartuccia, c'è la guida ai [filtri per l'acqua](/indispensabili/filtri-acqua-emergenza/).
 
 ## Metodo 4: luce UV e sole
 

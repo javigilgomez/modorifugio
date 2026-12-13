@@ -47,7 +47,7 @@ Quest’anno i calendari dell’Avvento “da uomo” sono decine, molti con poc
 
 ## Piccoli regali che si usano davvero
 
-Acciarino, filtro per l’acqua e coltellino stanno in qualsiasi tasca e costano poco. Filtro e acciarino, tra l’altro, vanno comunque nello [zaino di evacuazione](/preparati/zaino-72h/). Per il filtro trovi di più nel nostro [confronto sui filtri per l’acqua](/indispensabili/filtri-acqua/).
+Acciarino, filtro per l’acqua e coltellino stanno in qualsiasi tasca e costano poco. Filtro e acciarino, tra l’altro, vanno comunque nello [zaino di evacuazione](/preparati/zaino-72h/). Per il filtro trovi di più nel nostro [confronto sui filtri per l’acqua](/indispensabili/filtri-acqua-emergenza/).
 
 ## Per la casa: luce, radio e sicurezza
 

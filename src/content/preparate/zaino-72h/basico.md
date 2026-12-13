@@ -19,7 +19,7 @@ checklist:
   - { item: "Coltellino multiuso, nastro americano e sacchetti" }
   - { item: "Piano familiare e mappa cartacea" }
 productos: [petzl-actik-core, prunus-j366, anker-zolo-20000, lifestraw-personal, datrex-3600]
-comparativas: [torce-frontali, radio-di-emergenza, power-bank, filtri-acqua]
+comparativas: [torce-frontali, radio-di-emergenza, power-bank, filtri-acqua-emergenza]
 playbooks: [evacuazione, incendio-boschivo, alluvione, terremoto, eruzione-vulcanica]
 faq:
   - q: "Cos'è il kit 72 ore dell'UE?"
@@ -65,13 +65,13 @@ La lista qui sopra è il minimo. Per un adulto, in pratica, lo zaino si organizz
 | Vestiti e riparo | Cambio completo, K-way, calze, coperta isotermica, fischietto | 1 per persona |
 | Altro | Coltellino multiuso, nastro americano, sacchetti, mappa cartacea, piano familiare | 1 set |
 
-Per scegliere i singoli prodotti guarda la [torcia frontale](/indispensabili/torce-frontali/) e il [filtro per l’acqua](/indispensabili/filtri-acqua/) più adatti.
+Per scegliere i singoli prodotti guarda la [torcia frontale](/indispensabili/torce-frontali/) e il [filtro per l’acqua](/indispensabili/filtri-acqua-emergenza/) più adatti.
 
 Nello zaino metti anche una copia del [piano di emergenza familiare](/preparati/famiglia/piano-di-emergenza-familiare/): contatti, punti di ritrovo e referente fuori zona, su carta.
 
 ## Cosa non mettere nello zaino
 
-- **Troppa acqua**: 2-3 litri bastano nello zaino, l’acqua extra si prende dalla scorta di casa o con un [filtro](/indispensabili/filtri-acqua/).
+- **Troppa acqua**: 2-3 litri bastano nello zaino, l’acqua extra si prende dalla scorta di casa o con un [filtro](/indispensabili/filtri-acqua-emergenza/).
 - **Oggetti pesanti e doppioni**: ogni chilo in più si sente dopo mezz’ora di cammino.
 - **Cibo che richiede cucina**: per 72 ore scegli cibo già pronto.
 - **Documenti originali** insostituibili: porta copie, e tieni gli originali a parte.

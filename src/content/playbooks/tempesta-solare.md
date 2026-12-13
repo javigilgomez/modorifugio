@@ -133,3 +133,5 @@ Una tempesta geomagnetica **non frigge telefoni né computer** in una casa norma
 ## Dove guardare, davvero
 
 Il **NOAA Space Weather Prediction Center** pubblica lo stato in tempo reale e gli avvisi. L'**ESA** coordina i servizi europei di meteorologia spaziale. L'**INGV** studia l'ionosfera e il campo magnetico terrestre dall'Italia. Al di fuori di questi, diffida: nessuna agenzia prevede una tempesta con settimane d'anticipo.
+
+> **Quanta batteria serve davvero?** Calcola i Wh per router, frigo e luci nella guida [power station per blackout in casa](/preparati/energia-e-luce/powerstation-blackout-casa/) e confronta i modelli nella pagina [power station per il blackout: quale scegliere](/indispensabili/power-station-portatili/).

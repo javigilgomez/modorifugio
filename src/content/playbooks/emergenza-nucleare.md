@@ -2,7 +2,8 @@
 title: "Emergenza nucleare: cosa fare (resta al chiuso, adesso)"
 nombre: Emergenza nucleare
 subtitle: "Resta al chiuso, adesso"
-description: "Incidente a una centrale oltreconfine, evento radiologico o allarme nucleare: entra, resta dentro e sintonizzati. Come ripararti al chiuso, quando prendere lo iodio stabile (solo se indicato) e cosa fare se eri all'aperto."
+seoTitle: "Emergenza nucleare: cosa fare subito (riparo al chiuso, iodio e kit)"
+description: "Allarme nucleare o incidente a una centrale oltreconfine: cosa fare nei primi minuti. Entra, resta al chiuso e sintonizza la radio; iodio stabile solo se indicato; acqua e kit 72 ore pronti. Guida pratica aggiornata."
 icon: radiation
 photo: nuclear
 grupo: sociedad
@@ -66,7 +67,7 @@ prepara:
     - "Contatore Geiger o dosimetro"
     - "Tuta di protezione chimica tipo Tyvek, guanti in nitrile e copriscarpe"
 categorias: [acqua, cibo, comunicazioni, casa-caldo-e-freddo, salute-e-primo-soccorso]
-comparativas: [radio-di-emergenza]
+comparativas: [radio-di-emergenza, conservare-acqua, filtri-acqua-emergenza]
 faq:
   - q: "In Italia non ci sono centrali: perché preoccuparsi?"
     a: "Perché ce ne sono diverse a meno di 200 km dal confine, in Francia, Svizzera e Slovenia, e una nube radioattiva non si ferma alla frontiera. Il Piano nazionale per le emergenze radiologiche e nucleari prevede proprio questi scenari, oltre a incidenti nel trasporto di materiale radioattivo o in porti con navi a propulsione nucleare."
@@ -92,3 +93,7 @@ Un'emergenza nucleare grave è molto improbabile, ma è uno dei rischi che susci
 La misura più efficace è anche la più semplice: **entra, resta dentro e sintonizzati**. Muri e tetto di un edificio riducono molto l'esposizione, e le informazioni ufficiali ti diranno quando e come agire.
 
 Un **contatore Geiger** o un dosimetro ti permette di confrontare le letture (CPM e µSv/h) con quanto comunicano ISIN e Protezione Civile; non serve per decidere da solo un'evacuazione. E una nota importante: il punto della casa che protegge di più **non è lo stesso** di una [nube tossica](/playbook/attacco-chimico/). Qui conviene una cantina o una stanza interna con molto materiale sopra; lì una stanza ai piani alti, perché molti gas si accumulano in basso. L'attrezzatura (maschera, tuta tipo Tyvek, kit di sigillatura) è descritta in [Salute livello Prepper](/preparati/salute-e-primo-soccorso/prepper/).
+
+## Cosa avere già in casa
+
+Se devi restare al chiuso per uno o due giorni ti servono tre cose: una [radio di emergenza](/indispensabili/radio-di-emergenza/) a pile o a manovella per seguire le istruzioni ufficiali, una [scorta d’acqua](/preparati/acqua/) (2 litri a persona al giorno solo per bere) e il [kit di emergenza da 72 ore](/inizia-qui/kit-72-ore/) con torcia, cibo che non si cucina e medicinali.

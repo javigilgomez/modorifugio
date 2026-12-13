@@ -40,6 +40,21 @@ const href = (p: ReturnType<typeof prodById>) => (p.asin ? amazonAsinUrl(p.asin)
     </div>
   </section>
   <div class="container container--narrow section--tight">
+    {d.rapida.length > 0 && (
+      <section class="qpick" aria-labelledby="qpick-h">
+        <h2 id="qpick-h">Scelta rapida</h2>
+        <div class="qpick__grid">
+          {d.rapida.map((r) => { const p = prodById(r.prod); return (
+            <div class="qpick__card">
+              <p class="qpick__who">{r.perfil}</p>
+              <h3>{p.nombre}</h3>
+              <p class="qpick__why">{r.motivo}</p>
+              {AFFILIATE.enabled && <a class="btn btn--accent btn--sm" href={href(p)} rel={AFFILIATE.rel} target="_blank" data-product={p.nombre}>Vedi il prezzo su Amazon</a>}
+            </div>
+          ); })}
+        </div>
+      </section>
+    )}
     <h2>A colpo d’occhio</h2>
     <div class="cmp-wrap">
       <table class="cmp">

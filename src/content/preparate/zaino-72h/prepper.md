@@ -18,7 +18,7 @@ checklist:
   - { item: "Cassa stagna per il deposito di scorte nel tuo secondo luogo", nota: "Un deposito è una cassa con materiale tenuta a casa di un parente o nel tuo secondo luogo, non sepolta su un terreno altrui." }
   - { item: "Bug-out location concordata con la famiglia o il gruppo", nota: "Un piano, non un prodotto." }
 productos: []
-comparativas: [filtri-acqua, torce-frontali, cibo-a-lunga-conservazione]
+comparativas: [filtri-acqua-emergenza, torce-frontali, cibo-a-lunga-conservazione]
 playbooks: [evacuazione, incendio-boschivo, alluvione, terremoto, eruzione-vulcanica]
 faq:
   - q: "Che differenza c'è tra una Bug-Out Bag e uno zaino 72 ore?"

@@ -1,156 +1,134 @@
 ---
-title: "Kit di emergenza in auto per l'inverno: cosa portare (lista 2026)"
-h1: "Kit di emergenza in auto per l'inverno: cosa portare davvero"
-description: "Cosa tenere in auto d'inverno: catene o calze da neve omologate, avviatore, pala, coperte termiche, luce e acqua. Con la regola dell'obbligo dal 15 novembre al 15 aprile e cosa fare se resti bloccato nella neve."
+title: "Kit di emergenza per l'auto: cosa tenere a bordo (72 ore, avanzato e prepper)"
+h1: "Kit di emergenza per l'auto: cosa tenere a bordo in tre livelli"
+description: "Kit di emergenza auto in tre livelli: l'obbligatorio (giubbotto retroriflettente e triangolo, catene o gomme invernali dove c'è l'ordinanza), cosa avere se resti fermo ore o una notte e il livello prepper per evacuare e resistere giorni."
 categoria: casa-caldo-e-freddo
-resumen: "Catene o calze omologate, una coperta, luce, acqua, cibo, un avviatore e una pala: poco peso, ma può fare la differenza tra una brutta serata e un'emergenza. Qui trovi la lista, la norma e cosa fare se resti fermo."
+resumen: "L'auto è il tuo secondo rifugio: un guasto, una nevicata, un blackout o un'evacuazione possono lasciarti ore per strada. Organizza il kit dell'auto negli stessi tre livelli del resto del sito: il minimo sempre nel bagagliaio, il livello avanzato per resistere ore o una notte e il livello prepper per evacuare e resistere giorni."
 enBreve:
-  - "Dal <strong>15 novembre al 15 aprile</strong>, sulle strade con ordinanza, servono <strong>pneumatici invernali o catene a bordo</strong>. Le <strong>calze da neve omologate EN 16662-1</strong> valgono come le catene."
-  - "Il kit minimo: <strong>coperta termica, luce, acqua e cibo, guanti, caricatore e power bank</strong>. In più: <strong>pala, raschietto, avviatore</strong> e qualcosa per fare trazione."
-  - "Se resti bloccato: <strong>resta in auto</strong>, chiama il 112, tieni libero il tubo di scarico e accendi il motore <strong>a intervalli</strong>, mai in un ambiente chiuso."
-  - "Prima di partire: controlla <strong>meteo e viabilità</strong>, serbatoio pieno almeno a metà e telefono carico. Se l'allerta è alta, non partire."
+  - "<strong>Obbligatorio tutto l'anno:</strong> giubbotto retroriflettente ad alta visibilità e triangolo di segnalazione. Il giubbotto va a portata di mano, non sotto i bagagli."
+  - "<strong>In inverno, dove c'è l'ordinanza:</strong> dal 15 novembre al 15 aprile servono pneumatici invernali montati oppure catene (o calze da neve omologate EN 16662-1) a bordo."
+  - "<strong>Livello 72 ore:</strong> acqua, cibo che resista al caldo, coperte, kit di primo soccorso, torcia frontale, power bank e caricatore, martelletto rompivetro con taglia cinture, contanti e documenti."
+  - "<strong>Livello avanzato:</strong> avviatore, compressore, abbigliamento caldo, carta stradale, radio a manovella, attrezzi ed estintore."
+  - "<strong>Livello prepper:</strong> zaino per persona, filtro e cibo per 3 giorni, fornello, carburante, attrezzatura di recupero, power station e walkie-talkie, con percorsi e punti di ritrovo decisi."
+  - "<strong>Controllo:</strong> ogni 6 mesi. Il caldo estivo rovina acqua, pile e batterie."
 correlati:
   - { t: "Ondata di freddo e neve: il playbook", href: "/playbook/ondata-di-freddo/" }
   - { t: "Neve e gelo: come preparare casa e famiglia", href: "/preparati/casa-caldo-e-freddo/neve-e-gelo-casa-famiglia/" }
-  - { t: "Blackout in inverno: come tenere calda la casa", href: "/preparati/casa-caldo-e-freddo/blackout-inverno-riscaldamento-senza-corrente/" }
+  - { t: "Alluvione: il playbook", href: "/playbook/alluvione/" }
   - { t: "Torce frontali: come scegliere", href: "/indispensabili/torce-frontali/" }
   - { t: "Power bank: come scegliere", href: "/indispensabili/power-bank/" }
   - { t: "Evacuazione: cosa fare se devi andartene", href: "/playbook/evacuazione/" }
-playbooks: [ondata-di-freddo, evacuazione]
+playbooks: [ondata-di-freddo, alluvione, evacuazione, blackout]
 faq:
+  - q: "Cosa è obbligatorio avere in auto in Italia?"
+    a: "Tutto l'anno: il giubbotto o le bretelle retroriflettenti ad alta visibilità, da indossare prima di scendere su strada fuori dai centri abitati, e il triangolo di segnalazione. In inverno, dal 15 novembre al 15 aprile, sulle strade con ordinanza servono anche pneumatici invernali montati oppure catene o calze da neve omologate a bordo."
+  - q: "Cosa tenere in auto per un'emergenza?"
+    a: "Come minimo: giubbotto e triangolo, acqua (circa 1,5-2 litri a persona), cibo che resista al caldo, una coperta termica per persona (e una coperta vera in inverno), un kit di primo soccorso, una torcia frontale con pile di ricambio, caricatore da auto e power bank, un martelletto rompivetro con taglia cinture a portata del guidatore, un po' di contanti e una copia cartacea di numeri utili e assicurazione. Se pensi di restare fermo ore o una notte, aggiungi avviatore, compressore, abbigliamento caldo, radio e attrezzi."
   - q: "Quando sono obbligatori pneumatici invernali o catene?"
-    a: "Dal 15 novembre al 15 aprile, ma solo sulle strade dove l'ente gestore (ANAS, società autostradali, Regioni, Province o Comuni) ha emesso un'ordinanza, segnalata dai cartelli. Sulle strade con obbligo devi avere gomme invernali montate oppure catene a bordo. Alcuni enti possono anticipare o prolungare il periodo: controlla l'elenco dei tratti sul sito del gestore, per esempio quello di ANAS."
-  - q: "Le calze da neve valgono come le catene?"
-    a: "Sì, se sono omologate secondo la norma UNI EN 16662-1:2020. Dal decreto del Ministero delle Infrastrutture e dei Trasporti del 23 febbraio 2023 sono riconosciute come dispositivi supplementari di aderenza, alla pari delle catene metalliche. Una calza che riporta solo la scritta \"da neve\" ma non la norma non rispetta l'obbligo. Guarda l'etichetta e scegli la taglia in base alla misura delle tue gomme."
-  - q: "Quanto si rischia senza gomme invernali né catene?"
-    a: "Sulle strade con ordinanza, fuori dai centri abitati la sanzione va in genere da 87 a 344 euro e, nei centri abitati, da 42 a 173 euro, secondo l'articolo 6 del Codice della Strada. Se non hai i mezzi per proseguire, l'agente può farti fermare. Verifica sempre il cartello e l'ordinanza del tratto che percorri."
+    a: "Dal 15 novembre al 15 aprile, ma solo sulle strade dove l'ente gestore (ANAS, società autostradali, Regioni, Province o Comuni) ha emesso un'ordinanza, segnalata dai cartelli. Lì devi avere gomme invernali montate oppure catene a bordo. Le calze da neve omologate UNI EN 16662-1 valgono come le catene."
   - q: "Cosa faccio se resto bloccato nella neve?"
-    a: "Resta in auto: è il tuo riparo, ed è più visibile dei tuoi passi. Accendi le quattro frecce, chiama il 112 e spiega dove sei (strada, chilometro, ultimo cartello). Libera il tubo di scarico dalla neve prima di accendere il motore e accendilo per periodi brevi (per esempio 10-15 minuti ogni ora) con un finestrino leggermente aperto. Copriti con coperte e abiti, muovi braccia e gambe, non addormentarti con il motore in moto."
-  - q: "È vero che l'auto può diventare una trappola di monossido?"
-    a: "Sì. Se il tubo di scarico si ostruisce di neve, i gas, compreso il monossido di carbonio, possono rientrare nell'abitacolo. Il CO non si sente e provoca sonnolenza. Per questo prima di accendere il motore devi controllare lo scarico, tenere un finestrino socchiuso e non lasciare il motore acceso a lungo con la neve alta tutto intorno."
-  - q: "L'avviatore al litio è meglio dei cavi?"
-    a: "Per chi viaggia da solo è molto più pratico: non serve un'altra auto né un'altra persona, e fa anche da power bank. Il freddo riduce la resa delle batterie, quindi ricarica l'avviatore con regolarità, seguendo le istruzioni del produttore sulle temperature d'uso, e non lasciarlo scarico. I cavi costano meno ma servono un'auto con la batteria carica e un aiuto."
-  - q: "Posso versare acqua calda sul parabrezza gelato?"
-    a: "No: lo sbalzo di temperatura può incrinare il vetro. Usa un raschietto e, se hai tempo, un liquido antigelo spray; accendi il riscaldamento e lo sbrinatore e aspetta che il vetro si scaldi."
+    a: "Resta in auto, accendi le quattro frecce e chiama il 112 spiegando dove sei. Libera il tubo di scarico dalla neve prima di accendere il motore e accendilo a intervalli, con un finestrino leggermente aperto. Copriti, muoviti, non addormentarti con il motore acceso."
+  - q: "Cosa faccio se l'acqua circonda l'auto durante un'alluvione?"
+    a: "Non provare ad attraversare. Se l'acqua sale intorno all'auto, esci prima che copra le portiere: slaccia la cintura, abbassa il finestrino (per questo il martelletto rompivetro deve essere a portata di mano) e sali sul tetto o cerca un punto alto. Non scendere mai in garage o in un sottopasso a prendere l'auto."
+  - q: "Ogni quanto controllo il kit dell'auto?"
+    a: "Ogni 6 mesi, per esempio al cambio dell'ora in primavera e in autunno. Controlla le scadenze di acqua, cibo e kit di primo soccorso, ricarica power bank e avviatore, verifica le pile. A fine estate cambia l'acqua in bottiglia rimasta mesi al caldo."
 fuentes:
   - { nombre: "ANAS: viabilità invernale e tratti con obbligo di catene a bordo o pneumatici da neve", url: "https://www.stradeanas.it/index.php/it/viabilita-estiva-invernale" }
   - { nombre: "Newsauto: catene o calze da neve, cosa serve e quando (2026)", url: "https://www.newsauto.it/guide/catene-o-calze-da-neve-cosa-serve-quando-2026-636810/" }
   - { nombre: "Protezione Civile: rischio meteo-idro (neve e gelo)", url: "https://rischi.protezionecivile.gov.it/it/meteo-idro-0/" }
   - { nombre: "ISS, EpiCentro: proteggersi dall'avvelenamento da monossido di carbonio", url: "https://www.epicentro.iss.it/focus/alluvioni/CO" }
 productos: [goodyear-star-gripper, noco-boost-gb40, cofit-pala-neve, lyvanas-raschietto-guanto, bramble-coperte-termiche]
-actualizado: 2026-12-11
+actualizado: 2026-12-13
 ---
 
-Una nevicata che non era in previsione, un incidente più avanti e la colonna ferma per ore: succede ogni anno, in montagna come sulle statali di pianura. Chi ha un kit in auto aspetta con una coperta, un po' d'acqua e un telefono carico. Chi non ce l'ha aspetta con la paura del freddo e della batteria che si scarica.
+Una nevicata non prevista, un incidente più avanti e la colonna ferma per ore: succede ogni anno, in montagna come in pianura. E non serve la neve: un guasto, una gomma a terra, un blackout che ferma i distributori o un'evacuazione possono sorprenderti lontano da casa. Chi ha un kit in auto aspetta con una coperta, un po' d'acqua e un telefono carico.
 
-Un kit invernale pesa pochi chili, costa meno di un pieno e sta in un sacchetto nel bagagliaio. Questa guida ti dice cosa metterci, cosa è obbligatorio per legge e cosa fare se resti bloccato.
+Il kit dell'auto non è lo [zaino 72 ore](/preparati/zaino-72h/) di casa: resta sempre nel bagagliaio ed è pensato per **resistere da fermi** finché arrivano i soccorsi o si riapre la strada. Lo organizziamo negli stessi tre livelli del resto del sito: **72 ore**, **avanzato** e **prepper**.
 
 ## Prima di tutto: cosa dice la legge
 
-In Italia l'obbligo di avere **pneumatici invernali montati o catene a bordo** vale, di norma, **dal 15 novembre al 15 aprile**, ma solo sulle strade dove l'ente proprietario (ANAS, società autostradali, Regioni, Province o Comuni) ha emesso un'ordinanza, segnalata dagli appositi cartelli. Dove c'è l'ordinanza, l'obbligo vale anche se in quel momento non nevica. Il periodo è stato uniformato da una direttiva del Ministero delle Infrastrutture del 2013, ma può essere anticipato o prolungato: l'elenco dei tratti interessati lo trovi sul sito del gestore, per esempio nella pagina di [ANAS sulla viabilità invernale](https://www.stradeanas.it/index.php/it/viabilita-estiva-invernale).
+- **Giubbotto retroriflettente ad alta visibilità**, da tenere a portata di mano nell'abitacolo e da indossare prima di scendere dal veicolo fuori dai centri abitati, di notte o con scarsa visibilità. [Kit giubbotto e triangolo su Amazon](https://www.amazon.it/dp/B07K8Q4QLV?tag=modorifugio-21).
+- **Triangolo di segnalazione**, da posizionare a distanza di sicurezza quando ci si ferma per un guasto o un incidente.
+- **Ruota di scorta** con gli attrezzi, oppure il kit di riparazione previsto dal costruttore.
 
-Cosa puoi avere a bordo per rispettare l'obbligo:
+In inverno si aggiunge l'obbligo di avere **pneumatici invernali montati o catene a bordo**, di norma **dal 15 novembre al 15 aprile**, ma solo sulle strade dove l'ente proprietario (ANAS, società autostradali, Regioni, Province o Comuni) ha emesso un'ordinanza, segnalata dagli appositi cartelli. L'elenco dei tratti lo trovi sul sito del gestore, per esempio nella pagina di [ANAS sulla viabilità invernale](https://www.stradeanas.it/index.php/it/viabilita-estiva-invernale). Le **calze da neve omologate UNI EN 16662-1:2020** valgono come le catene (decreto MIT del 23 febbraio 2023). La misura dipende dalla **gomma**, non dall'auto: guarda il fianco del pneumatico. E **provale prima**, in garage, non a bordo strada con la neve addosso.
 
-| Dispositivo | Vale per l'obbligo? |
-|---|---|
-| Pneumatici invernali (marcatura M+S o 3PMSF) | Sì, se montati e con le caratteristiche del libretto |
-| Catene da neve omologate | Sì, se tenute a bordo e della misura giusta |
-| **Calze da neve omologate EN 16662-1** | **Sì**, come le catene (decreto MIT del 23 febbraio 2023) |
-| Calze o catene senza omologazione | **No** |
+## Livello 72 ore: la scatola base nel bagagliaio
 
-Due consigli pratici. Primo: la misura dipende dalla **gomma** (per esempio 205/55 R16), non dall'auto: guarda il fianco del pneumatico. Secondo: **prova a montarle prima**, in garage o davanti a casa, con le mani asciutte, non a bordo strada con la neve addosso.
+Il minimo per ogni automobilista, tutto l'anno. Sta in una scatola o in una borsa nel bagagliaio, tranne ciò che deve essere a portata di mano.
 
-Triangolo e giubbotto retroriflettente sono già obbligatori tutto l'anno: tienili a portata di mano e non sotto il bagaglio.
+| Cosa | Perché | Dove vederlo |
+|---|---|---|
+| Giubbotto retroriflettente e triangolo | Obbligatori tutto l'anno | [Kit giubbotto e triangolo](https://www.amazon.it/dp/B07K8Q4QLV?tag=modorifugio-21) |
+| Acqua: circa 1,5-2 litri a persona | Sete, caldo, un'attesa lunga | [Acqua di emergenza Datrex](https://www.amazon.it/dp/B00ANY4EXM?tag=modorifugio-21) |
+| Cibo che resista al caldo | Barrette, frutta secca o razioni di emergenza | [Razione Seven Oceans](https://www.amazon.it/dp/B07BRCW82C?tag=modorifugio-21) |
+| Coperta termica (e una coperta vera in inverno) | Evitare la dispersione di calore | [Coperte termiche](https://www.amazon.it/dp/B01M19HAEB?tag=modorifugio-21) · [Coperta in pile](https://www.amazon.it/dp/B077FZDNJ2?tag=modorifugio-21) |
+| Kit di primo soccorso | Tagli, urti e i farmaci abituali | [Kit 224 pezzi](https://www.amazon.it/dp/B08XKY1QNR?tag=modorifugio-21) |
+| Torcia frontale e pile di ricambio | Mani libere di notte | [Petzl ACTIK](https://www.amazon.it/dp/B09X9H3XVV?tag=modorifugio-21) · [Pile AA](https://www.amazon.it/dp/B093C9B1HK?tag=modorifugio-21) |
+| Caricatore da auto e power bank | Non restare con il telefono scarico | [Caricatore da auto USB-C](https://www.amazon.it/dp/B0CZ7BL16W?tag=modorifugio-21) · [Power bank 20.000 mAh](https://www.amazon.it/dp/B0DCYR5VNR?tag=modorifugio-21) |
+| Martelletto rompivetro con taglia cinture | Uscire se le portiere si bloccano o l'auto finisce in acqua | [Amazon Basics, 2 pezzi](https://www.amazon.it/dp/B073JCMTW2?tag=modorifugio-21) |
+| Contanti e copia cartacea di numeri utili e assicurazione | Se non funzionano POS o telefono | 112, assistenza stradale, un contatto fisso |
 
-## Il kit base: poco peso, molta differenza
+Il **martelletto rompivetro con taglia cinture** va a portata del guidatore (cassetto portaoggetti o portiera), non nel bagagliaio: se ti serve, non potrai andare a prenderlo.
 
-Metti tutto in una borsa o in una scatola e tienila nel bagagliaio, fissata in modo che non voli in frenata. In una piccola borsa a mano, in abitacolo, tieni le cose che ti servono subito (telefono, caricabatterie, torcia).
+## Livello avanzato: restare fermi ore o una notte
 
-### Per stare al caldo
+Per i viaggi lunghi, la montagna, l'inverno o chi guida spesso da solo. Aggiungi tutto quanto sopra e:
 
-- **Una coperta di lana o un sacco a pelo** (sì, anche in auto), oppure almeno una **coperta termica d'emergenza** per persona: pesano pochi grammi, costano poco e ne servono poche, ma da sole non bastano per isolare dal sedile. Mettile sopra una coperta vera.
-- **Berretto, guanti, sciarpa e un paio di calze** di ricambio, in particolare se viaggi con bambini.
-- **Scarpe adatte**, non solo quelle da guida: se devi scendere in autostrada o spingere, con le scarpe da città scivoli.
-- **Scaldamani monouso** (opzionali, pesano poco).
+| Cosa | Perché | Dove vederlo |
+|---|---|---|
+| Avviatore di emergenza portatile | Ripartire senza dipendere da un'altra auto | [NOCO Boost GB40](https://www.amazon.it/dp/B015TKUPIC?tag=modorifugio-21) |
+| Compressore 12 V e kit di riparazione gomme | Una foratura lenta non deve lasciarti a piedi | [Compressore Michelin 12 V](https://www.amazon.it/dp/B00KMZZJWC?tag=modorifugio-21) |
+| Catene o calze da neve e raschietto | Obbligatori dove c'è l'ordinanza | [Calze Goodyear omologate](https://www.amazon.it/dp/B0CCDGY1GN?tag=modorifugio-21) · [Raschietto con guanto](https://www.amazon.it/dp/B0BCQ8VYCS?tag=modorifugio-21) |
+| Abbigliamento caldo, guanti, scarpe e sacco a pelo compatto | Passare una notte fredda in auto | [Sacco a pelo Millet](https://www.amazon.it/dp/B0D6WD35K1?tag=modorifugio-21) |
+| Carta stradale | Se non c'è campo o il GPS non funziona | [Carta stradale d'Italia](https://www.amazon.it/dp/8881772108?tag=modorifugio-21) |
+| Radio a manovella o a pile | Notizie su traffico ed emergenze senza dati | [Radio PRUNUS J-369](https://www.amazon.it/dp/B0BMPNPTZR?tag=modorifugio-21) |
+| Attrezzi di base, nastro americano e fascette | Riparazioni provvisorie | [Nastro americano](https://www.amazon.it/dp/B002ZXV57C?tag=modorifugio-21) · [Fascette](https://www.amazon.it/dp/B0GSDJRNLF?tag=modorifugio-21) |
+| Piccolo estintore omologato | Un principio d'incendio nel motore o nell'abitacolo | [Estintore ABC 2 kg](https://www.amazon.it/dp/B0D2RLGQL4?tag=modorifugio-21) |
 
-### Per vedere ed essere visto
+## Livello prepper: evacuare e resistere giorni
 
-- **Torcia** (meglio una frontale, che lascia le mani libere) con pile nuove: vedi le [torce frontali](/indispensabili/torce-frontali/).
-- **Giubbotto retroriflettente e triangolo**, già obbligatori.
-- Una **luce a LED con calamita o gancio** e le batterie cariche.
+Per chi vuole che l'auto sia un mezzo di evacuazione e un riparo per più giorni, per esempio davanti a un'alluvione, un incendio o un blackout lungo. Aggiungi i due livelli precedenti e:
 
-### Per comunicare
+- **Uno zaino di evacuazione per persona**, pronto in casa da caricare nel bagagliaio in pochi minuti. [Zaino Millet Hanang 40](https://www.amazon.it/dp/B0CQ5FYZY3?tag=modorifugio-21). Guarda lo [zaino 72 ore](/preparati/zaino-72h/).
+- **Filtro per l'acqua portatile** e **cibo per 3 giorni** a persona. [Filtro Sawyer Mini](https://www.amazon.it/dp/B000FAGUKO?tag=modorifugio-21).
+- **Fornello a gas e cartucce**, per cucinare o scaldare acqua fuori dall'auto, mai dentro. [Fornello Campingaz](https://www.amazon.it/dp/B09KNQL782?tag=modorifugio-21) · [Cartucce Campingaz](https://www.amazon.it/dp/B0765RQDX9?tag=modorifugio-21).
+- **Tanica omologata per carburante**, rispettando i limiti di legge per il trasporto e tenendola ben fissata e ventilata. [Tanica Lampa 10 L](https://www.amazon.it/dp/B002YXOHMS?tag=modorifugio-21).
+- **Cinghia di traino, pala pieghevole e piastre di trazione**, per uscire da fango, sabbia o neve. [Cinghia UIHOL](https://www.amazon.it/dp/B088KG7XML?tag=modorifugio-21) · [Pala COFIT](https://www.amazon.it/dp/B07W1ZNZ7H?tag=modorifugio-21) · [Piastre COSTWAY](https://www.amazon.it/dp/B0CBBJJNF4?tag=modorifugio-21).
+- **Power station portatile e pannello solare pieghevole**, per ricaricare telefoni, radio e luci per giorni. [EcoFlow RIVER 2](https://www.amazon.it/dp/B0BFQC1CNQ?tag=modorifugio-21) · [Pannello solare 100 W](https://www.amazon.it/dp/B0CYPH458H?tag=modorifugio-21).
+- **Walkie-talkie PMR446** per viaggiare in convoglio con un'altra auto senza dipendere dal campo. [Midland XT60](https://www.amazon.it/dp/B06WP384DF?tag=modorifugio-21).
+- **Piano**: due percorsi di evacuazione segnati sulla carta, punti di ritrovo concordati con la famiglia e la regola di **non scendere mai sotto mezzo serbatoio** (o sotto metà carica, se l'auto è elettrica).
 
-- **Power bank carico** e cavi per tutti i telefoni: guarda come scegliere un [power bank](/indispensabili/power-bank/).
-- **Caricatore da auto**, per usarlo a motore acceso.
-- Un biglietto con i numeri utili, scritti a mano: 112, assistenza stradale, un contatto fisso.
+## Controllo ogni 6 mesi: il caldo dell'estate
 
-### Per mangiare e bere
+Un'auto parcheggiata al sole può superare i 60 °C nell'abitacolo. Questo caldo:
 
-- **Acqua**: almeno 1,5 litri a persona. Tienila in abitacolo, dove non gela subito.
-- **Cibo ad alto contenuto energetico**: barrette, frutta secca, biscotti, cioccolato.
-- Una **borraccia o un thermos** con una bevanda calda, se parti per un viaggio lungo.
+- **rovina l'acqua in bottiglia** rimasta mesi in auto e fa andare a male prima il cibo;
+- **riduce la vita di pile e batterie** di power bank e avviatore.
 
-### Per rimettersi in moto
-
-- **Avviatore di emergenza al litio** o, in alternativa, cavi di avviamento di buona sezione.
-- **Pala pieghevole**, per liberare le ruote e il tubo di scarico.
-- **Raschietto per ghiaccio con guanto** e uno spray scioglighiaccio.
-- Qualcosa che faccia **trazione**: tappetini di gomma o un sacchetto di sale, sabbia o lettiera per gatti da mettere sotto le ruote motrici.
-- **Guanti da lavoro** e, per i viaggi lunghi, un **kit di pronto soccorso** e i **farmaci** che ti servono.
-
-Il kit da 72 ore per la casa e lo zaino sono un'altra cosa: se vuoi cominciare da lì, la [guida al kit 72 ore](/inizia-qui/kit-72-ore/) è il punto di partenza.
-
-## Cosa conviene comprare (e perché)
-
-Non serve tutto subito. Se devi scegliere cinque oggetti, questi sono quelli che incidono di più: **catene o calze omologate**, **una coperta**, **una luce**, **un power bank** e **un avviatore**. La pala e il raschietto vengono subito dopo, e il resto si aggiunge nel tempo. Sotto trovi i prodotti che abbiamo controllato su Amazon.it, ognuno con i dati dichiarati dal produttore.
-
-## Prima di partire: la checklist di cinque minuti
-
-1. **Guarda le previsioni e le allerte** della Protezione Civile e le notizie sulla viabilità (Viabilità Italia, ANAS). Se l'allerta è arancione o rossa per neve o gelo, **non partire** se non è indispensabile.
-2. **Serbatoio pieno almeno a metà.** Il carburante è anche calore, e in coda i distributori non si raggiungono.
-3. **Telefono carico e power bank in tasca**, non nel bagagliaio.
-4. **Liquido lavavetri antigelo**, spazzole e lunotto sbrinati. Togli **tutta** la neve dal tetto e dal cofano, non solo dal parabrezza: può cadere sui veicoli dietro di te.
-5. **Gomme e batteria**: controlla la pressione (il freddo la abbassa) e, se la batteria ha più di 4-5 anni, falla controllare prima dell'inverno.
-6. **Avvisa qualcuno** del percorso e dell'orario previsto di arrivo.
-7. **Luci e quattro frecce funzionanti.**
+Per questo **controlla il kit ogni 6 mesi**: cambia acqua e cibo scaduti o rimasti al caldo tutta l'estate, ricarica power bank e avviatore e verifica le pile.
 
 ## Se resti bloccato nella neve
 
-La regola numero uno è **restare in auto**. L'auto è un riparo, ti ripara dal vento e ti rende visibile ai soccorsi. Muoversi a piedi nella bufera, di notte, è il modo in cui di solito ci si perde.
+1. **Resta in auto**: è un riparo, ti protegge dal vento e ti rende visibile ai soccorsi.
+2. **Accendi le quattro frecce** e **chiama il 112**, spiegando dove sei (strada, direzione, chilometro, ultimo cartello). Per le strade ANAS c'è anche il Pronto Anas 800 841 148.
+3. **Libera il tubo di scarico** dalla neve prima di accendere il motore. Se si ostruisce, i gas, compreso il **monossido di carbonio**, rientrano nell'abitacolo. Il CO non si sente e provoca sonnolenza.
+4. **Accendi il motore a intervalli**, per esempio 10-15 minuti ogni ora, con un finestrino leggermente aperto.
+5. **Copriti** e muovi braccia e gambe. Non addormentarti con il motore acceso.
+6. **Risparmia la batteria** del telefono.
 
-1. **Accendi le quattro frecce.** Resta con la cintura allacciata finché la situazione è instabile e ci sono altri veicoli in movimento.
-2. **Chiama il 112.** Di' dove sei: strada, direzione, chilometro, ultimo cartello o galleria, un punto di riferimento, e condividi la posizione dal telefono. Per le informazioni sulle strade ANAS c'è anche il **Pronto Anas 800 841 148**.
-3. **Libera il tubo di scarico** dalla neve prima di accendere il motore, e ricontrollalo ogni volta. Se si ostruisce, i gas di scarico, compreso il **monossido di carbonio**, rientrano nell'abitacolo. Il CO non si sente e provoca sonnolenza.
-4. **Accendi il motore a intervalli**: per esempio 10-15 minuti ogni ora, con riscaldamento al massimo e un **finestrino leggermente aperto** dalla parte non esposta al vento. Non lasciarlo acceso a lungo, non addormentarti con il motore in moto.
-5. **Copriti.** Coperta, giacca, tappetini: tutto quello che hai. Muovi braccia e gambe per tenere la circolazione, ma senza sudare. Se siete in più persone, restate vicini.
-6. **Bevi e mangia** a piccole dosi: serve energia per produrre calore.
-7. **Risparmia la batteria** del telefono: modalità aereo tra una chiamata e l'altra, luminosità al minimo.
-8. **Segnala la presenza**: se hai un modo di farti vedere (luce, giubbotto, triangolo a distanza di sicurezza se è sicuro), usalo.
+Prima di partire con neve prevista: se puoi, non partire; controlla le allerte della Protezione Civile e la viabilità, e parti con il serbatoio almeno a metà. Altri consigli nel [playbook ondata di freddo](/playbook/ondata-di-freddo/).
 
-**Non fare:** scendere a piedi nella tormenta, tenere il motore acceso con la neve alta attorno all'auto, versare acqua calda sul parabrezza, lasciare un bambino o un animale da solo in macchina.
+## La lezione dell'alluvione in Emilia-Romagna (2023)
 
-## Come usare i pezzi del kit
+L'alluvione dell'Emilia-Romagna del maggio 2023 ha causato 17 vittime, e molte vittime si trovavano in garage, cantine, piani terra o dentro l'auto. In un'alluvione l'auto è una trappola:
 
-### Calze da neve e catene
+- **Non entrare con l'auto in zone allagate**, sottopassi o strade con acqua, anche se sembra poca: circa 30 cm d'acqua in movimento possono trascinare un'auto.
+- **Se l'acqua sale intorno all'auto, esci** prima che copra le portiere e cerca un punto alto. Qui conta avere il martelletto rompivetro a portata di mano.
+- **Non scendere mai in garage a prendere l'auto** quando c'è già l'allerta o piove forte.
 
-Si montano sulle **ruote motrici** (le anteriori sulla maggior parte delle auto) e si usano a bassa velocità, di solito fino a **40 km/h** per le calze e **50 km/h** per le catene (leggi le istruzioni del tuo modello). Vanno **tolte appena arrivi su asfalto pulito**, perché si consumano. Il vantaggio delle calze è la rapidità di montaggio; quello delle catene è la durata sul ghiaccio vivo.
+Lo spieghiamo passo per passo nel [playbook alluvione](/playbook/alluvione/).
 
-### Avviatore
+## Se viaggi con bambini, anziani o animali
 
-Segui le istruzioni del tuo modello: in generale il morsetto rosso va al polo positivo della batteria e quello nero a una massa o al polo negativo, a motore spento e quadro spento. Dopo l'avvio scollega l'avviatore. Se l'auto non parte dopo due o tre tentativi, non insistere: aspetta e riprova, oppure chiama l'assistenza. Ricarica l'avviatore con regolarità: il freddo riduce la resa di tutte le batterie.
-
-### Pala e trazione
-
-Libera la neve davanti e dietro le **ruote motrici**, poi il **tubo di scarico**, poi il fondo dell'auto, se la neve la solleva. Poi metti tappetini, sale, sabbia o lettiera per gatti davanti alle ruote. Ingrana una marcia bassa e **accelera piano**, senza far girare le ruote a vuoto.
-
-## Errori comuni
-
-- Comprare le catene ma non provarle mai.
-- Mettere il kit sotto il bagaglio e doverlo scaricare a bordo strada.
-- Partire con il serbatoio in riserva "tanto c'è un distributore".
-- Lasciare il telefono scarico.
-- Restare con il motore acceso senza controllare lo scarico.
-- Sottovalutare il freddo: un'ora ferma a -5 °C senza giacca diventa pericolosa.
-
-Per il resto della casa e della famiglia, passa alla guida [neve e gelo: come preparare casa e famiglia](/preparati/casa-caldo-e-freddo/neve-e-gelo-casa-famiglia/), e per un blackout in inverno leggi [come tenere calda la casa senza corrente](/preparati/casa-caldo-e-freddo/blackout-inverno-riscaldamento-senza-corrente/).
+Aggiungi il necessario: pannolini, latte, farmaci, cibo e acqua per l'animale. D'estate **non lasciare mai bambini, anziani o animali in un'auto parcheggiata**.

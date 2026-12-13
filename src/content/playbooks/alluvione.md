@@ -119,6 +119,7 @@ Se li noti, **allontanati e avvisa il Comune o il 112**. Durante piogge intense 
 - Se piove forte e c'è allerta, **fermati in un punto alto e sicuro** e aspetta.
 - Non entrare mai in un sottopasso e non attraversare tratti allagati.
 - Se l'acqua sale intorno all'auto, **esci prima che copra le portiere**. Slaccia la cintura, abbassa il finestrino e sali sul tetto o su un'altura.
+- Tieni in auto un martelletto rompivetro con taglia cinture a portata del guidatore. Cosa tenere a bordo, livello per livello, nel [kit di emergenza per l'auto](/preparati/casa-caldo-e-freddo/kit-emergenza-auto-inverno/).
 
 ## Dopo: acqua e cibo
 

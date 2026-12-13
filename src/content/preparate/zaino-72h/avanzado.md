@@ -29,3 +29,5 @@ L'acqua pesa 1 kg al litro: tre giorni d'acqua per una persona sono quasi 9 kg. 
 ## Mettilo alla prova
 
 Esci per un fine settimana con il tuo zaino di evacuazione e nient'altro. Scoprirai cosa avanza, cosa manca e cosa ti fa male alla schiena.
+
+Se hai l'auto, tieni nel bagagliaio un kit fisso: è un secondo punto d'appoggio se un'evacuazione o una nevicata ti sorprendono per strada. La lista completa, in tre livelli, è nel [kit di emergenza per l'auto](/preparati/casa-caldo-e-freddo/kit-emergenza-auto-inverno/).

@@ -80,4 +80,6 @@ Gli ordini di evacuazione di solito lasciano pochissimo margine. Chi ha lo zaino
 
 La chiave è che il tuo [zaino 72 ore](/preparati/zaino-72h/) sia **pronto, a portata di mano e controllato ogni sei mesi**.
 
+Se parti in auto, prepara anche il bagagliaio: trovi la lista per livelli nel [kit di emergenza per l'auto](/preparati/casa-caldo-e-freddo/kit-emergenza-auto-inverno/), e ricorda la regola di non scendere mai sotto mezzo serbatoio.
+
 Prima ancora dello zaino, conviene che tutta la famiglia sappia dove ritrovarsi e come comunicare se vi trovate separati: è il cuore del [piano di emergenza familiare](/preparati/famiglia/piano-di-emergenza-familiare/).

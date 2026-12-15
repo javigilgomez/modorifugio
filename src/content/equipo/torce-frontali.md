@@ -26,6 +26,8 @@ actualizado: 2026-11-22
 - **Ottimo rapporto qualità-prezzo e da tenere in un cassetto:** Black Diamond Spot 400 con pile al litio.
 - **Una per tutto:** Ledlenser MH5, frontale e torcia a mano.
 
+> **E se il blackout arriva di notte?** Una frontale va prima trovata. Per i primi secondi di buio, una [luce di emergenza anti blackout](/indispensabili/luci-emergenza-blackout/) da presa o sulla lampada dell’ingresso si accende da sola.
+
 ## Un consiglio per conservarla
 
 Se la frontale resterà mesi in un cassetto, tieni le pile **fuori** dall'apparecchio o usa pile al litio, che difficilmente perdono liquido. Metti un'etichetta con la data dell'ultimo controllo.

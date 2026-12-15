@@ -14,7 +14,7 @@ checklist:
   - { item: "Cavi di ricarica e caricatore USB da auto" }
   - { item: "Promemoria per ricaricare il power bank ogni 3 mesi" }
 productos: [petzl-actik-core, bd-spot-400, anker-zolo-20000, philips-tar1609]
-comparativas: [torce-frontali, power-bank, radio-di-emergenza]
+comparativas: [luci-emergenza-blackout, torce-frontali, power-bank, radio-di-emergenza]
 playbooks: [blackout, internet-down-globale, ondata-di-freddo, terremoto]
 faq:
   - q: "Quante ricariche del telefono dà un power bank da 20.000 mAh?"
@@ -29,7 +29,7 @@ actualizado: 2026-11-22
 
 ## Torce, non candele
 
-Protezione Civile e Vigili del Fuoco lo ripetono: durante un blackout **meglio le torce delle candele**. Una frontale LED costa poco, dura decine di ore in modalità bassa e non dà fuoco alle tende.
+Protezione Civile e Vigili del Fuoco lo ripetono: durante un blackout **meglio le torce delle candele**. Una frontale LED costa poco, dura decine di ore in modalità bassa e non dà fuoco alle tende. Per non restare al buio nemmeno nei primi secondi, tieni una [luce di emergenza anti blackout](/indispensabili/luci-emergenza-blackout/) che si accende da sola in corridoio o vicino al quadro elettrico.
 
 ## Dove tenerle
 

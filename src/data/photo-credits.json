@@ -382,5 +382,29 @@
   "fuente": "Modo Rifugio",
   "licencia": "Uso proprio del sito (tipo di prodotto generico, senza marca)",
   "alt": "Scatola di guanti monouso in nitrile, immagine generica senza marchio"
+ },
+ "prod-luce-emergenza-presa": {
+  "autor": "Immagine generata per Modo Rifugio",
+  "fuente": "Modo Rifugio",
+  "licencia": "Uso proprio del sito (tipo di prodotto generico, senza marca)",
+  "alt": "Luce di emergenza da presa con torcia estraibile, illustrazione senza marchio"
+ },
+ "prod-plafoniera-emergenza": {
+  "autor": "Immagine generata per Modo Rifugio",
+  "fuente": "Modo Rifugio",
+  "licencia": "Uso proprio del sito (tipo di prodotto generico, senza marca)",
+  "alt": "Plafoniera di emergenza a LED, illustrazione senza marchio"
+ },
+ "prod-lampada-emergenza-portatile": {
+  "autor": "Immagine generata per Modo Rifugio",
+  "fuente": "Modo Rifugio",
+  "licencia": "Uso proprio del sito (tipo di prodotto generico, senza marca)",
+  "alt": "Lampada di emergenza portatile con manico e spina, illustrazione senza marchio"
+ },
+ "prod-modulo-emergenza-e27": {
+  "autor": "Immagine generata per Modo Rifugio",
+  "fuente": "Modo Rifugio",
+  "licencia": "Uso proprio del sito (tipo di prodotto generico, senza marca)",
+  "alt": "Modulo di emergenza avvitato tra portalampada E27 e lampadina, illustrazione senza marchio"
  }
 }

@@ -577,6 +577,52 @@ export const PRODUCTOS: Producto[] = [
     idealPara: 'Qualsiasi cassetta di casa, auto o zaino.',
     amazonQuery: 'guanti nitrile monouso senza polvere', asin: 'B07TG89CCW', fuente: 'https://www.amazon.it/dp/B07TG89CCW',
   },
+  // ---------- Luci di emergenza anti blackout: verificati su Amazon.it (15/12/2026) ----------
+  {
+    id: 'bticino-s3625dl', nombre: 'BTicino S3625DL, torcia d’emergenza estraibile e luce notturna', marca: 'BTicino', tipo: 'Luce di emergenza da presa', nivel: 'basico',
+    resumen: 'Si infila in una presa di casa e resta lì: fa da luce di cortesia regolabile e, se manca la corrente, si accende da sola alla massima intensità. Si estrae e diventa una piccola torcia.',
+    specs: [['Montaggio', 'In presa, senza attrezzi'], ['Prese compatibili', 'Italiana 10/16 A bipasso e tedesca (Schuko/P30) secondo la scheda'], ['In blackout', 'Accensione automatica, estraibile come torcia'], ['Luce di cortesia', 'Regolabile, calda o fredda'], ['Valutazione su Amazon', '4,3 su 5 con circa 1.700 recensioni (15/12/2026)']],
+    pros: ['Marchio italiano di materiale elettrico molto diffuso', 'Va in qualsiasi presa comune, anche bipasso', 'Utile ogni notte, non solo in emergenza'],
+    contras: ['Luce da orientamento: non illumina una stanza intera', 'Occupa una presa'],
+    idealPara: 'Corridoio e camera dei bambini: trovare la strada al buio nei primi secondi del blackout.',
+    amazonQuery: 'BTicino S3625DL torcia emergenza estraibile', asin: 'B00MXR6PGG', fuente: 'https://www.amazon.it/dp/B00MXR6PGG',
+  },
+  {
+    id: 'velamp-r720-night-guard', nombre: 'Velamp R720 Night Guard, torcia d’emergenza 3 in 1 con sensore di movimento', marca: 'Velamp', tipo: 'Luce di emergenza da presa', nivel: 'basico',
+    resumen: 'Luce da presa che fa tre lavori: luce di cortesia con sensore di movimento, luce anti blackout che si accende da sola e torcia portatile quando la stacchi dalla base.',
+    specs: [['Montaggio', 'In presa'], ['In blackout', 'Accensione automatica'], ['Sensore', 'Movimento, al buio'], ['Peso', '130 g (scheda)'], ['Valutazione su Amazon', '4,4 su 5 con circa 2.800 recensioni (15/12/2026)']],
+    pros: ['Sensore di movimento: si accende solo quando passi', 'Si stacca e diventa torcia', 'Molte recensioni su Amazon.it'],
+    contras: ['Come tutte le luci da presa, è pensata per orientarsi, non per illuminare', 'Controlla che la presa non sia coperta da mobili'],
+    idealPara: 'Scale, ingressi e corridoi dove si passa di notte.',
+    amazonQuery: 'Velamp R720 Night Guard torcia emergenza', asin: 'B07DMF8L9S', fuente: 'https://www.amazon.it/dp/B07DMF8L9S',
+  },
+  {
+    id: 'polypool-pp3300', nombre: 'Poly Pool PP3300, lampada di emergenza portatile ricaricabile 32+7 LED', marca: 'Poly Pool', tipo: 'Lampada di emergenza portatile', nivel: 'basico',
+    resumen: 'Lampada con manico e cavo con spina da 10 A: tenuta collegata alla rete si accende quando salta la corrente e si spegne al ritorno. Ha una presa USB per ricaricare il telefono e una presa da auto a 12 V.',
+    specs: [['LED', '32 (luce piena) + 7 (risparmio)'], ['Autonomia', 'Fino a 20 h con 32 LED e 50 h con 7 LED (scheda)'], ['Ricarica', 'Da rete 230 V, circa 15 ore'], ['Uscite', 'USB 5 V 1 A e presa auto 12 V'], ['Peso e misure', '430 g, 7 × 10 × 20,5 cm'], ['Valutazione su Amazon', '4,4 su 5 con circa 640 recensioni (15/12/2026)']],
+    pros: ['Autonomia lunga, adatta a blackout di molte ore', 'Si porta da una stanza all’altra', 'Può dare un po’ di carica al telefono'],
+    contras: ['Ricarica lenta: va lasciata sempre in presa', 'La porta USB da 1 A carica il telefono piano'],
+    idealPara: 'La stanza dove la famiglia aspetta il ritorno della corrente.',
+    amazonQuery: 'Poly Pool PP3300 lampada emergenza portatile', asin: 'B074M5N6QG', fuente: 'https://www.amazon.it/dp/B074M5N6QG',
+  },
+  {
+    id: 'beghelli-sorpresa-powerled', nombre: 'Beghelli Sorpresa PowerLED 56304, modulo di emergenza per lampadine E27', marca: 'Beghelli', tipo: 'Modulo di emergenza E27', nivel: 'basico',
+    resumen: 'Un modulo che si avvita tra il portalampada E27 e una lampadina LED o CFL: quando manca la corrente si accendono i LED del modulo. Trasforma una lampada che hai già in una luce di emergenza.',
+    specs: [['Attacco', 'E27, per lampadine LED o CFL fino a 30 W (non a incandescenza né alogene)'], ['In blackout', 'Circa 70 lumen per circa 2 ore (scheda)'], ['Ricarica', 'Solo a luce accesa'], ['Misure', 'Ø 42 × 72 mm'], ['Valutazione su Amazon', '4,2 su 5 con circa 650 recensioni (15/12/2026)']],
+    pros: ['Nessun filo e nessuna presa occupata', 'Si accende dove la luce serve già: ingresso, scale, quadro elettrico', 'Marchio italiano storico delle luci di emergenza'],
+    contras: ['Lampadina non inclusa', 'Si ricarica solo se la lampada viene accesa spesso', 'Allunga la lampadina di 7 cm: controlla il paralume'],
+    idealPara: 'La lampada dell’ingresso o vicino al quadro elettrico, accesa ogni giorno.',
+    amazonQuery: 'Beghelli Sorpresa PowerLED 56304', asin: 'B07DTHMDJZ', fuente: 'https://www.amazon.it/dp/B07DTHMDJZ',
+  },
+  {
+    id: 'beghelli-1499e-stile', nombre: 'Beghelli 1499E Stile In LED 11 W SE, lampada di emergenza a parete', marca: 'Beghelli', tipo: 'Plafoniera di emergenza', nivel: 'avanzado',
+    resumen: 'La classica plafoniera di emergenza che vedi negli uffici, in versione per casa: fissa a parete o a soffitto, collegata all’impianto, si accende solo quando manca la corrente (SE). Batteria al litio ferro fosfato.',
+    specs: [['Tipo', 'SE, solo emergenza'], ['Potenza', 'LED 11 W (scheda)'], ['Autonomia', '1 ora'], ['Batteria', 'LiFe 3,2 V 0,5 Ah'], ['Installazione', 'Collegata all’impianto elettrico']],
+    pros: ['Sempre al suo posto, non la sposta nessuno', 'Si accende da sola anche se in casa non c’è nessuno sveglio', 'Ideale su scale e vie di uscita'],
+    contras: ['Va installata da un elettricista', 'Un’ora di autonomia: serve a uscire o orientarsi, non a passare la serata'],
+    idealPara: 'Scale interne, taverna, garage e case su più piani.',
+    amazonQuery: 'Beghelli 1499E Stile In LED 11W SE', asin: 'B07FL7FKYF', fuente: 'https://www.amazon.it/dp/B07FL7FKYF',
+  },
 ];
 
 export const prodById = (id: string) => {
@@ -610,6 +656,10 @@ export const TIPO_PHOTO: Record<string, { key: string; alt: string }> = {
   'Coperta isotermica': { key: 'prod-coperta-isotermica', alt: 'Coperta isotermica oro e argento ripiegata, immagine generica senza marchio' },
   'Termometro digitale': { key: 'prod-termometro', alt: 'Termometro digitale a stick, immagine generica senza marchio' },
   'Guanti monouso in nitrile': { key: 'prod-guanti', alt: 'Scatola di guanti monouso in nitrile, immagine generica senza marchio' },
+  'Luce di emergenza da presa': { key: 'prod-luce-emergenza-presa', alt: 'Luce di emergenza da presa con torcia estraibile, illustrazione senza marchio' },
+  'Plafoniera di emergenza': { key: 'prod-plafoniera-emergenza', alt: 'Plafoniera di emergenza a LED, illustrazione senza marchio' },
+  'Lampada di emergenza portatile': { key: 'prod-lampada-emergenza-portatile', alt: 'Lampada di emergenza portatile con manico e spina, illustrazione senza marchio' },
+  'Modulo di emergenza E27': { key: 'prod-modulo-emergenza-e27', alt: 'Modulo di emergenza avvitato tra portalampada E27 e lampadina, illustrazione senza marchio' },
   'Rilevatore di monossido di carbonio': { key: 'prod-co', alt: 'Rilevatore di monossido di carbonio con display, immagine generica senza marchio' },
 };
 // Tipi della dispensa di conserve: senza illustrazione propria per ora; usano la scatola generica con un alt specifico.

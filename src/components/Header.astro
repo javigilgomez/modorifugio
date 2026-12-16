@@ -29,13 +29,13 @@ const masActive = mas.some((m) => is(m.href));
             ))}
           </div>
           <div class="mega__foot">
-            <a href="/preparati/#per-rischio">Preparati per rischio →</a>
+            {' '}<a href="/preparati/#per-rischio">Preparati per rischio →</a>{' '}
             <span><span class="badge badge--basic">Base</span> <span class="badge badge--advanced">Avanzato</span> <a class="badge badge--prepper" href="/preparati/prepper/">Prepper</a></span>
           </div>
         </div>
       </div>
       <a href="/playbook/" class="nav__pb" aria-current={is('/playbook') ? 'page' : undefined}><Icon name="siren" size={18} /> The Playbook</a>
-      <a href={CALC} class="nav__calc" aria-current={is('/calcolatore') ? 'page' : undefined}><Icon name="calculator" size={18} /> Calcolatore</a>
+      <a href={CALC} class="nav__calc" aria-current={is('/calcolatore') ? 'page' : undefined}><Icon name="calculator" size={18} /> Calcolatore</a>{' '}
       <div class="nav__drop nav__drop--more">
         <a href="/inizia-qui/" class:list={['nav__more', { 'is-active': masActive }]} aria-haspopup="true">Altro <Icon name="chevron-down" size={16} /></a>
         <div class="mega mega--sm">
@@ -55,16 +55,16 @@ const masActive = mas.some((m) => is(m.href));
   </div>
 </header>
 <nav class="nav nav--drawer" id="nav" aria-label="Principale" aria-hidden="true" inert>
-  <a href={CALC} class="d-calc"><Icon name="calculator" size={22} /> <span><strong>Calcolatore</strong><small>La tua lista della spesa in 30 secondi</small></span></a>
+  <a href={CALC} class="d-calc"><Icon name="calculator" size={22} /> <span><strong>Calcolatore</strong> <small>La tua lista della spesa in 30 secondi</small></span></a>{' '}
   <details class="d-acc" open={is('/preparati')}>
     <summary><span>Preparati</span><Icon name="chevron-down" size={20} /></summary>
     <div class="d-list">
       <a href="/preparati/">Vedi tutte le aree</a>
       {CATEGORIAS.map((c) => (<a href={`/preparati/${c.id}/`}><Icon name={c.icon} size={18} /> {c.nombre}</a>))}
-      <a href="/preparati/prepper/">Livello Prepper</a>
+      {' '}<a href="/preparati/prepper/">Livello Prepper</a>
     </div>
   </details>
-  <a href="/playbook/" class="d-list-top" aria-current={is('/playbook') ? 'page' : undefined}><Icon name="siren" size={18} /> The Playbook</a>
+  <a href="/playbook/" class="d-list-top" aria-current={is('/playbook') ? 'page' : undefined}><Icon name="siren" size={18} /> The Playbook</a>{' '}
   <details class="d-acc" open={masActive}>
     <summary><span>Altro</span><Icon name="chevron-down" size={20} /></summary>
     <div class="d-list">

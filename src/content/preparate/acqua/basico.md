@@ -31,12 +31,12 @@ fuentes:
   - { nombre: "Commissione europea: Strategia dell'Unione sulla preparazione (72 ore)", url: "https://ec.europa.eu/commission/presscorner/detail/it/ip_25_856" }
   - { nombre: "OMS: acqua potabile", url: "https://www.who.int/news-room/fact-sheets/detail/drinking-water" }
   - { nombre: "OMS: Boil water (nota tecnica)", url: "https://www.who.int/publications/i/item/WHO-FWC-WSH-15.02" }
-actualizado: 2026-12-10
+actualizado: 2026-12-16
 ---
 
 ## Perché l'acqua viene prima
 
-Puoi stare giorni senza mangiare, ma non senza bere. E l'acqua è la prima cosa che sparisce dai negozi quando c'è un'allerta. In un blackout, poi, in molti condomini l'acqua smette di arrivare ai piani alti perché le pompe sono elettriche.
+Puoi stare giorni senza mangiare, ma non senza bere. E l'acqua è la prima cosa che sparisce dai negozi quando c'è un'allerta. In un blackout, poi, in molti condomini l'acqua smette di arrivare ai piani alti perché le pompe sono elettriche. Per questo l'acqua è la prima voce del kit nella scheda della Protezione Civile [Sai come prepararti a un'emergenza?](https://www.protezionecivile.gov.it/it/approfondimento/sai-come-prepararti-unemergenza/) e nella raccomandazione della [Commissione Europea](https://ec.europa.eu/commission/presscorner/detail/it/ip_25_856) di essere autonomi per almeno 72 ore.
 
 ## Dove conservarla
 

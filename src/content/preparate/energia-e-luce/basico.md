@@ -24,12 +24,12 @@ faq:
 fuentes:
   - { nombre: "Io non rischio: buone pratiche", url: "https://www.iononrischio.gov.it/it/" }
   - { nombre: "Commissione europea: Strategia dell'Unione sulla preparazione (72 ore)", url: "https://ec.europa.eu/commission/presscorner/detail/it/ip_25_856" }
-actualizado: 2026-11-22
+actualizado: 2026-12-16
 ---
 
 ## Torce, non candele
 
-Protezione Civile e Vigili del Fuoco lo ripetono: durante un blackout **meglio le torce delle candele**. Una frontale LED costa poco, dura decine di ore in modalità bassa e non dà fuoco alle tende. Per non restare al buio nemmeno nei primi secondi, tieni una [luce di emergenza anti blackout](/indispensabili/luci-emergenza-blackout/) che si accende da sola in corridoio o vicino al quadro elettrico.
+[Protezione Civile](https://www.protezionecivile.gov.it/static/40f6aa132a339e223934865d7a37341d/vademecum_pc_ita.pdf) e Vigili del Fuoco lo ripetono: durante un blackout **meglio le torce delle candele**. Una frontale LED costa poco, dura decine di ore in modalità bassa e non dà fuoco alle tende. Per non restare al buio nemmeno nei primi secondi, tieni una [luce di emergenza anti blackout](/indispensabili/luci-emergenza-blackout/) che si accende da sola in corridoio o vicino al quadro elettrico.
 
 ## Dove tenerle
 

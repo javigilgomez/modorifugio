@@ -1,5 +1,5 @@
 ---
-title: "Power bank"
+title: "Power bank per blackout: quale scegliere (20.000 mAh)"
 description: "Quale power bank tenere per un blackout: modelli da 20.000 mAh (Anker 30 W con cavo integrato e Xiaomi Redmi) e come calcolare quante ricariche ti danno."
 photo: internet
 nivel: basico
@@ -17,7 +17,7 @@ faq:
 fuentes:
   - { nombre: "Anker: power bank", url: "https://www.anker.com/it" }
   - { nombre: "Xiaomi: Redmi Power Bank 20.000 mAh", url: "https://www.mi.com/mx/product/20000mah-redmi-fast-charge-power-bank/specs/" }
-actualizado: 2026-11-22
+actualizado: 2026-12-16
 ---
 
 ## I mAh non sono tutto

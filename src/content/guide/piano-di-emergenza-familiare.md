@@ -38,16 +38,16 @@ fuentes:
   - { nombre: "IT-alert: il sistema di allarme pubblico", url: "https://www.it-alert.gov.it/it/" }
   - { nombre: "Ministero dell'Interno: Numero Unico Europeo 112", url: "https://www.interno.gov.it/it/temi/sicurezza/112-numero-unico-europeo-emergenza" }
 productos: [philips-tar1609, amazon-basics-cassetta-ignifuga]
-actualizado: 2026-12-10
+actualizado: 2026-12-16
 ---
 
-Un terremoto alle tre di notte. Un'alluvione mentre i figli sono a scuola e tu sei al lavoro. Un incendio nel palazzo. In quei minuti nessuno ragiona bene, e i telefoni spesso non prendono o sono intasati. Il piano di emergenza familiare serve a una cosa sola: **far sì che ognuno sappia già cosa fare**, senza bisogno di parlarsi.
+Il piano di emergenza familiare serve a una cosa sola: **far sì che ognuno sappia già cosa fare**, senza bisogno di parlarsi, se il terremoto arriva di notte o l'alluvione mentre i figli sono a scuola. In quei minuti nessuno ragiona bene e i telefoni spesso non prendono o sono intasati.
 
 Non richiede acquisti. Bastano un pomeriggio, un foglio per persona e una prova all'anno.
 
 ## I 5 punti della Protezione Civile
 
-Nel vademecum *Protezione civile in famiglia*, il Dipartimento della Protezione Civile riassume una buona organizzazione familiare in cinque punti. Sono la base di questa guida:
+Nel vademecum [*Protezione civile in famiglia*](https://www.protezionecivile.gov.it/static/40f6aa132a339e223934865d7a37341d/vademecum_pc_ita.pdf), il Dipartimento della Protezione Civile riassume una buona organizzazione familiare in cinque punti. Sono la base di questa guida:
 
 1. **Un elenco con le informazioni di tutti i familiari**: dati anagrafici, numeri di telefono e dati sanitari di base (gruppo sanguigno, patologie, allergie, farmaci abituali). Ogni membro della famiglia ne porta una copia.
 2. **Una lista dei materiali di prima emergenza**, appesa in casa in un posto noto a tutti, per riempire in fretta una borsa per ciascuno se bisogna uscire.
@@ -67,7 +67,7 @@ Prepara un foglio A4 (o una scheda plastificata formato tessera) con:
 - nome e numero del medico di famiglia e del pediatra;
 - nome e numero del **referente fuori zona** (passo 3);
 - l'indirizzo dei **due punti di ritrovo** (passo 2);
-- i **numeri di emergenza**: il 112 per tutto, più quelli che ti servono. Li trovi spiegati nella pagina [numeri di emergenza](/numeri-di-emergenza/).
+- i **numeri di emergenza**: il [112](https://www.interno.gov.it/it/temi/sicurezza/112-numero-unico-europeo-emergenza) per tutto, più quelli che ti servono. Li trovi spiegati nella pagina [numeri di emergenza](/numeri-di-emergenza/).
 
 Una copia va nel portafoglio di ogni adulto, una nello zaino dei ragazzi, una nello [zaino di emergenza](/preparati/zaino-72h/) e una attaccata all'interno di un'anta in cucina. Non affidarti solo alla rubrica del telefono: la batteria finisce, e chi ti soccorre deve poter leggere il foglio anche senza sbloccarlo.
 

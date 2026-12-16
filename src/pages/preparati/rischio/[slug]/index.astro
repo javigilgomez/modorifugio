@@ -21,7 +21,7 @@ const n = d.nombre.toLowerCase();
 const title = `Come prepararsi a ${PARA[pb.id] ?? n}: lista base e avanzata`;
 const crumbs = [{ name: 'Preparati', href: '/preparati/' }, { name: `Per rischio: ${d.nombre}`, href: `/preparati/rischio/${pb.id}/` }];
 ---
-<Base title={title} description={`Cosa tenere pronto prima: lista base per tutti e livello avanzato per ${PARA[pb.id] ?? n}. Con link al playbook su cosa fare quando succede.`} crumbs={crumbs} image={`/og/playbook-${pb.id}.png`}
+<Base type="article" modified={d.actualizado} title={title} description={`Cosa tenere pronto prima: lista base per tutti e livello avanzato per ${PARA[pb.id] ?? n}. Con link al playbook su cosa fare quando succede.`} crumbs={crumbs} image={`/og/playbook-${pb.id}.png`}
   schema={[{ '@context': 'https://schema.org', '@type': 'Article', headline: title, inLanguage: 'it', dateModified: d.actualizado.toISOString(), mainEntityOfPage: `${SITE.url}/preparati/rischio/${pb.id}/`, author: { '@type': 'Organization', name: SITE.name } }]}>
   <section class="phero">
     <div class="phero__img"><Photo k={d.photo} eager sizes="100vw" /></div>
@@ -29,6 +29,7 @@ const crumbs = [{ name: 'Preparati', href: '/preparati/' }, { name: `Per rischio
       <Breadcrumbs items={crumbs} />
       <p class="eyebrow"><Icon name={d.icon} size={16} /> Preparati per rischio</p>
       <h1>{title}</h1>
+      <p class="small muted upd" style="margin:.25em 0 0">Aggiornato il <time datetime={d.actualizado.toISOString().slice(0, 10)}>{d.actualizado.toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' })}</time></p>
       <p class="lead">Ecco cosa conviene avere <strong>prima</strong>. Se sta già succedendo, vai dritto al <a href={`/playbook/${pb.id}/`} style="color:var(--amber-300)">playbook: {d.nombre}</a>.</p>
     </div>
   </section>

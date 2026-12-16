@@ -80,14 +80,14 @@ fuentes:
   - { nombre: "Ministero della Salute: caldo e salute", url: "https://www.salute.gov.it/new/it/tema/caldo-e-salute/" }
   - { nombre: "Protezione Civile: rischio sanitario", url: "https://rischi.protezionecivile.gov.it/it/sanitario/" }
   - { nombre: "OMS: calore e salute", url: "https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health" }
-actualizado: 2026-11-22
+actualizado: 2026-12-16
 ---
 
 ## Il caldo uccide in silenzio
 
 Le ondate di calore sono il fenomeno meteorologico che causa più morti in Italia, molto più di alluvioni o tempeste: nelle estati 2022 e 2023 gli studi hanno stimato decine di migliaia di decessi in eccesso in Europa, e l'Italia è tra i Paesi più colpiti. La maggior parte delle vittime sono anziani che vivono soli in appartamenti molto caldi e che non avvertono né la sete né il pericolo.
 
-Per questo la misura più efficace di questo playbook non è un apparecchio: è **chiamare ogni giorno i tuoi anziani** durante l'ondata.
+Per questo la misura più efficace di questo playbook non è un apparecchio: è **chiamare ogni giorno i tuoi anziani** durante l'ondata. Prima di organizzare la giornata, guarda il livello di rischio della tua città nei bollettini sulle ondate di calore, raccolti nella pagina [Caldo e salute del Ministero della Salute](https://www.salute.gov.it/new/it/tema/caldo-e-salute/).
 
 ## Come rinfrescare la casa senza aria condizionata
 

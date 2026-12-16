@@ -1,0 +1,29 @@
+---
+/**
+ * Spazio per 4-5 foto reali (fatte con il telefono) dei kit di base: acqua, primo soccorso, torcia, radio.
+ * Non mostra NIENTE finché nel frontmatter della guida non c'è `fotoReali`.
+ * Come usarlo: metti le foto in public/foto-reali/ (es. kit-acqua.jpg, larghezza ~1200 px) e aggiungi nel .md:
+ *   fotoReali:
+ *     - { src: "/foto-reali/kit-acqua.jpg", alt: "Le nostre taniche da 20 L in dispensa", didascalia: "La nostra scorta d'acqua" }
+ */
+interface Foto { src: string; alt: string; didascalia?: string }
+interface Props { foto?: Foto[]; titolo?: string }
+const { foto = [], titolo = 'Le nostre foto: come teniamo il kit in casa' } = Astro.props;
+---
+{foto.length > 0 && (
+  <section class="kitfoto" aria-labelledby="kitfoto-h">
+    <h2 id="kitfoto-h">{titolo}</h2>
+    <div class="kitfoto__g">
+      {foto.slice(0, 5).map((f) => (
+        <figure><img src={f.src} alt={f.alt} loading="lazy" decoding="async" width="600" height="450" />{f.didascalia && <figcaption>{f.didascalia}</figcaption>}</figure>
+      ))}
+    </div>
+  </section>
+)}
+<style>
+  .kitfoto{margin:var(--space-8) 0}
+  .kitfoto__g{display:grid;gap:var(--space-4);grid-template-columns:repeat(auto-fill,minmax(14rem,1fr))}
+  .kitfoto figure{margin:0}
+  .kitfoto img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius-md,10px)}
+  .kitfoto figcaption{font-size:var(--size-sm);color:var(--color-text-muted);margin-top:.3em}
+</style>

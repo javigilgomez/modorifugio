@@ -25,12 +25,12 @@ faq:
 fuentes:
   - { nombre: "Commissione europea: Strategia dell'Unione sulla preparazione (72 ore)", url: "https://ec.europa.eu/commission/presscorner/detail/it/ip_25_856" }
   - { nombre: "EFSA: sicurezza alimentare", url: "https://www.efsa.europa.eu/it" }
-actualizado: 2026-11-22
+actualizado: 2026-12-16
 ---
 
 ## La regola: freddo, senza cottura e che ti piaccia
 
-In un blackout o con il gas chiuso potresti non poter cucinare. Per questo la dispensa base di emergenza deve potersi mangiare **fredda e direttamente dalla confezione**. E deve essere cibo che la tua famiglia mangia di solito: nessuno vuole inaugurare razioni militari con bambini stressati.
+In un blackout o con il gas chiuso potresti non poter cucinare. Per questo la dispensa base di emergenza deve potersi mangiare **fredda e direttamente dalla confezione**. E deve essere cibo che la tua famiglia mangia di solito: nessuno vuole inaugurare razioni militari con bambini stressati. La quantità minima è quella per le 72 ore di autonomia raccomandate dalla [Commissione Europea](https://ec.europa.eu/commission/presscorner/detail/it/ip_25_856).
 
 ## Un menù d'esempio per un giorno
 

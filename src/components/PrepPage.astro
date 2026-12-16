@@ -41,13 +41,14 @@ const schema = [
   ...(d.faq.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: d.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a.replace(/<[^>]+>/g, '') } })) }] : []),
 ];
 ---
-<Base title={d.title} description={d.description} type="article" image={`/og/preparati-${cat.id}.png`} crumbs={crumbs} schema={schema}>
+<Base modified={d.actualizado} title={d.title} description={d.description} type="article" image={`/og/preparati-${cat.id}.png`} crumbs={crumbs} schema={schema}>
   <section class="phero">
     <div class="phero__img"><Photo k={cat.photo} eager sizes="100vw" /></div>
     <div class="container phero__inner">
       <Breadcrumbs items={crumbs} />
       <p class="eyebrow"><Icon name={cat.icon} size={16} /> Preparati · {cat.nombre}</p>
       <h1>{d.title}</h1>
+      <p class="small muted upd" style="margin:.25em 0 0">Aggiornato il <time datetime={d.actualizado.toISOString().slice(0, 10)}>{d.actualizado.toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' })}</time></p>
       <p class="lead">{d.resumen}</p>
       <nav class="levels" aria-label="Livello">
         <a href={base} class="is-basic" aria-current={isBasic ? 'page' : undefined}><Icon name="circle-dot" size={16} /> Base</a>

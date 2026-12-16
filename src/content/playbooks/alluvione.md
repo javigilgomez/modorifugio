@@ -93,14 +93,14 @@ fuentes:
   - { nombre: "IT-alert: il sistema di allarme pubblico", url: "https://www.it-alert.gov.it/it/" }
   - { nombre: "Io non rischio: alluvione", url: "https://www.iononrischio.gov.it/it/" }
   - { nombre: "ISPRA: piattaforma IdroGEO", url: "https://idrogeo.isprambiente.it/" }
-actualizado: 2026-11-22
+actualizado: 2026-12-16
 ---
 
 ## La regola d'oro: sali, non scendere
 
 L'alluvione dell'Emilia-Romagna del maggio 2023 (17 vittime, centinaia di frane) e la DANA di Valencia dell'ottobre 2024 hanno lasciato la stessa lezione dolorosa: molte vittime si trovavano in garage, cantine, piani terra o dentro l'auto. L'acqua di una piena sale in pochi minuti, spinge con una forza enorme e trasforma un garage in una trappola.
 
-Per questo il playbook si riassume in una frase: **quando c'è rischio di alluvione, vai verso l'alto**. Un secondo piano, il tetto, una collina. Mai verso il basso, mai a prendere l'auto.
+Per questo il playbook si riassume in una frase: **quando c'è rischio di alluvione, vai verso l'alto**. Un secondo piano, il tetto, una collina. Mai verso il basso, mai a prendere l'auto. Le indicazioni ufficiali per le allerte sono nella pagina della Protezione Civile sul [rischio meteo-idrogeologico e idraulico](https://rischi.protezionecivile.gov.it/it/meteo-idro-0/) e nelle buone pratiche di [Io non rischio](https://www.iononrischio.gov.it/it/).
 
 ## Come sapere se sei in zona a rischio
 

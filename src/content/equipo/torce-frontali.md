@@ -1,5 +1,5 @@
 ---
-title: "Torcia frontale"
+title: "Torcia frontale per il kit di emergenza: quale scegliere"
 description: "Quale torcia frontale tenere nel kit di emergenza: Petzl ACTIK, Black Diamond Spot 400 e Ledlenser MH5. Lumen, autonomia, pile e resistenza all'acqua."
 photo: energia2
 nivel: basico
@@ -17,7 +17,7 @@ faq:
 fuentes:
   - { nombre: "Petzl: ACTIK (scheda su Amazon.it)", url: "https://www.amazon.it/dp/B09X9H3XVV" }
   - { nombre: "Ledlenser: MH5", url: "https://ledlenser.co.uk/products/mh5" }
-actualizado: 2026-11-22
+actualizado: 2026-12-16
 ---
 
 ## La nostra scelta rapida

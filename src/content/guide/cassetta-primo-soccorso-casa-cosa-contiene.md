@@ -38,10 +38,10 @@ fuentes:
   - { nombre: "Protezione Civile: io non rischio", url: "https://www.protezionecivile.gov.it/" }
   - { nombre: "Ministero del Lavoro: DM 388/2003 (primo soccorso nei luoghi di lavoro)", url: "https://www.lavoro.gov.it/" }
 productos: [aiesi-kit-termometro-disinfettante, aiesi-cassetta-allegato-2-borsa, braun-termometro-stick, healthcare-amazon-guanti-nitrile-blu, bramble-coperte-termiche-10]
-actualizado: 2026-12-12
+actualizado: 2026-12-16
 ---
 
-Quando ci si taglia con un coltello, ci si ustiona con una pentola o un bambino cade dalla bici, il momento in cui ti servono cerotti, garze e un disinfettante non è quello in cui cominci a cercarli. In una **emergenza** (un terremoto, un'alluvione, un blackout lungo, una nevicata che blocca le strade) i soccorsi possono impiegare più tempo e la farmacia può essere chiusa o irraggiungibile. Una cassetta di primo soccorso ordinata, completa e controllata è una delle cose più utili e meno care che puoi avere in casa.
+Una cassetta di primo soccorso ordinata serve due volte: per i tagli, le ustioni e le cadute di tutti i giorni, e per le **emergenze**. In una **emergenza** (un terremoto, un'alluvione, un blackout lungo, una nevicata che blocca le strade) i soccorsi possono impiegare più tempo e la farmacia può essere chiusa o irraggiungibile. Per questo è una delle cose più utili e meno care che puoi avere in casa, a patto che sia completa e controllata.
 
 Questa guida ti dice **cosa mettere dentro**, la differenza con la cassetta aziendale dell'Allegato 2, **dove tenerla**, ogni quanto controllarla e quali **kit** valgono la pena. Non è un corso: per imparare davvero le manovre, frequenta un corso di primo soccorso della Croce Rossa o di un'associazione di volontariato della tua zona.
 

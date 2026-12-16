@@ -37,7 +37,7 @@ fuentes:
   - { nombre: "USDA FSIS: Keep Your Food Safe During Emergencies (blackout, alluvioni, incendi)", url: "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/emergencies/keep-your-food-safe-during-emergencies" }
   - { nombre: "Dipartimento della Protezione Civile: Protezione civile in famiglia (vademecum, PDF)", url: "https://www.protezionecivile.gov.it/static/40f6aa132a339e223934865d7a37341d/vademecum_pc_ita.pdf" }
 productos: [arceli-termometro-frigo]
-actualizado: 2026-12-10
+actualizado: 2026-12-16
 ---
 
 Il frigo si zittisce. La prima tentazione è aprirlo per controllare. È proprio la cosa da non fare: ogni apertura fa uscire il freddo, e in un blackout il freddo che c'è dentro è tutto quello che hai.
@@ -55,7 +55,7 @@ Questa guida ti dice quanto tempo hai, cosa fare per guadagnarne e come decidere
 
 Sono i tempi indicati dal Servizio per la sicurezza alimentare del Dipartimento dell'Agricoltura degli Stati Uniti (USDA FSIS), lo stesso riferimento che usiamo nel [playbook blackout](/playbook/blackout/). Dipendono da quanto è pieno l'apparecchio, dalla temperatura della stanza e da quante volte lo apri. D'estate, durante un'[ondata di calore](/playbook/ondata-di-calore/), considera tempi più corti.
 
-La soglia da ricordare è **4 °C**: è la temperatura sopra la quale i germi negli alimenti deperibili si moltiplicano in fretta. L'Istituto Superiore di Sanità raccomanda di buttare i cibi deperibili (carne, pesce, uova e avanzi di ogni tipo) rimasti sopra i 4 °C per più di due ore.
+La soglia da ricordare è **4 °C**: è la temperatura sopra la quale i germi negli alimenti deperibili si moltiplicano in fretta. L'[Istituto Superiore di Sanità](https://www.epicentro.iss.it/focus/alluvioni/cibo-acqua) raccomanda di buttare i cibi deperibili (carne, pesce, uova e avanzi di ogni tipo) rimasti sopra i 4 °C per più di due ore.
 
 ## Prima: 5 abitudini che fanno la differenza
 

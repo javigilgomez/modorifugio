@@ -59,10 +59,10 @@ fuentes:
   - { nombre: "KeePassXC: gestore di password offline", url: "https://keepassxc.org/" }
   - { nombre: "iFixit: guide di riparazione", url: "https://www.ifixit.com/" }
 productos: [sandisk-extreme-ssd-2tb, lacie-rugged-hdd-2tb-usbc, sandisk-extreme-microsd-256, ugreen-lettore-schede-usbc, ugreen-custodia-hdd-25]
-actualizado: 2026-12-11
+actualizado: 2026-12-16
 ---
 
-Pensa a uno scenario che speriamo non arrivi mai: un evento così grave (una tempesta solare estrema, un attacco informatico globale, il collasso delle reti elettriche e dei cavi sottomarini) da spegnere internet non per un giorno, ma per mesi, o per sempre. Non sparirebbe solo la comodità. Sparirebbe la **memoria collettiva a cui ci siamo abituati ad appoggiarci**: come si cura una ferita infetta, come si ripara una pompa, come si purifica l'acqua, come si coltiva e si conserva il cibo, dove passa la strada che porta all'ospedale, quale numero di pratica ha la polizza di casa. Nessuna di queste risposte è nella testa di tutti. Quasi tutte sono in rete.
+Se internet si spegnesse per mesi (per una tempesta solare estrema, un attacco informatico globale o il collasso delle reti elettriche e dei cavi sottomarini), non sparirebbe solo la comodità. Sparirebbe la **memoria collettiva a cui ci siamo abituati ad appoggiarci**: come si cura una ferita infetta, come si ripara una pompa, come si purifica l'acqua, come si coltiva e si conserva il cibo, dove passa la strada che porta all'ospedale, quale numero di pratica ha la polizza di casa. Nessuna di queste risposte è nella testa di tutti. Quasi tutte sono in rete.
 
 Un **archivio offline** è la tua risposta pratica: una piccola biblioteca, già scaricata, che sta in una tasca e si legge con un telefono, un tablet o un portatile e un po' di corrente. Non salverà il mondo. Può fare la differenza, per una famiglia, tra improvvisare al buio e **avere un manuale in mano** quando serve.
 

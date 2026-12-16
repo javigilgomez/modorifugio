@@ -13,7 +13,7 @@ const devs = [
   { id: 'ventilador', n: 'Ventilatore', w: 40 },
 ];
 ---
-<Base title="Calcolatore dell’autonomia della batteria: quanto dura la mia power station?" description="Calcola quante ore resiste una power station portatile o un power bank con router, frigorifero, luci, portatile o CPAP durante un blackout." crumbs={crumbs}>
+<Base title="Calcolatore dell’autonomia della batteria: quanto dura la mia power station?" description="Calcola quante ore resiste una power station portatile o un power bank con router, frigorifero, luci, portatile o CPAP durante un blackout." schema={[{ '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Calcolatore autonomia batteria e power station', url: 'https://modorifugio.it/strumenti/calcolatore-batteria/', applicationCategory: 'UtilitiesApplication', operatingSystem: 'All', browserRequirements: 'Requires JavaScript', inLanguage: 'it', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' }, description: 'Calcola quante ore dura una power station o un power bank con gli apparecchi collegati durante un blackout.' }]} crumbs={crumbs}>
   <section class="container container--narrow section--tight">
     <Breadcrumbs items={crumbs} />
     <p class="eyebrow"><Icon name="battery-charging" size={16} /> Strumento</p>

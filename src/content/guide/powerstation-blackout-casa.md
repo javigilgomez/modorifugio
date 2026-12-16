@@ -41,10 +41,10 @@ fuentes:
   - { nombre: "EcoFlow: specifiche serie RIVER 2", url: "https://www.ecoflow.com/it/river-2-portable-power-station" }
   - { nombre: "USDA FSIS: Keep Your Food Safe During Emergencies", url: "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/emergencies/keep-your-food-safe-during-emergencies" }
 productos: [ecoflow-river-2, ecoflow-river-2-pro, blukar-lanterna-60-led, rocam-radio-manovella]
-actualizado: 2026-12-11
+actualizado: 2026-12-16
 ---
 
-Salta la corrente e, dopo pochi secondi, ti accorgi di quanto dipende dalla presa: il router, il telefono che si stava caricando, il frigo, la caldaia, magari la CPAP di chi dorme accanto a te. Una power station portatile è una batteria grande con prese normali, porte USB e spesso un ingresso per pannelli solari. Non sostituisce la rete elettrica, ma può tenere in funzione le cose che contano per ore o per giorni.
+Una power station portatile è una batteria grande con prese normali, porte USB e spesso un ingresso per pannelli solari. Non sostituisce la rete elettrica, ma può tenere in funzione per ore o per giorni le cose che in un blackout contano: router, telefoni, luci, il frigo, la CPAP.
 
 Questa guida ti aiuta a capire **quanti wattora servono davvero** a una casa italiana durante un blackout, quale capacità scegliere e cosa guardare prima di comprare. Se vuoi fare il conto con i tuoi apparecchi, usa il [calcolatore batteria](/strumenti/calcolatore-batteria/). Per cosa fare nei primi minuti senza luce, parti dal [playbook blackout](/playbook/blackout/).
 

@@ -38,10 +38,10 @@ fuentes:
   - { nombre: "Protezione Civile: rischio meteo-idro (neve e gelo)", url: "https://rischi.protezionecivile.gov.it/it/meteo-idro-0/" }
   - { nombre: "ISS, EpiCentro: proteggersi dall'avvelenamento da monossido di carbonio", url: "https://www.epicentro.iss.it/focus/alluvioni/CO" }
 productos: [goodyear-star-gripper, noco-boost-gb40, cofit-pala-neve, lyvanas-raschietto-guanto, bramble-coperte-termiche]
-actualizado: 2026-12-13
+actualizado: 2026-12-16
 ---
 
-Una nevicata non prevista, un incidente più avanti e la colonna ferma per ore: succede ogni anno, in montagna come in pianura. E non serve la neve: un guasto, una gomma a terra, un blackout che ferma i distributori o un'evacuazione possono sorprenderti lontano da casa. Chi ha un kit in auto aspetta con una coperta, un po' d'acqua e un telefono carico.
+Il kit di emergenza per l'auto serve quando resti fermo per ore lontano da casa: colonna bloccata dalla neve, incidente più avanti, guasto, gomma a terra, distributori spenti da un blackout o un'evacuazione. Con una coperta, un po' d'acqua e un telefono carico l'attesa diventa scomoda, non pericolosa.
 
 Il kit dell'auto non è lo [zaino 72 ore](/preparati/zaino-72h/) di casa: resta sempre nel bagagliaio ed è pensato per **resistere da fermi** finché arrivano i soccorsi o si riapre la strada. Lo organizziamo negli stessi tre livelli del resto del sito: **72 ore**, **avanzato** e **prepper**.
 
@@ -117,7 +117,7 @@ Per questo **controlla il kit ogni 6 mesi**: cambia acqua e cibo scaduti o rimas
 5. **Copriti** e muovi braccia e gambe. Non addormentarti con il motore acceso.
 6. **Risparmia la batteria** del telefono.
 
-Prima di partire con neve prevista: se puoi, non partire; controlla le allerte della Protezione Civile e la viabilità, e parti con il serbatoio almeno a metà. Altri consigli nel [playbook ondata di freddo](/playbook/ondata-di-freddo/).
+Prima di partire con neve prevista: se puoi, non partire; controlla le [allerte della Protezione Civile](https://rischi.protezionecivile.gov.it/it/meteo-idro-0/) e la viabilità, e parti con il serbatoio almeno a metà. Altri consigli nel [playbook ondata di freddo](/playbook/ondata-di-freddo/).
 
 ## La lezione dell'alluvione in Emilia-Romagna (2023)
 

@@ -71,7 +71,7 @@ fuentes:
   - { nombre: "OMS: acqua potabile", url: "https://www.who.int/news-room/fact-sheets/detail/drinking-water" }
   - { nombre: "Ministero della Salute", url: "https://www.salute.gov.it/" }
   - { nombre: "Io non rischio: buone pratiche", url: "https://www.iononrischio.gov.it/it/" }
-actualizado: 2026-11-22
+actualizado: 2026-12-16
 ---
 
 ## L'ordine conta: bere, cucinare, igiene
@@ -82,4 +82,4 @@ Quando manca l'acqua corrente, l'errore più comune è sprecare l'acqua buona pe
 2. **Igiene personale**: il minimo di acqua potabile o acqua riutilizzata dal lavaggio delle verdure.
 3. **WC e pulizie**: acqua non potabile (quella della vasca, piovana) o il sistema del sacco.
 
-Se hai solo acqua di dubbia qualità, bollitura, filtri e disinfezione al cloro (con dosi e tempi) sono spiegati nella guida [come rendere potabile l'acqua in emergenza](/preparati/acqua/come-rendere-potabile-acqua/).
+Se hai solo acqua di dubbia qualità, bollitura, filtri e disinfezione al cloro (con dosi e tempi) sono spiegati nella guida [come rendere potabile l'acqua in emergenza](/preparati/acqua/come-rendere-potabile-acqua/). Se l'interruzione segue un'alluvione, leggi anche le indicazioni dell'Istituto Superiore di Sanità su [acqua e alimenti dopo un'alluvione](https://www.epicentro.iss.it/focus/alluvioni/cibo-acqua).

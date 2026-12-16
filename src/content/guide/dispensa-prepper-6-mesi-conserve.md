@@ -51,7 +51,7 @@ fuentes:
   - { nombre: "USDA-FSIS: Shelf-Stable Food Safety (conserve, ruggine, ammaccature, botulino)", url: "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/shelf-stable-food" }
   - { nombre: "NIH, Office of Dietary Supplements: Vitamin C (scorbuto)", url: "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/" }
 productos: [westmark-apriscatole-professionale, bingohive-organizer-lattine, garronda-secchio-30l, multicentrum-adulti-90, disano-latte-polvere-1kg]
-actualizado: 2026-12-11
+actualizado: 2026-12-16
 ---
 
 Una scorta di tre giorni sta in uno zaino. Una scorta di **sei mesi** è un'altra cosa: è una dispensa che sostituisce il supermercato durante una lunga interruzione delle forniture, una crisi economica, una quarantena o un inverno di scaffali vuoti. Qui non basta "qualche scatoletta di tonno": in sei mesi si sente se manca la vitamina C, se c'è troppo sale o se ti stanchi di mangiare sempre lo stesso. Questa guida ti dà **i conti, la lista e il metodo** per costruirla.
@@ -189,7 +189,7 @@ Dopo questi tempi l'alimento perde vitamine, colore e consistenza, ma non divent
 
 ### La lattina che non si apre: botulino e segnali di pericolo
 
-L'Italia è il paese europeo con più casi di **botulismo alimentare**, e secondo l'Istituto Superiore di Sanità la grande maggioranza nasce dalle **conserve fatte in casa** (sott'olio, sott'aceto mal acidificati, verdure in acqua), più che da quelle industriali. La tossina botulinica non si vede, non ha odore e non ha sapore. **Butta senza assaggiare** (e senza aprire, se puoi):
+L'Italia è il paese europeo con più casi di **botulismo alimentare**, e secondo l'[Istituto Superiore di Sanità](https://www.epicentro.iss.it/botulismo/) la grande maggioranza nasce dalle **conserve fatte in casa** (sott'olio, sott'aceto mal acidificati, verdure in acqua), più che da quelle industriali. La tossina botulinica non si vede, non ha odore e non ha sapore. **Butta senza assaggiare** (e senza aprire, se puoi):
 
 - lattine **gonfie, bombate** o con il coperchio che "fa clic" quando lo premi;
 - lattine con **perdite**, crepe o saldature danneggiate;
@@ -200,7 +200,7 @@ L'Italia è il paese europeo con più casi di **botulismo alimentare**, e second
 
 Una piccola ammaccatura su una lattina sana o una ruggine superficiale che va via con un panno di solito non sono un problema. Nel dubbio, si butta. Se dopo aver mangiato una conserva compaiono visione doppia, palpebre cadenti, difficoltà a parlare o a deglutire, chiama subito il **112**: il botulismo è un'emergenza medica.
 
-> **Conserve fatte in casa:** per una dispensa da prepper sono un'ottima idea solo se segui le **linee guida del Ministero della Salute sulle conserve domestiche** e ricette collaudate. Verdure, legumi, carne e pesce **sott'olio o al naturale** non si sterilizzano a bagnomaria: richiedono acidificazione corretta o una pentola a pressione adatta. Le conserve industriali sono più sicure e, per la parte "a bassa acidità", è meglio comprarle.
+> **Conserve fatte in casa:** per una dispensa da prepper sono un'ottima idea solo se segui le **linee guida del [Ministero della Salute](https://www.salute.gov.it/portale/temi/p2_6.jsp?area=sicurezzaAlimentare) sulle conserve domestiche** e ricette collaudate. Verdure, legumi, carne e pesce **sott'olio o al naturale** non si sterilizzano a bagnomaria: richiedono acidificazione corretta o una pentola a pressione adatta. Le conserve industriali sono più sicure e, per la parte "a bassa acidità", è meglio comprarle.
 
 ## Come conservare la dispensa
 

@@ -10,6 +10,7 @@ import Faq from '../../../components/Faq.astro';
 import Sources from '../../../components/Sources.astro';
 import Newsletter from '../../../components/Newsletter.astro';
 import AdSlot from '../../../components/AdSlot.astro';
+import KitPhotos from '../../../components/KitPhotos.astro';
 import { prodById } from '../../../data/products';
 import { catById } from '../../../data/categorias';
 import { SITE, AFFILIATE, amazonSearchUrl, amazonAsinUrl } from '../../../data/site';
@@ -29,13 +30,14 @@ const schema = [
 ];
 const href = (p: ReturnType<typeof prodById>) => (p.asin ? amazonAsinUrl(p.asin) : amazonSearchUrl(p.amazonQuery));
 ---
-<Base title={d.title} description={d.description} type="article" crumbs={crumbs} schema={schema}>
+<Base modified={d.actualizado} title={d.title} description={d.description} type="article" crumbs={crumbs} schema={schema}>
   <section class="phero">
     <div class="phero__img"><Photo k={d.photo} eager sizes="100vw" /></div>
     <div class="container phero__inner">
       <Breadcrumbs items={crumbs} />
       <p class="eyebrow"><Icon name="star" size={16} /> Indispensabili · {cat.nombre} · <span class={`badge ${d.nivel === 'basico' ? 'badge--basic' : 'badge--advanced'}`}>{d.nivel === 'basico' ? 'Base' : 'Avanzato'}</span></p>
       <h1>{d.title}</h1>
+      <p class="small muted upd" style="margin:.25em 0 0">Aggiornato il <time datetime={d.actualizado.toISOString().slice(0, 10)}>{d.actualizado.toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' })}</time></p>
       <p class="lead">{d.intro}</p>
     </div>
   </section>
@@ -91,6 +93,7 @@ const href = (p: ReturnType<typeof prodById>) => (p.asin ? amazonAsinUrl(p.asin)
       <p><strong>Come scegliamo questa attrezzatura.</strong> Selezioniamo modelli disponibili in Italia, con buona reputazione e specifiche pubblicate. Non abbiamo ancora fatto test di laboratorio nostri: quando li faremo, lo indicheremo chiaramente con i risultati misurati. Le commissioni di affiliazione non influiscono su quali modelli mostriamo né sull’ordine. <a href="/informativa-affiliazione/">Di più sul nostro metodo</a>.</p>
     </div>
     <Faq items={d.faq} />
+    <KitPhotos foto={d.fotoReali} />
     <Sources items={d.fuentes} updated={d.actualizado} />
     <AffiliateNote />
     <p><a class="btn btn--ghost" href={`/preparati/${cat.id}/`}><Icon name="arrow-left" size={16} /> Torna a Preparati: {cat.nombre}</a></p>

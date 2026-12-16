@@ -36,13 +36,14 @@ const schema: Record<string, unknown>[] = [
 ];
 if (d.faq.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: d.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: strip(f.a) } })) });
 ---
-<Base title={d.seoTitle ?? d.title} description={d.description} type="article" image={`/og/playbook-${pb.id}.png`} schema={schema} crumbs={crumbs}>
+<Base modified={d.actualizado} title={d.seoTitle ?? d.title} description={d.description} type="article" image={`/og/playbook-${pb.id}.png`} schema={schema} crumbs={crumbs}>
   <section class="phero phero--playbook">
     <div class="phero__img"><Photo k={d.photo} eager sizes="100vw" /></div>
     <div class="container phero__inner">
       <Breadcrumbs items={crumbs} />
       <p class="eyebrow"><span class="badge badge--playbook"><Icon name="siren" size={14} /> The Playbook</span> Cosa fare quando succede</p>
       <h1>{d.nombre}</h1>
+      <p class="small muted upd" style="margin:.25em 0 0">Aggiornato il <time datetime={d.actualizado.toISOString().slice(0, 10)}>{d.actualizado.toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' })}</time></p>
       {d.subtitle && <p class="hook">{d.subtitle}</p>}
       <p class="lead">{d.resumen}</p>
       <div class="hero-cta">

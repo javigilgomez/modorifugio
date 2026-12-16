@@ -4,7 +4,7 @@ description: "Luci di emergenza anti blackout per la casa: da presa, portatili, 
 photo: apagon
 nivel: basico
 categoria: energia-e-luce
-intro: "Quando salta la corrente di sera, i primi trenta secondi sono i più pericolosi: scale, giocattoli per terra, bambini che si spaventano, un anziano che si alza dal letto. Una luce di emergenza anti blackout si accende da sola nel momento esatto in cui manca la luce, senza che tu debba cercare una torcia al buio. Qui trovi i quattro tipi che esistono, dove metterli in casa e cinque modelli che abbiamo verificato su Amazon.it."
+intro: "Una luce di emergenza anti blackout si accende da sola nel momento esatto in cui manca la luce, senza che tu debba cercare una torcia al buio, e copre i primi secondi più pericolosi: scale, oggetti per terra, bambini spaventati, un anziano che si alza dal letto. Qui trovi i quattro tipi che esistono, dove metterli in casa e cinque modelli che abbiamo verificato su Amazon.it."
 productos: [bticino-s3625dl, velamp-r720-night-guard, polypool-pp3300, beghelli-sorpresa-powerled, beghelli-1499e-stile]
 rapida:
   - { perfil: "Per corridoi e camere dei bambini", prod: bticino-s3625dl, motivo: "Si infila in una presa, fa da lucina notturna e in blackout si accende da sola. Si estrae e diventa torcia." }
@@ -37,7 +37,7 @@ fuentes:
   - { nombre: "Wikipedia: blackout italiano del 2003", url: "https://it.wikipedia.org/wiki/Blackout_italiano_del_2003" }
   - { nombre: "Wikipedia: blackout della penisola iberica del 2025", url: "https://it.wikipedia.org/wiki/Blackout_della_penisola_iberica_del_2025" }
   - { nombre: "Schede dei prodotti su Amazon.it (controllate il 15/12/2026)", url: "https://www.amazon.it/s?k=luce+di+emergenza+anti+blackout&tag=modorifugio-21" }
-actualizado: 2026-12-15
+actualizado: 2026-12-16
 ---
 
 ## La nostra scelta rapida

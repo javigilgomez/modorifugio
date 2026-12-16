@@ -35,13 +35,15 @@ faq:
 fuentes:
   - { nombre: "Commissione europea: Strategia dell'Unione sulla preparazione", url: "https://ec.europa.eu/commission/presscorner/detail/it/ip_25_856" }
   - { nombre: "Io non rischio: buone pratiche", url: "https://www.iononrischio.gov.it/it/" }
-actualizado: 2026-12-10
+actualizado: 2026-12-16
 ---
 
 ## Casa o zaino: non sono la stessa cosa
 
 - Il **kit di casa** serve per restare (blackout, riparo al chiuso): più acqua, più cibo, più comodità.
 - Lo **zaino** serve per **andartene** (evacuazione): leggero, uno a persona, vicino alla porta.
+
+Le 72 ore sono l'autonomia minima che la [Commissione Europea](https://ec.europa.eu/commission/presscorner/detail/it/ip_25_856) chiede a ogni famiglia. Cosa mettere nel kit lo spiega anche la Protezione Civile in [Sai come prepararti a un'emergenza?](https://www.protezionecivile.gov.it/it/approfondimento/sai-come-prepararti-unemergenza/).
 
 ## Dove tenerlo
 

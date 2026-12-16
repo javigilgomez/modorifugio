@@ -38,10 +38,10 @@ fuentes:
   - { nombre: "CDC: How to Make Water Safe in an Emergency", url: "https://www.cdc.gov/water-emergency/about/index.html" }
   - { nombre: "Dipartimento della Protezione Civile: Protezione civile in famiglia (vademecum, PDF)", url: "https://www.protezionecivile.gov.it/static/40f6aa132a339e223934865d7a37341d/vademecum_pc_ita.pdf" }
 productos: [katadyn-micropur-forte]
-actualizado: 2026-12-10
+actualizado: 2026-12-16
 ---
 
-Dopo un'alluvione, un terremoto o un guasto all'acquedotto, l'acqua può smettere di uscire dal rubinetto, oppure uscire ma non essere sicura. La regola numero uno è **ascoltare le autorità locali**: Comune, gestore idrico e Protezione Civile dicono se l'acqua si può bere, se va bollita o se non va usata per niente. Come ricorda il vademecum della Protezione Civile, prima di tornare a usare l'acqua del rubinetto bisogna sapere a quali condizioni e con quali trattamenti si può farlo.
+Dopo un'alluvione, un terremoto o un guasto all'acquedotto, l'acqua può smettere di uscire dal rubinetto, oppure uscire ma non essere sicura. La regola numero uno è **ascoltare le autorità locali**: Comune, gestore idrico e Protezione Civile dicono se l'acqua si può bere, se va bollita o se non va usata per niente. Come ricorda il [vademecum della Protezione Civile](https://www.protezionecivile.gov.it/static/40f6aa132a339e223934865d7a37341d/vademecum_pc_ita.pdf), prima di tornare a usare l'acqua del rubinetto bisogna sapere a quali condizioni e con quali trattamenti si può farlo.
 
 Questa guida serve per quando l'acqua sicura in bottiglia non basta e devi trattare quella che hai.
 
@@ -58,7 +58,7 @@ Non tutte le acque si recuperano allo stesso modo.
 | Acqua di alluvione o vicino a strade, fabbriche, discariche | Germi **e** sostanze chimiche, carburanti | **Non usarla**: cerca un'altra fonte |
 | Termosifoni e circuito della caldaia | Additivi chimici | **Mai** da bere né per lavarsi |
 
-L'ultima riga è quella che conta di più. L'Istituto Superiore di Sanità ricorda che la bollitura uccide batteri e parassiti ma **non elimina i contaminanti chimici**, e che se si sospetta la loro presenza bisogna usare acqua di diversa provenienza. Il CDC aggiunge che l'acqua che contiene carburanti, sostanze tossiche o materiale radioattivo non si rende sicura né bollendola né disinfettandola.
+L'ultima riga è quella che conta di più. L'[Istituto Superiore di Sanità](https://www.epicentro.iss.it/focus/alluvioni/cibo-acqua) ricorda che la bollitura uccide batteri e parassiti ma **non elimina i contaminanti chimici**, e che se si sospetta la loro presenza bisogna usare acqua di diversa provenienza. Il CDC aggiunge che l'acqua che contiene carburanti, sostanze tossiche o materiale radioattivo non si rende sicura né bollendola né disinfettandola.
 
 ## Passo 0: chiarificare l'acqua torbida
 

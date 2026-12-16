@@ -1,5 +1,5 @@
 ---
-title: "Scorta d'acqua"
+title: "Scorta d'acqua in casa: taniche alimentari e acqua a lunga conservazione"
 description: "Come conservare l'acqua in casa per le emergenze: taniche per alimenti da 20 L con rubinetto, Aqua-Tainer da 26,5 L e acqua confezionata a lunga conservazione per zaino e auto."
 photo: agua2
 nivel: basico
@@ -16,7 +16,7 @@ faq:
     a: "Sì, per brevi periodi. Sono sottili e non sono pensate per essere riutilizzate molte volte. Per la scorta a lungo termine meglio taniche rigide per alimenti."
 fuentes:
   - { nombre: "Reliance: Aqua-Tainer", url: "https://reliance-outdoors.com/products/aqua-tainer" }
-actualizado: 2026-11-22
+actualizado: 2026-12-16
 ---
 
 ## Come riempirle bene

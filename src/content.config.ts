@@ -70,6 +70,8 @@ const equipo = defineCollection({
     faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
     fuentes: z.array(fuente).default([]),
     actualizado: z.coerce.date(),
+    // Foto reali dei kit (telefono). Vuoto = la sezione non si mostra.
+    fotoReali: z.array(z.object({ src: z.string(), alt: z.string(), didascalia: z.string().optional() })).max(5).default([]),
   }),
 });
 

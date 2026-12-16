@@ -5,7 +5,7 @@ import Icon from '../../../components/Icon.astro';
 import Sources from '../../../components/Sources.astro';
 const crumbs = [{ name: 'Strumenti', href: '/strumenti/' }, { name: 'Calcolatore di acqua e cibo', href: '/strumenti/calcolatore-acqua-cibo/' }];
 ---
-<Base title="Calcolatore di acqua e cibo per le emergenze" description="Calcola quanta acqua e quanto cibo conservare per un’emergenza in base alle persone in casa, agli animali e ai giorni di autonomia." crumbs={crumbs}>
+<Base title="Calcolatore di acqua e cibo per le emergenze" description="Calcola quanta acqua e quanto cibo conservare per un’emergenza in base alle persone in casa, agli animali e ai giorni di autonomia." schema={[{ '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Calcolatore di acqua e cibo per le emergenze', url: 'https://modorifugio.it/strumenti/calcolatore-acqua-cibo/', applicationCategory: 'UtilitiesApplication', operatingSystem: 'All', browserRequirements: 'Requires JavaScript', inLanguage: 'it', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' }, description: 'Calcola litri di acqua e calorie da conservare in base a persone, animali, giorni di autonomia e caldo.' }]} crumbs={crumbs}>
   <section class="container container--narrow section--tight">
     <Breadcrumbs items={crumbs} />
     <p class="eyebrow"><Icon name="calculator" size={16} /> Strumento</p>

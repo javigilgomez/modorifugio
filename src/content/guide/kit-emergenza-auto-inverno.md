@@ -15,6 +15,7 @@ correlati:
   - { t: "Ondata di freddo e neve: il playbook", href: "/playbook/ondata-di-freddo/" }
   - { t: "Neve e gelo: come preparare casa e famiglia", href: "/preparati/casa-caldo-e-freddo/neve-e-gelo-casa-famiglia/" }
   - { t: "Alluvione: il playbook", href: "/playbook/alluvione/" }
+  - { t: "Allerta rossa: cosa fare in auto e in casa", href: "/playbook/alluvione-allerta-rossa/" }
   - { t: "Torce frontali: come scegliere", href: "/indispensabili/torce-frontali/" }
   - { t: "Power bank: come scegliere", href: "/indispensabili/power-bank/" }
   - { t: "Evacuazione: cosa fare se devi andartene", href: "/playbook/evacuazione/" }
@@ -38,7 +39,7 @@ fuentes:
   - { nombre: "Protezione Civile: rischio meteo-idro (neve e gelo)", url: "https://rischi.protezionecivile.gov.it/it/meteo-idro-0/" }
   - { nombre: "ISS, EpiCentro: proteggersi dall'avvelenamento da monossido di carbonio", url: "https://www.epicentro.iss.it/focus/alluvioni/CO" }
 productos: [goodyear-star-gripper, noco-boost-gb40, cofit-pala-neve, lyvanas-raschietto-guanto, bramble-coperte-termiche]
-actualizado: 2026-12-16
+actualizado: 2026-12-17
 ---
 
 Il kit di emergenza per l'auto serve quando resti fermo per ore lontano da casa: colonna bloccata dalla neve, incidente più avanti, guasto, gomma a terra, distributori spenti da un blackout o un'evacuazione. Con una coperta, un po' d'acqua e un telefono carico l'attesa diventa scomoda, non pericolosa.

@@ -8,4 +8,5 @@ export const PARA: Record<string, string> = {
   'ondata-di-freddo': 'un’ondata di gelo o una nevicata', 'interruzione-idrica': 'un’interruzione dell’acqua', evacuazione: 'un’evacuazione',
   'emergenza-nucleare': 'un’emergenza nucleare', pandemia: 'una pandemia', 'scaffali-vuoti': 'una crisi di approvvigionamento', disordini: 'disordini e tensioni in strada', 'tempesta-solare': 'una tempesta solare', 'ia-fuori-controllo': 'abusi o guasti dei sistemi di intelligenza artificiale',
   'attacco-chimico': 'un incidente o attacco chimico', 'eruzione-vulcanica': 'un’eruzione vulcanica',
+  'alluvione-allerta-rossa': 'un’allerta rossa per alluvione', 'terremoto-in-casa': 'un terremoto mentre sei in casa',
 };

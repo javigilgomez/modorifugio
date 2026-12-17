@@ -38,7 +38,7 @@ fuentes:
   - { nombre: "IT-alert: il sistema di allarme pubblico", url: "https://www.it-alert.gov.it/it/" }
   - { nombre: "Ministero dell'Interno: Numero Unico Europeo 112", url: "https://www.interno.gov.it/it/temi/sicurezza/112-numero-unico-europeo-emergenza" }
 productos: [philips-tar1609, amazon-basics-cassetta-ignifuga]
-actualizado: 2026-12-16
+actualizado: 2026-12-17
 ---
 
 Il piano di emergenza familiare serve a una cosa sola: **far sì che ognuno sappia già cosa fare**, senza bisogno di parlarsi, se il terremoto arriva di notte o l'alluvione mentre i figli sono a scuola. In quei minuti nessuno ragiona bene e i telefoni spesso non prendono o sono intasati.
@@ -122,7 +122,7 @@ Ogni Comune italiano deve avere un **piano di protezione civile**. Per i cittadi
 - le **aree di accoglienza**, dove vengono assistite le persone evacuate;
 - le **procedure di evacuazione** e i percorsi da seguire per i rischi del territorio (alluvione, frana, terremoto, vulcano, incendio boschivo).
 
-Cercalo sul sito del Comune, nella sezione Protezione Civile. Segna sul foglio l'area di attesa più vicina a casa e, se è comoda, usala come punto di ritrovo lontano. Conoscere i rischi della tua zona ti dice anche quali scenari provare: chi vive vicino a un fiume prova l'alluvione, chi vive in zona sismica il terremoto.
+Cercalo sul sito del Comune, nella sezione Protezione Civile. Segna sul foglio l'area di attesa più vicina a casa e, se è comoda, usala come punto di ritrovo lontano. Conoscere i rischi della tua zona ti dice anche quali scenari provare: chi vive vicino a un fiume prova l'alluvione (ripassate insieme il playbook [allerta rossa per alluvione](/playbook/alluvione-allerta-rossa/)), chi vive in zona sismica il terremoto (con il playbook [terremoto in casa](/playbook/terremoto-in-casa/)).
 
 Iscriviti ai canali ufficiali di allerta della tua Regione e del tuo Comune e verifica che sul telefono siano attivi gli **avvisi di emergenza**, così riceverai i messaggi di [IT-alert](https://www.it-alert.gov.it/it/).
 

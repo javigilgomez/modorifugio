@@ -247,6 +247,34 @@ export const ITEMS: Item[] = [
   task('a-solar', 3, 'Prova la carica solare: power station + pannello', 'Prima che serva: orientamento, tempi di carica e connettori.'),
 ];
 
+/**
+ * Audit di qualità (17/12/2026): niente link di affiliazione per i prodotti da supermercato, drogheria o farmacia
+ * (acqua in bottiglia, alimenti di base, igiene, neonato, cibo per animali, farmaci): si comprano nel negozio di sempre.
+ * Dove esiste un ASIN verificato su amazon.it che corrisponde all'articolo, si collega la scheda (/dp/) invece della ricerca.
+ */
+const SENZA_AFFILIAZIONE = new Set([
+  'w-fl', 'w-tier',
+  'f-nudeln', 'f-reis', 'f-haferfl', 'f-knaecke', 'f-zwieback', 'f-gemuese', 'f-huelsen', 'f-tomaten', 'f-obst', 'f-trocken', 'f-nuesse', 'f-apfelmus',
+  'f-hmilch', 'f-kaese', 'f-milchpulver', 'f-fisch', 'f-fleisch', 'f-wurst', 'f-oel', 'f-erdnuss', 'f-salz', 'f-honig', 'f-bruehe', 'f-kaffee', 'f-schoko', 'f-fertig', 'f-vitamin',
+  'b-milch', 'b-brei', 'b-wind', 'b-tuecher', 'b-creme',
+  'h-klo', 'h-tuecher', 'h-seife', 'h-desinf', 'h-zahn', 'h-damen', 'h-muell', 'h-reiniger',
+  'g-elektro', 'g-wunde', 'g-zecke',
+  'k-alu', 'k-geschirr',
+  't-hund', 't-katze', 't-streu', 't-kot',
+]);
+const ASIN_VERIFICATO: Record<string, string> = {
+  'w-brauch': 'B01M22FS00', 'w-datrex': 'B00ANY4EXM', 'f-notration': 'B0014EL48S', 'f-gefroren': 'B006G5N4XS', 'f-vakuum': 'B0D97B9669',
+  'h-notklo': 'B0H87K2SDR', 'h-handsch': 'B07TG89CCW', 'g-kasten': 'B07DHMVWNR', 'k-dose': 'B00154EEAW', 'g-thermo': 'B000FHC0QK', 'g-decke': 'B01M19HAEB',
+  'l-laterne': 'B0BNZB7WNX', 'l-streich': 'B0DY7ZBYX7', 's-pb': 'B0CZ9LH53B', 's-auto': 'B0CZ7BL16W', 's-solar': 'B0BW96ZZNS', 's-gen': 'B0983ZZNCV',
+  'i-pmr': 'B06WP384DF', 'k-kartusche': 'B0BYPBS5YP', 'wo-ventil': 'B0D4QD3TMW', 'wo-schlaf': 'B0DXVJM334',
+  'si-co': 'B0D66LK5NP', 'si-rauch': 'B07CWV3PRS', 'si-feuer': 'B0D2RLGQL4', 'si-loesch': 'B0CBKBSJLL', 'si-multi': 'B0001P15CG', 'si-handsch': 'B01JOCJCVM',
+  'si-pfeife': 'B00FOJRF64', 'si-tape': 'B002ZXV57C', 'd-mappe': 'B0BVWQ56P6', 'd-tresor': 'B0DPHT6M99', 'r-ruck': 'B09WZW6PQ7', 'r-poncho': 'B09WHLXYS6',
+};
+for (const it of ITEMS) {
+  if (SENZA_AFFILIAZIONE.has(it.id)) { delete it.query; delete it.asin; }
+  else if (ASIN_VERIFICATO[it.id] && !it.asin) it.asin = ASIN_VERIFICATO[it.id];
+}
+
 export function ctxOf(s: State): Ctx {
   const P = s.A + s.K + s.B;
   return { ...s, P, F: s.A + 0.7 * s.K, T: s.D };

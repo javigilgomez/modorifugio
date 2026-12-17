@@ -66,7 +66,7 @@ export const PRODUCTOS: Producto[] = [
     pros: ['Circa 1 kWh di capacità', 'Potenza per quasi qualsiasi elettrodomestico di casa', 'Accetta molto ingresso solare', 'Ricarica completa dalla presa in circa 49 minuti secondo il produttore'],
     contras: ['Pesa e ingombra molto di più', 'Investimento alto: conviene solo se sai cosa alimenterai'],
     idealPara: 'Persone con CPAP o altri apparecchi medici, smart working critico o blackout lunghi con il frigorifero.',
-    amazonQuery: 'Anker SOLIX C1000 Gen 2', fuente: 'https://wattlong.com/models/', destacado: 'Per i blackout lunghi',
+    amazonQuery: 'Anker SOLIX C1000 Gen 2', asin: 'B0H393HRNH', fuente: 'https://wattlong.com/models/', destacado: 'Per i blackout lunghi',
   },
   // ---------- Radio ----------
   {
@@ -159,7 +159,7 @@ export const PRODUCTOS: Producto[] = [
     pros: ['Non va ruotata ogni pochi mesi', 'Piatta e leggera per gli zaini'],
     contras: ['Costo al litro molto superiore all’acqua in bottiglia'],
     idealPara: 'Zaino di evacuazione e bagagliaio dell’auto.',
-    amazonQuery: 'Datrex acqua emergenza 125 ml', fuente: 'https://tormag.mx/comida-y-agua-de-emergencia',
+    amazonQuery: 'Datrex acqua emergenza 125 ml', asin: 'B00ANY4EXM', fuente: 'https://tormag.mx/comida-y-agua-de-emergencia',
   },
   // ---------- Filtri ----------
   {
@@ -187,7 +187,7 @@ export const PRODUCTOS: Producto[] = [
     pros: ['Impossibile da usare male', 'Economica e leggera', 'Lunga durata nello zaino'],
     contras: ['Solo per bere sul momento: non riempie bottiglie', 'Non elimina virus né sostanze chimiche'],
     idealPara: 'Un piano B economico in ogni zaino della famiglia.',
-    amazonQuery: 'LifeStraw Peak Series Personal', fuente: 'https://lifestraw.com/',
+    amazonQuery: 'LifeStraw Peak Series Personal', asin: 'B09SBPWHS7', fuente: 'https://lifestraw.com/',
   },
   // ---------- Power bank ----------
   {
@@ -216,7 +216,7 @@ export const PRODUCTOS: Producto[] = [
     pros: ['Calorie dense in poco spazio', 'Resistono al caldo del bagagliaio'],
     contras: ['Sapore monotono', 'Solo per vere emergenze, non per tutti i giorni'],
     idealPara: 'Zaino di evacuazione e auto.',
-    amazonQuery: 'Datrex 3600 razione emergenza', fuente: 'https://www.datrex.com/product/datrex-emergency-food-ration-20-pack-case/', destacado: 'Per lo zaino',
+    amazonQuery: 'Datrex 3600 razione emergenza', asin: 'B0014EL48S', fuente: 'https://www.datrex.com/product/datrex-emergency-food-ration-20-pack-case/', destacado: 'Per lo zaino',
   },
   {
     id: 'convar-7', nombre: 'NRG-5 (razione di emergenza 500 g)', marca: 'Katadyn', tipo: 'Cibo di emergenza', nivel: 'avanzado',

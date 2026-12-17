@@ -22,10 +22,12 @@ faq:
     a: "Come riferimento, circa 2.000 kcal per adulto al giorno. In pratica: tre pasti semplici al giorno a base di scatolame, legumi, fette biscottate e frutta secca, più qualche sfizio."
   - q: "Serve comprare cibo liofilizzato?"
     a: "Per il livello base no. La migliore dispensa di emergenza è il cibo normale che mangi già, a rotazione. Il liofilizzato ha senso nello zaino o per scorte a lungo termine."
+  - q: "Quali cibi a lunga conservazione tenere in caso di guerra o di crisi?"
+    a: "Gli stessi di qualsiasi emergenza: legumi e tonno in scatola, riso, pasta, biscotti secchi, frutta secca, latte UHT, olio e acqua, più qualcosa che si mangi senza cucinare. Conta che ti piacciano e ruotali. L’UE raccomanda di essere autosufficienti almeno per 72 ore; se vuoi più margine, allarga a 2 settimane con la <a href=\"/preparati/cibo/avanzato/\">dispensa avanzata</a>."
 fuentes:
   - { nombre: "Commissione europea: Strategia dell'Unione sulla preparazione (72 ore)", url: "https://ec.europa.eu/commission/presscorner/detail/it/ip_25_856" }
   - { nombre: "EFSA: sicurezza alimentare", url: "https://www.efsa.europa.eu/it" }
-actualizado: 2026-12-16
+actualizado: 2026-12-17
 ---
 
 ## La regola: freddo, senza cottura e che ti piaccia

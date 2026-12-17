@@ -197,7 +197,7 @@ export const PRODUCTOS: Producto[] = [
     pros: ['Cavo integrato', 'Ricarica più volte un telefono', 'Può viaggiare in aereo (meno di 100 Wh)'],
     contras: ['Pesante per la tasca'],
     idealPara: 'Avere 3-4 ricariche del telefono in qualsiasi blackout.',
-    amazonQuery: 'Anker Zolo power bank 20000 30W cavo integrato', fuente: 'https://www.anker.com/', destacado: 'Va bene per quasi tutto',
+    amazonQuery: 'Anker Zolo power bank 20000 30W cavo integrato', asin: 'B0CZ9LH53B', fuente: 'https://www.anker.com/', destacado: 'Va bene per quasi tutto',
   },
   {
     id: 'redmi-20000-18w', nombre: 'Xiaomi Redmi Power Bank 20.000 mAh 18 W', marca: 'Xiaomi', tipo: 'Power bank', nivel: 'basico',
@@ -206,7 +206,7 @@ export const PRODUCTOS: Producto[] = [
     pros: ['Prezzo contenuto', 'Due uscite USB-A'],
     contras: ['Ricarica più lenta', 'Nessuna uscita USB-C'],
     idealPara: 'Seconda batteria della famiglia o quella dell’auto.',
-    amazonQuery: 'Xiaomi Redmi power bank 20000 18W', fuente: 'https://www.mi.com/global/', destacado: 'Più economica',
+    amazonQuery: 'Xiaomi Redmi power bank 20000 18W', asin: 'B08861XCML', fuente: 'https://www.mi.com/global/', destacado: 'Più economica',
   },
   // ---------- Cibo ----------
   {

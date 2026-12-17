@@ -44,7 +44,7 @@ const href = (p: ReturnType<typeof prodById>) => (p.asin ? amazonAsinUrl(p.asin)
   <div class="container container--narrow section--tight">
     {d.rapida.length > 0 && (
       <section class="qpick" aria-labelledby="qpick-h">
-        <h2 id="qpick-h">Scelta rapida</h2>
+        <h2 id="qpick-h">La nostra scelta rapida</h2>
         <div class="qpick__grid">
           {d.rapida.map((r) => { const p = prodById(r.prod); return (
             <div class="qpick__card">

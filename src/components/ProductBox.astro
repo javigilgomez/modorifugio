@@ -6,11 +6,12 @@
 import Icon from './Icon.astro';
 import Photo from './Photo.astro';
 import { prodById, tipoPhoto } from '../data/products';
-import { AFFILIATE, amazonSearchUrl, amazonAsinUrl } from '../data/site';
+import { AFFILIATE, amazonAsinUrl } from '../data/site';
 interface Props { id: string; compact?: boolean; rank?: number }
 const { id, compact = false, rank } = Astro.props;
 const p = prodById(id);
-const href = p.asin ? amazonAsinUrl(p.asin) : amazonSearchUrl(p.amazonQuery);
+// Solo schede /dp/ verificate: senza ASIN niente link (mai link di ricerca).
+const href = p.asin ? amazonAsinUrl(p.asin) : '';
 const ph = tipoPhoto(p.tipo);
 // Enlace de ficha: si apunta a Amazon, siempre con tag de afiliado y dominio del sitio.
 const srcAsin = /amazon\.[a-z.]+\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i.exec(p.fuente || '')?.[1];
@@ -42,8 +43,8 @@ const srcHref = srcIsAmz ? (srcAsin ? amazonAsinUrl(srcAsin) : href) : p.fuente;
       </>
     )}
     <div class="pbox__cta">
-      {AFFILIATE.enabled && <a class="btn btn--accent" href={href} rel={AFFILIATE.rel} target="_blank" data-aff={p.id}><Icon name="shopping-cart" size={18} /> Vedi il prezzo su Amazon</a>}
-      <a class="pbox__src xs" href={srcHref} rel={srcIsAmz ? AFFILIATE.rel : "noopener nofollow"} target="_blank">Specifiche del produttore ↗</a>
+      {AFFILIATE.enabled && href && <a class="btn btn--accent" href={href} rel={AFFILIATE.rel} target="_blank" data-aff={p.id}><Icon name="shopping-cart" size={18} /> Vedi il prezzo su Amazon</a>}
+      {srcHref && <a class="pbox__src xs" href={srcHref} rel={srcIsAmz ? AFFILIATE.rel : "noopener nofollow"} target="_blank">Specifiche del produttore ↗</a>}
     </div>
   </div>
 </article>

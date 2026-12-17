@@ -3,9 +3,9 @@
  * (eseguito in build e nel browser).
  * Quantità: kit di 72 ore della Protezione Civile / Commissione europea,
  * scalate su nucleo, giorni e livello (72 ore, 14 giorni, Prepper).
- * Amazon: link di ricerca (/s?k=…) o ASIN già verificati su questo sito. Mai ASIN inventati.
+ * Amazon: solo schede /dp/ con ASIN verificati su amazon.it (Wave 5, 17/12/2026: zero link di ricerca); senza ASIN la voce resta testo. Mai ASIN inventati.
  */
-import { amazonSearchUrl, amazonAsinUrl, AFFILIATE } from '../data/site';
+import { amazonAsinUrl, AFFILIATE } from '../data/site';
 
 export type Level = 1 | 2 | 3;
 export const LEVELS: { id: Level; name: string; short: string; days: number; desc: string }[] = [
@@ -269,6 +269,10 @@ const ASIN_VERIFICATO: Record<string, string> = {
   'i-pmr': 'B06WP384DF', 'k-kartusche': 'B0BYPBS5YP', 'wo-ventil': 'B0D4QD3TMW', 'wo-schlaf': 'B0DXVJM334',
   'si-co': 'B0D66LK5NP', 'si-rauch': 'B07CWV3PRS', 'si-feuer': 'B0D2RLGQL4', 'si-loesch': 'B0CBKBSJLL', 'si-multi': 'B0001P15CG', 'si-handsch': 'B01JOCJCVM',
   'si-pfeife': 'B00FOJRF64', 'si-tape': 'B002ZXV57C', 'd-mappe': 'B0BVWQ56P6', 'd-tresor': 'B0DPHT6M99', 'r-ruck': 'B09WZW6PQ7', 'r-poncho': 'B09WHLXYS6',
+  // Wave 5 (17/12/2026): ASIN verificati su amazon.it (titolo italiano, disponibile, carrello attivo)
+  'w-tabs': 'B006QJN2OA', 'h-eimer': 'B00C76X9M6', 'l-knick': 'B077J2CDS6', 'r-flasche': 'B0CP48PVGP', 'r-kompass': 'B0DT9T5DFF', 'd-usb': 'B01N0YZVQE',
+  'k-gas': 'B073YC1DWZ', 'g-auto': 'B07643BZ59', 'ki-kuschel': 'B08VHR7ST6', 'l-kurbel': 'B09B9S7HL1', 's-usv': 'B09JBYZ4KQ', 'k-topf': 'B089FFQRTH',
+  'l-akku': 'B09ZLD62CZ', 'k-thermo': 'B0BTTFDTNY', 'r-kind': 'B09MQN3JLJ', 's-kabel': 'B08DDJXMV5', 'l-aa': 'B093C9B1HK', 'i-radio': 'B0F9NKQ779',
 };
 for (const it of ITEMS) {
   if (SENZA_AFFILIAZIONE.has(it.id)) { delete it.query; delete it.asin; }
@@ -323,7 +327,7 @@ export function renderRows(rs: Row[], cat: string, checked: Record<string, boole
   return rs.filter((r) => r.item.cat === cat).map((r) => {
     const it = r.item;
     const on = !!checked[it.id];
-    const href = it.asin ? amazonAsinUrl(it.asin) : it.query ? amazonSearchUrl(it.query) : '';
+    const href = it.asin ? amazonAsinUrl(it.asin) : '';
     const link = href
       ? `<a class="rz-buy" href="${esc(href)}" target="_blank" rel="${AFFILIATE.rel}">Vedi su Amazon<span class="rz-ad">Affiliazione*</span></a>`
       : it.href ? `<a class="rz-buy rz-buy--int" href="${esc(it.href)}">${esc(it.hrefLabel ?? 'Per saperne di più')}</a>` : '';

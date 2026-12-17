@@ -13,7 +13,7 @@ import AdSlot from '../../../components/AdSlot.astro';
 import KitPhotos from '../../../components/KitPhotos.astro';
 import { prodById } from '../../../data/products';
 import { catById } from '../../../data/categorias';
-import { SITE, AFFILIATE, amazonSearchUrl, amazonAsinUrl } from '../../../data/site';
+import { SITE, AFFILIATE, amazonAsinUrl } from '../../../data/site';
 export async function getStaticPaths() {
   return (await getCollection('equipo')).map((e) => ({ params: { slug: e.id }, props: { e } }));
 }
@@ -28,7 +28,7 @@ const schema = [
   { '@context': 'https://schema.org', '@type': 'ItemList', name: d.title, itemListElement: prods.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.nombre, url: `${SITE.url}/indispensabili/${e.id}/#p-${p.id}` })) },
   ...(d.faq.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: d.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : []),
 ];
-const href = (p: ReturnType<typeof prodById>) => (p.asin ? amazonAsinUrl(p.asin) : amazonSearchUrl(p.amazonQuery));
+const href = (p: ReturnType<typeof prodById>) => (p.asin ? amazonAsinUrl(p.asin) : '');
 ---
 <Base modified={d.actualizado} title={d.title} description={d.description} type="article" crumbs={crumbs} schema={schema}>
   <section class="phero">
@@ -51,7 +51,7 @@ const href = (p: ReturnType<typeof prodById>) => (p.asin ? amazonAsinUrl(p.asin)
               <p class="qpick__who">{r.perfil}</p>
               <h3>{p.nombre}</h3>
               <p class="qpick__why">{r.motivo}</p>
-              {AFFILIATE.enabled && <a class="btn btn--accent btn--sm" href={href(p)} rel={AFFILIATE.rel} target="_blank" data-product={p.nombre}>Vedi il prezzo su Amazon</a>}
+              {AFFILIATE.enabled && href(p) && <a class="btn btn--accent btn--sm" href={href(p)} rel={AFFILIATE.rel} target="_blank" data-product={p.nombre}>Vedi il prezzo su Amazon</a>}
             </div>
           ); })}
         </div>
@@ -72,7 +72,7 @@ const href = (p: ReturnType<typeof prodById>) => (p.asin ? amazonAsinUrl(p.asin)
             <tr>
               <th scope="row"><a href={`#p-${p.id}`}>{p.nombre}</a>{p.destacado && <span class="tag">{p.destacado}</span>}</th>
               <td>{p.idealPara}</td>
-              <td class="cmp__buy">{AFFILIATE.enabled && <a class="btn btn--accent btn--sm" href={href(p)} rel={AFFILIATE.rel} target="_blank">Vedi su Amazon</a>}</td>
+              <td class="cmp__buy">{AFFILIATE.enabled && href(p) && <a class="btn btn--accent btn--sm" href={href(p)} rel={AFFILIATE.rel} target="_blank">Vedi su Amazon</a>}</td>
             </tr>
           ))}
         </tbody>

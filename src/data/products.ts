@@ -94,7 +94,7 @@ export const PRODUCTOS: Producto[] = [
     pros: ['Onde corte: informazioni anche se cadono le emittenti nazionali', 'Cinque fonti di energia', 'Grande autonomia'],
     contras: ['Sintonia analogica', 'Grande e pesante per uno zaino'],
     idealPara: 'Il prepper che vuole ascoltare le onde corte e avere ridondanza totale.',
-    amazonQuery: 'Kaito KA500 radio', fuente: 'https://deal.ai/compare/kaito-ka500-vs-eton-frx3', destacado: 'Per esperti',
+    asin: 'B007V6M6OE', amazonQuery: 'Kaito KA500 radio', fuente: 'https://deal.ai/compare/kaito-ka500-vs-eton-frx3', destacado: 'Per esperti',
   },
   {
     id: 'eton-frx3', nombre: 'Eton FRX3', marca: 'Eton', tipo: 'Radio di emergenza', nivel: 'basico',
@@ -150,7 +150,7 @@ export const PRODUCTOS: Producto[] = [
     pros: ['Rubinetto reversibile che si ripone all’interno', 'Molto robusta'],
     contras: ['Piena pesa circa 27 kg'],
     idealPara: 'Scorta d’acqua per 1-2 settimane.',
-    amazonQuery: 'Reliance Aqua-Tainer 26 litri', fuente: 'https://ferrehogar.es/p/reliance-aqua-tainer-bidon-26-5-litros-con-llave-para-agua-potable-00941003',
+    asin: 'B001QC31G6', amazonQuery: 'Reliance Aqua-Tainer 26 litri', fuente: 'https://ferrehogar.es/p/reliance-aqua-tainer-bidon-26-5-litros-con-llave-para-agua-potable-00941003',
   },
   {
     id: 'datrex-agua', nombre: 'Datrex acqua di emergenza (buste da 125 ml)', marca: 'Datrex', tipo: 'Acqua confezionata a lunga conservazione', nivel: 'avanzado',
@@ -208,6 +208,52 @@ export const PRODUCTOS: Producto[] = [
     idealPara: 'Seconda batteria della famiglia o quella dell’auto.',
     amazonQuery: 'Xiaomi Redmi power bank 20000 18W', asin: 'B08861XCML', fuente: 'https://www.mi.com/global/', destacado: 'Più economica',
   },
+  // ---------- Wave 5 (17/12/2026): ASIN verificati su amazon.it (titolo italiano, disponibile, carrello attivo) ----------
+  {
+    id: 'anker-nano-10000-30w', nombre: 'Anker Nano Power Bank 10.000 mAh 30 W con cavo USB-C', marca: 'Anker', tipo: 'Power bank', nivel: 'basico',
+    resumen: 'Power bank tascabile da 10.000 mAh con cavo USB-C integrato e ricarica bidirezionale da 30 W: il più comodo da tenere sempre in borsa o nello zaino dei ragazzi.',
+    specs: [['Capacità', '10.000 mAh (circa 36 Wh)'], ['Uscita max.', '30 W bidirezionale (USB-C)'], ['Porte', 'Cavo USB-C integrato'], ['Misure', '104 × 52,3 × 26 mm (produttore)'], ['Valutazione su Amazon', '4,5 su 5 con oltre 10.000 recensioni (17/12/2026)']],
+    pros: ['Sta in tasca: è quello che hai davvero con te quando salta la luce', 'Cavo integrato, niente cavo da cercare al buio', 'Si ricarica in fretta quando la corrente torna'],
+    contras: ['Circa la metà dell’energia di un 20.000 mAh', 'Una sola uscita principale'],
+    idealPara: 'La borsa di tutti i giorni, lo zaino di scuola, il secondo power bank della famiglia.',
+    amazonQuery: 'Anker Nano power bank 10000 30W cavo USB-C', asin: 'B0C9D7R1B6', fuente: 'https://www.amazon.it/dp/B0C9D7R1B6', destacado: 'Tascabile',
+  },
+  {
+    id: 'iniu-20000-45w', nombre: 'INIU Power Bank 20.000 mAh 45 W con cavo USB-C', marca: 'INIU', tipo: 'Power bank', nivel: 'basico',
+    resumen: 'Power bank compatto da 20.000 mAh con uscita fino a 45 W e cavo USB-C integrato; il produttore dichiara 3 anni di garanzia.',
+    specs: [['Capacità', '20.000 mAh (circa 72 Wh)'], ['Uscita max.', '45 W (PD e QC)'], ['Porte', 'Cavo USB-C integrato più porte aggiuntive'], ['Garanzia', '3 anni (produttore)'], ['Valutazione su Amazon', '4,4 su 5 con oltre 8.000 recensioni (17/12/2026)']],
+    pros: ['45 W: ricarica anche un tablet o un portatile leggero', 'Formato compatto per la capacità', 'Garanzia lunga dichiarata'],
+    contras: ['Marca meno nota di Anker', 'Per un portatile vero serve più capacità'],
+    idealPara: 'Chi vuole un 20.000 mAh potente con cavo integrato a prezzo contenuto.',
+    amazonQuery: 'INIU power bank 20000 45W cavo integrato', asin: 'B0DCYR5VNR', fuente: 'https://www.amazon.it/dp/B0DCYR5VNR',
+  },
+  {
+    id: 'ugreen-nexode-25000-145w', nombre: 'UGREEN Nexode Power Bank 25.000 mAh 145 W', marca: 'UGREEN', tipo: 'Power bank', nivel: 'avanzado',
+    resumen: 'Power bank da 25.000 mAh con 145 W totali e porta USB-C PD 3.1 da 140 W: ricarica anche un portatile e resta sotto i 100 Wh ammessi in cabina.',
+    specs: [['Capacità', '25.000 mAh (circa 90 Wh)'], ['Uscita max.', '145 W totali, USB-C fino a 140 W (PD 3.1)'], ['Porte', '3 uscite'], ['Peso e misure', '505 g, 16,0 × 8,1 × 2,7 cm (produttore)'], ['Ricarica', 'Circa 2 h con caricatore PD da 65 W o più (produttore)'], ['Valutazione su Amazon', '4,5 su 5 con oltre 8.500 recensioni (17/12/2026)']],
+    pros: ['Tiene in vita un portatile per lavorare durante un blackout lungo', 'Tre dispositivi insieme', 'Ancora ammesso in cabina (sotto 100 Wh)'],
+    contras: ['Pesa mezzo chilo', 'Costa il doppio di un 20.000 mAh base', 'Per sfruttarlo serve un caricatore potente'],
+    idealPara: 'Chi lavora da casa con il portatile e vuole restare operativo per mezza giornata senza corrente.',
+    amazonQuery: 'UGREEN Nexode power bank 25000 145W', asin: 'B0BJQ7F16T', fuente: 'https://www.amazon.it/dp/B0BJQ7F16T', destacado: 'Per il portatile',
+  },
+  {
+    id: 'trekneat-stroganoff', nombre: 'Trek’n Eat manzo alla Stroganoff con riso (liofilizzato)', marca: 'Trek’n Eat', tipo: 'Cibo di emergenza', nivel: 'avanzado',
+    resumen: 'Pasto liofilizzato in busta: si aggiunge acqua calda, si aspetta 8 minuti e si mangia dalla busta. Circa 515 kcal a porzione secondo il produttore.',
+    specs: [['Energia', 'Circa 515 kcal a porzione (produttore)'], ['Preparazione', 'Acqua calda, 8 minuti, si mangia dalla busta'], ['Origine', 'Prodotto in Germania, senza conservanti (produttore)'], ['Valutazione su Amazon', '4,0 su 5 con circa 200 recensioni (17/12/2026)']],
+    pros: ['Un pasto caldo vero, non una barretta', 'Leggerissimo per zaino e auto', 'Nessuna pentola da lavare'],
+    contras: ['Serve acqua calda: fornellino o thermos', 'Costa molto più di un piatto di pasta'],
+    idealPara: 'Chi vuole qualche pasto caldo nello zaino 72 ore o per i primi giorni senza gas né corrente.',
+    amazonQuery: 'Trek n Eat liofilizzato stroganoff', asin: 'B006G5N4XS', fuente: 'https://www.amazon.it/dp/B006G5N4XS',
+  },
+  {
+    id: 'mylar-assorbitori-ossigeno', nombre: 'Sacchetti Mylar per alimenti con assorbitori di ossigeno ed etichette', marca: 'CanHighGer', tipo: 'Sacchetti Mylar', nivel: 'avanzado',
+    resumen: 'Sacchetti in Mylar richiudibili a caldo con assorbitori di ossigeno ed etichette bianche, per conservare riso, pasta, legumi secchi e farina al riparo da luce, aria e insetti.',
+    specs: [['Contenuto', 'Sacchetti Mylar, assorbitori di ossigeno, etichette (vedi la scheda per formati e quantità)'], ['Chiusura', 'A caldo (ferro da stiro o piastra) dopo aver messo l’assorbitore'], ['Uso', 'Alimenti secchi e poveri di grassi']],
+    pros: ['Allunga di anni la durata di riso, pasta e legumi secchi', 'Protegge da luce, umidità e farfalline', 'Costa poco rispetto al cibo che salva'],
+    contras: ['Non adatto a cibi umidi o grassi', 'Va chiuso bene: un sacchetto che non sigilla non serve', 'Meglio dentro un secchio rigido contro i roditori'],
+    idealPara: 'Chi vuole una scorta di base di 6–12 mesi che non deve ruotare ogni mese.',
+    amazonQuery: 'sacchetti Mylar assorbitori ossigeno', asin: 'B0D454ZT3H', fuente: 'https://www.amazon.it/dp/B0D454ZT3H',
+  },
   // ---------- Cibo ----------
   {
     id: 'datrex-3600', nombre: 'Datrex razione di emergenza 3.600 kcal', marca: 'Datrex', tipo: 'Cibo di emergenza', nivel: 'avanzado',
@@ -219,13 +265,13 @@ export const PRODUCTOS: Producto[] = [
     amazonQuery: 'Datrex 3600 razione emergenza', asin: 'B0014EL48S', fuente: 'https://www.datrex.com/product/datrex-emergency-food-ration-20-pack-case/', destacado: 'Per lo zaino',
   },
   {
-    id: 'convar-7', nombre: 'NRG-5 (razione di emergenza 500 g)', marca: 'Katadyn', tipo: 'Cibo di emergenza', nivel: 'avanzado',
+    id: 'convar-7', nombre: 'NRG-5 razione di emergenza 500 g (su Amazon.it in cartone da 24)', marca: 'Katadyn', tipo: 'Cibo di emergenza', nivel: 'avanzado',
     resumen: 'Razione di emergenza pronta da mangiare: 9 barrette, 2.380 kcal e una conservazione dichiarata fino a 20 anni. È il riferimento NRG-5 (la stessa famiglia spesso citata come Convar).',
     specs: [['Formato', '9 barrette in confezione da 500 g'], ['Energia', '2.380 kcal'], ['Conservazione', 'fino a 20 anni (produttore)'], ['Dieta', 'Vegana e senza lattosio']],
     pros: ['Pensate per essere stoccate e dimenticate', 'Si mangiano solide o sciolte in acqua'],
     contras: ['Sapore funzionale, non da svago', 'Care per caloria rispetto allo scatolame del supermercato'],
     idealPara: 'La riserva di fondo del prepper avanzato.',
-    amazonQuery: 'Katadyn NRG-5 razione emergenza', fuente: 'https://www.katadyngroup.com/',
+    asin: 'B00UI8R5SY', amazonQuery: 'Katadyn NRG-5 razione emergenza', fuente: 'https://www.katadyngroup.com/',
   },
   // ---------- Regali (guida Natale e Befana 2026) ----------
   {
@@ -737,6 +783,7 @@ Object.assign(TIPO_PHOTO, {
   'Organizer per lattine': { key: 'prod-generico', alt: 'Organizer per lattine da dispensa, illustrazione senza marchio' },
   'Multivitaminico': { key: 'prod-generico', alt: 'Multivitaminico in compresse, illustrazione senza marchio' },
   'Latte in polvere': { key: 'prod-generico', alt: 'Latte in polvere in confezione, illustrazione senza marchio' },
+  'Sacchetti Mylar': { key: 'prod-generico', alt: 'Sacchetti Mylar per alimenti, illustrazione senza marchio' },
 });
 const GENERIC_PHOTO = { key: 'prod-generico', alt: 'Prodotto generico, immagine senza marca' };
 const tipiSenzaFoto = [...new Set(PRODUCTOS.map((p) => p.tipo))].filter((t) => !TIPO_PHOTO[t]);

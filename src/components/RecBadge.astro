@@ -9,7 +9,7 @@ const affiliate = recIsAffiliate(rec);
 const dest = affiliate ? 'su Amazon' : 'sul sito ufficiale';
 ---
 <span class="rec">
-  {AFFILIATE.enabled || !affiliate ? (
+  {(AFFILIATE.enabled && href) || !affiliate ? (
     <a class="rec__amz" href={href} rel={recRel(rec)} target="_blank" aria-label={`Vedi ${rec.nombre} ${dest}`}>
       {rec.nombre} →
     </a>

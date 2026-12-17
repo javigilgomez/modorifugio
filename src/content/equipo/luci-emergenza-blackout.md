@@ -36,8 +36,7 @@ fuentes:
   - { nombre: "Io non rischio: buone pratiche di protezione civile", url: "https://www.iononrischio.gov.it/it/" }
   - { nombre: "Wikipedia: blackout italiano del 2003", url: "https://it.wikipedia.org/wiki/Blackout_italiano_del_2003" }
   - { nombre: "Wikipedia: blackout della penisola iberica del 2025", url: "https://it.wikipedia.org/wiki/Blackout_della_penisola_iberica_del_2025" }
-  - { nombre: "Schede dei prodotti su Amazon.it (controllate il 15/12/2026)", url: "https://www.amazon.it/s?k=luce+di+emergenza+anti+blackout&tag=modorifugio-21" }
-actualizado: 2026-12-16
+actualizado: 2026-12-17
 ---
 
 ## La nostra scelta rapida

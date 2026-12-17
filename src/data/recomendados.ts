@@ -1,4 +1,4 @@
-import { AFFILIATE, amazonSearchUrl, amazonAsinUrl } from './site';
+import { AFFILIATE, amazonAsinUrl } from './site';
 
 /** Prodotti acquistabili che possono comparire nelle liste di playbook, Preparati e kit. */
 export interface Rec {
@@ -6,7 +6,7 @@ export interface Rec {
   nombre: string;
   page?: string;
   query: string;
-  /** ASIN verificato su amazon.it (pagina esistente, disponibile, buone recensioni); se manca, si usa la ricerca. */
+  /** ASIN verificato su amazon.it (pagina esistente, disponibile, buone recensioni); se manca, niente link (mai link di ricerca). */
   asin?: string;
   /** URL ufficiale (senza affiliazione). Ha la precedenza su Amazon. */
   href?: string;
@@ -24,7 +24,7 @@ export const RECOMENDADOS: Rec[] = [
   { id: 'agua-emergencia', nombre: 'Acqua di emergenza', page: '/indispensabili/conservare-acqua/', query: 'Datrex acqua emergenza 125 ml', asin: 'B00ANY4EXM' },
   { id: 'racion', nombre: 'Razioni di emergenza', page: '/indispensabili/cibo-a-lunga-conservazione/', query: 'razione emergenza lunga conservazione', asin: 'B0014EL48S' },
   { id: 'walkie', nombre: 'Walkie-talkie', query: 'walkie talkie PMR446', asin: 'B06WP384DF' },
-  // --- Resto: ricerca mirata se non c'è un ASIN verificato ---
+  // --- Resto: scheda /dp/ verificata oppure solo testo (niente link di ricerca) ---
   { id: 'linterna', nombre: 'Torcia', page: '/indispensabili/torce-frontali/', query: 'torcia LED potente ricaricabile', asin: 'B0F63S9RZZ' },
   { id: 'radio-sw', nombre: 'Radio a onde corte', query: 'radio onde corte SW emergenza', asin: 'B077Z2P28F' },
   { id: 'bidon-plegable', nombre: 'Tanica pieghevole', query: 'tanica pieghevole acqua potabile 20 litri', asin: 'B0FJVXYFHJ' },
@@ -421,7 +421,7 @@ export function findRec(text: string): Rec | undefined {
 
 export function recAmazonHref(r: Rec) {
   if (r.href) return r.href;
-  return r.asin ? amazonAsinUrl(r.asin) : amazonSearchUrl(r.query);
+  return r.asin ? amazonAsinUrl(r.asin) : '';
 }
 
 export function recIsAffiliate(r: Rec) {

@@ -96,4 +96,14 @@ const guide = defineCollection({
   }),
 });
 
-export const collections = { playbooks, preparate, equipo, guide };
+// Testi estesi delle pagine /preparati/rischio/<slug>/ (stesso slug del playbook)
+const rischi = defineCollection({
+  loader: glob({ pattern: '*.md', base: './src/content/rischi' }),
+  schema: z.object({
+    faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
+    fuentes: z.array(fuente).default([]),
+    actualizado: z.coerce.date(),
+  }),
+});
+
+export const collections = { playbooks, preparate, equipo, guide, rischi };

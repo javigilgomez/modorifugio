@@ -1,5 +1,7 @@
 ---
-import { getCollection } from 'astro:content';
+import { getCollection, render } from 'astro:content';
+import Faq from '../../../../components/Faq.astro';
+import Sources from '../../../../components/Sources.astro';
 import Base from '../../../../layouts/Base.astro';
 import Breadcrumbs from '../../../../components/Breadcrumbs.astro';
 import Photo from '../../../../components/Photo.astro';
@@ -18,18 +20,22 @@ const { pb } = Astro.props;
 const d = pb.data;
 const equipo = (await getCollection('equipo')).filter((e) => d.comparativas.includes(e.id));
 const n = d.nombre.toLowerCase();
+const rx = (await getCollection('rischi')).find((r) => r.id === pb.id);
+const RxContent = rx ? (await render(rx)).Content : null;
+const modified = rx ? rx.data.actualizado : d.actualizado;
+const rxFaq = rx ? rx.data.faq : [];
 const title = `Come prepararsi a ${PARA[pb.id] ?? n}: lista base e avanzata`;
 const crumbs = [{ name: 'Preparati', href: '/preparati/' }, { name: `Per rischio: ${d.nombre}`, href: `/preparati/rischio/${pb.id}/` }];
 ---
-<Base type="article" modified={d.actualizado} title={title} description={`Cosa tenere pronto prima: lista base per tutti e livello avanzato per ${PARA[pb.id] ?? n}. Con link al playbook su cosa fare quando succede.`} crumbs={crumbs} image={`/og/playbook-${pb.id}.png`}
-  schema={[{ '@context': 'https://schema.org', '@type': 'Article', headline: title, inLanguage: 'it', dateModified: d.actualizado.toISOString(), mainEntityOfPage: `${SITE.url}/preparati/rischio/${pb.id}/`, author: { '@type': 'Organization', name: SITE.name } }]}>
+<Base type="article" modified={modified} title={title} description={`Cosa tenere pronto prima: lista base per tutti e livello avanzato per ${PARA[pb.id] ?? n}. Con link al playbook su cosa fare quando succede.`} crumbs={crumbs} image={`/og/playbook-${pb.id}.png`}
+  schema={[{ '@context': 'https://schema.org', '@type': 'Article', headline: title, inLanguage: 'it', dateModified: modified.toISOString(), mainEntityOfPage: `${SITE.url}/preparati/rischio/${pb.id}/`, author: { '@type': 'Organization', name: SITE.name } }, ...(rxFaq.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: rxFaq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a.replace(/<[^>]+>/g, '') } })) }] : [])]}>
   <section class="phero">
     <div class="phero__img"><Photo k={d.photo} eager sizes="100vw" /></div>
     <div class="container phero__inner">
       <Breadcrumbs items={crumbs} />
       <p class="eyebrow"><Icon name={d.icon} size={16} /> Preparati per rischio</p>
       <h1>{title}</h1>
-      <p class="small muted upd" style="margin:.25em 0 0">Aggiornato il <time datetime={d.actualizado.toISOString().slice(0, 10)}>{d.actualizado.toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' })}</time></p>
+      <p class="small muted upd" style="margin:.25em 0 0">Aggiornato il <time datetime={modified.toISOString().slice(0, 10)}>{modified.toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' })}</time></p>
       <p class="lead">Ecco cosa conviene avere <strong>prima</strong>. Se sta già succedendo, vai dritto al <a href={`/playbook/${pb.id}/`} style="color:var(--amber-300)">playbook: {d.nombre}</a>.</p>
     </div>
   </section>
@@ -46,6 +52,13 @@ const crumbs = [{ name: 'Preparati', href: '/preparati/' }, { name: `Per rischio
         <Checklist id={`riesgo-${pb.id}-a`} items={d.prepara.avanzado} recommend />
       </section>
     </div>
+    {RxContent && (
+      <div class="rx">
+        <article class="prose"><RxContent /></article>
+        <Faq items={rxFaq} />
+        <Sources items={rx!.data.fuentes} updated={modified} />
+      </div>
+    )}
     <div class="pbcta">
       <div><p class="eyebrow" style="color:var(--color-playbook)"><Icon name="siren" size={16} /> The Playbook</p><h2>E quando succede? Tieni il piano stampato</h2><p class="muted">Passo passo per i primi minuti, le prime ore e i primi giorni. Scaricalo e conservalo con il tuo kit.</p></div>
       <div class="pbcta__b"><a href={`/playbook/${pb.id}/`} class="btn btn--playbook btn--lg">Apri il playbook</a><a href={`/pdf/playbook-${pb.id}.pdf`} class="btn btn--ghost btn--lg" download><Icon name="file-down" size={18} /> PDF</a></div>
@@ -69,5 +82,8 @@ const crumbs = [{ name: 'Preparati', href: '/preparati/' }, { name: `Per rischio
   .pbcta p{margin:0}
   .pbcta__b{display:flex;gap:var(--space-3);flex-wrap:wrap}
   .pbcta .btn--ghost{color:var(--color-playbook-text)}
+  .rx{margin:var(--space-12) auto 0;max-width:760px}
+  .rx .prose :global(table){display:block;max-width:100%;overflow-x:auto;width:100%;border-collapse:collapse;font-size:var(--size-sm)}
+  .rx .prose :global(th),.rx .prose :global(td){border-bottom:1px solid var(--color-border);padding:.5em .6em;text-align:left;vertical-align:top}
   .phero .phero__inner{padding-bottom:calc(var(--space-16) + var(--space-4))}
 </style>

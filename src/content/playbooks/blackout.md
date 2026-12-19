@@ -133,3 +133,6 @@ La lezione è semplice: **un blackout non è pericoloso di per sé, è pericolos
 Per capire quanta batteria serve a router, frigo, CPAP o caldaia, leggi la guida [power station per blackout in casa](/preparati/energia-e-luce/powerstation-blackout-casa/).
 
 > **Quanta batteria serve davvero?** Calcola i Wh per router, frigo e luci nella guida [power station per blackout in casa](/preparati/energia-e-luce/powerstation-blackout-casa/) e confronta i modelli nella pagina [power station per il blackout: quale scegliere](/indispensabili/power-station-portatili/).
+
+
+> **Preparati prima del prossimo blackout:** crea gratis il tuo [Manuale di Emergenza Offline (PDF + HTML ricercabile senza internet)](/strumenti/manuale-emergenza-offline/) con i dati della tua famiglia.

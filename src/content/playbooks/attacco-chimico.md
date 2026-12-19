@@ -134,6 +134,3 @@ Aiutare gli altri ha senso solo se puoi farlo **senza esporti**: non uscire in s
 ## Cosa non ti salverà da solo
 
 Una FFP2 o una FFP3 **non equivalgono** a una maschera con filtro, e una tuta tipo Tyvek **non è a tenuta di gas**. Averle può aiutare; credere che bastino per passeggiare nella nube è un errore pericoloso. Il piano è obbedire all'avviso, allontanarsi o ripararsi al chiuso, e decontaminarsi se serve.
-
-
-> **Anche in casa avvengono incidenti chimici:** usa il [Controllo interattivo «Mai Mescolare»](/strumenti/mai-mescolare/) per evitare miscele tossiche con candeggina, ammoniaca o acido muriatico.

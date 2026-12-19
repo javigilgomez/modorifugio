@@ -1,6 +1,6 @@
 ---
-title: "Radio di emergenza 2026: quale comprare? ROCAM, Philips e PRUNUS a confronto"
-description: "Quale radio di emergenza comprare nel 2026? 5 modelli a confronto (ROCAM CR1030 e CR1030DAB, Philips TAR1609 e TAR1509, PRUNUS J-366): FM, AM, DAB+, manovella, solare, USB-C, mAh e autonomia calcolata per un blackout in Italia."
+title: "Migliore radio di emergenza per blackout (2026)"
+description: "Quale radio di emergenza comprare nel 2026? Confronto ROCAM, Philips e PRUNUS: FM/AM/DAB+, manovella, solare, USB-C e autonomia reale in blackout."
 photo: radio
 nivel: basico
 categoria: comunicazioni

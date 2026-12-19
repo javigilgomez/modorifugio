@@ -1,8 +1,8 @@
 ---
-title: "Blackout internet: cosa fare se internet non funziona in emergenza"
+title: "Blackout internet: cosa fare se la rete cade"
 nombre: Internet down globale
 subtitle: "Lo schermo si spegne"
-description: "Blackout internet oggi: internet non funziona in emergenza? Come capire se è un guasto grande, cosa continua a funzionare (chiamate, SMS, radio, 112, IT-alert) e cosa fare nelle prime ore."
+description: "Internet non funziona o rete mobile giù? Cosa fare nelle prime ore: cosa resta attivo (chiamate, SMS, radio, 112, IT-alert), pagamenti e piano familiare."
 icon: globe-lock
 photo: internet
 grupo: suministros

@@ -21,12 +21,12 @@ const faq = [
 ];
 const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a.replace(/<[^>]+>/g, '') } })) }];
 ---
-<Base title="Numeri di emergenza in Italia: 112, polizia 113, pompieri 115, 118" description="Numero dei pompieri (115), dei carabinieri (112), della polizia (113) e dell’ambulanza (118): cosa cambia con il NUE 112, dove è attivo regione per regione, cosa dire quando chiami. Con IT-alert e 1515." crumbs={crumbs} schema={schema}>
+<Base title="Numeri di emergenza Italia: 112, 113, 115 e 118 attivi?" description="Sì, 113, 115 e 118 funzionano ancora in tutta Italia accanto al NUE 112. Scopri quale numero chiamare, come funziona la CUR regione per regione e IT-alert." crumbs={crumbs} schema={schema}>
   <section class="container container--narrow section--tight">
     <Breadcrumbs items={crumbs} />
     <p class="eyebrow"><Icon name="phone" size={16} /> Numeri utili</p>
     <h1>Numeri di emergenza</h1>
-    <p class="lead">Scrivili su un foglio e tienili con il tuo kit. Se il tuo operatore non ha campo, il 112 può funzionare appoggiandosi a un’altra rete disponibile.</p>
+    <p class="lead"><strong>Sì: 113 (Polizia), 115 (Vigili del Fuoco) e 118 (ambulanza) funzionano ancora in tutta Italia</strong> accanto al NUE 112 (dove il 112 unico è attivo, la chiamata passa dalla Centrale Unica di Risposta che localizza e smista il soccorso). Scrivili su un foglio con il tuo kit: se il tuo operatore non ha campo, il 112 può appoggiarsi a un’altra rete disponibile.</p>
     <div class="big"><a href="tel:112"><strong>112</strong><span>Numero Unico Europeo per tutte le emergenze, in Italia e in tutta l’Unione Europea. Gratuito, 24 ore su 24.</span></a></div>
     <div class="tels">
       {TELEFONOS.map((t) => (

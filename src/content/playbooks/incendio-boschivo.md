@@ -74,7 +74,7 @@ faq:
   - q: "Resto in casa o me ne vado?"
     a: "Segui sempre l'indicazione delle autorità: riparo al chiuso o evacuazione. Se non c'è un ordine e il fuoco arriva senza lasciare una via d'uscita sicura, una casa solida protegge più dell'esterno."
   - q: "Chi chiamo se vedo un incendio?"
-    a: "Il 112, numero unico di emergenza, oppure il 115 dei Vigili del Fuoco. Indica il luogo nel modo più preciso possibile (strada, località, punti di riferimento) e la direzione in cui si muove il fumo."
+    a: "Il 112, numero unico di emergenza, oppure il 115 dei Vigili del Fuoco. Indica il luogo nel modo più preciso possibile (strada, località, punti di riferimento) e la direzione in cui si muove il fumo. Tutti i <a href=\"/numeri-di-emergenza/\">numeri di emergenza (112, 115, 1515)</a> in una pagina."
 fuentes:
   - { nombre: "Protezione Civile: rischio incendi boschivi", url: "https://rischi.protezionecivile.gov.it/it/incendi-boschivi-0/" }
   - { nombre: "Vigili del Fuoco", url: "https://www.vigilfuoco.it/" }

@@ -112,7 +112,7 @@ L'Italia è uno dei Paesi europei più esposti a frane e alluvioni: oltre il 90 
 - Alberi, pali o recinzioni che si inclinano; muretti che si gonfiano.
 - Rumori sordi, boati o acqua torbida che esce dal versante.
 
-Se li noti, **allontanati e avvisa il Comune o il 112**. Durante piogge intense non sostare sotto pendii ripidi e non percorrere strade di montagna se non è indispensabile.
+Se li noti, **allontanati e avvisa il Comune o il 112** (o il [115 dei Vigili del Fuoco](/numeri-di-emergenza/)). Durante piogge intense non sostare sotto pendii ripidi e non percorrere strade di montagna se non è indispensabile.
 
 ## Se sei in auto
 

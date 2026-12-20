@@ -9,6 +9,8 @@ const crumbs = [{ name: 'Numeri di emergenza', href: '/numeri-di-emergenza/' }];
 const faq = [
   { q: 'Qual è il numero dei pompieri in Italia?', a: 'Il numero dei Vigili del Fuoco è il <strong>115</strong>. In tutta Italia puoi chiamare anche il <strong>112</strong>: la Centrale Unica di Risposta ti localizza e passa la chiamata ai Vigili del Fuoco. Se sei in una zona dove il NUE 112 non è ancora attivo (oggi il Veneto), il 115 resta il canale diretto.' },
   { q: 'Il 118 funziona ancora?', a: 'Sì. Il 118 (emergenza sanitaria) è ancora attivo in tutta Italia. Dove è attivo il NUE 112, la chiamata al 118 confluisce comunque nella Centrale Unica di Risposta, che raccoglie i dati essenziali e la passa alla centrale sanitaria competente. Se hai un’emergenza medica puoi chiamare indifferentemente il 112 o il 118.' },
+  { q: 'Meglio chiamare il 112 o il 113?', a: 'Nel dubbio il <strong>112</strong>: vale per qualsiasi emergenza e, dove è attivo il NUE, l’operatore ti localizza e coinvolge subito chi serve, anche più servizi insieme. Il 113 va benissimo se ti serve proprio la Polizia (furto, aggressione, persona sospetta): dove c’è il NUE passa comunque dalla stessa Centrale Unica di Risposta.' },
+  { q: 'Quando chiamare il 115 Vigili del Fuoco?', a: 'Per incendi in casa o in auto, odore o fuga di gas, crolli, allagamenti, alberi caduti su strade o edifici, persone bloccate in ascensore o in luoghi pericolosi e ogni soccorso tecnico urgente. In alternativa puoi chiamare il 112, che inoltra la chiamata ai Vigili del Fuoco.' },
   { q: 'Qual è la differenza tra 112 e 113?', a: 'Il 112 è il numero unico per tutte le emergenze (polizia, ambulanza, vigili del fuoco, carabinieri) e funziona in tutta l’UE. Il 113 è il numero storico della Polizia di Stato. Dove è attivo il NUE 112 risponde prima la Centrale Unica di Risposta anche se chiami il 113, e poi la chiamata passa alla Polizia.' },
   { q: 'Se chiamo il 113, chi risponde?', a: 'Dipende dalla zona. Nelle regioni dove il NUE 112 è operativo, chiamando il 113 risponde la Centrale Unica di Risposta: un operatore ti localizza, ti chiede cosa succede e inoltra la richiesta alla sala operativa della Polizia di Stato. Dove il NUE non è ancora attivo risponde direttamente la sala operativa della Polizia.' },
   { q: 'In quali regioni funziona il 112 NUE?', a: 'Il 112 è il numero unico operativo in 18 regioni su 20. In Campania l’attivazione si completa con Napoli il 9 dicembre 2026. In Veneto resta attivo il sistema transitorio, con presa in carico iniziale dei Carabinieri, in attesa delle nuove centrali regionali previste per il 2028. Nelle zone dove il NUE non è attivo il 112 risponde comunque (Carabinieri) e 113, 115 e 118 funzionano normalmente.' },
@@ -21,12 +23,12 @@ const faq = [
 ];
 const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a.replace(/<[^>]+>/g, '') } })) }];
 ---
-<Base title="Numeri di emergenza Italia: 112, 113, 115 e 118 attivi?" description="Sì, 113, 115 e 118 funzionano ancora in tutta Italia accanto al NUE 112. Scopri quale numero chiamare, come funziona la CUR regione per regione e IT-alert." crumbs={crumbs} schema={schema}>
+<Base title="112, 113, 115 Vigili del Fuoco e 118: quale chiamare (e il 118 funziona ancora?)" description="Il 118 funziona ancora, come il 113 Polizia e il 115 Vigili del Fuoco, accanto al 112 NUE. Meglio il 112 o il 113? Quando chiamare il 115? Tabella e risposte chiare." crumbs={crumbs} schema={schema}>
   <section class="container container--narrow section--tight">
     <Breadcrumbs items={crumbs} />
     <p class="eyebrow"><Icon name="phone" size={16} /> Numeri utili</p>
-    <h1>Numeri di emergenza</h1>
-    <p class="lead"><strong>Sì: 113 (Polizia), 115 (Vigili del Fuoco) e 118 (ambulanza) funzionano ancora in tutta Italia</strong> accanto al NUE 112 (dove il 112 unico è attivo, la chiamata passa dalla Centrale Unica di Risposta che localizza e smista il soccorso). Scrivili su un foglio con il tuo kit: se il tuo operatore non ha campo, il 112 può appoggiarsi a un’altra rete disponibile.</p>
+    <h1>Numeri di emergenza: 112, 113, 115 e 118</h1>
+    <p class="lead"><strong>Il 112 è il numero unico per ogni emergenza, ma 113 (Polizia), 115 (Vigili del Fuoco) e 118 (ambulanza) funzionano ancora in tutta Italia</strong> accanto al NUE 112 (dove il 112 unico è attivo, la chiamata passa dalla Centrale Unica di Risposta che localizza e smista il soccorso). Scrivili su un foglio con il tuo kit: se il tuo operatore non ha campo, il 112 può appoggiarsi a un’altra rete disponibile.</p>
     <div class="big"><a href="tel:112"><strong>112</strong><span>Numero Unico Europeo per tutte le emergenze, in Italia e in tutta l’Unione Europea. Gratuito, 24 ore su 24.</span></a></div>
     <div class="tels">
       {TELEFONOS.map((t) => (
@@ -41,7 +43,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
         <tbody>
           <tr><th scope="row">112</th><td>Numero Unico di Emergenza</td><td>Risponde la CUR (o i Carabinieri dove il NUE non è attivo) e smista a chi serve.</td></tr>
           <tr><th scope="row">113</th><td>Polizia di Stato</td><td>Dove c’è il NUE risponde prima la CUR, poi passa alla Polizia. Altrove risponde la sala operativa della Polizia.</td></tr>
-          <tr><th scope="row">115</th><td>Vigili del Fuoco</td><td>Il numero dei pompieri. Con il NUE la CUR raccoglie i dati e inoltra al Comando dei Vigili del Fuoco.</td></tr>
+          <tr><th scope="row">115</th><td>Vigili del Fuoco</td><td>Il numero dei pompieri: incendi, fughe di gas, crolli, allagamenti, persone bloccate. Con il NUE la CUR raccoglie i dati e inoltra al Comando dei Vigili del Fuoco.</td></tr>
           <tr><th scope="row">118</th><td>Emergenza sanitaria</td><td>Ancora attivo. Con il NUE la CUR raccoglie i dati e li passa alla centrale operativa 118 competente.</td></tr>
           <tr><th scope="row">1530</th><td>Guardia Costiera</td><td>Emergenza in mare.</td></tr>
         </tbody>

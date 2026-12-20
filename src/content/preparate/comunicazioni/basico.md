@@ -40,7 +40,7 @@ Scrivi su un cartoncino per ogni membro della famiglia:
 ## Buone pratiche in un'emergenza
 
 - **SMS e messaggi brevi** prima delle chiamate: intasano meno la rete.
-- Chiama il **112** solo per un'emergenza, non per chiedere informazioni.
+- Chiama il **112** solo per un'emergenza, non per chiedere informazioni (qui trovi [quale numero di emergenza chiamare tra 112, 113, 115 e 118](/numeri-di-emergenza/)).
 - Condividi solo informazioni ufficiali.
 
 > **Vuoi di più?** Il [livello avanzato](/preparati/comunicazioni/avanzato/) parla di walkie-talkie, onde corte, reti mesh e seconda linea mobile.

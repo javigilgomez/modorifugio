@@ -42,6 +42,9 @@ productos: [goodyear-star-gripper, noco-boost-gb40, cofit-pala-neve, lyvanas-ras
 actualizado: 2026-12-17
 ---
 
+> **Scheda stampabile gratuita da 1 pagina per il cruscotto (PDF A4):** Scarica la nostra infografica illustrata [**Kit Emergenza Auto Inverno (PDF, 1 pagina)**](/pdf/kit-emergenza-auto-inverno.pdf) con la mappa di carico in 3 zone (cruscotto, abitacolo e bagagliaio), la regola dei 10 minuti se resti bloccato nella neve e il controllo mezzo serbatoio + 5 punti prima di partire.
+
+
 Il kit di emergenza per l'auto serve quando resti fermo per ore lontano da casa: colonna bloccata dalla neve, incidente più avanti, guasto, gomma a terra, distributori spenti da un blackout o un'evacuazione. Con una coperta, un po' d'acqua e un telefono carico l'attesa diventa scomoda, non pericolosa.
 
 Il kit dell'auto non è lo [zaino 72 ore](/preparati/zaino-72h/) di casa: resta sempre nel bagagliaio ed è pensato per **resistere da fermi** finché arrivano i soccorsi o si riapre la strada. Lo organizziamo negli stessi tre livelli del resto del sito: **72 ore**, **avanzato** e **prepper**.
